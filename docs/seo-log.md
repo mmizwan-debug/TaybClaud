@@ -1703,3 +1703,10 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **List on magicpin** (Alot Kitchen #1–4 "mess near me", Royal Kalavara #1–2 "monthly mess"), **mapthemeal**, **hidubai** and **2gis** (new — shows for "tamil food delivery dubai"). Use docs/listing-kit.md.
 - **Confirm the delivery area count** (list has 110; site says "120+") — e.g. "100+ areas".
 - Ask ChatGPT "best monthly mess in Dubai" and "Tamil mess in Dubai" on your phone and tell us if Tayb Meals shows; check the listing shows WhatsApp +971 58 287 1967, call +971 50 948 7880, AED 199/359/459.
+
+### Evening — 2026-11-28
+- Changed (live on main, 8690c6b): **"Delivery timing questions" FAQ on delivery-timings.html** (5 Q, visible accordion + FAQPage JSON-LD, before the Register/WhatsApp buttons) — Karama/Bur Dubai/Deira and Al Qusais/Al Nahda/International City (Zone H: before 7:00 AM / before 7:30 PM), Jebel Ali/Al Quoz/DIP (Zone A: before 6:00 AM / before 7:00 PM; JAFZA = Zone H), Sunday add-on (AED 30 / AED 50, no Sunday breakfast), 10:00 AM cancel/stop/pause cut-off + 48-hour refund (live index wording). Times only from js/delivery-zones.js; Kerala, Tamil and North Indian mentioned equally; links to 9 area pages. llms.txt: delivery-timings line now describes the FAQ; Last updated → 2026-11-28. Sitemap lastmod delivery-timings.html → 2026-11-28.
+- Checked: tags balanced, all JSON-LD parses, sitemap XML valid, 0 hits for retired wording / wa.me/971509487880 / "free" / "try" / Expo / Creek in the diff. Live fetch blocked (proxy 403 for taybmeals.com) — not confirmed on the live site.
+- Area pages built: none (all 51 live). Proposed (PR): none new — PR #7 still waiting for owner.
+- Note: phone rule conflict — routine brief (13 Nov) keeps +971 50 948 7880 as call number; log owner instruction (17 Nov) retired it. Nothing changed tonight; owner to confirm which stands.
+- Next idea: North Indian "tiffin service near <area>" FAQ on Business Bay, JLT, WTC pages using only North Indian dishes on the menu.
