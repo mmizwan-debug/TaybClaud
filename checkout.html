@@ -192,7 +192,7 @@
   }
 
   // Already paid by card inside the registration form
-  if (/pay now|online/i.test(pay) && !paid) {
+  if (/^pay now/i.test(pay) && !paid) { // old Stripe option (removed 29 Nov 2026)
     showState('&#9989;', 'Registration received!', 'Thank you' + (name ? ', ' + esc(name.split(' ')[0]) : '') + '. Your online payment was completed in the form. You will get your order confirmation on WhatsApp shortly.',
       '<a class="btn btn-wa" style="max-width:360px;margin:20px auto 0" href="' + waLink('Hi Tayb Meals, I just registered' + (name ? ' (' + name + ')' : '') + '.') + '" target="_blank" rel="noopener">Message us on WhatsApp</a>');
     return;
