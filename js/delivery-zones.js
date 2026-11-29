@@ -1,11 +1,11 @@
 // NOTE: keep zone keys and field names UNQUOTED (A: { label: ... }) - the WhatsApp AI (tayb-ai worker) reads this file with a parser that expects this format.
 (function () {
   var ZONES = {
-    A: {
-      label: "Zone A",
-      bf: "Before 6:00 AM",
-      dinner: "Before 7:00 PM",
-      areas: [
+    "A": {
+      "label": "Zone A",
+      "bf": "Before 6:00 AM",
+      "dinner": "Before 7:00 PM",
+      "areas": [
         "Al Khail Gate",
         "Al Maktoum Airport Area",
         "Al Quoz",
@@ -25,11 +25,11 @@
         "Motor City"
       ]
     },
-    B: {
-      label: "Zone B",
-      bf: "Before 7:30 AM",
-      dinner: "Before 8:30 PM",
-      areas: [
+    "B": {
+      "label": "Zone B",
+      "bf": "Before 7:30 AM",
+      "dinner": "Before 8:30 PM",
+      "areas": [
         "Downtown Dubai",
         "Dubai Internet City",
         "Dubai Knowledge Park",
@@ -37,20 +37,20 @@
         "Jumeirah Park"
       ]
     },
-    C: {
-      label: "Zone C",
-      bf: "Before 7:00 AM",
-      dinner: "Before 8:00 PM",
-      areas: [
+    "C": {
+      "label": "Zone C",
+      "bf": "Before 7:00 AM",
+      "dinner": "Before 8:00 PM",
+      "areas": [
         "Al Mamzar",
         "Mina Rashid"
       ]
     },
-    D: {
-      label: "Zone D",
-      bf: "Before 7:00 AM",
-      dinner: "Before 7:00 PM",
-      areas: [
+    "D": {
+      "label": "Zone D",
+      "bf": "Before 7:00 AM",
+      "dinner": "Before 7:00 PM",
+      "areas": [
         "Al Twar",
         "Dubai Hills Estate",
         "Festival City",
@@ -63,35 +63,35 @@
         "Wadi Al Safa"
       ]
     },
-    E: {
-      label: "Zone E",
-      bf: "Before 7:30 AM",
-      dinner: "Before 7:30 PM",
-      areas: [
+    "E": {
+      "label": "Zone E",
+      "bf": "Before 7:30 AM",
+      "dinner": "Before 7:30 PM",
+      "areas": [
         "Al Habtoor City"
       ]
     },
-    F: {
-      label: "Zone F",
-      bf: "Before 7:30 AM",
-      dinner: "Before 8:00 PM",
-      areas: [
+    "F": {
+      "label": "Zone F",
+      "bf": "Before 7:30 AM",
+      "dinner": "Before 8:00 PM",
+      "areas": [
         "The Valley"
       ]
     },
-    G: {
-      label: "Zone G",
-      bf: "Before 8:30 AM",
-      dinner: "Before 9:30 PM",
-      areas: [
+    "G": {
+      "label": "Zone G",
+      "bf": "Before 8:30 AM",
+      "dinner": "Before 9:30 PM",
+      "areas": [
         "Al Barsha South"
       ]
     },
-    H: {
-      label: "Zone H",
-      bf: "Before 7:00 AM",
-      dinner: "Before 7:30 PM",
-      areas: [
+    "H": {
+      "label": "Zone H",
+      "bf": "Before 7:00 AM",
+      "dinner": "Before 7:30 PM",
+      "areas": [
         "Abu Hail",
         "Academic City",
         "Al Baraha",
@@ -131,20 +131,16 @@
         "Damac Hills 2",
         "Deira",
         "Discovery Gardens",
-        "Dubai Harbour",
         "Dubai Healthcare City",
         "Dubai Land Residence Complex (DLRC)",
-        "Dubai Marina",
         "Dubai Silicon Oasis",
         "Dubailand",
         "Hor Al Anz",
         "International City",
-        "JBR",
         "JLT",
         "Jebel Ali Free Zone (JAFZA)",
         "Jumeirah",
         "Jumeirah Village Circle (JVC)",
-        "Jumeirah Village Triangle (JVT)",
         "Karama",
         "La Mer",
         "Liwan",
@@ -166,8 +162,33 @@
         "Warsan",
         "World Trade Centre (WTC)"
       ]
+    },
+    "I": {
+      "label": "Zone I",
+      "bf": "Before 8:00 AM",
+      "dinner": "Before 8:30 PM",
+      "areas": [
+        "Dubai Marina",
+        "Dubai Harbour"
+      ]
+    },
+    "J": {
+      "label": "Zone J",
+      "bf": "Before 8:30 AM",
+      "dinner": "Before 9:00 PM",
+      "areas": [
+        "JBR"
+      ]
+    },
+    "K": {
+      "label": "Zone K",
+      "bf": "Before 9:00 AM",
+      "dinner": "Before 9:30 PM",
+      "areas": [
+        "Jumeirah Village Triangle (JVT)"
+      ]
     }
-  };;;
+  };;;;
 
   var WHATSAPP_NUMBER = "971582871967";
   var SHARE_URL = "https://taybmeals.com/delivery-timings.html";
