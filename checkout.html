@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout | Tayb Meals</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<!-- Google tag (gtag.js) - Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TC0PL992N7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TC0PL992N7');
+  gtag('config', 'AW-18529136473');
+</script>
+<style>
+  :root{--red:#E11936;--pink:#F6B6C1;--dark:#2D2D2D;--off:#F4F4F2;--muted:#6b6b6b;--line:#e6e6e2;--ok:#1f8a4c}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Inter',sans-serif;background:var(--off);color:var(--dark);line-height:1.5}
+  header{background:#fff;border-bottom:1px solid var(--line)}
+  .bar{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+  .bar img{height:38px}
+  .secure{font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center}
+  main{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+  h1{font-family:'Poppins',sans-serif;font-size:26px;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 24px}
+  .grid{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start}
+  @media(max-width:820px){.grid{grid-template-columns:1fr}.summary{order:-1}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+  .card+.card{margin-top:16px}
+  .card h2{font-family:'Poppins',sans-serif;font-size:18px;margin:0 0 4px}
+  .card .hint{color:var(--muted);font-size:14px;margin:0 0 16px}
+  .row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;font-size:15px}
+  .row span:first-child{color:var(--muted)}
+  .row span:last-child{text-align:right;font-weight:500}
+  .total{border-top:1px solid var(--line);margin-top:8px;padding-top:14px;font-size:18px}
+  .total span:last-child{font-family:'Poppins',sans-serif;font-weight:700;color:var(--red)}
+  .methods{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+  .pill{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;background:#fafafa}
+  .btn{display:block;width:100%;border:0;border-radius:12px;padding:16px;font:600 16px 'Inter',sans-serif;cursor:pointer;text-align:center;text-decoration:none}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{filter:brightness(.95)}
+  .btn-red[disabled]{opacity:.6;cursor:wait}
+  .btn-line{background:#fff;color:var(--dark);border:1.5px solid var(--dark);margin-top:10px}
+  .btn-wa{background:#25D366;color:#fff;margin-top:14px}
+  .bank{background:var(--off);border-radius:12px;padding:14px 16px;font-size:14px}
+  .bank div{display:flex;justify-content:space-between;gap:10px;padding:5px 0;flex-wrap:wrap}
+  .bank b{font-weight:600;word-break:break-all}
+  .copy{border:0;background:none;color:var(--red);font-weight:600;cursor:pointer;font-size:13px;padding:0 0 0 6px}
+  .note{font-size:13px;color:var(--muted);margin-top:12px}
+  .err{background:#fdecee;color:#9b1026;border-radius:10px;padding:10px 12px;font-size:14px;margin-top:12px;display:none}
+  .badge{display:inline-block;background:var(--pink);color:#7a0d1e;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;margin-left:6px;vertical-align:middle}
+  .state{text-align:center;padding:40px 24px}
+  .state .ic{font-size:48px;line-height:1}
+  .state h1{margin-top:12px}
+  .hidden{display:none}
+  details summary{cursor:pointer;font-weight:600}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
+</style>
+</head>
+<body>
+<header><div class="bar"><a href="https://www.taybmeals.com/"><img src="images/logo.png" alt="Tayb Meals"></a><div class="secure">&#128274; Secure checkout</div></div></header>
+<main>
+
+  <!-- Result states -->
+  <section id="stateBox" class="card state hidden"></section>
+
+  <!-- Checkout -->
+  <section id="checkout">
+    <h1>Complete your order</h1>
+    <p class="sub" id="hello">Your registration is received. Pay below to confirm your plan.</p>
+    <div class="grid">
+      <div>
+        <div class="card" id="onlineCard">
+          <h2>Pay online <span class="badge" id="onlineBadge">Fastest</span></h2>
+          <p class="hint">Pay securely with card, Apple Pay, Google Pay, or split into 4 payments with Tabby or Tamara.</p>
+          <div class="methods"><span class="pill">Visa / Mastercard / Amex</span><span class="pill">Apple Pay</span><span class="pill">Google Pay</span><span class="pill">Tabby</span><span class="pill">Tamara</span></div>
+          <button class="btn btn-red" id="payBtn">Pay AED <span class="amt">0.00</span> now</button>
+          <div class="err" id="payErr"></div>
+          <p class="note">You choose card, Apple Pay, Google Pay, Tabby or Tamara on the next page. Payment gateway charges may apply and are non-refundable.</p>
+        </div>
+
+        <div class="card" id="bankCard">
+          <h2>Bank transfer, AANI or cash deposit <span class="badge">No extra charge</span></h2>
+          <p class="hint">Transfer AED <b class="amt">0.00</b>, then send us the receipt on WhatsApp. Your plan starts once we verify it.</p>
+          <div class="bank">
+            <div><span>AANI merchant tag</span><b>XI776SO <button class="copy" data-c="XI776SO">Copy</button></b></div>
+            <div><span>Bank</span><b>Mashreq Bank</b></div>
+            <div><span>Account name</span><b>Tayb Meals for Purchasing Through Catalogue Service</b></div>
+            <div><span>Account number</span><b>019102142319 <button class="copy" data-c="019102142319">Copy</button></b></div>
+            <div><span>IBAN</span><b>AE180330000019102142319 <button class="copy" data-c="AE180330000019102142319">Copy</button></b></div>
+          </div>
+          <p class="note">Cash deposit (CDM): use any Mashreq cash deposit machine with account number 019102142319. If the beneficiary name field is too short, type as much of the name as fits.</p>
+          <a class="btn btn-wa" id="waBtn" target="_blank" rel="noopener">Send payment receipt on WhatsApp</a>
+        </div>
+      </div>
+
+      <aside class="summary">
+        <div class="card">
+          <h2>Order summary</h2>
+          <div id="sumRows"></div>
+          <div class="row total"><span>Total</span><span>AED <span class="amt">0.00</span></span></div>
+          <p class="note">&#9989; Pay upfront, cancel anytime. Unused meals are refunded within 48 hours.<br>&#9989; Changes before 10:00 AM for the next day.<br>&#128683; No cash on delivery.</p>
+          <p class="note"><a href="https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view" target="_blank" rel="noopener">Full terms &amp; conditions</a></p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer>Tayb Meals for Purchasing Through Catalogue Services &middot; License No. 1626708 &middot; Dubai, UAE &middot; WhatsApp +971 58 287 1967</footer>
+
+<script>
+(function(){
+  var API = 'https://tayb-ai.mmizwan.workers.dev';
+  var WA = '971582871967';
+  var q = new URLSearchParams(location.search);
+  var g = function(k){ return (q.get(k) || '').trim(); };
+  var clean = function(v){ return /^\{\{.*\}\}$/.test(v) ? '' : v; }; // unfilled Paperform tokens
+  var name = clean(g('n')), email = clean(g('e')), phone = clean(g('p')), meals = clean(g('m')),
+      start = clean(g('s')), pay = clean(g('pay')), sid = clean(g('sid'));
+  var amount = parseFloat(clean(g('a')).replace(/[^0-9.]/g, '')) || 0;
+  var amt = amount.toFixed(2);
+  var $ = function(id){ return document.getElementById(id); };
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+  document.querySelectorAll('.amt').forEach(function(el){ el.textContent = amt; });
+
+  function showState(icon, title, text, buttons){
+    $('checkout').classList.add('hidden');
+    var b = $('stateBox');
+    b.innerHTML = '<div class="ic">' + icon + '</div><h1>' + title + '</h1><p class="sub">' + text + '</p>' + (buttons || '');
+    b.classList.remove('hidden');
+  }
+  function waLink(text){ return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text); }
+
+  // Summary
+  var rows = [];
+  if (name) rows.push(['Name', name]);
+  if (meals) rows.push(['Plan', meals]);
+  if (start) rows.push(['Start date', start]);
+  rows.push(['Duration', '26 delivery days']);
+  if (pay) rows.push(['Chosen payment', pay.replace(/\s*\(.*\)\s*$/, '')]);
+  $('sumRows').innerHTML = rows.map(function(r){ return '<div class="row"><span>' + esc(r[0]) + '</span><span>' + esc(r[1]) + '</span></div>'; }).join('');
+  if (name) $('hello').textContent = 'Thank you, ' + name.split(' ')[0] + '! Your registration is received. Pay below to confirm your plan.';
+  $('waBtn').href = waLink('Hi Tayb Meals, here is my payment receipt for AED ' + amt + (name ? ' (' + name + ')' : '') + '.');
+
+  // Order the cards by the customer's choice
+  var offline = /bank|cash|cdm|aani/i.test(pay);
+  if (offline) {
+    $('bankCard').parentNode.insertBefore($('bankCard'), $('onlineCard'));
+    $('onlineBadge').textContent = 'Or pay online';
+  }
+
+  // Copy buttons
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var t = btn.getAttribute('data-c');
+      (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function(){ btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = 'Copy'; }, 1500); }).catch(function(){});
+    });
+  });
+
+  // Returning from Nomod
+  var paid = g('paid'), ref = g('ref');
+  if (paid) {
+    var id = '';
+    try { id = localStorage.getItem('tayb_co_' + ref) || ''; } catch (e) {}
+    if (paid === '1') {
+      showState('&#9203;', 'Checking your payment...', 'Please wait a moment.');
+      var done = function(ok){
+        if (ok) {
+          showState('&#9989;', 'Payment received!', 'Thank you' + (name ? ', ' + esc(name.split(' ')[0]) : '') + '. Your Tayb Meals plan is confirmed. You will get a confirmation on WhatsApp, and your Customer ID on your start date.',
+            '<a class="btn btn-wa" style="max-width:360px;margin:20px auto 0" href="' + waLink('Hi Tayb Meals, I have paid online' + (name ? ' (' + name + ')' : '') + '. Ref: ' + ref) + '" target="_blank" rel="noopener">Message us on WhatsApp</a>');
+          try { gtag('event', 'purchase', { currency: 'AED', value: amount, transaction_id: ref }); } catch (e) {}
+          try { fbq('track', 'Purchase', { currency: 'AED', value: amount }); } catch (e) {}
+        } else {
+          showState('&#9989;', 'Thank you!', 'We are confirming your payment. If you were charged, you don\'t need to do anything - our team will confirm on WhatsApp shortly.',
+            '<a class="btn btn-wa" style="max-width:360px;margin:20px auto 0" href="' + waLink('Hi Tayb Meals, I have paid online. Ref: ' + ref) + '" target="_blank" rel="noopener">Message us on WhatsApp</a>');
+        }
+      };
+      if (!id) { done(false); return; }
+      fetch(API + '/checkout/status?id=' + encodeURIComponent(id)).then(function(r){ return r.json(); })
+        .then(function(d){ done(d && d.paid); }).catch(function(){ done(false); });
+      return;
+    }
+    // failed or cancelled: show the checkout again with a message
+    $('payErr').style.display = 'block';
+    $('payErr').textContent = paid === 'c' ? 'Payment was cancelled. You can try again or choose bank transfer below.' : 'Payment did not go through. Please try again, use another card, or choose bank transfer below.';
+  }
+
+  // Already paid by card inside the registration form
+  if (/pay now|online/i.test(pay) && !paid) {
+    showState('&#9989;', 'Registration received!', 'Thank you' + (name ? ', ' + esc(name.split(' ')[0]) : '') + '. Your online payment was completed in the form. You will get your order confirmation on WhatsApp shortly.',
+      '<a class="btn btn-wa" style="max-width:360px;margin:20px auto 0" href="' + waLink('Hi Tayb Meals, I just registered' + (name ? ' (' + name + ')' : '') + '.') + '" target="_blank" rel="noopener">Message us on WhatsApp</a>');
+    return;
+  }
+
+  if (!(amount >= 50)) {
+    $('onlineCard').classList.add('hidden');
+    $('bankCard').querySelector('.hint').textContent = 'Please transfer your plan amount, then send us the receipt on WhatsApp. Your plan starts once we verify it.';
+  }
+
+  $('payBtn').addEventListener('click', function(){
+    var btn = this; btn.disabled = true; btn.textContent = 'Opening secure payment...';
+    $('payErr').style.display = 'none';
+    var ret = location.origin + location.pathname + '?' + (function(){ var p = new URLSearchParams(location.search); p.delete('paid'); p.delete('ref'); return p.toString(); })();
+    fetch(API + '/checkout/create', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ amount: amt, name: name, email: email, phone: phone, plan: meals || 'Monthly meal plan', start: start, sid: sid, returnUrl: ret }) })
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        if (!d || !d.ok || !d.url) throw new Error(d && d.error || 'error');
+        try { localStorage.setItem('tayb_co_' + d.ref, d.id); } catch (e) {}
+        try { gtag('event', 'begin_checkout', { currency: 'AED', value: amount }); } catch (e) {}
+        location.href = d.url;
+      })
+      .catch(function(){
+        btn.disabled = false; btn.innerHTML = 'Pay AED <span class="amt">' + amt + '</span> now';
+        $('payErr').style.display = 'block';
+        $('payErr').textContent = 'Sorry, the payment page could not open. Please try again, or pay by bank transfer below.';
+      });
+  });
+})();
+</script>
+</body>
+</html>
