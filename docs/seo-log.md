@@ -1752,3 +1752,10 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **Post once in a Malayali and a Tamil UAE Facebook / WhatsApp group** (no group page shows in search; word of mouth is where these audiences look).
 - **Confirm the delivery area count** (list has 110; site says "120+") — e.g. "100+ areas".
 - Ask ChatGPT "best monthly mess in Dubai" and "Tamil mess in Dubai" on your phone and tell us if Tayb Meals shows.
+
+### Evening — 2026-11-29
+- Changed (live on main, eb0eb1d): **`sameAs` → Invest in Dubai directory listing** added to the FoodEstablishment JSON-LD on index.html and to the #business reference on about.html; **llms.txt** new line "Licensed Dubai business, listed in the Dubai government Invest in Dubai business directory: <url>", Last updated → 2026-11-29. **"Kerala (Malayali) and Tamil Nadu homestyle food are both on the weekly menu."** added (one extra sentence, nothing removed or reworded) to the Kerala/Tamil FAQ answer, visible text and FAQPage JSON-LD, on Karama, Al Nahda, Al Qusais, International City, Bur Dubai, Deira, Jebel Ali, Muhaisnah/Sonapur. Sitemap lastmod → 2026-11-29 for those 10 URLs.
+- Checked: tags balanced on all 53 touched/area pages, every JSON-LD parses, sitemap XML valid, 0 hits for retired wording / wa.me/971509487880, no "free"/"try"/Expo/Creek in the diff. Live fetch blocked (curl 000 via proxy) — not confirmed on the live site.
+- Area pages built: none (all 51 live). Proposed (PR): none new — PR #7 still waiting for owner.
+- Phone note: routine brief still says +971 50 948 7880 is the call number; the 17 Nov owner decision in this log retired it. Site has 0 hits for it; nothing changed. Owner to confirm.
+- Next idea: North Indian "tiffin service near <area>" FAQ on Business Bay, JLT, WTC pages using only North Indian dishes on the menu.
