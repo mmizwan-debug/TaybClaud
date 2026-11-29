@@ -17,8 +17,8 @@
         ]},
         { name: "Wednesday", tag: "Mixed Day", meals: [
           { label: "Breakfast", dish: "Uppumavu", vnv: "Non-Veg", code: "B06-W", sub: "Soft, traditional Kerala uppumavu served with rich coconut-based egg masala" },
-          { label: "Lunch", dish: "Vegetable Biryani / Veg Pulav with Curd", vnv: "Veg", code: "L05-W", sub: "Fragrant basmati rice cooked with mixed vegetables and aromatic spices, served with refreshing curd" },
-          { label: "Dinner", dish: "Kerala Chicken Stew with Steamed Rice", vnv: "Non-Veg", code: "D08-W", sub: "Tender chicken in mild coconut gravy, served with steamed rice" }
+          { label: "Lunch", dish: "Veg Meal", vnv: "Veg", code: "L03-W", sub: "Kerala special matta rice served with homely sambar, kootu curry, flavorful rasam, and appalam" },
+          { label: "Dinner", dish: "Fried Chicken Biryani", vnv: "Non-Veg", code: "D11-W", sub: "Thalassery-style Kerala fried chicken biriyani, cooked with traditional spices and served with raita" }
         ]},
         { name: "Thursday", tag: "Mixed Day", meals: [
           { label: "Breakfast", dish: "Idiyappam", vnv: "Veg", code: "B01-TH", sub: "Set of soft, steamed idiyappam served with vegetable stew / aloo curry" },
@@ -82,7 +82,7 @@
         { name: "Monday", tag: "Non-Veg Day", meals: [
           { label: "Breakfast", dish: "Chappathi", vnv: "Veg", code: "B04-M", sub: "Set of whole wheat chappathis served with potato curry / masala" },
           { label: "Lunch", dish: "Chappathi with Chicken Curry & Chicken 65", vnv: "Non-Veg", code: "L12-M", sub: "Served with chicken curry & chicken 65" },
-          { label: "Dinner", dish: "Butter Chicken", vnv: "Non-Veg", code: "D19-M", sub: "Flavorful butter chicken served with steamed rice" }
+          { label: "Dinner", dish: "Chicken Pulao", vnv: "Non-Veg", code: "D18-M", sub: "Fragrant chicken pulao cooked in aromatic Yakhni spices, served with spiced potato and chickpeas" }
         ]},
         { name: "Tuesday", tag: "Mixed Day", meals: [
           { label: "Breakfast", dish: "Chappathi", vnv: "Veg", code: "B04-T", sub: "A set of soft, fluffy chappathis served with delicious bhaji" },
@@ -91,7 +91,7 @@
         ]},
         { name: "Wednesday", tag: "Veg Day", meals: [
           { label: "Breakfast", dish: "Poori", vnv: "Veg", code: "B04-W", sub: "Set of soft poori served with spiced white channa chole bature" },
-          { label: "Lunch", dish: "Chappathi with Chole Curry", vnv: "Veg", code: "L07-W", sub: "Soft whole-wheat chappathis served with homestyle spiced chickpea (chole) curry" },
+          { label: "Lunch", dish: "Basmati Veg Rice", vnv: "Veg", code: "L10-W", sub: "Aromatic basmati rice served with dal and chappathi with chole curry" },
           { label: "Dinner", dish: "Beef Pulao", vnv: "Non-Veg", code: "D18-W", sub: "Fragrant beef pulao cooked in aromatic Yakhni spices, served with spiced potato and chickpeas" }
         ]},
         { name: "Thursday", tag: "Veg Day", meals: [
