@@ -1710,3 +1710,45 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Area pages built: none (all 51 live). Proposed (PR): none new — PR #7 still waiting for owner.
 - Note: phone rule conflict — routine brief (13 Nov) keeps +971 50 948 7880 as call number; log owner instruction (17 Nov) retired it. Nothing changed tonight; owner to confirm which stands.
 - Next idea: North Indian "tiffin service near <area>" FAQ on Business Bay, JLT, WTC pages using only North Indian dishes on the menu.
+
+## 2026-11-29 — Morning check
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any query** (day 29).
+- Kerala — "kerala mess dubai": not found. Kerala restaurant lists (Bayut, Property Finder ×2, Curly Tales ×2, arabiers, Gulf News ×2, Khaleej Times, dannibindubai), **Kairali Kerala Mess (wanderlog)**, **Royal Kalavara monthly mess Karama (magicpin)**; rest India "Kerala Mess" pages (Swiggy, yappe).
+- Kerala — "kerala meals monthly dubai": not found. Only Kerala restaurant lists + Kairali Karama (eazydiner). **No Kerala monthly meal plan on page 1** (same as 27 Nov).
+- Tamil — "tamil mess dubai": not found. Gulf Today story, Khaleej Times Bahubali thali, **New Tasty Tamil, Hor Al Anz (eazydiner)**, **Tamil Dhaba (wanderlog)**, Bayut / Curly Tales South Indian lists; rest Chennai / Singapore mess pages. **No Tamil mess business in Dubai.**
+- Tamil — "chennai mess dubai": not found. Only Chennai mess pages and flights; **Chennai Park Restaurant, Satwa (magicpin)** the only Dubai hit. Open gap (our tamil-mess-dubai.html already has a "Chennai mess in Dubai" FAQ — not ranking yet).
+- General — "tiffin service dubai": not found. Gulf News + The National tiffin articles, hackmd, **Tiffin Wala Bur Dubai (hidubai)**, **Dabbawaalah (Google Business Profile ×2)**, **Mavalli Tiffin Rooms**, **Ghar Ka Tiffin (mapthemeal)**, Moombai & Co.
+- General — "home food delivery dubai monthly": not found. Healthy meal-plan lists (What's On, The National, Khaleej Times, Bayut, Emirates Woman), **hellomealsonme** area pages. No South Indian business.
+- Area — "mess karama dubai": not found (our /mess-in-karama.html not shown). **Royal Kalavara (magicpin) #1–2**, rest Wikipedia / hotels / Karama restaurant lists.
+
+### AI/GEO visibility
+- "best Kerala Tamil South Indian monthly mess tiffin service Dubai": hackmd, The National + Gulf News tiffin articles, Gulf News Kerala list, Property Finder, **Royal Kalavara (magicpin ×2)**, Curly Tales lists, Qatar Living "Best Monthly Mess", cigar-cloud mess self-post, Bayut. No Reddit / Facebook group / Malayali or Tamil association page surfaced.
+- Sources AI tools would cite: magicpin (Royal Kalavara), hidubai/Invest in Dubai (Tiffin Wala), Google Business Profile (Dabbawaalah), mapthemeal (Ghar Ka Tiffin), eazydiner (New Tasty Tamil, Kairali), wanderlog (Kairali Kerala Mess, Tamil Dhaba — Google Maps based), Gulf News / The National tiffin articles, Bayut / Property Finder / Curly Tales lists. Tayb Meals: not mentioned in any of them.
+- Kerala vs Tamil: Kerala has 2 mess businesses showing (Royal Kalavara, Kairali Kerala Mess); Tamil has none (only restaurants) — Tamil is still the easier gap; Kerala needs off-site listings to compete with Royal Kalavara in Karama.
+- "Tayb Meals" brand search: not found — only AI-chef / ChatGPT news and Tayba Gourmet app (name-confusion risk).
+- Site has **no `sameAs`** in any JSON-LD and no link to the live Invest in Dubai (ex-hidubai) directory listing (see docs/listing-status.md) — the one third-party listing we have is not connected to the site for AI tools.
+- ChatGPT: no public ChatGPT listing page for Tayb Meals found on the web ("Tayb Meals" + chatgpt/openai/taybmeals.com returned only generic AI/ChatGPT news), so name/website/phones/prices/areas could not be checked. For "Kerala mess Dubai", "Tamil mess Dubai" and "tiffin service Dubai", Tayb Meals is not in any web source ChatGPT search is likely to use. Not checked inside ChatGPT.
+
+### Site health
+- Live fetch blocked again (curl code 000 via proxy for /, menu, delivery-timings, about) — checks from repo code (main @ 2ebc4a6).
+- New since last run: **checkout.html** (online payment + bank transfer). It is `noindex, nofollow`, so no meta description / not in sitemap is fine. Wording OK ("Pay upfront, cancel anytime. Unused meals are refunded within 48 hours", 10:00 AM, no cash on delivery). "Broken link" hits there are JS strings, not real links.
+- 60 HTML pages: all others have title + meta description; every JSON-LD block parses; 0 real broken local links / images. Sitemap: 58 URLs (all except app.html and checkout.html — OK); latest lastmod 2026-11-28.
+- Retired wording: 0 hits for Starter Plan, 2nd/second day, pay only for meals received, free trial, 12 PM, "New clients". All 376 WhatsApp links → wa.me/971582871967. "Menu changes take 1 working day" = correct per owner.
+- Still open (owner): "120+ areas" appears 15 times vs 110 areas in js/delivery-zones.js. Not changed.
+- Correction to earlier to-dos: docs/listing-status.md says **hidubai is live** (now Invest in Dubai directory) and **magicpin is blocked** (needs a +91 number) — stop asking the owner to list on those two.
+- PR #7 (Kerala & Tamil titles on 8 area pages) still open.
+
+### Plan for tonight
+1. **Connect the Invest in Dubai listing to the site**: add `"sameAs": ["<Invest in Dubai listing URL from docs/listing-status.md>"]` to the main Organization / LocalBusiness JSON-LD on index.html and about.html, and one line in llms.txt ("Listed in the Dubai government Invest in Dubai business directory: <url>"). Only that URL — no social links that don't exist. Last updated → 2026-11-29.
+2. **"Malayali" + "Tamil Nadu" wording on the 8 South Indian area pages** (Karama, Al Qusais, Al Nahda, International City, Bur Dubai, Deira, Jebel Ali, Muhaisnah): "malayali" appears 0 times on area pages. In the existing FAQ "Is there a Kerala or Tamil mess in <Area>?" change the answer's first sentence to name "Kerala (Malayali) and Tamil Nadu" home food — visible text and JSON-LD the same; no other copy changes, titles left for PR #7. Equal Kerala + Tamil.
+3. Sitemap lastmod → 2026-11-29 for the changed pages; check tags, JSON-LD, only wa.me/971582871967, no retired wording.
+
+### Owner to-do
+- **Review/merge PR #7**: https://github.com/mmizwan-debug/TaybClaud/pull/7
+- **Google Business Profile**: keep trying verification (see docs/listing-status.md) — Dabbawaalah and Kairali rank only through Google Maps listings. Then ask 3–5 customers for Google reviews.
+- **List on mapthemeal and 2gis** (free; both show for tiffin / Tamil food searches). Use docs/listing-kit.md.
+- **Post once in a Malayali and a Tamil UAE Facebook / WhatsApp group** (no group page shows in search; word of mouth is where these audiences look).
+- **Confirm the delivery area count** (list has 110; site says "120+") — e.g. "100+ areas".
+- Ask ChatGPT "best monthly mess in Dubai" and "Tamil mess in Dubai" on your phone and tell us if Tayb Meals shows.
