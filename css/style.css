@@ -1489,4 +1489,7 @@
 .et-note{font-size:.85rem;opacity:.75}
 .et-sources li{margin:.35rem 0;font-size:.9rem}
 @media(max-width:768px){.et-grid{grid-template-columns:1fr}.et-facts{grid-template-columns:1fr}}
-@media(min-width:769px){header .header-content{padding-left:20px;padding-right:20px;box-sizing:border-box}}
+@media(min-width:769px){header .header-content{padding-left:12px;padding-right:12px;box-sizing:border-box}.logo-container{flex-shrink:0}.header-cta .btn-highlight{white-space:nowrap}}
+@media(min-width:769px) and (max-width:1300px){nav{gap:.65rem}nav a{font-size:.7rem;letter-spacing:.01em}.header-cta .btn-highlight{padding:.5rem .7rem;font-size:.7rem}}
+
+header .header-cta a, header .header-cta .btn{white-space:nowrap}
