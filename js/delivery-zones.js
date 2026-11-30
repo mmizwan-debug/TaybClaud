@@ -21,6 +21,7 @@
         "Green Community",
         "Jebel Ali",
         "Jebel Ali Village",
+        "Jebel Ali Downtown (Downtown Jebel Ali)",
         "Jumeirah Golf Estates",
         "Motor City"
       ]
