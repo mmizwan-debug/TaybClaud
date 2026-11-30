@@ -1799,3 +1799,9 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **Post once in a Malayali and a Tamil UAE Facebook / WhatsApp group.**
 - **Confirm the delivery area count** (list ~110; site says "120+").
 - Ask ChatGPT "best monthly mess in Dubai" and "Tamil home food in Dubai" on your phone and tell us if Tayb Meals shows.
+
+### Evening — 2026-11-30
+- Changed (live on main, 866bb38): **kerala-mess-dubai.html** new FAQ "Do you have Malabar dishes like Thalassery biryani in the Kerala mess?" (visible + FAQPage JSON-LD; only dishes on menu.html today: Thalassery-style fried chicken biriyani, Malabar chicken biriyani, Kannur chicken biriyani, Malabar parotta with Kerala-style sambar). **tamil-mess-dubai.html** FAQ renamed "Do you have Tamil / South Indian veg meals in Dubai?" + one sentence on the South Indian veg meal (rice with sambar, poricha kulambu, puli kulambu or vathakuzhambu — menu L01-M); visible + JSON-LD the same. **Sitemap**: lastmod → 2026-11-30 for all 59 URLs changed since 29 Nov (dish removal, new logo/festive theme, delivery times, Eat Together); eat-together.html entry now has lastmod/changefreq/priority.
+- Checked: tags balanced, all JSON-LD parses, sitemap XML valid, 0 retired wording (only `#trial` anchor IDs, not visible copy), 0 wa.me/971509487880, no "free"/"try" in the diff. Live fetch blocked (proxy 403) — not confirmed on the live site.
+- Area pages built: none (all 51 live). Proposed (PR): none new — PR #7 still open.
+- Next idea: North Indian "tiffin service near <area>" FAQ on Business Bay, JLT, WTC pages (only North Indian dishes on menu.html).
