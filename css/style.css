@@ -238,7 +238,11 @@
 
         .logo-container a {
             display: block;
-            height: 40px;
+            height: 44px;
+            box-sizing: border-box;
+            background: var(--color-white);
+            padding: 6px 12px;
+            border-radius: 10px;
         }
 
         .logo-container img {
@@ -1153,7 +1157,8 @@
             }
             
             .logo-container a {
-                height: 32px;
+                height: 38px;
+                padding: 5px 10px;
             }
             
             .header-cta {
@@ -1451,7 +1456,7 @@
     nav { gap: 0.55rem; }
     nav a { font-size: 0.64rem; letter-spacing: 0.01em; }
     .header-cta .btn-highlight { white-space: nowrap; padding: 0.55rem 0.8rem; font-size: 0.7rem; }
-    .logo-container a { height: 34px; }
+    .logo-container a { height: 38px; padding: 5px 10px; }
 }
 
 /* Hero welcome line (Tamil · Malayalam) */
@@ -1466,3 +1471,22 @@
     border-radius: var(--radius-sm);
     margin-bottom: 1rem;
 }
+
+/* Eat Together (brand story) */
+.et-eyebrow{display:inline-block;background:var(--color-pink);color:var(--color-dark);font-family:var(--font-heading);font-weight:600;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;padding:.4rem .8rem;border-radius:999px;margin-bottom:.8rem}
+.et-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin:2rem 0}
+.et-card{background:var(--color-white);border-radius:16px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.07);display:flex;flex-direction:column}
+.et-photo{aspect-ratio:4/5;background:linear-gradient(135deg,var(--color-pink),var(--color-offwhite));position:relative;overflow:hidden}
+.et-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.et-card-body{padding:1rem 1.1rem 1.3rem}
+.et-card-body h3{margin:0 0 .35rem;font-size:1.1rem}
+.et-card-body p{margin:0;font-size:.95rem;line-height:1.5}
+.et-cta{margin-top:1rem}
+.et-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin:1.5rem 0}
+.et-fact{background:var(--color-white);border-left:5px solid var(--color-red);border-radius:12px;padding:1rem 1.1rem;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.et-fact h3{margin:0 0 .3rem;font-size:1.05rem}
+.et-fact p{margin:0;font-size:.95rem;line-height:1.55}
+.et-note{font-size:.85rem;opacity:.75}
+.et-sources li{margin:.35rem 0;font-size:.9rem}
+@media(max-width:768px){.et-grid{grid-template-columns:1fr}.et-facts{grid-template-columns:1fr}}
+@media(min-width:769px){header .header-content{padding-left:20px;padding-right:20px;box-sizing:border-box}}

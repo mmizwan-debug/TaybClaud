@@ -1,0 +1,10 @@
+/* Eid Al Etihad (UAE National Day) festive theme - loaded by js/festive.js, auto-expires */
+#eidBar{background:#2D2D2D;color:#fff;text-align:center;padding:9px 40px 9px 16px;font:600 14px/1.4 Poppins,Inter,sans-serif;position:relative;z-index:310}
+#eidBar button{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:20px;line-height:1;cursor:pointer}
+.eid-flag{height:6px;width:100%;background:linear-gradient(90deg,#E11936 0 14%,#00732F 14% 42%,#fff 42% 71%,#000 71% 100%)}
+header{position:sticky}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-16px;height:16px;pointer-events:none;z-index:299;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='16'%3E%3Cpath d='M0 0h30L15 16z' fill='%2300732F'/%3E%3Cpath d='M30 0h30L45 16z' fill='%23fff' stroke='%23E8E8E8'/%3E%3Cpath d='M60 0h30L75 16z' fill='%232D2D2D'/%3E%3Cpath d='M90 0h30L105 16z' fill='%23F6B6C1'/%3E%3C/svg%3E") repeat-x left top/120px 16px}
+footer{border-top:8px solid transparent!important;border-image:linear-gradient(90deg,#E11936 0 14%,#00732F 14% 42%,#fff 42% 71%,#000 71% 100%) 1}
+.eid-hero-chip{display:inline-block;background:#2D2D2D;color:#fff;font:600 .85rem/1 Poppins,Inter,sans-serif;padding:.55rem .9rem;border-radius:999px;margin:0 0 .8rem;border-left:6px solid #00732F;border-right:6px solid #E11936}
+@media(max-width:600px){#eidBar{font-size:13px}header::after{bottom:-12px;height:12px;background-size:90px 12px}}
