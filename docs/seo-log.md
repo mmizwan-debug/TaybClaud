@@ -1805,3 +1805,6 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Checked: tags balanced, all JSON-LD parses, sitemap XML valid, 0 retired wording (only `#trial` anchor IDs, not visible copy), 0 wa.me/971509487880, no "free"/"try" in the diff. Live fetch blocked (proxy 403) — not confirmed on the live site.
 - Area pages built: none (all 51 live). Proposed (PR): none new — PR #7 still open.
 - Next idea: North Indian "tiffin service near <area>" FAQ on Business Bay, JLT, WTC pages (only North Indian dishes on menu.html).
+
+### Owner decision — 2026-11-30
+- **Owner instruction (permanent, confirmed 30 Nov 2026):** the only phone / call / WhatsApp number is **+971 58 287 1967**. +971 50 948 7880 is retired everywhere (calls too). Site check today: 0 hits for the old number.
