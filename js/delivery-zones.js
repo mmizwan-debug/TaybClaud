@@ -45,7 +45,8 @@
       "areas": [
         "Al Mamzar",
         "Mina Rashid",
-        "Sharaf DG (Sharaf DG Metro area)"
+        "Sharaf DG (Sharaf DG Metro area)",
+        "BurJuman (BurJuman Metro area)"
       ]
     },
     "D": {
@@ -124,7 +125,6 @@
         "Arjan",
         "Barsha Heights (Tecom)",
         "Bur Dubai",
-        "BurJuman",
         "Business Bay",
         "City Walk",
         "Culture Village",
