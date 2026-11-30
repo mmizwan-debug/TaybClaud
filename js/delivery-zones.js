@@ -44,7 +44,8 @@
       "dinner": "Before 8:00 PM",
       "areas": [
         "Al Mamzar",
-        "Mina Rashid"
+        "Mina Rashid",
+        "Sharaf DG (Sharaf DG Metro area)"
       ]
     },
     "D": {
