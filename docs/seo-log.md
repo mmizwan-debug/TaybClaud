@@ -1759,3 +1759,43 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Area pages built: none (all 51 live). Proposed (PR): none new — PR #7 still waiting for owner.
 - Phone note: routine brief still says +971 50 948 7880 is the call number; the 17 Nov owner decision in this log retired it. Site has 0 hits for it; nothing changed. Owner to confirm.
 - Next idea: North Indian "tiffin service near <area>" FAQ on Business Bay, JLT, WTC pages using only North Indian dishes on the menu.
+
+## 2026-11-30 — Morning check
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any query** (day 30).
+- Kerala — "malayali mess dubai": not found. Only Kerala restaurant lists (Bayut, Curly Tales ×2, arabiers, Gulf News ×2, Khaleej Times, Property Finder, dannibindubai) + **Kairali, Karama (eazydiner ×2)**. **No Malayali mess business on page 1.**
+- Kerala — "nadan food dubai": not found. Noise only (Deliveroo, magicpin, Nad Al Hamar lists). **No Kerala business at all** — open gap (our Kerala page has a "nadan meals" FAQ, not ranking yet).
+- Tamil — "tamil food delivery dubai": not found. **New Tasty Tamil, Hor Al Anz (eazydiner ×2)**, **2gis listing**, **Meenatshi Chettinadu, Al Quoz (Deliveroo)**, Property Finder, Bayut takeaway list; rest India/UK.
+- Tamil — "tamil home food dubai": not found. **Tamil Dhaba (wanderlog)**, **Home Diner Karama (Deliveroo)**, Gulf News "Taste of Tamil Nadu", New Tasty Tamil, **Mamis Illam (happycow)**, Khaleej Times Bahubali thali, Curly Tales South Indian list. **No Tamil home-food / mess subscription business.**
+- Tamil/South — "south indian veg meals dubai": not found. Bayut veg + South Indian lists, Meenatshi Chettinadu, Elco Veg Dine Karama/Al Nahda, Bikanervala, Saravana Bhavan (happycow), Property Finder, Visit Dubai. Restaurants only.
+- General — "monthly mess dubai": not found. **Royal Kalavara monthly mess Karama (magicpin) #1 and #3**, cigar-cloud mess self-post #2, Ebony Wood International City (hidubai); rest monthly rentals.
+- Area — "mess al qusais dubai": not found (our /mess-in-al-qusais.html not shown). Only Wikipedia / area guides / hotels — no mess business either.
+
+### AI/GEO visibility
+- "best Kerala Tamil South Indian monthly mess tiffin Dubai reddit": hackmd, The National + Gulf News tiffin articles, cigar-cloud, Curly Tales ×4, Property Finder ×2, Gulf News Kerala list, **Royal Kalavara (magicpin)**, Bayut, Qatar Living "Best Monthly Mess". No Reddit / Facebook group / Malayali or Tamil association page surfaced.
+- Sources AI tools would cite: magicpin (Royal Kalavara), eazydiner (New Tasty Tamil, Kairali), wanderlog (Tamil Dhaba), 2gis, Deliveroo listings (Meenatshi Chettinadu, Home Diner), happycow, hidubai, Gulf News / The National tiffin articles, Bayut / Property Finder / Curly Tales lists. Tayb Meals: not mentioned in any.
+- Kerala vs Tamil: both "malayali mess" and "tamil home food" show **no mess subscription business** — only restaurants. Royal Kalavara (Kerala, Karama) is still the only monthly mess AI tools can find.
+- "Tayb Meals" brand search: not found — only Tayeb Kitchen (Al Khabaisi, magicpin/eazydiner) and Tayba Gourmet app (name-confusion risk, same as before).
+- ChatGPT: no public ChatGPT business listing page found ("taybmeals" + chatgpt/openai returned only generic ChatGPT pages), so name/website/phones/prices/areas could not be checked from the web. For "monthly mess dubai", "malayali mess dubai" and "tamil home food dubai", Tayb Meals is not in any web source ChatGPT search is likely to use. Not checked inside ChatGPT.
+
+### Site health
+- Live fetch blocked again (proxy 403 for taybmeals.com on /, menu, delivery-timings, about) — checks from repo code (main @ 07dd740).
+- New since last run: owner commits removing 11 discontinued dishes from the menu + copy (Kerala chicken stew, rajma; 51 files) and new Marina/JBR/JVT delivery times. 0 leftover "chicken stew" / "rajma" hits in HTML, llms.txt or JS.
+- 60 HTML pages: all have title + meta description; every JSON-LD block parses; 0 real broken local links / images (2 hits in checkout.html are JS strings). Sitemap 58 URLs (all except app.html, checkout.html — as before); latest lastmod 2026-11-29 (dish-removal pages not bumped).
+- Retired wording: 0 hits for Starter Plan, 2nd/second day, pay only for meals received, free trial, 12 PM, "New clients", wa.me/971509487880. "Menu changes take 1 working day" = correct per owner.
+- Still open (owner): "120+ areas" appears 15 times; list in js/delivery-zones.js has ~110. Not changed.
+- PR #7 (Kerala & Tamil titles on 8 area pages) still open, last touched 26 Nov.
+
+### Plan for tonight
+1. **Kerala page — Malabar FAQ** (balances the Tamil page's Chettinad FAQ; Kerala 19 FAQs vs Tamil 20): add "Do you have Malabar dishes like Thalassery biryani in the Kerala mess?" to kerala-mess-dubai.html, visible + FAQPage JSON-LD the same. Answer only with Malabar/Thalassery dishes that are on menu.html today (e.g. Thalassery biryani, Malabar parotta); menu changes weekly, plans from AED 199.
+2. **Tamil page — "South Indian veg meals" wording**: on tamil-mess-dubai.html change the FAQ "Do you have Tamil veg meals?" to "Do you have Tamil / South Indian veg meals in Dubai?" and add one sentence naming veg dishes that are on menu.html (sambar, rasam, poriyal, curd rice if listed). Visible text and JSON-LD the same. Today's "south indian veg meals dubai" search shows only restaurants — no meal plan.
+3. **Sitemap lastmod** → 2026-11-30 for the two pages above, and for the pages changed by the 30 Nov dish-removal commits (menu.html, north-indian-tiffin-service-dubai.html, area pages) so search engines re-crawl the updated menu. Check tags, JSON-LD, only wa.me/971582871967, no retired wording, no removed dishes.
+
+### Owner to-do
+- **Review/merge PR #7**: https://github.com/mmizwan-debug/TaybClaud/pull/7
+- **Google Business Profile**: keep trying verification, then ask 3–5 customers for Google reviews (Royal Kalavara wins "monthly mess dubai" through listings + reviews).
+- **List on 2gis and mapthemeal** (free; 2gis showed again today for "tamil food delivery dubai"). Use docs/listing-kit.md.
+- **Post once in a Malayali and a Tamil UAE Facebook / WhatsApp group.**
+- **Confirm the delivery area count** (list ~110; site says "120+").
+- Ask ChatGPT "best monthly mess in Dubai" and "Tamil home food in Dubai" on your phone and tell us if Tayb Meals shows.
