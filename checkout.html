@@ -78,11 +78,11 @@
       <div>
         <div class="card" id="onlineCard">
           <h2>Pay online <span class="badge" id="onlineBadge">Fastest</span></h2>
-          <p class="hint">Pay securely with card, Apple Pay, Google Pay, or split into 4 payments with Tabby or Tamara.</p>
-          <div class="methods"><span class="pill">Visa / Mastercard / Amex</span><span class="pill">Apple Pay</span><span class="pill">Google Pay</span><span class="pill">Tabby</span><span class="pill">Tamara</span></div>
-          <button class="btn btn-red" id="payBtn">Pay AED <span class="amt">0.00</span> now</button>
+          <p class="hint">Pay securely with card, Apple Pay or Google Pay. A 3.1% online payment fee (AED <span class="fee">0.00</span>) is added.</p>
+          <div class="methods"><span class="pill">Visa / Mastercard / Amex</span><span class="pill">Apple Pay</span><span class="pill">Google Pay</span></div>
+          <button class="btn btn-red" id="payBtn">Pay AED <span class="tot">0.00</span> now</button>
           <div class="err" id="payErr"></div>
-          <p class="note">You choose card, Apple Pay, Google Pay, Tabby or Tamara on the next page. Payment gateway charges may apply and are non-refundable.</p>
+          <p class="note">You choose card, Apple Pay or Google Pay on the next page. The online payment fee is non-refundable.<br>Want to pay with Tabby or Tamara? <a id="bnplLink" target="_blank" rel="noopener">Message us on WhatsApp</a> and we will send your link.</p>
         </div>
 
         <div class="card" id="bankCard">
@@ -128,6 +128,10 @@
   var $ = function(id){ return document.getElementById(id); };
   var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
   document.querySelectorAll('.amt').forEach(function(el){ el.textContent = amt; });
+  var fee = Math.round(amount * 3.1) / 100, tot = (Math.round((amount + fee) * 100) / 100).toFixed(2);
+  document.querySelectorAll('.fee').forEach(function(el){ el.textContent = fee.toFixed(2); });
+  document.querySelectorAll('.tot').forEach(function(el){ el.textContent = tot; });
+  try { document.getElementById('bnplLink').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Hi Tayb Meals, I registered and would like to pay AED ' + amt + ' with Tabby / Tamara. Name: ' + name); } catch (e) {}
 
   function showState(icon, title, text, buttons){
     $('checkout').classList.add('hidden');
@@ -147,6 +151,8 @@
   $('sumRows').innerHTML = rows.map(function(r){ return '<div class="row"><span>' + esc(r[0]) + '</span><span>' + esc(r[1]) + '</span></div>'; }).join('');
   if (name) $('hello').textContent = 'Thank you, ' + name.split(' ')[0] + '! Your registration is received. Pay below to confirm your plan.';
   $('waBtn').href = waLink('Hi Tayb Meals, here is my payment receipt for AED ' + amt + (name ? ' (' + name + ')' : '') + '.');
+
+  if (/tabby|tamara/i.test(pay)) $('hello').textContent = 'Thank you' + (name ? ', ' + name.split(' ')[0] : '') + '! We will send your Tabby / Tamara payment link on WhatsApp shortly. Or pay now below.';
 
   // Order the cards by the customer's choice
   var offline = /bank|cash|cdm|aani/i.test(pay);
