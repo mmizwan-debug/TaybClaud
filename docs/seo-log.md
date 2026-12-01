@@ -1849,3 +1849,10 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **Post once in a Malayali and a Tamil UAE Facebook / WhatsApp group.**
 - **Confirm the delivery area count** (list ~110; site says "120+").
 - Ask ChatGPT "best monthly mess in Dubai" and "Tamil mess in Dubai" on your phone and tell us if Tayb Meals shows.
+
+### Evening — 2026-12-01
+- Changed (live on main, 61af0fe): **kerala-mess-dubai.html** new FAQ "Is there a Kerala mess near JLT, Dubai Marina or Al Barsha?" (links to the 3 area pages; times from js/delivery-zones.js — JLT / Al Barsha Zone H: before ~7:00 AM / ~7:30 PM; Dubai Marina Zone I: before ~8:00 AM / ~8:30 PM). **tamil-mess-dubai.html** new FAQ "Do you have parotta and dosa with Madurai-style salna in the Tamil mess?" (menu D04-TH, D06-T/TH, D03-SA). Both visible + FAQPage JSON-LD the same, standard plan/payment wording. llms.txt: 2 matching Q&A lines, Last updated → 2026-12-01. Sitemap lastmod → 2026-12-01 for both pages.
+- Plan deviation: **kothu parotta left out** — it is only a gallery photo alt text, not on the weekly menu (TAGGED_MENU), so the FAQ names only the salna dishes that are on the menu.
+- Checked: tags balanced, JSON-LD parses, sitemap XML valid, 0 retired wording / old number, no "free"/"try"/Expo/Creek in the diff. Live fetch blocked (proxy 403) — not confirmed on the live site.
+- Area pages built: none (all 51 live since 3 Nov). Proposed (PR): none new — PR #7 still open.
+- Next idea: North Indian "tiffin service near <area>" FAQ on Business Bay, JLT, WTC pages (only North Indian dishes on menu.html).
