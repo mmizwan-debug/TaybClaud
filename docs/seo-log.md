@@ -1911,3 +1911,12 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Fixed today in chatgpt-products.csv: retired number +971 50 948 7880 → **+971 58 287 1967** (5 rows); "Kerala, Tamil Nadu & South Indian" (5 rows). whatsapp-catalog.csv: Tamil Nadu added, VAT spelled out.
 - Feed status: shows "—" in ChatGPT (not read yet). **Next morning runs: remind the owner to check the ChatGPT Products → Issues tab until the feed shows an update date with no issues.**
 - **Competitors (owner, standing):** every morning run also checks **Star Chef Kerala Monthly Mess (Karama), MGN Restaurant (South Indian monthly meals) and Mealato Kitchen** — note if they appear in search results / directories and where they are listed (seen first in ChatGPT's "best monthly mess in Dubai" answer, 2 Dec).
+
+### Owner request — 2026-12-02 (area count, blog for "Food is better when it's shared")
+- Tagline "Food is better when it's shared." is on the home page (Eat Together section, index.html) — confirmed. Added to llms.txt summary line and Eat Together entry.
+- **Area count (owner): "110+ areas"** (js/delivery-zones.js has 113). Replaced "120+ areas" in 15 places.
+- **Blog launched (owner chose: all 4 topic groups, publish live, English only):** /blog.html + 6 posts — blog-team-lunch-real-team, blog-make-friends-dubai, blog-roommates-shared-table, blog-live-peacefully-happily-dubai, blog-feeling-low-lonely-dubai, blog-sadya-pandhi-eating-together. BlogPosting JSON-LD (+ FAQPage on 2), sitemap, llms.txt, links from Eat Together (nav + "Read more") and home footer.
+- Low-mood post: no sales block, no claim food cures depression; support lines checked 2 Dec 2026 — 999 / 998 emergency, Itma'en 800 506, Estijaba (Abu Dhabi) 800 1717, Indian Consulate Dubai PBSK psychological counselling booking page. **Re-check these numbers monthly** (Gulf News list of free UAE services is the reference).
+- Only research already cited on eat-together.html is used (Dunbar 2017, Kniffin 2015, Woolley & Fishbach 2016, Eisenberg 2004).
+- Live delivery-timings.html still showed a wa.me/971509487880 link on 2 Dec (repo has none) — live site may be behind main; owner to check Vercel deploys.
+- Next blog ideas: Onam / Pongal away from home; family dinner habit for new families in Dubai; eating together during Ramadan / iftar with colleagues; how to welcome a new roommate; staying close to family back home over video-call meals.
