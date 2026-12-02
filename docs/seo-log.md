@@ -1856,3 +1856,9 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Checked: tags balanced, JSON-LD parses, sitemap XML valid, 0 retired wording / old number, no "free"/"try"/Expo/Creek in the diff. Live fetch blocked (proxy 403) — not confirmed on the live site.
 - Area pages built: none (all 51 live since 3 Nov). Proposed (PR): none new — PR #7 still open.
 - Next idea: North Indian "tiffin service near <area>" FAQ on Business Bay, JLT, WTC pages (only North Indian dishes on menu.html).
+
+### Owner report — 2026-12-02 (ChatGPT screenshot)
+- Owner asked ChatGPT (phone app) "best monthly mess in Dubai" and sent a screenshot. **Tayb Meals is #1**: "From AED 199/month; Kerala, South Indian and North Indian food", with a "View website" link. First confirmed ChatGPT result for Tayb Meals.
+- Other names ChatGPT listed (track these as ChatGPT competitors; most were not seen in web search before): 2 Mealato Kitchen (monthly mess, home-style), 3 **Star Chef Kerala Monthly Mess, Karama** (Kerala), 4 **MGN Restaurant** (South Indian monthly meals), 5 Tiffin Wala (veg tiffin), 6 Meals on Me (healthy meal subscriptions).
+- Gap: ChatGPT's line for Tayb Meals does not say **Tamil**, and its follow-up offers "Kerala mess, North Indian mess, or mixed Indian" — no Tamil option. Site + llms.txt already say "Kerala, Tamil Nadu / South Indian", so the wording likely comes from the ChatGPT business listing. Owner to-do: add "Tamil Nadu" (e.g. "Kerala, Tamil Nadu / South Indian and North Indian homestyle meals") to the ChatGPT listing description.
+- Still to check by owner: "Tamil mess in Dubai" and "Kerala mess in Dubai" in ChatGPT.
