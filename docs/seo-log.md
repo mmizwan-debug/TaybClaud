@@ -1904,3 +1904,10 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **Review/merge PR #7**: https://github.com/mmizwan-debug/TaybClaud/pull/7
 - **Google Business Profile**: keep trying verification, then ask 3–5 customers for Google reviews.
 - **Confirm the delivery area count** (list ~110; site says "120+").
+
+### Owner decisions — 2026-12-02 (ChatGPT product feed, VAT, competitors)
+- **VAT (owner):** AED 199 (1 meal/day) is **+ 5% VAT (AED 208.95)**; AED 359 (2 meals) and AED 459 (3 meals) are **VAT included**. Site wording fixed today (142 places on 52 pages + llms.txt said all three were "+ VAT"). Never write "199 / 359 / 459 + VAT" again.
+- **ChatGPT feed (owner):** the ChatGPT product feed must point to **taybmeals.com/chatgpt-products.csv**, not /feeds/whatsapp-catalog.csv (WhatsApp file uses Meta column names, which ChatGPT rejects). Both files carry the same products and prices — **if prices change, update both**. Owner deletes the uploaded-file feed in ChatGPT; keep only the hosted website feed.
+- Fixed today in chatgpt-products.csv: retired number +971 50 948 7880 → **+971 58 287 1967** (5 rows); "Kerala, Tamil Nadu & South Indian" (5 rows). whatsapp-catalog.csv: Tamil Nadu added, VAT spelled out.
+- Feed status: shows "—" in ChatGPT (not read yet). **Next morning runs: remind the owner to check the ChatGPT Products → Issues tab until the feed shows an update date with no issues.**
+- **Competitors (owner, standing):** every morning run also checks **Star Chef Kerala Monthly Mess (Karama), MGN Restaurant (South Indian monthly meals) and Mealato Kitchen** — note if they appear in search results / directories and where they are listed (seen first in ChatGPT's "best monthly mess in Dubai" answer, 2 Dec).
