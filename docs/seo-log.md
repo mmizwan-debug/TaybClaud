@@ -1920,3 +1920,8 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Only research already cited on eat-together.html is used (Dunbar 2017, Kniffin 2015, Woolley & Fishbach 2016, Eisenberg 2004).
 - Live delivery-timings.html still showed a wa.me/971509487880 link on 2 Dec (repo has none) — live site may be behind main; owner to check Vercel deploys.
 - Next blog ideas: Onam / Pongal away from home; family dinner habit for new families in Dubai; eating together during Ramadan / iftar with colleagues; how to welcome a new roommate; staying close to family back home over video-call meals.
+
+### Owner decisions — 2026-12-02 (weekly blog, Islam post)
+- **Weekly blog (owner, standing):** the evening SEO run writes ONE new blog post each week (first evening run on or after each Wednesday; check docs/seo-log.md for the last "Blog post:" line so there is never more than one per week). Theme: "Food is better when it's shared." Copy the layout of an existing blog-*.html page; add it to blog.html (newest first), eat-together.html "Read more" list, sitemap.xml and llms.txt; BlogPosting JSON-LD. Log it as "Blog post: <url>".
+- Owner publishes the site with GitHub Desktop (pull/push). Live site deploys from main.
+- **Islam (owner):** eating together and feeding others is a sunnah and a great good deed in Islam — new post blog-eating-together-sunnah-islam.html (Abu Dawud 3764, Muslim 2059, Bukhari 5392, Bukhari 12, Bukhari 5376, Tirmidhi 807, Qur'an 76:8–9; paraphrased, links to sunnah.com / quran.com, "ask a scholar" note).
