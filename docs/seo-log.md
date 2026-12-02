@@ -1862,3 +1862,43 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Other names ChatGPT listed (track these as ChatGPT competitors; most were not seen in web search before): 2 Mealato Kitchen (monthly mess, home-style), 3 **Star Chef Kerala Monthly Mess, Karama** (Kerala), 4 **MGN Restaurant** (South Indian monthly meals), 5 Tiffin Wala (veg tiffin), 6 Meals on Me (healthy meal subscriptions).
 - Gap: ChatGPT's line for Tayb Meals does not say **Tamil**, and its follow-up offers "Kerala mess, North Indian mess, or mixed Indian" — no Tamil option. Site + llms.txt already say "Kerala, Tamil Nadu / South Indian", so the wording likely comes from the ChatGPT business listing. Owner to-do: add "Tamil Nadu" (e.g. "Kerala, Tamil Nadu / South Indian and North Indian homestyle meals") to the ChatGPT listing description.
 - Still to check by owner: "Tamil mess in Dubai" and "Kerala mess in Dubai" in ChatGPT.
+
+## 2026-12-02 — Morning check
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any query** (day 32).
+- Kerala — "kerala mess dubai": not found. Kerala restaurant lists (Bayut, Property Finder ×2, arabiers, Curly Tales ×2, Gulf News ×2, Khaleej Times, dannibindubai ×2), Kairali Kerala Mess (wanderlog, eazydiner), **Royal Kalavara monthly mess Karama (magicpin)** near the bottom; rest Kerala Mess pages in India.
+- Kerala — "nadan food dubai": not found. No Kerala result at all — Deliveroo / magicpin / HappyCow restaurants, travel guides. Open gap (kerala-mess-dubai.html already uses "nadan" 14×, but it does not rank).
+- Tamil — "chennai mess dubai": not found. Only Chennai (India) mess pages + flight pages; **Chennai Park Restaurant, Al Satwa (magicpin)** the only Dubai business. No Tamil mess in Dubai shown.
+- Tamil — "tamil food delivery dubai": not found. Swiggy India, **2gis Dubai listing (new)**, **New Tasty Tamil, Hor Al Anz (eazydiner ×2)**, **Meenatshi Chettinadu (Deliveroo)**, Property Finder, Bayut takeaway list; rest UK. No Tamil meal plan.
+- General — "monthly mess dubai": not found. **Royal Kalavara (magicpin ×2) #1–2**, cigar-cloud mess self-post, Ebony Wood International City (hidubai); rest Airbnb monthly rentals / cost-of-living pages.
+- General — "tiffin service dubai": not found. Gulf News + The National tiffin articles, hackmd, **Tiffin Wala Bur Dubai (hidubai) — also in ChatGPT's list**, **Dabbawaalah Tiffin Services (2 Google Business pages)**, **Mavalli Tiffin Rooms**, **Ghar Ka Tiffin, Dubai Marina (mapthemeal) — new**.
+- Area — "mess al qusais dubai": not found (our /mess-in-al-qusais.html not shown). Only Wikipedia / property / hotel pages — no mess business.
+
+### AI/GEO visibility
+- "best South Indian Tamil Kerala monthly mess tiffin service Dubai": hackmd, The National + Gulf News tiffin articles, Curly Tales South Indian + Kerala lists, Qatar Living "Best Monthly Mess", Mavalli, cigar-cloud, **Royal Kalavara (magicpin ×2)**, pickyourtrail, Property Finder, lavis.odoo.com. No Reddit / Facebook group / Malayali or Tamil association page. Tayb Meals: not mentioned.
+- Sources AI tools would cite: magicpin (Royal Kalavara), hidubai (Tiffin Wala, Ebony Wood), mapthemeal (Ghar Ka Tiffin, Erode Amman Mess), Google Business pages (Dabbawaalah), eazydiner (New Tasty Tamil, Kairali), 2gis, Deliveroo, Gulf News / The National tiffin articles. Tayb Meals not in any.
+- ChatGPT competitors from the owner's screenshot: **Tiffin Wala** found on hidubai; **Meals on Me** has a Khaleej Times sponsored story + hellomealsonme.com. **Star Chef Kerala Monthly Mess (Karama)** and **MGN Restaurant**: not found in web search. Shows ChatGPT draws on more than this search index (its own business listings / maps data).
+- Kerala vs Tamil: no Tamil monthly mess business ranks anywhere today (Tamil wins only restaurants: New Tasty Tamil, Meenatshi Chettinadu, Chennai Park). Kerala: Royal Kalavara still the only Kerala monthly mess in web results; ChatGPT adds Star Chef (Karama).
+- "Tayb Meals" brand search: not found (only Tayeb Kitchen Deira, Tayba Gourmet app — name look-alikes).
+- ChatGPT: no public ChatGPT business listing page for Tayb Meals found on the web (search returned only "how to claim your business in ChatGPT" guides), so name / website / phones / prices / areas could not be checked from here. For "monthly mess dubai", "kerala mess dubai" and "tamil food delivery dubai", Tayb Meals is not in the web sources ChatGPT search is likely to use. Owner's 2 Dec screenshot: Tayb Meals #1 for "best monthly mess in Dubai" but described as "Kerala, South Indian and North Indian" — **no "Tamil"**. Not checked inside ChatGPT by this run.
+
+### Site health
+- Live fetch blocked again (curl 000 via proxy for /, menu, delivery-timings, about) — checks from repo code (main @ 96104c7).
+- No site changes since last night's evening run (61af0fe: Kerala JLT/Marina/Al Barsha FAQ, Tamil salna FAQ).
+- 61 HTML pages: all have title; all but checkout.html have meta description (checkout is noindex — OK). Every JSON-LD block parses; 0 broken local links / images. Sitemap 59 URLs (all except app.html, checkout.html — OK); latest lastmod 2026-12-01.
+- Retired wording: 0 hits for Starter Plan, 2nd/second day, pay only for meals received, free trial, 12 PM cut-off, old number 9487880. llms.txt opening line says "Kerala, Tamil Nadu / South Indian and North Indian" — site is fine; the missing "Tamil" in ChatGPT comes from elsewhere (likely the ChatGPT listing text).
+- Still open (owner): "120+ areas" on site + llms.txt vs ~110 areas in js/delivery-zones.js. PR #7 (Kerala & Tamil titles on 8 area pages) still open.
+
+### Plan for tonight
+1. **Tamil page — JLT / Dubai Marina / Al Barsha FAQ (parity with Kerala page)**: tamil-mess-dubai.html has no west-side FAQ (Kerala got one last night). Add "Is there a Tamil mess near JLT, Dubai Marina or Al Barsha?" with links to /mess-in-jlt.html, /mess-in-dubai-marina.html, /mess-in-al-barsha.html; times only from js/delivery-zones.js. Visible + FAQPage JSON-LD the same; one line in llms.txt.
+2. **Kerala + Tamil — Hor Al Anz / Al Muteena FAQ**: neither page mentions Hor Al Anz, where New Tasty Tamil (and near it Erode Amman Mess, Deira) rank. Add "Is there a Tamil mess near Hor Al Anz or Al Muteena?" on tamil-mess-dubai.html and "Is there a Kerala mess near Hor Al Anz or Al Muteena?" on kerala-mess-dubai.html, linking /mess-in-hor-al-anz.html and /mess-in-al-muteena.html; times from js/delivery-zones.js; dishes only from menu.html. Do not touch the 8 area pages in PR #7.
+3. Sitemap lastmod → 2026-12-02 for the two pages; llms.txt Last updated → 2026-12-02. Check tags, JSON-LD, only wa.me/971582871967, no retired wording.
+
+### Owner to-do
+- **Fix the ChatGPT listing: add "Tamil Nadu"** to the description (e.g. "Kerala, Tamil Nadu / South Indian and North Indian homestyle meals") so ChatGPT offers Tamil too.
+- Ask ChatGPT on your phone "Tamil mess in Dubai" and "Kerala mess in Dubai" and send screenshots.
+- **List on mapthemeal, 2gis and hidubai** (free) — all three show up today (Ghar Ka Tiffin, Tiffin Wala, a Tamil 2gis page). Use docs/listing-kit.md.
+- **Review/merge PR #7**: https://github.com/mmizwan-debug/TaybClaud/pull/7
+- **Google Business Profile**: keep trying verification, then ask 3–5 customers for Google reviews.
+- **Confirm the delivery area count** (list ~110; site says "120+").
