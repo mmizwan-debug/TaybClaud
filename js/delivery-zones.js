@@ -139,7 +139,6 @@
         "Dubailand",
         "Hor Al Anz",
         "International City",
-        "JLT",
         "Jebel Ali Free Zone (JAFZA)",
         "Jumeirah",
         "Jumeirah Village Circle (JVC)",
@@ -189,6 +188,14 @@
       "dinner": "Before 9:30 PM",
       "areas": [
         "Jumeirah Village Triangle (JVT)"
+      ]
+    },
+    "L": {
+      "label": "Zone L",
+      "bf": "Before 8:30 AM",
+      "dinner": "Before 9:00 PM",
+      "areas": [
+        "JLT"
       ]
     }
   };;;;
