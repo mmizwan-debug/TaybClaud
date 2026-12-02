@@ -1860,7 +1860,9 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 ### Owner report — 2026-12-02 (ChatGPT screenshot)
 - Owner asked ChatGPT (phone app) "best monthly mess in Dubai" and sent a screenshot. **Tayb Meals is #1**: "From AED 199/month; Kerala, South Indian and North Indian food", with a "View website" link. First confirmed ChatGPT result for Tayb Meals.
 - Other names ChatGPT listed (track these as ChatGPT competitors; most were not seen in web search before): 2 Mealato Kitchen (monthly mess, home-style), 3 **Star Chef Kerala Monthly Mess, Karama** (Kerala), 4 **MGN Restaurant** (South Indian monthly meals), 5 Tiffin Wala (veg tiffin), 6 Meals on Me (healthy meal subscriptions).
-- Gap: ChatGPT's line for Tayb Meals does not say **Tamil**, and its follow-up offers "Kerala mess, North Indian mess, or mixed Indian" — no Tamil option. Site + llms.txt already say "Kerala, Tamil Nadu / South Indian", so the wording likely comes from the ChatGPT business listing. Owner to-do: add "Tamil Nadu" (e.g. "Kerala, Tamil Nadu / South Indian and North Indian homestyle meals") to the ChatGPT listing description.
+- ChatGPT's short line for Tayb Meals did not say **Tamil**, and its follow-up offered "Kerala mess, North Indian mess, or mixed Indian" — no Tamil option.
+- **Correction (owner, 2 Dec, screenshot of the ChatGPT business listing "Business info")**: the listing already says "The menu includes Kerala, Tamil Nadu/South Indian, and North Indian dishes." So the listing is NOT wrong — ChatGPT shortened it in the answer. Do not ask the owner to add Tamil Nadu to the listing again.
+- Listing note from the same screenshot: **Product feed is empty** ("your agent uses products we found online"). Optional owner step: add the 3 plans (AED 199 / 359 / 459 per month) as products so ChatGPT shows exact plans and prices.
 - Still to check by owner: "Tamil mess in Dubai" and "Kerala mess in Dubai" in ChatGPT.
 
 ## 2026-12-02 — Morning check
