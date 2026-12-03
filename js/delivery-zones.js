@@ -120,7 +120,6 @@
         "Al Rigga",
         "Al Safa",
         "Al Souq Al Kabeer",
-        "Al Warqa",
         "Al Wasl",
         "Arjan",
         "Barsha Heights (Tecom)",
@@ -196,6 +195,14 @@
       "dinner": "Before 9:00 PM",
       "areas": [
         "JLT"
+      ]
+    },
+    "M": {
+      "label": "Zone M",
+      "bf": "Before 8:00 AM",
+      "dinner": "Before 9:30 PM",
+      "areas": [
+        "Al Warqa"
       ]
     }
   };;;;
