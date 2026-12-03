@@ -1933,3 +1933,43 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Note for owner (not changed — existing wording): "free" appears in older live copy — "Bank transfer and CDM are free — no extra charge" (Kerala, Tamil pages) and "free UAE support lines" (blog.html card / low-mood post). Owner to decide if it should become "no extra charge" / "UAE support lines".
 - Area pages built: none (all 51 live since 3 Nov). Proposed (PR): none new — PR #7 still open.
 - Next idea: North Indian "tiffin service near <area>" FAQ on Business Bay, JLT, WTC pages (only North Indian dishes on menu.html).
+
+## 2026-12-03 — Morning check
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any query** (day 33).
+- Kerala — "malayali mess dubai": not found. Only Kerala restaurant lists (Bayut, Curly Tales ×2, arabiers, Gulf News New Year list, Khaleej Times, Property Finder, dannibindubai ×2), Kairali Karama (eazydiner ×2), Khaleej Times Onam story. No mess business at all.
+- Kerala — "kerala meals monthly dubai": not found. Same restaurant lists + sassymama "Kerala Kitchen" + Property Finder "Kerala restaurants in Karama". No monthly Kerala meal plan ranks (Royal Kalavara not shown today).
+- Tamil — "tamil home food dubai": not found. wanderlog place, **Home Diner, Karama (Deliveroo) — new**, Gulf News "Taste of Tamil Nadu", **New Tasty Tamil, Hor Al Anz (eazydiner)**, Khaleej Times Bahubali thali, **Mamis Illam (HappyCow) — new**, Curly Tales South Indian list; rest Swiggy India / Singapore / UK.
+- Tamil — "south indian veg meals dubai": not found. Bayut veg + South Indian lists, **Meenatshi Chettinadu (Deliveroo)**, **Elco Veg Dine Karama & Al Nahda (Deliveroo) — new**, Bikanervala ×2, **Saravana Bhavan (HappyCow ×2)**, Home Diner Karama, visitdubai veg list. All restaurants — no veg meal plan.
+- General — "home food delivery dubai": not found. visitdubai / Khaleej Times / Bayut delivery-app lists, talabat, Bayut meal-kit list. No mess or tiffin business.
+- Area — "mess karama dubai": not found (our /mess-in-karama.html not shown). **Royal Kalavara monthly mess Karama (magicpin ×2) #1–2**; rest Wikipedia / hotels / Bayut.
+
+### AI/GEO visibility
+- "best Kerala Tamil South Indian monthly mess tiffin service Dubai": hackmd, The National + Gulf News tiffin articles, Gulf News Kerala New Year list, Property Finder, Curly Tales Kerala + South Indian lists, **Royal Kalavara (magicpin ×2)**, Qatar Living "Best Monthly Mess", cigar-cloud mess self-post, arabiers. No Reddit / Facebook group / Malayali or Tamil association page. Tayb Meals: not mentioned.
+- Sources AI tools would cite: magicpin (Royal Kalavara), Deliveroo (Home Diner, Elco Veg Dine, Meenatshi Chettinadu), HappyCow (Saravana Bhavan, Mamis Illam), eazydiner (New Tasty Tamil, Kairali), Bayut / Curly Tales / Property Finder lists, Gulf News / The National tiffin articles. Tayb Meals not in any.
+- Owner-tracked competitors: **Star Chef Kerala Monthly Mess (Karama)** — not found (search returns Royal Kalavara instead). **MGN Restaurant** — not found (only MNM All Day Dining, The Villas, look-alike). **Mealato Kitchen** — not found (only "Mess Service Alot Kitchen, Motor City" on magicpin). All three seem to come from ChatGPT's own business/maps data, not this web index.
+- Kerala vs Tamil: Tamil restaurants in Karama show more often now (Home Diner, Elco Veg Dine) — Karama matters for both groups, and only Royal Kalavara is a mess there. Kerala: no mess business at all for "malayali mess dubai".
+- "Tayb Meals" brand search: not found — only look-alikes Tayeb Kitchen (Al Khabaisi, magicpin/eazydiner) and Tayba Gourmet app. Home page JSON-LD has no alternateName and no sameAs (site links to no social / Google profile at all).
+- ChatGPT: no public ChatGPT business listing page found on the web ("Tayb Meals" + chatgpt/openai/taybmeals.com → only generic ChatGPT meal-plan articles), so listing name / website / phones / prices / areas could not be checked from here. For "kerala meals monthly dubai", "tamil home food dubai" and "mess karama dubai", Tayb Meals is not in the web sources ChatGPT search is likely to use. Last confirmed: owner's 2 Dec screenshot, #1 for "best monthly mess in Dubai". Not checked inside ChatGPT by this run.
+
+### Site health
+- Live fetch blocked again (curl 000 via proxy for /, menu, delivery-timings, about) — checks from repo code (main @ 7aa933b).
+- New since last run: owner commit "JLT delivery: before 8:30 AM / before 9:00 PM" (delivery-zones). Note: last night's Kerala/Tamil JLT FAQs said JLT ~7:00 AM / ~7:30 PM (Zone H) — **check the two FAQs and llms.txt still match the new JLT times** (tonight).
+- 70 HTML pages: all have title; all but checkout.html have meta description (noindex — OK). Every JSON-LD block parses; 0 broken local links / images (3 hits in checkout.html are JS strings, not links). Sitemap 68 URLs (all except app.html, checkout.html — OK); latest lastmod 2026-12-02.
+- Retired wording: 0 hits for Starter Plan, 2nd/second day, pay only for meals received, free trial, 12 PM, old number 9487880, "120+ areas", "359 + VAT" / "459 + VAT". "AED 199 + VAT … 359 / 459 (VAT included)" matches the owner's VAT rule.
+- **Problem (off-site copy): docs/listing-kit.md** short + long descriptions say "South Indian, Kerala, North Indian and global" — **no "Tamil Nadu"** (same gap ChatGPT showed) — and "Plans from AED 199/month" with no VAT note. This is the text the owner pastes into mapthemeal / 2gis / Apple / Bing.
+- PR #7 (Kerala & Tamil titles on 8 area pages, incl. Karama) still open.
+
+### Plan for tonight
+1. **Fix docs/listing-kit.md (Kerala + Tamil)**: short + long descriptions → "homestyle Kerala, Tamil Nadu / South Indian, North Indian and global meals"; plan lines → "AED 199 + 5% VAT (AED 208.95) / AED 359 / AED 459 per month (VAT included)"; add "110+ areas". Keep the payment wording as is (billed upfront, cancel anytime, 48-hour refund, 10:00 AM). Also add a Malayalam and a Tamil one-line description for Malayali / Tamil groups.
+2. **Brand entity (GEO)**: home page FoodEstablishment JSON-LD → add "alternateName": ["Tayb", "Tayb Meals Dubai", "Tayb Monthly Mess"]; llms.txt → one line "Also written as Tayb / Tayb Meals Dubai; not connected with similar-named restaurants." Add "sameAs" only when the owner gives real profile URLs.
+3. **JLT times check**: make sure kerala-mess-dubai.html, tamil-mess-dubai.html, mess-in-jlt.html and llms.txt use the owner's new JLT times (before 8:30 AM / before 9:00 PM) from js/delivery-zones.js — visible text and JSON-LD the same. Sitemap lastmod / llms.txt Last updated → 2026-12-03 for changed pages. Do not touch the 8 PR #7 pages.
+
+### Owner to-do
+- **Send us your Instagram / Facebook / Google Business links** — the site links to none, so Google and AI tools can't connect "Tayb Meals" to your profiles (search shows Tayeb Kitchen / Tayba Gourmet instead).
+- **List on mapthemeal and 2gis** (free) using the updated listing kit after tonight (it will say Kerala + Tamil Nadu).
+- **ChatGPT Products → Issues tab**: check if the feed (taybmeals.com/chatgpt-products.csv) now shows an update date and no issues.
+- Ask ChatGPT on your phone "Tamil mess in Dubai" and "Kerala mess in Dubai" and send screenshots.
+- **Review/merge PR #7**: https://github.com/mmizwan-debug/TaybClaud/pull/7
+- **Google Business Profile**: keep trying verification (documents option with licence 1626708), then ask 3–5 customers for Google reviews.
