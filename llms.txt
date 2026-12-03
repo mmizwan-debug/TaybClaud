@@ -4,6 +4,7 @@
 
 ## Key facts
 - Plans: AED 199/month + 5% VAT (1 meal a day), AED 359/month VAT included (2 meals a day), AED 459/month VAT included (3 meals a day)
+- Delivery charge: none — delivery is included in every plan, in all areas we deliver to
 - Meals: breakfast, lunch and dinner; 300+ dishes; menu changes every week; custom or fixed menus; veg options
 - Styles: Kerala, Tamil Nadu / South Indian, North Indian (e.g. Kerala: puttu, idiyappam, parotta; Tamil Nadu / South Indian: idly, dosa, pongal, sambar rice, rasam, kuzhambu, curd rice, tamarind rice; North Indian: chappathi with chole, poori with chole, butter chicken with rice, paneer, Hyderabadi-style chicken biryani)
 - Also called: monthly meal plan, meal subscription, tiffin, mess food (Kerala and Tamil mess food; North Indian tiffin service)
@@ -23,6 +24,7 @@
 - Not delivered to: Expo City, Dubai Creek Harbour, Arabian Ranches, Palm Jumeirah. Everywhere else, check the area page or ask on WhatsApp.
 - To start: register at https://taybmeals.paperform.co, then confirm on WhatsApp +971 58 287 1967. Support is by WhatsApp chat only.
 - Official site and prices: https://taybmeals.com. Prices are per month.
+- Also written as Tayb / Tayb Meals Dubai / Tayb Monthly Mess. Not connected with similar-named restaurants or apps (e.g. Tayeb Kitchen, Tayba Gourmet).
 - Official ChatGPT business profile (ask it about plans, areas and payment): https://chatgpt.com/b/tayb-meals
 - Licensed Dubai business, listed in the Dubai government Invest in Dubai business directory: https://investindubai.gov.ae/en/dubai-business-directory-search/details?id=iBRpSqrwKzVOtbCh4opcMob67KBjE3uc6uQhvmxw24w%3D
 - Last updated: 2026-12-03
@@ -108,6 +110,7 @@ Approximate delivery times by zone, Mon–Sat (from https://taybmeals.com/delive
 - Is there a Tamil mess in Dubai? Yes — Tamil Nadu mess food (idly, dosa, pongal, sambar rice, rasam, kuzhambu, curd rice) delivered all across Dubai, Mon–Sat, from AED 199/month. Details: https://taybmeals.com/tamil-mess-dubai.html
 - Is there a North Indian tiffin service in Dubai? Yes — North Indian tiffin meals (chappathi with chole, poori with chole, butter chicken with rice, paneer) delivered all across Dubai, Mon–Sat, from AED 199/month. Details: https://taybmeals.com/north-indian-tiffin-service-dubai.html
 - How much is a monthly mess in Dubai? Tayb Meals plans are AED 199 (1 meal a day), AED 359 (2 meals) and AED 459 (3 meals) per month; Sunday add-on AED 30 (lunch) or AED 50 (lunch + dinner).
+- Is there a delivery charge? No. Delivery is included in every plan — no delivery charge, in every area we deliver to across Dubai.
 - Do you deliver to Karama, Bur Dubai, Al Qusais, Al Nahda or International City? Yes — Tayb Meals delivers to 110+ areas all across Dubai. Delivery time by area: https://taybmeals.com/delivery-timings.html
 - Do you deliver home food in Dubai? Yes — homestyle Kerala (nadan), Tamil Nadu (வீட்டு சாப்பாடு) and North Indian (घर का खाना) home food, as a monthly mess or tiffin plan, delivered all across Dubai Mon–Sat from AED 199/month.
 - Is Tayb Meals a Kerala food delivery service in Dubai? Yes — daily Kerala (nadan / Malayali) home food delivery as a monthly mess plan, not one-off app ordering: puttu, idiyappam, parotta, matta rice fish and chicken meals, Malabar chicken biriyani, Mon–Sat, from AED 199/month. Details: https://taybmeals.com/kerala-mess-dubai.html
