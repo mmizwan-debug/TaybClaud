@@ -1973,3 +1973,6 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Ask ChatGPT on your phone "Tamil mess in Dubai" and "Kerala mess in Dubai" and send screenshots.
 - **Review/merge PR #7**: https://github.com/mmizwan-debug/TaybClaud/pull/7
 - **Google Business Profile**: keep trying verification (documents option with licence 1626708), then ask 3–5 customers for Google reviews.
+
+### Owner report — 2026-12-03 (ChatGPT share link)
+- Owner sent a ChatGPT share link: https://chatgpt.com/s/t_6b11005ddc3881919148ea7b4bcf2401 — title "Compare Dubai Meal Plans", shared 2026-12-03 05:38 UTC. **Content not readable from the cloud** (page loads the chat with JavaScript; headless browser blocked by proxy). Asked owner to paste the text or send screenshots. Nothing about Tayb Meals' position recorded from it yet.
