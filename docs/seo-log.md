@@ -2042,3 +2042,10 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **Review/merge PR #7**: https://github.com/mmizwan-debug/TaybClaud/pull/7
 - **ChatGPT Products → Issues tab**: check the feed shows an update date and no issues.
 - **Google Business Profile**: keep trying verification, then ask 3–5 customers for Google reviews.
+
+## Owner instruction (permanent) — 4 Dec 2026
+- Read docs/seo-strategy.md every run and follow its priorities (bachelors / room-mates first, launch areas Dubai South, DIC, DIP, Jebel Ali, Discovery Gardens, Karama, Bur Dubai; Keralites and Tamils equally).
+- Public payment copy: never write "Pay in advance" or "New clients" (owner finds it arrogant). Use "Flexible plans. Cancel anytime." / "Your plan is billed upfront…". Area page meta descriptions use "Flexible plans. Cancel anytime — unused meals refunded within 48 hours." (this overrides the older area-page template line "pay in advance, cancel any time").
+- Group price for 5+ people at one address (owner-approved, live on monthly-mess-for-bachelors-dubai.html): 2 meals AED 340/person, 3 meals AED 440/person; 1 meal stays AED 199; 20+ people → WhatsApp.
+- Link new blog posts about room-mates, bachelors or friends to monthly-mess-for-bachelors-dubai.html.
+- A weekly "SEO head review" (Mondays) reads Google Search Console and writes "Priorities this week" here — follow them.
