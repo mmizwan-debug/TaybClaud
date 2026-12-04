@@ -1,0 +1,53 @@
+# Tayb Meals — SEO & Organic Growth Strategy (owner-approved direction, Dec 2026)
+
+North-star metric: **paid registrations from organic search + AI assistants** (not traffic).
+Supporting metrics (weekly, from Google Search Console, property https://taybmeals.com/):
+clicks, impressions, CTR, average position, indexed pages, non-brand clicks.
+
+## Baseline (4 Dec 2026, GSC 11 Nov–1 Dec)
+- 1,090 clicks, 10,200 impressions, CTR 10.6%, avg position 5.8; rising (90–130 clicks/day late Nov).
+- Mostly brand ("tayb meals" 173 clicks). Biggest non-brand demand: "monthly mess near me" (230 impr),
+  "mess near me" (180), "tiffin service near me" (103, 0 clicks), "mess food near me" (99),
+  "tiffin service dubai" (87), "kerala mess near me" (70, 0 clicks), "monthly mess dubai" (53, CTR 21%).
+- Only 16 of 63 pages indexed; 43 "Discovered – currently not indexed" (young domain, low authority).
+  Technical setup is fine (www → apex 301, canonicals OK, sitemap read, every area page linked from home).
+- Ignore "tayyab/tayeb discovery gardens" queries (another restaurant).
+
+## Audience priority
+1. Bachelors / room-mates / shared flats (owner priority, Dec 2026) — page: monthly-mess-for-bachelors-dubai.html
+2. Keralites and Tamils (equal), then North Indians ("tiffin service")
+3. Launch areas first: Dubai South, DIC, DIP, Jebel Ali, Discovery Gardens, Karama, Bur Dubai
+
+## The 5 pillars
+1. **Get indexed** — request indexing for ~8–10 URLs a day in GSC (launch areas → bachelor page → rest);
+   keep sitemap lastmod honest; add new pages to sitemap + internal links the same day.
+2. **Win "near me" + local intent** — "near me" queries are ~40% of non-brand impressions and depend on
+   local signals: Google Business Profile (suspended — owner to re-appeal with a fresh approach),
+   Bing Places, Apple Business, HiDubai, magicpin, consistent NAP (+971 58 287 1967, Warsan 1st / France Cluster),
+   area pages with real delivery times, "near <metro station>" FAQs.
+3. **CTR on page 1** — titles/descriptions that answer price + area + "delivered to your room/office";
+   fix any query with >50 impressions and <3% CTR first.
+4. **Authority (backlinks & mentions)** — the main reason pages aren't indexed. Targets: Malayali/Tamil
+   community sites and Facebook groups, UAE expat forums (Reddit r/dubai, r/UAE, ExpatWoman), Dubai food
+   listicles ("best tiffin service in Dubai"), YallaMess-style mess directories, local press (Gulf News,
+   Khaleej Times community stories), partner kitchens, Bing/Apple/HiDubai profiles. One honest, useful
+   mention a week beats bulk links. Never buy links.
+5. **Content that converts + earns AI citations (GEO)** — eat-together brand story, weekly blog,
+   area pages, price/FAQ answers that AI assistants quote; llms.txt + ChatGPT product feed kept current.
+
+## Content backlog (propose to owner; area pages + weekly blog are pre-approved)
+- Bachelor/room-mate pillar page (live 3 Dec) → link from every relevant blog post.
+- "Monthly mess price in Dubai — what's included" (price-intent page; answers "dubai mess food price",
+  "monthly tiffin service in dubai price").
+- "Mess near <metro station>" FAQs on remaining area pages.
+- Kerala breakfast (puttu, appam, idiyappam) page — "kerala breakfast near me" has demand.
+- Group / staff-accommodation meals page (needs owner OK).
+- Blog: one per week on the eat-together theme (see evening routine rules).
+
+## Weekly rhythm
+- Daily 7:33 morning routine: research + plan. Daily 18:55 evening routine: build + small fixes.
+- Weekly Monday SEO review (GSC data via Chrome): KPIs, top movers, indexing batch, 3 priorities for the week,
+  update this file's Baseline/Backlog, short report to owner.
+
+## Rules
+Follow all copy, phone, payment and "never" rules in the routines and docs/seo-log.md. Conversions > rankings.
