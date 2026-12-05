@@ -2100,3 +2100,11 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **ChatGPT listing**: add "Tamil Nadu", remove "Free returns with no time limit" (from 3 Dec) — if done, tell us.
 - **Google Business Profile**: re-appeal; then ask 3–5 customers for Google reviews.
 - **Review/merge PR #7**: https://github.com/mmizwan-debug/TaybClaud/pull/7
+
+### Daytime fixes — 2026-12-05 (owner asked to do tonight's plan now)
+- **ChatGPT feed**: chatgpt-products.csv, all 5 rows — "Pay in advance, cancel any time…" → "Flexible plans, billed upfront. Cancel anytime and unused meals are refunded within 48 hours." whatsapp-catalog.csv and llms.txt already OK.
+- **Links to the bachelor page** (was 7 incoming, all area pages): added from index.html (roommates card + under the pricing list), menu.html (end of menu section), kerala-mess-dubai.html, tamil-mess-dubai.html, north-indian-tiffin-service-dubai.html (same line under each plan table — Kerala = Tamil), blog.html (Roommates card) and blog-roommates-shared-table.html (2 links, incl. group price line). llms.txt: bachelor page added to Pages, group price added to Key facts, new Q&A "How much is a monthly mess in Dubai for bachelors?".
+- **Bachelor page**: new FAQ "How much is a monthly mess in Dubai for bachelors?" (visible + FAQPage JSON-LD): 199 + VAT / 359 / 459 VAT included, group 340 / 440 for 5+, delivery included, Mon–Sat. Meta / og / twitter description → 149 chars with "AED 199 + VAT", group price and "Delivery included".
+- **VAT clarity in plan tables**: bachelor, Kerala, Tamil and North Indian tables said "AED 199/month" → now "AED 199 + VAT/month"; 359 and 459 marked "(VAT included)".
+- Sitemap lastmod → 2026-12-05 for the 8 changed pages; llms.txt Last updated 2026-12-05. Checked: every JSON-LD parses, sitemap valid, CSV 5 rows, no new tag errors, no "free" / "try" / "Pay in advance" / old number added. Live fetch blocked — not confirmed on the live site.
+- Evening run: these 3 items are done — pick the next items (e.g. "Mess near <metro>" FAQs on launch-area pages, delivery-charge row on PR #7 pages after merge).

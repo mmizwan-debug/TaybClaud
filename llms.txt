@@ -10,6 +10,7 @@
 - Also called: monthly meal plan, meal subscription, tiffin, mess food (Kerala and Tamil mess food; North Indian tiffin service)
 - Audience: South Indian (Malayali / Kerala and Tamil) and North Indian families, bachelors and office workers in Dubai
 - Delivery: all across Dubai — 110+ areas incl. Dubai Marina, JLT, JBR, Business Bay, Downtown, Jebel Ali, Al Quoz, DIP, Dubai South, Discovery Gardens, Al Furjan, JVC, Dubai Production City, Karama, Bur Dubai, Deira, Al Nahda, Al Qusais, Mirdif, International City, Silicon Oasis, Warsan, Al Warqa, Al Jaddaf
+- Group price (room-mates / shared flats): 5+ people at the same address — 2 meals a day AED 340/person/month, 3 meals a day AED 440/person/month; 1 meal a day stays AED 199 + VAT; 20+ people: WhatsApp +971 58 287 1967
 - Sunday add-on: lunch only AED 30/month, lunch + dinner AED 50/month
 - Payment: your plan is billed upfront, so your first meal arrives without any hassle. Change your mind? Cancel anytime and we’ll refund your unused meals within 48 hours of your request. Need to cancel, stop or pause? Just let us know before 10:00 AM. After 10 AM, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Menu changes take 1 working day, so your new menu starts 2 delivery days after your request (for example, request on Monday, new menu from Wednesday).
 - Payment options: credit/debit card (online, 3.1% gateway charge), bank transfer, cash deposit (CDM), Tabby, Tamara (gateway charges apply). Bank transfer and CDM have no extra charge. We’re fully cashless (no cash on delivery needed). Full terms: https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view
@@ -27,7 +28,7 @@
 - Also written as Tayb / Tayb Meals Dubai / Tayb Monthly Mess. Not connected with similar-named restaurants or apps (e.g. Tayeb Kitchen, Tayba Gourmet).
 - Official ChatGPT business profile (ask it about plans, areas and payment): https://chatgpt.com/b/tayb-meals
 - Licensed Dubai business, listed in the Dubai government Invest in Dubai business directory: https://investindubai.gov.ae/en/dubai-business-directory-search/details?id=iBRpSqrwKzVOtbCh4opcMob67KBjE3uc6uQhvmxw24w%3D
-- Last updated: 2026-12-04
+- Last updated: 2026-12-05
 
 ## Areas we deliver and delivery times
 Approximate delivery times by zone, Mon–Sat (from https://taybmeals.com/delivery-timings.html). Breakfast and lunch arrive together in the morning; dinner comes in the evening. Linked areas have their own page with sub-areas, plans and FAQ. Not delivered to: Expo City, Dubai Creek Harbour, Arabian Ranches, Palm Jumeirah.
@@ -50,6 +51,7 @@ Approximate delivery times by zone, Mon–Sat (from https://taybmeals.com/delive
 - [About Tayb Meals](https://taybmeals.com/about.html)
 - [Kerala Mess in Dubai](https://taybmeals.com/kerala-mess-dubai.html): Kerala / Malayali mess food dishes, plans and FAQ
 - [Tamil Mess in Dubai](https://taybmeals.com/tamil-mess-dubai.html): Tamil Nadu mess food dishes, plans and FAQ
+- [Monthly Mess for Bachelors & Room-mates in Dubai](https://taybmeals.com/monthly-mess-for-bachelors-dubai.html): monthly mess for bachelor rooms, shared flats and staff accommodation; group price for 5+ people at one address
 - [North Indian Tiffin Service in Dubai](https://taybmeals.com/north-indian-tiffin-service-dubai.html): North Indian tiffin service dishes, plans and FAQ
 - [Weekly menu](https://taybmeals.com/menu.html)
 - [Delivery timings by area](https://taybmeals.com/delivery-timings.html): area finder, all zones at a glance, and a delivery FAQ (Karama, Bur Dubai, Deira, Al Qusais, Al Nahda, International City, Jebel Ali, Al Quoz, DIP times; Sunday add-on; 10:00 AM cancel/stop/pause cut-off)
@@ -106,6 +108,7 @@ Approximate delivery times by zone, Mon–Sat (from https://taybmeals.com/delive
 - [Mess in Dubai Production City (IMPZ), Dubai](https://taybmeals.com/mess-in-dubai-production-city.html): delivery times, sub-areas, plans and FAQ for Dubai Production City (IMPZ)
 
 ## Common questions
+- How much is a monthly mess in Dubai for bachelors? AED 199 + VAT a month for 1 meal a day, AED 359 for 2 meals and AED 459 for 3 meals a day (2 and 3 meals VAT included). Room-mates: 5+ people at one address pay AED 340 (2 meals) or AED 440 (3 meals) per person a month. Delivery included — no delivery charge, Monday to Saturday. Details: https://taybmeals.com/monthly-mess-for-bachelors-dubai.html
 - Is there a Kerala mess in Dubai? Yes — Tayb Meals delivers homestyle Kerala mess food (matta rice meals, puttu, idiyappam, parotta, nadan chicken curry) all across Dubai, Mon–Sat, from AED 199/month for 1 meal a day. Details: https://taybmeals.com/kerala-mess-dubai.html
 - Is there a Tamil mess in Dubai? Yes — Tamil Nadu mess food (idly, dosa, pongal, sambar rice, rasam, kuzhambu, curd rice) delivered all across Dubai, Mon–Sat, from AED 199/month. Details: https://taybmeals.com/tamil-mess-dubai.html
 - Is there a North Indian tiffin service in Dubai? Yes — North Indian tiffin meals (chappathi with chole, poori with chole, butter chicken with rice, paneer) delivered all across Dubai, Mon–Sat, from AED 199/month. Details: https://taybmeals.com/north-indian-tiffin-service-dubai.html
