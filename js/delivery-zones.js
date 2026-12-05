@@ -129,7 +129,6 @@
         "Culture Village",
         "DIFC",
         "Damac Hills",
-        "Damac Hills 2",
         "Deira",
         "Discovery Gardens",
         "Dubai Healthcare City",
