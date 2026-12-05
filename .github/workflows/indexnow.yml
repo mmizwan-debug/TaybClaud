@@ -1,0 +1,64 @@
+# Tells Bing (which also feeds ChatGPT search and Copilot), Yandex, Seznam and Naver
+# about changed pages through IndexNow, every time main is pushed.
+# Manual run (Actions tab > IndexNow > Run workflow) submits every URL in sitemap.xml.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'llms.txt', 'sitemap.xml', 'chatgpt-products.csv']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Collect URLs
+        id: urls
+        env:
+          BEFORE: ${{ github.event.before }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -e
+          if [ "$EVENT" = "workflow_dispatch" ] || [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then
+            grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's#<loc>##;s#</loc>##' > urls.txt
+          else
+            git diff --name-only --diff-filter=AM "$BEFORE" HEAD \
+              | grep -E '\.(html|txt|xml|csv)$' \
+              | grep -vE '^(docs/|app\.html|checkout\.html|ecc8066d7527cf0d78978d4123cd781e\.txt)' \
+              | sed 's#^index\.html$##' \
+              | sed 's#^#https://taybmeals.com/#' > urls.txt || true
+          fi
+          sort -u urls.txt | head -10000 > urls_sorted.txt
+          echo "count=$(wc -l < urls_sorted.txt)" >> "$GITHUB_OUTPUT"
+          cat urls_sorted.txt
+      - name: Wait for the site to deploy
+        if: steps.urls.outputs.count != '0'
+        run: sleep 150
+      - name: Submit to IndexNow
+        if: steps.urls.outputs.count != '0'
+        run: |
+          python3 - <<'EOF'
+          import json, urllib.request
+          urls = [u.strip() for u in open('urls_sorted.txt') if u.strip()]
+          body = json.dumps({
+              "host": "taybmeals.com",
+              "key": "ecc8066d7527cf0d78978d4123cd781e",
+              "keyLocation": "https://taybmeals.com/ecc8066d7527cf0d78978d4123cd781e.txt",
+              "urlList": urls,
+          }).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print("IndexNow status", r.status, "for", len(urls), "URLs")
+          except urllib.error.HTTPError as e:
+              print("IndexNow HTTP", e.code, e.read()[:300])
+              raise SystemExit(1 if e.code not in (200, 202) else 0)
+          EOF

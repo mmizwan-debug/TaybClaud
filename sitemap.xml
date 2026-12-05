@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://taybmeals.com/</loc>
     <lastmod>2026-12-05</lastmod>
@@ -416,6 +416,11 @@
   </url>
   <url>
     <loc>https://taybmeals.com/save-money-in-dubai.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taybmeals.com/save-money-in-dubai.html"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://taybmeals.com/save-money-in-dubai-malayalam.html"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://taybmeals.com/save-money-in-dubai-tamil.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://taybmeals.com/save-money-in-dubai-hindi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taybmeals.com/save-money-in-dubai.html"/>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -428,18 +433,33 @@
   </url>
   <url>
     <loc>https://taybmeals.com/save-money-in-dubai-malayalam.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taybmeals.com/save-money-in-dubai.html"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://taybmeals.com/save-money-in-dubai-malayalam.html"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://taybmeals.com/save-money-in-dubai-tamil.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://taybmeals.com/save-money-in-dubai-hindi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taybmeals.com/save-money-in-dubai.html"/>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://taybmeals.com/save-money-in-dubai-tamil.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taybmeals.com/save-money-in-dubai.html"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://taybmeals.com/save-money-in-dubai-malayalam.html"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://taybmeals.com/save-money-in-dubai-tamil.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://taybmeals.com/save-money-in-dubai-hindi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taybmeals.com/save-money-in-dubai.html"/>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://taybmeals.com/save-money-in-dubai-hindi.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taybmeals.com/save-money-in-dubai.html"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://taybmeals.com/save-money-in-dubai-malayalam.html"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://taybmeals.com/save-money-in-dubai-tamil.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://taybmeals.com/save-money-in-dubai-hindi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taybmeals.com/save-money-in-dubai.html"/>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
