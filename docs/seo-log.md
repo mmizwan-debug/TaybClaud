@@ -2111,3 +2111,10 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 
 ## Owner instruction (permanent) — 5 Dec 2026
 - The MORNING run now makes small, safe fixes itself (meta, FAQ text, JSON-LD, internal links, sitemap, llms.txt, feed wording, retired wording / phone fixes) and pushes them to main — it does not wait for the evening run. Its "Plan for tonight" lists only what is left (new pages, the weekly blog post, bigger items / PRs). Evening run: don't redo the morning's "Morning fixes".
+
+## Owner instruction (permanent) — 5 Dec 2026: affordability is the core value
+- Owner: making food affordable is Tayb's main agenda. Build and grow a "Save money in Dubai" section (see docs/seo-strategy.md "Core value: affordability"). Pre-approved: 1 new affordability blog post a week (in addition to the eat-together post), plus Malayalam / Tamil / Hindi versions of the best affordability pages.
+- Built 5 Dec (live on main): save-money-in-dubai.html (main guide) + -malayalam / -tamil / -hindi versions (hreflang), dubai-budget-calculator.html (+ js/budget-calculator.js), 4 posts: blog-food-cost-dubai-cooking-vs-eating-out-vs-mess.html, blog-is-3000-aed-salary-enough-dubai.html, blog-first-month-dubai-budget-checklist.html, blog-roommates-split-costs-dubai.html. "Save Money" link added to the header nav and footer of all 69 pages; blog.html, sitemap (78 URLs), llms.txt, index and bachelor page link to the section.
+- Blog post: https://taybmeals.com/blog-food-cost-dubai-cooking-vs-eating-out-vs-mess.html (2026-12-05) — and 3 more affordability posts the same day (launch batch, owner-approved).
+- Facts used (all linked on the pages): RTA nol fares (3 / 5 / 7.50; 30-day pass 140 / 230 / 350); Ministry of Economy price data via Gulf News Oct–Nov 2026 and Khaleej Times Aug 2026; Business Today Mar 2026 (AED 3,000 breakdown); Khaleej Times Sep 2026 (30% rent / 20% food / 15% savings), May 2026 (emergency fund); Virgin Mobile AED 79 plan. Re-check prices every 3 months.
+- Translations were written by Claude; owner to have a native Malayalam, Tamil and Hindi speaker read them.

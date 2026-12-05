@@ -13,6 +13,21 @@ clicks, impressions, CTR, average position, indexed pages, non-brand clicks.
   Technical setup is fine (www → apex 301, canonicals OK, sitemap read, every area page linked from home).
 - Ignore "tayyab/tayeb discovery gardens" queries (another restaurant).
 
+## Core value: affordability (owner, 5 Dec 2026)
+Making homestyle food affordable is Tayb's core value. Own the "live affordably / save money in Dubai on a small salary"
+topic (AED 1,500–5,000 earners, new arrivals, bachelors, Malayalis, Tamils, North Indians) and connect it to the meal plan.
+- Hub: save-money-in-dubai.html (+ Malayalam, Tamil, Hindi versions), dubai-budget-calculator.html, "Save Money" in the
+  header and footer of every page (built for Google sitelinks).
+- 4 launch posts (5 Dec): food cost cooking vs eating out vs mess; is AED 3,000 enough; first month budget checklist;
+  room-mates split costs. Then 1 affordability post a week (in addition to the weekly eat-together post).
+- Only use prices from sources we link (RTA, Ministry of Economy price platform via Gulf News / Khaleej Times, operators).
+  Tayb per-meal maths: AED 8 (1 meal), 6.90 (2), 5.88 (3), 5.64–6.54 group. Be honest: cooking can be cheaper.
+- Backlog ideas: salary-day plan; 10 hidden expenses; emergency fund on a small salary; cheap healthy eating; things to do
+  on your day off without spending; sending money home smartly; Malayalam/Tamil/Hindi versions of the best posts.
+- Distribution: Malayali/Tamil/bachelor Facebook + WhatsApp groups, Reddit r/dubai, expat.com forum threads on saving
+  money, pitch "real food cost on a small salary" data to Gulf News "Budget living" / Khaleej Times, social posts + reels
+  ("AED 6 a meal"), share link on the calculator.
+
 ## Audience priority
 1. Bachelors / room-mates / shared flats (owner priority, Dec 2026) — page: monthly-mess-for-bachelors-dubai.html
 2. Keralites and Tamils (equal), then North Indians ("tiffin service")
@@ -35,7 +50,7 @@ clicks, impressions, CTR, average position, indexed pages, non-brand clicks.
 5. **Content that converts + earns AI citations (GEO)** — eat-together brand story, weekly blog,
    area pages, price/FAQ answers that AI assistants quote; llms.txt + ChatGPT product feed kept current.
 
-## Content backlog (propose to owner; area pages + weekly blog are pre-approved)
+## Content backlog (propose to owner; area pages, the weekly blog and the weekly affordability post are pre-approved)
 - Bachelor/room-mate pillar page (live 3 Dec) → link from every relevant blog post.
 - "Monthly mess price in Dubai — what's included" (price-intent page; answers "dubai mess food price",
   "monthly tiffin service in dubai price").
