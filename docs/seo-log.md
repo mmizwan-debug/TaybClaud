@@ -2108,3 +2108,6 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **VAT clarity in plan tables**: bachelor, Kerala, Tamil and North Indian tables said "AED 199/month" → now "AED 199 + VAT/month"; 359 and 459 marked "(VAT included)".
 - Sitemap lastmod → 2026-12-05 for the 8 changed pages; llms.txt Last updated 2026-12-05. Checked: every JSON-LD parses, sitemap valid, CSV 5 rows, no new tag errors, no "free" / "try" / "Pay in advance" / old number added. Live fetch blocked — not confirmed on the live site.
 - Evening run: these 3 items are done — pick the next items (e.g. "Mess near <metro>" FAQs on launch-area pages, delivery-charge row on PR #7 pages after merge).
+
+## Owner instruction (permanent) — 5 Dec 2026
+- The MORNING run now makes small, safe fixes itself (meta, FAQ text, JSON-LD, internal links, sitemap, llms.txt, feed wording, retired wording / phone fixes) and pushes them to main — it does not wait for the evening run. Its "Plan for tonight" lists only what is left (new pages, the weekly blog post, bigger items / PRs). Evening run: don't redo the morning's "Morning fixes".
