@@ -2057,3 +2057,46 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Note for owner: the live payment wording on menu, kerala, North Indian and some area pages says "Bank transfer and CDM are free — no extra charge". It is owner payment copy, so not changed; if you want to keep the "never free" rule everywhere, it could read "Bank transfer and CDM have no extra charge."
 - Area pages built: none (all 51 live). Blog post: none (last 2026-12-02; next due first evening run on or after Wed 9 Dec). Proposed (PR): none new — PR #7 still open (its 8 pages need the delivery-charge row after merge).
 - Next idea: after PR #7 is merged, add the delivery-charge row to its 8 pages; "Mess near <metro>" FAQs on remaining area pages (strategy backlog); price-intent FAQ "How much is a monthly mess in Dubai — what's included" on the bachelors page.
+
+## 2026-12-05 — Morning check
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any query** (day 35).
+- Bachelor — "bachelor mess Dubai monthly": not found. Only dubizzle bed-space ads (×13), hostelworld, Gulf News "Bachelors only", Property Finder "rooms for bachelors". **No mess business at all** — bachelors searching this land on bed-space classifieds.
+- Kerala — "malayali mess dubai": not found. Kerala restaurant lists (Bayut, Curly Tales ×2, arabiers, Gulf News, Khaleej Times, dannibindubai, Property Finder), Kairali Karama (eazydiner), **diasporadays.pages.dev "Keralite Dubai" community page — new**. No mess / meal plan.
+- Kerala — "kerala mess near me dubai": not found. Same restaurant lists (Property Finder ×5 incl. "Kerala restaurants in Karama", Bayut, Curly Tales, Gulf News Onam sadya list, eazydiner Barsha / Karama). No mess.
+- Tamil — "chennai mess dubai": not found. Almost all India (Nair Mess, Madurai Kumar, Tinnai Mess), Khaleej Times Bahubali thali, **Chennai Park Restaurant, Al Satwa (magicpin)**. No Tamil mess business in Dubai.
+- Tamil/South — "south indian veg meals dubai delivery": not found. Deliveroo restaurant pages (Bikanervala ×4, Elco Veg Karama/Nahda, Meenatshi Chettinadu, Home Diner Karama, **Kaara Saaram Discovery Gardens**), HappyCow (Saravana Bhavan), **vmeals "Indian fusion meal plan"** (only meal-plan result), Bayut / Property Finder veg lists.
+- Launch area — "mess dubai south": not found (our /mess-in-dubai-south.html not shown). Wikipedia, property / travel pages, **Mess Service Alot Kitchen, Motor City (magicpin)**, Ebony Wood (hidubai). No mess business in Dubai South — open space.
+- Price — "monthly mess price dubai": not found. Only cost-of-living articles (Property Finder, Expatica, DMCC, Bayut, Remitly, unochai price tracker). None quote a mess / tiffin price — a clear price answer page could fill this gap.
+
+### AI/GEO visibility
+- "best monthly mess for bachelors in Dubai": cigar-cloud mess self-post, **Royal Kalavara monthly mess Karama (magicpin ×2)**, then bachelor housing guides (Gulf News, Property Finder, Bayut, dubizzle "areas for bachelors"). Tayb Meals: not mentioned. Royal Kalavara is still the only real monthly mess on the open web for this query.
+- Kerala / Tamil / South Indian "best mess" sources AI tools are likely to cite: Bayut, Curly Tales, Property Finder, Gulf News, Khaleej Times restaurant lists + magicpin / eazydiner / Deliveroo pages. None lists a monthly mess or tiffin plan; Tayb Meals: not mentioned. Kerala and Tamil equally empty for "mess" intent.
+- Reddit / Facebook: no thread surfaced in today's results (not checked separately).
+- ChatGPT: not checked inside ChatGPT. Tayb Meals is not in any web source found today for bachelor / Kerala / Tamil / price queries. Owner's 3 Dec fixes to the listing (add "Tamil Nadu", remove "Free returns…") still not confirmed. **Our own product feed chatgpt-products.csv says "Pay in advance" in all 5 rows** (see Site health).
+
+### Authority opportunity
+- **dubizzle classifieds**: every result for "bachelor mess Dubai monthly" is a dubizzle bed-space ad — that is where bachelors look. Owner can post an honest Tayb Meals ad in dubizzle Dubai → Community / Services (and ask bed-space landlords he knows to mention "mess available: Tayb Meals" in their ads). Real audience, no link buying.
+- Check later: diasporadays.pages.dev/communities/keralite-dubai (new Keralite-in-Dubai community page) — not opened; see if it lists services / takes suggestions.
+
+### Site health
+- Live fetch blocked again (curl 000 via proxy for /, menu, delivery-timings, about, bachelors) — checks from repo (main @ c611622).
+- 71 HTML pages: all have title; all but checkout.html (noindex) have meta description. Every JSON-LD block parses. Sitemap 69 URLs (all except app.html, checkout.html — OK); latest lastmod 2026-12-04.
+- Retired wording on pages: 0 hits for Starter Plan, 2nd/second day, pay only for meals received, trial (only the internal anchor id "#trial" in menus — not visible), 12 PM, old number 9487880.
+- **Problem: chatgpt-products.csv has "Pay in advance, cancel any time…" in all 5 rows** — owner rule bans "Pay in advance" in public copy. This is the feed ChatGPT shows. Fix tonight.
+- **Delivery included check: OK** — "no delivery charge" on index.html (6), llms.txt (1), chatgpt-products.csv (5 rows), feeds/whatsapp-catalog.csv (5 rows). No page says delivery costs extra.
+- **Gap: the bachelor page has only 7 internal links** (launch-area pages). Not linked from index.html, menu, kerala-mess-dubai, tamil-mess-dubai, north-indian-tiffin-service-dubai, blog.html or blog-roommates-shared-table.html (owner rule: room-mate posts must link it). llms.txt does not list the bachelor page or the group price.
+- Titles/meta: index 68/161 chars (meta 1 over), menu meta 257, delivery-timings 198, about 190, bachelors 193 — long but readable; bachelors meta does not say "delivery included".
+- Still open: "Bank transfer and CDM are free — no extra charge" on several pages (owner payment copy, flagged 4 Dec). PR #7 still open.
+
+### Plan for tonight
+1. **Fix the ChatGPT feed wording**: in chatgpt-products.csv (5 rows) replace "Pay in advance, cancel any time…" with "Flexible plans, billed upfront. Cancel anytime — unused meals refunded within 48 hours." Check feeds/whatsapp-catalog.csv and llms.txt for the same. Never "free".
+2. **Internal links to the bachelor page**: add a short line/link "Sharing a flat? See our monthly mess for bachelors & room-mates — group price for 5+" on index.html (plans or FAQ area), menu.html, kerala-mess-dubai.html, tamil-mess-dubai.html (same wording, keep Kerala = Tamil), north-indian-tiffin-service-dubai.html, blog-roommates-shared-table.html and blog.html. Add the page + group price (2 meals AED 340, 3 meals AED 440 per person, 5+ at one address) to llms.txt.
+3. **Price answer on the bachelor page**: new FAQ "How much is a monthly mess in Dubai for bachelors?" (visible + FAQPage JSON-LD): AED 199 + VAT (1 meal), AED 359 and AED 459 VAT included, group price for 5+, delivery included — no delivery charge, Mon–Sat. Shorten its meta description to ≤160 chars and add "delivery included". Sitemap lastmod + llms.txt Last updated.
+
+### Owner to-do
+- **Post a Tayb Meals ad on dubizzle** (Community / Services, Dubai) — bachelors searching "bachelor mess" only find dubizzle bed-space ads.
+- **ChatGPT listing**: add "Tamil Nadu", remove "Free returns with no time limit" (from 3 Dec) — if done, tell us.
+- **Google Business Profile**: re-appeal; then ask 3–5 customers for Google reviews.
+- **Review/merge PR #7**: https://github.com/mmizwan-debug/TaybClaud/pull/7
