@@ -2127,5 +2127,3 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Bing Places needs re-verification (support emailed); Apple Maps under review (technician on 10 Dec). magicpin / mapthemeal: no way to add a business; hidubai is now the Invest in Dubai licence directory (already listed).
 - Not done yet: comparison-site requests (Task 6), press pitch (Task 7), translation check, community posts, GBP appeal, PR #7, "Bank transfer and CDM are free" wording.
 - 5 Dec: PR #7 applied on main (d4bc14e) at owner's request — branch conflicted, so the 8 "Kerala & Tamil Mess in <Area>" titles were re-applied on current pages and the PR closed. Delivery-charge row added to those 8 pages (all area pages now have it). Owner OK'd: "Bank transfer and CDM are free — no extra charge" → "Bank transfer and CDM have no extra charge" on 27 files (55 places); the site now has no "free" in payment copy.
-
-- 2026-12-05: PR #7 ("Kerala & Tamil Mess in <Area>" titles on 8 area pages) was closed by the owner without merging. Keep the area-page title format "Mess in <Area>, Dubai – Monthly Mess Food from AED 199 | Tayb Meals"; do not propose this title change again.
