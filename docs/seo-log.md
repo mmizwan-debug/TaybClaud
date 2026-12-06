@@ -2134,3 +2134,48 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Area pages built: none (all 51 live). Blog post: none (last 2026-12-02; next due first evening run on or after Wed 9 Dec). Affordability post: none (5 Dec launch batch counts as this week; next due first evening run on or after Sat 12 Dec).
 - Proposed (PR): #8 — new page monthly-mess-price-dubai.html ("Monthly Mess Price in Dubai": plans + per-meal price, group price, what's included, extra charges, billing/cancellation, honest cooking comparison, 6 FAQs, Service/OfferCatalog JSON-LD) + sitemap, llms.txt, link from bachelor price FAQ. https://github.com/mmizwan-debug/TaybClaud/pull/8
 - Next idea: after PR #8, link the price page from index FAQ "What is the cost per meal?" (its answer says "AED 5–8" — could say "about AED 5.88–8"), save-money-in-dubai.html and the food-cost post; Kerala breakfast page (backlog) as the next proposal.
+
+## 2026-12-06 — Morning check
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any query** (day 36).
+- Bachelor — "room mess food delivery dubai monthly": not found. **Royal Kalavara monthly mess Karama (magicpin ×2)**, cigar-cloud mess self-post, Gulf News "food at your doorstep" + "cooking at home or meal plans", whatson dubmeals, Bayut meal-kit list, Khaleej Times "where delivery riders eat (Dh4 meals)".
+- Kerala — "kerala mess dubai": not found. Same restaurant lists (Bayut, Curly Tales ×2, arabiers, Property Finder, Gulf News, Khaleej Times, dannibindubai), Kairali Karama (eazydiner, wanderlog), Royal Kalavara (magicpin). Only mess business: Royal Kalavara.
+- Kerala — "kerala mess karama monthly": not found; results are irrelevant (Kerala news / periodicals) — no Dubai mess page ranks for this at all.
+- Tamil — "tamil mess dubai": not found. India / Singapore messes, Khaleej Times Bahubali thali, New Tasty Tamil Restaurant Hor Al Anz (eazydiner), Bayut South Indian list. **Still no Tamil mess business in Dubai.**
+- Tamil — "tamil food delivery dubai monthly meals": not found. Meals on Me (hellomealsonme — Indian meal plan, Khaleej Times advertorial), Bayut, The National meal-plan list, Gulf News "tiffin culture in the UAE", Royal Kalavara.
+- Launch area — "mess discovery gardens dubai": not found (our /mess-in-discovery-gardens.html not shown). Only Wikipedia / Expedia / property guides — no mess business.
+- Near me — "tiffin service near me dubai": not found. Gulf News + The National tiffin articles, Tiffin Wala Bur Dubai (hidubai), Mavalli Tiffin Rooms, Dabbawaalah (Google Business pages ×3), Ghar ka Tiffin Marina (mapthemeal), Batliwala dabba lunch.
+
+### AI/GEO visibility
+- "best tiffin service in Dubai list 2026": no Dubai tiffin listicle exists — results are Mumbai/Delhi lists, Gulf News / The National tiffin features, Kitopi "best food delivery in Dubai 2026" guide (new), Property Finder, hidubai Tiffin Wala. Tayb Meals: not mentioned.
+- Sources AI tools are likely to cite for Kerala / Tamil / bachelor mess: Bayut, Curly Tales, Property Finder, Gulf News, Khaleej Times lists + magicpin (Royal Kalavara) / eazydiner / hidubai / Google Business pages (Dabbawaalah). Tayb Meals: not in any of them. Reddit / Facebook: nothing surfaced (not checked separately).
+- ChatGPT: not checked inside ChatGPT. Tayb Meals is not in any web source found today; competitors with Google Business pages (Dabbawaalah) show up for "near me" — GBP is still the biggest missing piece.
+
+### Authority opportunity
+- **Gulf News "Homely food away from home: the tiffin culture in the UAE"** ranks for both "tiffin service near me dubai" and "tamil food delivery dubai". Owner can email Gulf News (community / food desk) a short real story: a Dubai home kitchen feeding bachelors and families Kerala, Tamil and North Indian food at about AED 6 a meal — ask to be considered for a follow-up or update. Honest pitch, no paid placement.
+
+### Site health
+- Live fetch blocked again (curl 000 via proxy for /, menu, delivery-timings, about, bachelors, llms.txt) — checks from repo (main @ 36539ce).
+- 80 HTML pages: all have a title; all but checkout.html (noindex) have a meta description; every JSON-LD block parses; no unbalanced tags. Sitemap 78 URLs (all but app.html, checkout.html — OK). CSVs: products 5 rows × 13 cols, WhatsApp 5 × 9.
+- Retired wording / old number / "120+ areas" / Pay in advance / New clients: 0 hits. "#trial" only as internal anchor ids; "oil-free pepper chicken" is a dish name (menu) — left.
+- Delivery included: OK — "no delivery charge" on index.html (6), llms.txt (4), chatgpt-products.csv (5), whatsapp-catalog.csv (5). No page says delivery costs extra.
+- Found and fixed: home FAQ said "hassle-free" (the word "free"); 44 of 51 area pages did not link to the bachelor page; area page metas and plan tables said "AED 199/month" with no VAT note; North Indian tiffin meta was 194 chars and had no "delivery included" ("tiffin service near me" had 103 impressions, 0 clicks).
+
+### Morning fixes (pushed to main, dba2454)
+- **Bachelor page links**: "Sharing a room or flat? See our monthly mess for bachelors & room-mates, with a group price for 5+ people." added on the 44 area pages that lacked it (same line the launch-area pages use), plus links in blog-is-3000-aed-salary-enough-dubai.html and blog-first-month-dubai-budget-checklist.html. Bachelor page now linked from 67 pages (was 21).
+- **VAT clarity on all 51 area pages**: meta / og / twitter / JSON-LD descriptions "from AED 199/month" → "from AED 199 + VAT/month"; plan tables now "AED 199 + VAT/month", "AED 359/month (VAT included)", "AED 459/month (VAT included)" — same as Kerala / Tamil / bachelor tables. No price changed.
+- **Meta descriptions (meta + og + twitter)**: north-indian-tiffin-service-dubai.html → "Tiffin service near you in Dubai: North Indian chappathi, dal, paneer and biryani to your room or office. Halal, delivery included. AED 199 + VAT/month." (152). kerala-mess-dubai.html and tamil-mess-dubai.html same shape ("… near you in Dubai: … Halal, delivery included. AED 199 + VAT/month.", 154 each).
+- **index.html** FAQ (visible + JSON-LD): "billed upfront — simple and hassle-free." → "billed upfront — simple, with no hassle."
+- Sitemap lastmod → 2026-12-06 for the 57 changed pages; llms.txt Last updated 2026-12-06.
+- Checks run: tags balanced on all pages, every JSON-LD parses, sitemap.xml parses, CSVs unchanged; diff scan: no free / try / trial / retired wording / old number / "120+ areas"; "+ VAT" only after 199. Not confirmed on the live site (fetch blocked).
+
+### Plan for tonight
+1. Blog: none due (eat-together post next on or after Wed 9 Dec; affordability post on or after Sat 12 Dec). PR #8 (monthly-mess-price-dubai.html) still open — if merged, link it from the index "What is the cost per meal?" FAQ, save-money-in-dubai.html and the food-cost post.
+2. Content gap (proposal / PR): Tamil and Kerala "mess in Karama" searches show no Dubai mess page at all — consider a short "Kerala & Tamil mess near Karama metro (ADCB / BurJuman)" section idea for the Karama page only if the owner OKs a new section; otherwise next backlog item: Kerala breakfast page (puttu, appam, idiyappam) as a PR.
+
+### Owner to-do
+- **Pitch Gulf News** (tiffin-culture article ranks for "tiffin service near me dubai"): short email with the real story — homestyle Kerala, Tamil and North Indian meals for bachelors at about AED 6 a meal.
+- **Google Business Profile**: re-appeal — competitors with GBP pages (Dabbawaalah) are what shows up for "tiffin service near me".
+- **Review PR #8** (monthly mess price page): https://github.com/mmizwan-debug/TaybClaud/pull/8
+- **ChatGPT listing**: change returns field "Free returns within 2 days" (still open per docs/listing-status.md).
