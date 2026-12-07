@@ -2258,3 +2258,13 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 1. **Indexing push** (morning task, daily): request indexing for mess-in-silicon-oasis, al-nahda, jvc, dubai-marina, then the other "Discovered" area pages, ~8/day. Evening task: add 1 contextual link to each of these 4 from an indexed page where it fits naturally (e.g. Kerala/Tamil "areas we deliver" lists, bachelor page).
 2. **"Near me" CTR**: watch kerala/tamil title change; next, test a home-page description that says "near you … delivered to your room or office" (home gets "mess near me" 322 impr at 2.5%). Apply the Al Furjan/Karama meta pattern to other area pages with >200 impr and <3% CTR.
 3. **Price page (PR #8)**: owner to approve — real demand (~150 impr/28 days, pos 3–6). Once merged: link from index cost FAQ, save-money-in-dubai, food-cost post, bachelor page; request indexing same day.
+
+## 2026-12-07 — Evening
+
+- Evening — changed (pushed to main, 339d624):
+  - **Links to pages Google hasn't indexed**: monthly-mess-for-bachelors-dubai.html (indexed) now has one line under "Areas we serve first": "We also deliver to shared flats and bachelor rooms in Deira, Al Qusais, Al Nahda, International City, Dubai Silicon Oasis, JVC and Dubai Marina." — links the 4 not-on-Google pages (silicon-oasis, al-nahda, jvc, dubai-marina) from an indexed page.
+  - **Meta descriptions (meta + og + twitter + JSON-LD)** on mess-in-silicon-oasis.html and mess-in-arjan.html now say "Mess & monthly meal plan in …" + "delivery included" (Meals on Me ranks with "meal plan Dubai Silicon Oasis / Arjan" pages). Titles unchanged (owner format). Required "Flexible plans. Cancel anytime — unused meals refunded within 48 hours." kept.
+  - Checks: tags balanced, JSON-LD parses on the 3 pages; no free / try / trial / retired wording / old number / "120+ areas" in diff or site-wide. Live fetch blocked (curl 000) — not confirmed live.
+- Area pages built: none (all 51 live). Blog post: none (next eat-together post on or after Wed 9 Dec). Affordability post: none (next on or after Sat 12 Dec).
+- Proposed (PR): none new — PR #8 (monthly mess price page) still waiting. Only PR #8 is open now.
+- Next idea: home-page meta description test with "near you … delivered to your room or office" once the Kerala/Tamil title change has a week of data (~14 Dec); after PR #8, link it from index cost FAQ, save-money-in-dubai, food-cost post and bachelor page.
