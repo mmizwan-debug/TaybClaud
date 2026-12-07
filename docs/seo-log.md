@@ -2230,3 +2230,31 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **Google Business Profile**: re-appeal — still the biggest missing piece for "near me" searches.
 - **Review PR #8** (monthly mess price page): https://github.com/mmizwan-debug/TaybClaud/pull/8
 - **Post in one Tamil-in-UAE Facebook/WhatsApp group** (no Tamil mess business shows up anywhere for Tamil searches — open space).
+
+## Weekly review 2026-12-07 (SEO head, Monday)
+
+### KPIs (GSC, URL-prefix property, data to ~6 Dec)
+- Last 7 days vs previous 7: **798 clicks vs 544 (+47%)**, impressions 8.44k vs 4.97k, CTR 9.5% vs 10.9%, avg position 6.1 vs 5.6.
+- Non-brand clicks (query table, excl. "tayb"): **134 vs 93 (+44%)**; brand 147 vs 109. 28 days: 1,555 clicks, 15.4k impressions, CTR 10.1%, pos 5.8.
+- Best mover: "monthly mess near me" pos 6.1 → 3.9, clicks 9 → 14 (183 impr/week). "tiffin service near me" pos 10.1 → 7.1, impr 43 → 137.
+- Weak CTR (>50 impr, <3%, 28 days): "mess near me" 322 / 2.5% (pos 6.5, mostly home page), "mess food near me" 162 / 2.5%, "kerala mess near me" 102 / 1%, "food mess near me" 63 / 1.6%, "mess" 110 / 0%, "tiffin" 86 / 1.2%.
+- Pages with weak CTR: kerala-mess-dubai 2,800 impr / 4.1%; menu 1,321 / 2.3%; about 543 / 2%; delivery-timings 499 / 1.6% (these three metas were fixed this morning); mess-in-al-furjan 411 / 1.9%.
+- Price queries ~150 impr in 28 days at pos 3–6 ("monthly food mess dubai price", "dubai mess food price", "monthly tiffin service in dubai price", "dubai tiffin service price") — nobody else answers them; PR #8 is the fix.
+- Launch areas: Karama queries ~100 impr (pos 4–7, 2 clicks); Bur Dubai ~55 impr; DIP page CTR 26%; Discovery Gardens page 54 clicks; Dubai South / DIC / Jebel Ali small but indexed.
+- New this week: "pandhi" 49 impr (sadya post, pos 8.7), "best tiffin service in dubai" 7 impr pos 7.1, "north indian mess" pos 3.5.
+
+### Indexing
+- Pages report (GSC data 4 Dec): 32 indexed (was 16), 50 not indexed — 36 Discovered, 9 Crawled (blog posts + 3 language guides, 5 Dec), 5 Alternative canonical.
+- Live URL inspection today: indexed — mess-in-dubai-south, monthly-mess-for-bachelors-dubai, blog-roommates-split-costs-dubai, blog-first-month-dubai-budget-checklist, blog-roommates-shared-table, mess-in-al-barsha, eat-together (report is behind).
+- NOT on Google: mess-in-silicon-oasis ("URL is unknown to Google"), mess-in-al-nahda, mess-in-jvc, mess-in-dubai-marina.
+- Indexing requests made: **0** — the "Request indexing" click was blocked by a tool safety-check error (3 tries). Next run / owner: request these 4 + Discovered area pages (al-quoz, al-qusais neighbours: hor-al-anz, mirdif, jlt, arjan, oud-metha).
+
+### Changed (pushed to main)
+- kerala-mess-dubai.html title/og/twitter → "Kerala Mess Near You in Dubai — Malayali Mess from AED 199 | Tayb Meals"; tamil-mess-dubai.html same shape ("Tamil Mess Near You in Dubai — Tamil Nadu Mess from AED 199 | Tayb Meals"); llms-full.txt titles updated. Reason: "kerala mess near me" 102 impr, 1% CTR.
+- mess-in-al-furjan.html and mess-in-karama.html meta/og/twitter (+ JSON-LD where identical) descriptions now lead with "near you" + "delivery included", keep the required "Flexible plans. Cancel anytime — unused meals refunded within 48 hours."
+- Checks: JSON-LD parses on all 4 pages, sitemap parses (lastmod already 2026-12-07), no banned words in diff, no price changed.
+
+### Priorities this week
+1. **Indexing push** (morning task, daily): request indexing for mess-in-silicon-oasis, al-nahda, jvc, dubai-marina, then the other "Discovered" area pages, ~8/day. Evening task: add 1 contextual link to each of these 4 from an indexed page where it fits naturally (e.g. Kerala/Tamil "areas we deliver" lists, bachelor page).
+2. **"Near me" CTR**: watch kerala/tamil title change; next, test a home-page description that says "near you … delivered to your room or office" (home gets "mess near me" 322 impr at 2.5%). Apply the Al Furjan/Karama meta pattern to other area pages with >200 impr and <3% CTR.
+3. **Price page (PR #8)**: owner to approve — real demand (~150 impr/28 days, pos 3–6). Once merged: link from index cost FAQ, save-money-in-dubai, food-cost post, bachelor page; request indexing same day.
