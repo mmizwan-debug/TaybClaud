@@ -2268,3 +2268,49 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Area pages built: none (all 51 live). Blog post: none (next eat-together post on or after Wed 9 Dec). Affordability post: none (next on or after Sat 12 Dec).
 - Proposed (PR): none new — PR #8 (monthly mess price page) still waiting. Only PR #8 is open now.
 - Next idea: home-page meta description test with "near you … delivered to your room or office" once the Kerala/Tamil title change has a week of data (~14 Dec); after PR #8, link it from index cost FAQ, save-money-in-dubai, food-cost post and bachelor page.
+
+## 2026-12-08 — Morning check
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any query** (day 38).
+- Bachelor — "room mess food delivery dubai bachelors": not found. Gulf News (bachelors iftar, "food at your doorstep"), **Royal Kalavara monthly mess Karama (magicpin ×2)**, hidubai food-delivery category, Ebony Wood (hidubai), Khaleej Times "where delivery riders eat (Dh4 meals)", Bayut delivery-apps + meal-kit lists, What's On "dubmeals affordable meal plan". No bachelor mess page from anyone.
+- Kerala — "kerala mess dubai monthly": not found. Royal Kalavara (magicpin ×2), Property Finder / Bayut / arabiers / Curly Tales Kerala lists, dubizzle bed-space ad.
+- Kerala — "malayali mess karama dubai": not found. Bayut Kerala list, Onmanorama "kanji trending in Karama", diasporadays Keralite page, Royal Kalavara, Kunjikkas cafe (magicpin), Khaleej Times Kerala curry, Gulf News sadya list, Kairali (eazydiner).
+- Tamil — "tamil mess dubai": not found. Khaleej Times Bahubali thali, New Tasty Tamil Restaurant Hor Al Anz (eazydiner), Bayut South Indian list, rest India/Singapore. Still no Tamil mess business in Dubai.
+- Tamil — "tamil food delivery dubai monthly meals": not found. **Meals on Me (hellomealsonme ×7 incl. Silicon Oasis / Marina area pages, Indian plan)**, Bayut meal-kit list, The National meal plans, Gulf News tiffin culture, Royal Kalavara.
+- Launch area — "mess discovery gardens dubai": not found (our /mess-in-discovery-gardens.html not shown). Only Wikipedia / Expedia / Bayut / Property Finder area guides — no mess business.
+- Near me — "tiffin service near me dubai": not found. Gulf News + The National tiffin articles, Tiffin Wala Bur Dubai (hidubai), Mavalli Tiffin Rooms, Batliwala dabba lunch (Zawya), Dabbawaalah (Google Business pages ×3), **Ghar Ka Tiffin on mapthemeal.com** (new directory), hackmd.io page (Anmol Hyderabadi monthly mess advert).
+
+### AI/GEO visibility
+- "best south indian monthly mess or tiffin service in Dubai": The National + Gulf News tiffin articles, hackmd (Anmol Hyderabadi), a cigar-cloud social blog "monthly mess service in Dubai" (spam-style), Curly Tales / Bayut / Property Finder South Indian lists, Meal Mate job ad. Tayb Meals: not mentioned.
+- Likely AI sources: Gulf News "tiffin culture in the UAE" (4th day), The National tiffin article, Bayut / Curly Tales / Property Finder lists, magicpin (Royal Kalavara), Meals on Me area pages, hidubai. Competitors are using free-to-post pages (hackmd, social blogs) — not recommended for us.
+- ChatGPT: not checked inside ChatGPT. Tayb Meals is not in any web source found today.
+
+### Authority opportunity
+- **hidubai.com** (Dubai Economy's business directory) shows twice today: "food delivery services" category and Tiffin Wala Bur Dubai listing. A HiDubai business listing for Tayb Meals (with +971 58 287 1967 and the Warsan address) is an official, honest local citation that also helps "near me". Owner to claim/create it at hidubai.com (needs trade licence). Also seen: mapthemeal.com lists Dubai tiffin spots (page didn't load for us — check if it takes submissions).
+
+### Site health
+- Live fetch blocked (permission not granted to fetch taybmeals.com) — checks from repo (main @ 3b83f78).
+- 80 HTML pages: every JSON-LD block parses; all but checkout.html have a meta description. Sitemap 78 URLs, parses. CSVs: products 6 lines × 13 cols, WhatsApp 6 × 9 — all 5 rows say delivery included / no delivery charge.
+- Delivery included: OK on index.html, llms.txt, both CSVs. No page says delivery costs extra.
+- Retired wording / old number / "120+ areas" / Pay in advance / New clients / "199 / 359 / 459 + VAT": 0 hits ("#trial" only as anchor ids). "free" only in "oil-free" (menu dish names) and "free UAE support lines" (blog card) — not offer copy.
+- Bachelor page linked from home (3), menu, delivery-timings, about and every footer.
+- Found: Kerala and Tamil pages (most impressions on the site) had no FAQ for bachelors / room-mates and no FAQ for 4 launch areas (Discovery Gardens, DIP, DIC, Dubai South). llms.txt price answer said "AED 199" without "+ VAT".
+
+### Morning fixes (pushed to main, b09120a)
+- **kerala-mess-dubai.html + tamil-mess-dubai.html** (same shape): 2 new FAQs each, visible + FAQPage JSON-LD, placed before "How do I pay":
+  - "Is there a Kerala/Tamil mess for bachelors and room-mates in Dubai?" — group price (5+ at one address: AED 340 / 440 per person; 1 meal stays AED 199 + VAT; 20+ WhatsApp), delivery included, billed upfront / cancel anytime, link to monthly-mess-for-bachelors-dubai.html.
+  - "Is there a Kerala/Tamil mess near Discovery Gardens, DIP, DIC or Dubai South?" — links to the 4 area pages, delivery times taken from those pages, plans, delivery included.
+- **llms.txt**: price answer now "AED 199 + VAT … 359 / 459 VAT included … Delivery included — no delivery charge"; new Q&A for Kerala/Tamil bachelors near the 4 launch areas; Last updated 2026-12-08.
+- Sitemap lastmod → 2026-12-08 for kerala-mess-dubai and tamil-mess-dubai.
+- Checks run: tags balanced (details 25/25 and 26/26), every JSON-LD parses, sitemap parses, CSVs unchanged; diff scan: no free / try / trial / retired wording / old number / "120+" / banned areas. Not confirmed live (fetch blocked).
+
+### Plan for tonight
+1. Blog: eat-together post due on or after Wed 9 Dec (not tonight unless the evening rules say so); affordability post on or after Sat 12 Dec. PR #8 (price page) still open.
+2. Optional: same two FAQ shapes on north-indian-tiffin-service-dubai.html ("tiffin service for bachelors and room-mates", "tiffin near Discovery Gardens, DIP, DIC, Dubai South") so all three cuisine pages match.
+
+### Owner to-do
+- **HiDubai listing**: create/claim Tayb Meals on hidubai.com (Dubai Economy directory — it ranks for "tiffin service near me" and food delivery). Use +971 58 287 1967 and the Warsan address.
+- **Google Business Profile**: re-appeal — still the biggest gap for "near me".
+- **Request indexing** in Search Console: mess-in-silicon-oasis, al-nahda, jvc, dubai-marina, then kerala-mess-dubai + tamil-mess-dubai (updated today).
+- **Review PR #8** (monthly mess price page).
