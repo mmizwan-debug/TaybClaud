@@ -1493,3 +1493,20 @@
 @media(min-width:769px) and (max-width:1300px){nav{gap:.65rem}nav a{font-size:.7rem;letter-spacing:.01em}.header-cta .btn-highlight{padding:.5rem .7rem;font-size:.7rem}}
 
 header .header-cta a, header .header-cta .btn{white-space:nowrap}
+/* Header fit on laptop widths */
+@media(min-width:769px){
+  header .container.header-content,header .header-content{max-width:none;padding-left:14px;padding-right:14px}
+  header nav{gap:.7rem}
+  header nav a{font-size:.7rem;letter-spacing:.01em}
+  header .header-cta{gap:.5rem;flex-shrink:0}
+  header .header-cta .btn{padding:.5rem .8rem;font-size:.72rem}
+  header .whatsapp-header-btn{padding:.5rem .7rem}
+}
+@media(min-width:769px) and (max-width:1500px){header .whatsapp-header-btn span{display:none}}
+@media(min-width:769px) and (max-width:1200px){
+  header .header-content{padding-left:8px;padding-right:8px}
+  header .logo-container a{height:36px;padding:4px 8px}
+  header nav{gap:.4rem;margin:0 .5rem}
+  header nav a{font-size:.6rem;letter-spacing:0}
+  header .header-cta .btn{padding:.4rem .5rem;font-size:.62rem}
+}
