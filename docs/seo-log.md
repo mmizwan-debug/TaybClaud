@@ -2314,3 +2314,15 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **Google Business Profile**: re-appeal — still the biggest gap for "near me".
 - **Request indexing** in Search Console: mess-in-silicon-oasis, al-nahda, jvc, dubai-marina, then kerala-mess-dubai + tamil-mess-dubai (updated today).
 - **Review PR #8** (monthly mess price page).
+
+## 2026-12-08 — Evening
+
+- Evening — changed (pushed to main, 3888d83):
+  - **north-indian-tiffin-service-dubai.html**: 2 new FAQs (visible + FAQPage JSON-LD), before "How do I pay", same shape as this morning's Kerala/Tamil ones, so all three cuisine pages match:
+    - "Is there a North Indian tiffin service for bachelors and room-mates in Dubai?" — group price (5+ at one address: AED 340 / 440 per person; 1 meal stays AED 199 + VAT; 20+ WhatsApp), delivery included, billed upfront / cancel anytime, link to monthly-mess-for-bachelors-dubai.html.
+    - "Is there a North Indian tiffin service near Discovery Gardens, DIP, DIC or Dubai South?" — links to the 4 area pages; times checked against js/delivery-zones.js.
+  - sitemap.xml lastmod → 2026-12-08 for that page.
+  - Checks: tags balanced (details 15/15, div 33/33, p 37/37), every JSON-LD parses, sitemap parses; diff scan clean (only "Industrial" matched "trial"). Live fetch blocked (proxy 403) — not confirmed live.
+- Area pages built: none (all 51 live). Blog post: none (next eat-together post on the first evening run on or after Wed 9 Dec — i.e. tomorrow). Affordability post: none (next on or after Sat 12 Dec).
+- Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
+- Next idea: tomorrow evening — eat-together post (idea list: "Onam and Pongal away from home" is out of season; candidates: "Christmas, Diwali and Eid tables with friends from other cultures" (Christmas timing) or "helping a lonely friend" in December). Home-page "near you" meta test ~14 Dec.
