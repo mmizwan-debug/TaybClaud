@@ -20,6 +20,31 @@ Inside that: 4 current-affairs/Dubai-viral, 3 "Eat together", 3 price/plan, 2 ba
 2 Kerala, 2 Tamil/South Indian, 1–2 North Indian tiffin, 1 office lunch, rest menu/delivery areas.
 Same photo never twice in one week; a photo not again within 3 weeks.
 
+## Weekly content volume (owner asked, 9 Dec 2026)
+Output each week: 21 feed posts (9 reels, 6 carousels/tips, 6 relatable/meme/poll) + 21 matching stories,
+plus 0–3 extra current-affairs posts when something big trends (see below).
+What we need from the owner each week (from the Monday prompts): 8–10 new AI pictures (4:5) and 4–5 AI video
+clips (9:16, 8–10 s). Everything else is built from the existing photo library (reels from stills, carousels,
+text-led meme posts). If fewer arrive, the week is still built — new pictures and clips just get the 8 PM slots.
+
+## Extra current-affairs posts (owner, 9 Dec 2026)
+When a big Dubai/UAE or community moment trends (holiday announcement, big match, viral Dubai moment, weather
+change, big film release), add up to 3 extra posts a week on top of the 21, made by Claude from existing photos
+and our own design (same safety rules). Each still goes to the owner for a quick OK before scheduling.
+
+## Music (owner, 9 Dec 2026 — every reel gets music)
+Silent reels are retired. Music keeps people watching and makes reels shareable. Order of choice:
+1. Meta's own sound library inside the Business Suite reel scheduler (music/audio option): pick the most
+   upbeat, trending-sounding track that fits (Malayalam/Tamil/Hindi beats for identity posts, upbeat pop for
+   price/lunch reels). These tracks are cleared for use on Facebook/Instagram.
+2. If the scheduler shows no music option for a reel: bake a royalty-free track into the video file from the
+   owner's Downloads\Tayb-Music folder (Pixabay Music tracks: commercial use, no credit needed; skip tracks marked
+   with the Content ID shield). Never put popular film/label songs inside our files — business accounts can get
+   them muted or removed.
+3. For 2 hero reels a week the approval message may suggest a trending song for the owner to add himself in the
+   Instagram app at posting time, if the app offers it to the business account.
+Music level: start on the beat in frame 1, keep voice/sound effects audible, fade out over the last 0.5 s.
+
 ## What the algorithm rewards in 2026 (Hootsuite, Jul 2026; CreatorHouse, Jun 2026)
 - Watch time, rewatches, and especially **sends/shares to friends** (stronger than saves). Design every post so a
   person wants to send it to a roommate, colleague or family group.
