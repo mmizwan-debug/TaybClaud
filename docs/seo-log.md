@@ -2326,3 +2326,46 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Area pages built: none (all 51 live). Blog post: none (next eat-together post on the first evening run on or after Wed 9 Dec — i.e. tomorrow). Affordability post: none (next on or after Sat 12 Dec).
 - Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
 - Next idea: tomorrow evening — eat-together post (idea list: "Onam and Pongal away from home" is out of season; candidates: "Christmas, Diwali and Eid tables with friends from other cultures" (Christmas timing) or "helping a lonely friend" in December). Home-page "near you" meta test ~14 Dec.
+
+## 2026-12-09 — Morning check
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any query** (day 39).
+- Bachelor — "bachelor mess Dubai monthly food": not found. Gulf News "domestic caterers have bachelors drooling" + bachelors iftar, **Royal Kalavara monthly mess Karama (magicpin ×2)**, cigar-cloud self-post, hostelworld, bhomes food-cost post, Ebony Wood (hidubai), **expat.com forum thread "monthly expense in Dubai"**.
+- Kerala — "kerala mess bur dubai monthly": not found. dubizzle room ads, Royal Kalavara (magicpin ×2), Property Finder Kerala lists (incl. Karama), Bayut, arabiers, dannibindubai, Kairali (eazydiner).
+- Kerala — "malayali mess jebel ali": not found (our /mess-in-jebel-ali.html not shown). Only restaurants (eazydiner JAFZA, hidubai, Bayut Jebel Ali restaurants). No mess business.
+- Tamil — "tamil mess karama dubai": not found. Royal Kalavara (magicpin ×2), Gulf News "taste of Tamil Nadu", Bayut / Property Finder Karama + South Indian lists, Anjappar (magicpin). No Tamil mess business.
+- Tamil/South — "south indian veg meals monthly dubai": not found. vmeals Indian fusion plan, Bayut veg lists, Deliveroo (Bikanervala, Meenatshi Chettinadu, Home Diner Karama), Mavalli Tiffin Rooms, HappyCow.
+- Launch area — "mess dubai investment park DIP": not found. Only Wikipedia / business news about DIP — no mess business.
+- Near me / price — "monthly mess near me dubai price": not found. Royal Kalavara + Airbnb monthly stays + cost-of-living pages. Nobody answers the mess price (PR #8).
+
+### AI/GEO visibility
+- "best monthly mess or tiffin service for bachelors in Dubai": cigar-cloud, hackmd self-posts, Gulf News "tiffin culture in the UAE" (5th day), Qatar Living mess ad, Royal Kalavara (magicpin), homely-delights.odoo.com, lavis.odoo.com, Bayut meal-kit list, India tiffin listicles. Tayb Meals: not mentioned.
+- Likely AI sources: Gulf News tiffin article, Bayut / Property Finder / Curly Tales lists, magicpin (Royal Kalavara), hidubai, eazydiner. Same set as last week.
+- ChatGPT: not checked inside ChatGPT. Tayb Meals is not in any web source found today.
+
+### Authority opportunity
+- **expat.com Dubai forum** — thread "Monthly expense in Dubai" (expat.com/en/forum/middle-east/united-arab-emirates/dubai/95180-monthly-expense-in-dubai.html) ranks for "bachelor mess Dubai monthly food". Owner can post one honest, useful reply (say you run Tayb Meals): real monthly food cost for a bachelor (mess from AED 199 + VAT, ~AED 6–8 a meal) with a link to the budget calculator or the food-cost post. No spam, one post.
+
+### Site health
+- Live fetch blocked (curl 000 via proxy) — checks from repo (main @ 6dcddb2).
+- 80 HTML pages: every JSON-LD parses; all but checkout.html (noindex) have title + meta. Sitemap 78 URLs (all but app/checkout), parses. CSVs: products 6 × 13, WhatsApp 6 × 9.
+- Delivery included: OK on index.html, llms.txt, chatgpt-products.csv (5 rows), whatsapp-catalog.csv (5 rows). No page says delivery costs extra.
+- Retired wording / old number / "120+ areas" / Pay in advance / New clients / "199 / 359 / 459 + VAT": 0 hits. "free" / "try" only in code, "oil-free", "Free Zone", "free UAE support lines", checkout error text — not offer copy.
+- Bachelor page linked from home, menu, delivery-timings, about, footer.
+- Found: 5 launch-area pages (Karama, Jebel Ali, DIC, Dubai South, DIP) had no bachelor / room-mate FAQ; Bur Dubai and Discovery Gardens had one but without the group price or a link to the bachelor page.
+
+### Morning fixes (pushed to main, e3a39bd)
+- **New FAQ** "Is there a mess for bachelors and room-mates in <area>?" (visible + FAQPage JSON-LD, before "How can I pay?") on mess-in-karama, jebel-ali, dic, dubai-south, dip: plan prices (199 + VAT / 359 / 459 VAT included), delivery included — no delivery charge, group price 5+ (340 / 440, 1 meal stays 199 + VAT, 20+ WhatsApp), link to monthly-mess-for-bachelors-dubai.html.
+- **Bur Dubai** ("Do you have a bachelor mess plan…") and **Discovery Gardens** ("Can a family or flatmates order together…") FAQs: added the group-price sentence + bachelor page link (visible + JSON-LD).
+- llms.txt: new Q&A "mess for bachelors in Karama, Bur Dubai or Jebel Ali"; Last updated 2026-12-09. Sitemap lastmod → 2026-12-09 for the 7 pages.
+- Checks: tags balanced on all 7 pages, every JSON-LD parses, sitemap parses, CSVs unchanged; diff scan clean (only "Industrial" matched "trial"). Not confirmed live (fetch blocked).
+
+### Plan for tonight
+1. Eat-together blog post is due tonight (first evening on/after Wed 9 Dec) — link it to the bachelor page if it is about friends / room-mates.
+2. PR #8 (monthly mess price page) still waiting — "monthly mess price dubai" still has no answer page from anyone.
+
+### Owner to-do
+- **expat.com forum**: one honest reply in the "Monthly expense in Dubai" thread with the real food cost + link to the budget calculator.
+- **Request indexing** in Search Console for the 7 launch-area pages updated today (Karama, Bur Dubai, Jebel Ali, DIC, DIP, Dubai South, Discovery Gardens).
+- **Google Business Profile** re-appeal; **HiDubai** listing; **review PR #8**.
