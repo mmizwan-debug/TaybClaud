@@ -2372,3 +2372,8 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 
 ### Owner update — 2026-12-09
 - expat.com "Monthly expense in Dubai" thread: reply posted by owner (written as "part of the team at Tayb Meals", prices + budget calculator link, questions to WhatsApp +971 58 287 1967). Don't suggest this thread again.
+
+## Owner instruction (permanent) — 9 Dec 2026: forum / community replies
+- Owner posts replies himself. Draft them as "I'm part of the team at Tayb Meals" (never say he is the owner). Don't invite questions on the forum — end with "For any questions, message us on WhatsApp: +971 58 287 1967".
+- Morning runs: when you find a forum/community thread (expat.com, Expat Exchange, Reddit, etc.), list it with a ready-to-paste reply in this style.
+- 9 Dec list given to owner: expat.com "Cost of living in the UAE in 2026" (1111348), "Average cost of living for a single person" (1027111), "cost of living" (453371, bachelor, Al Rashidiya), Expat Exchange "Daily living cost + renting" (3321119). Posted already: "Monthly expense in Dubai" (95180). Don't suggest these again.
