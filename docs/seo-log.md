@@ -2383,3 +2383,14 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - expat.com (UAE) — "Cost of living in the United Arab Emirates in 2026" — https://www.expat.com/en/forum/middle-east/united-arab-emirates/1111348-cost-of-living-in-the-united-arab-emirates-in-2026-.html (suggested, post tomorrow — owner already posted on expat.com today)
 - Already posted by owner today: expat.com — "Monthly expense in Dubai" — https://www.expat.com/en/forum/middle-east/united-arab-emirates/dubai/95180-monthly-expense-in-dubai.html
 - Checked and skipped: Expat Exchange 3334336 / 3321119 (16–22 years old), britishexpats "Food in Dubai" 907958 (closed), expat.com 1089328 (family, AED 16k offer — off topic). Reddit can't be opened from here.
+
+## 2026-12-09 — Evening
+
+- Evening — changed (pushed to main, 5e832fb):
+  - New eat-together post (weekly, pre-approved), ~790 words + 3 FAQs (visible + FAQPage JSON-LD), BlogPosting + BreadcrumbList JSON-LD. Topic from the idea list: "Christmas, Diwali and Eid tables with friends from other cultures" (timed for Christmas). Links to the bachelor page, room-mate posts, Islam post, lonely post (999 / 998), cuisine pages and save-money-in-dubai.html. Sources: Dunbar 2017, Woolley & Fishbach (UChicago), Sahih al-Bukhari 12, Qur'an 49:13 + "ask a qualified scholar".
+  - Added to top of blog.html grid + blogPost JSON-LD, eat-together.html "Read more on our blog", sitemap.xml (blog + eat-together lastmod 2026-12-09), llms.txt, llms-full.txt.
+  - Checks: tags balanced on the 3 pages, every JSON-LD parses, sitemap parses, internal links exist; scan clean (only the existing "index.html#trial" nav anchor and the existing "free UAE support lines" card text on blog.html).
+- Blog post: https://taybmeals.com/blog-festival-table-friends-other-cultures.html (2026-12-09)
+- Area pages built: none (all 51 live). Affordability post: none (next on the first evening run on or after Sat 12 Dec).
+- Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
+- Next idea: Sat 12 Dec affordability post (candidates: "salary-day plan" or "10 hidden expenses that eat your salary"); next eat-together post on or after Wed 16 Dec ("helping a lonely friend" fits the holiday season).
