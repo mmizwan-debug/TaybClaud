@@ -2377,3 +2377,9 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Owner posts replies himself. Draft them as "I'm part of the team at Tayb Meals" (never say he is the owner). Don't invite questions on the forum — end with "For any questions, message us on WhatsApp: +971 58 287 1967".
 - Morning runs: when you find a forum/community thread (expat.com, Expat Exchange, Reddit, etc.), list it with a ready-to-paste reply in this style.
 - 9 Dec list given to owner: expat.com "Cost of living in the UAE in 2026" (1111348), "Average cost of living for a single person" (1027111), "cost of living" (453371, bachelor, Al Rashidiya), Expat Exchange "Daily living cost + renting" (3321119). Posted already: "Monthly expense in Dubai" (95180). Don't suggest these again.
+
+## 2026-12-09 — Forum reply list
+- Quora — "What are some practical tips for saving money and investing wisely with a salary of AED 4,000 in Dubai?" — https://www.quora.com/What-are-some-practical-tips-for-saving-money-and-investing-wisely-with-a-salary-of-AED-4-000-in-Dubai (suggested, post today)
+- expat.com (UAE) — "Cost of living in the United Arab Emirates in 2026" — https://www.expat.com/en/forum/middle-east/united-arab-emirates/1111348-cost-of-living-in-the-united-arab-emirates-in-2026-.html (suggested, post tomorrow — owner already posted on expat.com today)
+- Already posted by owner today: expat.com — "Monthly expense in Dubai" — https://www.expat.com/en/forum/middle-east/united-arab-emirates/dubai/95180-monthly-expense-in-dubai.html
+- Checked and skipped: Expat Exchange 3334336 / 3321119 (16–22 years old), britishexpats "Food in Dubai" 907958 (closed), expat.com 1089328 (family, AED 16k offer — off topic). Reddit can't be opened from here.
