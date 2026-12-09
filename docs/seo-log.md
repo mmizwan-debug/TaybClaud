@@ -2369,3 +2369,6 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **expat.com forum**: one honest reply in the "Monthly expense in Dubai" thread with the real food cost + link to the budget calculator.
 - **Request indexing** in Search Console for the 7 launch-area pages updated today (Karama, Bur Dubai, Jebel Ali, DIC, DIP, Dubai South, Discovery Gardens).
 - **Google Business Profile** re-appeal; **HiDubai** listing; **review PR #8**.
+
+### Owner update — 2026-12-09
+- expat.com "Monthly expense in Dubai" thread: reply posted by owner (written as "part of the team at Tayb Meals", prices + budget calculator link, questions to WhatsApp +971 58 287 1967). Don't suggest this thread again.
