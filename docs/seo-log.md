@@ -2445,3 +2445,11 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - ExpatForum.com (Dubai) — "First-Time Moving to Dubai: What hidden Month 1 costs caught you off guard?" — https://www.expatforum.com/threads/first-time-moving-to-dubai-what-hidden-month-1-costs-caught-you-off-guard.1554751/ (POSTED 10 Dec, owner OK — live as post #2 by hello_9148; forum shows the wa.me link as a "Tayb Meals" link, link works)
   - Reply: "the one that catches a lot of people is food in the first few weeks… keep a separate food buffer for month one… pots, pans and a first big grocery run… AED 199 + VAT, delivery included… WhatsApp link."
 - Checked and skipped: TripAdvisor Dubai forum (tourist topics only), ExpatWoman (/forums page no longer exists), Quora bachelor-salary questions 7–9 years old, expat.com (used yesterday; 1111348 already suggested). Reddit can't be opened from here.
+
+## 2026-12-10 — Evening
+
+- Evening — changed (pushed to main, 4be68e9): all 51 area pages (mess-in-*.html) had no link to the budget calculator and linked the Save money guide only in nav/footer. Added one line under each "plans and prices" table: per-meal price (about AED 8 / 6.90 / 5.88) + links to save-money-in-dubai.html and dubai-budget-calculator.html. Sitemap lastmod → 2026-12-10 for the 51 area pages.
+  - Checks: tags balanced on all 51 pages, every JSON-LD parses, sitemap parses, diff scan clean (no free/try, retired wording, old number, 120+ areas). Not confirmed live (fetch to taybmeals.com blocked by proxy).
+- Area pages built: none (all 51 live). Blog post: none (last 2026-12-09; next on or after Wed 16 Dec). Affordability post: none (next on the first evening run on or after Sat 12 Dec).
+- Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
+- Next idea: Sat 12 Dec affordability post ("salary-day plan" or "10 hidden expenses that eat your salary"); then eat-together post "helping a lonely friend" on/after Wed 16 Dec.
