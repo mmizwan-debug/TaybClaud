@@ -2394,3 +2394,47 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Area pages built: none (all 51 live). Affordability post: none (next on the first evening run on or after Sat 12 Dec).
 - Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
 - Next idea: Sat 12 Dec affordability post (candidates: "salary-day plan" or "10 hidden expenses that eat your salary"); next eat-together post on or after Wed 16 Dec ("helping a lonely friend" fits the holiday season).
+
+## 2026-12-10 — Morning check
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any of 8 queries** (day 40).
+- Bachelor — "room mess food delivery dubai monthly": not found. Royal Kalavara (magicpin ×2), cigar-cloud self-post, Gulf News "food at your doorstep" + "cooking at home or meal plans" (Budget living), hidubai Ebony Wood, Qatar Living mess ad, whatson dubmeals, Bayut meal kits, Khaleej Times "where delivery riders eat".
+- Bachelor — "best monthly mess for bachelors in Dubai": not found. cigar-cloud, Royal Kalavara (magicpin ×2), bachelor-area rent guides (Gulf News, Property Finder, dubizzle, Bayut), hostelworld, Airbnb.
+- Kerala — "malayali mess dubai monthly": not found. Royal Kalavara (magicpin ×2), Qatar Living, Bayut / Property Finder / Curly Tales Kerala restaurant lists, hidubai Ebony Wood, Gulf News Onam sadya list, Meal Mate chef job ad.
+- Kerala — "kerala mess near me dubai": not found. Only restaurant lists (Bayut, Property Finder incl. Karama, Curly Tales, arabiers, dannibindubai, Gulf News, eazydiner Kairali).
+- Tamil — "chennai mess dubai": not found. Results are all Chennai (India) messes + flights; only Dubai hit is Chennai Park Restaurant Satwa (magicpin). Nobody owns this in Dubai — our tamil-mess-dubai.html already has a "Chennai mess in Dubai?" FAQ.
+- Tamil — "tamil food delivery dubai monthly meals": not found. Meals on Me (hellomealsonme.com, several pages + Khaleej Times advertorial), Bayut, The National meal plans, Swiggy (India), Royal Kalavara, Gulf News tiffin culture.
+- Launch area — "mess discovery gardens dubai": not found. Only area guides (Wikipedia, Expedia, Khaleej Times, Bayut, dubizzle). No mess business ranks.
+- Near me / price — "tiffin service near me dubai price": not found. The National tiffin article, Mavalli Tiffin Rooms, Gulf News tiffin culture, mapthemeal Ghar ka Tiffin (Marina), hidubai Tiffin Wala Bur Dubai, Batliwala dabba lunch.
+
+### AI/GEO visibility
+- "best monthly mess for bachelors in Dubai" sources: cigar-cloud self-post, magicpin Royal Kalavara, rent guides. Tiffin/price: Gulf News tiffin culture, The National, mapthemeal, hidubai. Tamil monthly meals: Meals on Me (Khaleej Times advertorial). Tayb Meals: not mentioned anywhere.
+- ChatGPT: not checked inside ChatGPT. Tayb Meals is not in any web source found today.
+
+### Authority opportunity
+- **Gulf News "Budget living"** — article "UAE: Cooking at home or meal plans — which is good for your waistline and pocket" ranks for "room mess food delivery dubai monthly". Owner can email the Budget living desk a short, honest data pitch: real monthly food cost for a bachelor (cooking vs eating out vs mess, AED 6–8 a meal) with a link to the budget calculator / food-cost post. No paid placement.
+- Forum: no fresh thread found. expat.com "Cost of living in Dubai, please help" (525709) is ~11 years old — skipped.
+
+### Site health
+- Live fetch blocked (proxy 403) — checks from repo (main @ 83abba6).
+- 81 HTML pages: every JSON-LD parses; all but checkout.html (noindex) have title + meta. Sitemap 79 URLs (all but app/checkout), parses. CSVs: products 6 × 13, WhatsApp 6 × 9.
+- Delivery included: OK on index.html, llms.txt, chatgpt-products.csv (5 rows), whatsapp-catalog.csv (5 rows).
+- Retired wording / old number / "120+ areas" / Pay in advance / New clients / "359 / 459 + VAT": 0 hits.
+- Bachelor page linked from home, menu, delivery-timings, about. Silicon Oasis, Al Nahda, JVC, Dubai Marina each linked from home, delivery-timings, bachelor page + area/cuisine pages.
+- Found: bachelor page had no "near me" answer and no links to the launch-area pages or the Kerala/Tamil/North Indian pages inside its FAQ.
+
+### Morning fixes (pushed to main, 9e6bac6)
+- **monthly-mess-for-bachelors-dubai.html**: 2 new FAQs (visible + FAQPage JSON-LD), before "Is there a delivery charge?":
+  - "Is there a bachelor mess near me in Dubai?" — 110+ areas, Mon–Sat, links to the 7 launch-area pages + Delivery Timings, delivery included — no delivery charge.
+  - "Is there a Kerala, Tamil or North Indian mess for bachelors?" — links to kerala-mess-dubai, tamil-mess-dubai, north-indian-tiffin-service-dubai; halal, 300+ dishes, weekly menu.
+- llms.txt: new Q&A "Is there a bachelor mess near me in Dubai?"; Last updated 2026-12-10. Sitemap lastmod → 2026-12-10 for the bachelor page.
+- Checks: tags balanced, every JSON-LD parses, sitemap parses, CSVs unchanged, diff scan clean. Not confirmed live (fetch blocked).
+
+### Plan for tonight
+1. Nothing urgent. Affordability post due on the first evening on/after Sat 12 Dec; home-page "near you" meta test planned ~14 Dec. PR #8 (price page) still waiting.
+
+### Owner to-do
+- **Request indexing** in Search Console: monthly-mess-for-bachelors-dubai.html (updated today), then mess-in-silicon-oasis, al-nahda, jvc, dubai-marina.
+- **Gulf News Budget living pitch** (see Authority opportunity).
+- **Google Business Profile** re-appeal; **HiDubai / mapthemeal** listing; **review PR #8**.
