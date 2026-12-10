@@ -2440,8 +2440,8 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **Google Business Profile** re-appeal; **HiDubai / mapthemeal** listing; **review PR #8**.
 
 ## 2026-12-10 — Forum reply list
-- Quora — "Is 7000 AED monthly salary good enough in Dubai without accommodation for a single person?" — https://www.quora.com/Is-7000-AED-monthly-salary-good-enough-in-Dubai-without-accommodation-for-a-single-person (SUGGESTED — waiting for owner OK)
+- Quora — "Is 7000 AED monthly salary good enough in Dubai without accommodation for a single person?" — https://www.quora.com/Is-7000-AED-monthly-salary-good-enough-in-Dubai-without-accommodation-for-a-single-person (POSTED 10 Dec, owner OK — live: https://www.quora.com/Is-7000-AED-monthly-salary-good-enough-in-Dubai-without-accommodation-for-a-single-person/answer/Mizwan-Mohd)
   - Reply: "Yes, 7,000 is workable if you share a flat or take a room… food is where people quietly overspend… Cooking at home is still the cheapest… AED 199 + VAT… budget calculator link + WhatsApp link."
-- ExpatForum.com (Dubai) — "First-Time Moving to Dubai: What hidden Month 1 costs caught you off guard?" — https://www.expatforum.com/threads/first-time-moving-to-dubai-what-hidden-month-1-costs-caught-you-off-guard.1554751/ (SUGGESTED — waiting for owner OK)
+- ExpatForum.com (Dubai) — "First-Time Moving to Dubai: What hidden Month 1 costs caught you off guard?" — https://www.expatforum.com/threads/first-time-moving-to-dubai-what-hidden-month-1-costs-caught-you-off-guard.1554751/ (POSTED 10 Dec, owner OK — live as post #2 by hello_9148; forum shows the wa.me link as a "Tayb Meals" link, link works)
   - Reply: "the one that catches a lot of people is food in the first few weeks… keep a separate food buffer for month one… pots, pans and a first big grocery run… AED 199 + VAT, delivery included… WhatsApp link."
 - Checked and skipped: TripAdvisor Dubai forum (tourist topics only), ExpatWoman (/forums page no longer exists), Quora bachelor-salary questions 7–9 years old, expat.com (used yesterday; 1111348 already suggested). Reddit can't be opened from here.
