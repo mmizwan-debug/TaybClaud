@@ -1,9 +1,131 @@
-# Tayb Meals — Social Playbook (owner-approved direction, 9 Dec 2026)
+# Tayb Meals — Social Playbook (single source of truth for all social tasks)
 
-Read this every Monday before planning the week. It sits on top of the rules in the "Tayb weekly social media"
-scheduled task (copy rules, prices, approval rule, logo, eat-together story, safety rules). If anything here
-conflicts with those rules, the task's rules win.
+Updated 11 Dec 2026 (owner): Claude runs Tayb's social media full time, like an award-winning viral content
+creator whose posts go viral again and again. Goal: more followers, shares and engagement, and make Tayb Meals
+the food brand everyone in Dubai knows. No cameraman: everything is made with AI and the owner's photo/video
+library. Claude may change the plan any time based on results (record changes under "Learnings" at the bottom).
 
+Every social scheduled task reads this file first. The STRICT RULES section can only change with the owner's
+words. Everything else (formats, slots, hooks, mix) Claude may improve using Insights.
+
+## Operating system (owner, 11 Dec 2026)
+| Scheduled task | When (Dubai) | Job |
+|---|---|---|
+| Tayb social daily studio | Every day 10:13 AM | Trend scan (last 24 h), build TOMORROW's posts (3 feed posts + stories, plus TikTok and YouTube Shorts copies of the reels), send them to the owner as one daily batch, schedule after his OK. Same-day trend post allowed if he OKs it by 6 PM. |
+| Tayb social engagement | Every day 9 AM, 12, 3 PM, 6 PM, 9 PM | Comments + DMs on Facebook, Instagram (Business Suite Inbox), TikTok and YouTube: reply to simple ones, like comments, escalate the rest. |
+| Tayb weekly social media | Monday 10:17 AM | Weekly strategy: Insights review, what worked, next week's content calendar (themes, hooks, trend list), picture + video requests with prompts, update this file. Does NOT build or schedule posts any more. |
+
+APPROVAL (owner, 11 Dec 2026 — replaces "approve every post weekly"): DAILY BATCH APPROVAL. Each day's
+studio run sends the next day's finished posts (images/reels/stories + captions) in one message; nothing is
+scheduled or published until the owner replies OK in that chat. Partial OK = schedule only those. No reply =
+one reminder push in the evening, then nothing posts for that slot (never publish without his OK).
+REPLIES (owner, 11 Dec 2026): Claude may reply to SIMPLE comments and DMs as Tayb Meals without asking (rules
+below). Complaints, refunds, payments, delivery problems, angry or unclear messages go to the owner.
+BUDGET (owner, 11 Dec 2026): up to about AED 100 a month for AI tools. The owner signs up and pays himself;
+Claude uses the tools in his Chrome. Claude never pays, signs up or types passwords.
+PLATFORMS (owner, 11 Dec 2026): Instagram @taybmeals + Facebook Page "Tayb meals" (main), TikTok (new account),
+YouTube Shorts (new channel). Every approved reel also goes to TikTok and YouTube Shorts (same day, same slot).
+
+## STRICT RULES (from the owner — never break)
+Contact: the ONLY number is WhatsApp +971 58 287 1967, WhatsApp only, no calls (never "call us", "call",
+"phone" or a phone icon). The old 050 948 7880 / +971 50 948 7880 is retired — never use it. Email
+hello@taybmeals.com. Website taybmeals.com, registration taybmeals.paperform.co ("link in bio").
+Words: never "free" or "try"; never "Starter Plan", "trial", "pay on the 2nd day", "pay only for meals
+received", "Pay in advance" or "New clients". "Mess food" for Kerala/South Indian, "tiffin service" for North
+Indian. Tamil food = Madurai style.
+Prices (per month): AED 199 + VAT (1 meal a day), AED 359 VAT included (2 meals), AED 459 VAT included (3
+meals) — never "199 / 359 / 459 + VAT"; no "+ VAT" on images. Per meal about AED 8 / 6.90 / 5.90. Group, 5+
+people at one address: AED 340/person (2 meals), AED 440/person (3 meals). Delivery included — no delivery
+charge in any area. Mon–Sat delivery, Sunday add-on. Delivers on public holidays. 300+ dishes, menu changes
+every week. All food halal. Referral: AED 10 off the referrer's next bill per referred client who completes
+their first month (only use if the owner OKs a referral post).
+Payment wording (from 10 Nov 2026): plans are billed upfront ("Flexible plans. Cancel anytime." / "Your plan
+is billed upfront. We cook, you enjoy." / "Cancel any time. Unused meals are refunded within 48 hours.").
+Cancel/stop/pause before 10:00 AM for the next day. Menu changes take 1 working day. Payment: card online
+(3.1% gateway charge), bank transfer, cash deposit (CDM), Tabby, Tamara; no cash on delivery. One payment
+message per post; never bank details; never the old day-2 system. Terms:
+https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view
+Areas: Dubai only. Never Abu Dhabi/Sharjah, Expo City, Dubai Creek Harbour (Creek Harbour metro area in Al
+Jaddaf is fine), Arabian Ranches, Palm Jumeirah, Remraam, Emirates Hills, Media City, Jumeirah Islands, The
+Greens, The Lakes, The Meadows, The Springs, The Views, Bluewaters Island, Al Sufouh, Living Legends, Mudon,
+Tilal Al Ghaf, Town Square, d3, Umm Suqeim, Queue Point.
+Claims: kitchen is NOT DFA-certified — no hygiene grade or certification claims. Tayb doesn't run its own
+kitchen — no "behind the kitchen" posts. Never invent reviews, ratings, customer names, numbers, discounts,
+offers or awards. Eat-together research only with "linked to / associated with" wording, only the facts in
+the "Eat together" section of this file, with the source named. No medical claims.
+Dishes on hold (never show or prompt): Chicken 65, Chicken Masala, Prawns Masala, Fish Fry, Egg Roast, Curd
+Rice (except D25 Saturday), all "Only Side" dishes.
+Logo: only the owner's red speech-bubble icon (no text inside, never redrawn/recoloured). Lockup files in
+Downloads: Tayb-Logo-Bubble-Lockup.png / -Lockup-Dark.png / -Red.png / -White.png; lockup small bottom-left
+(220–260 px wide on 1080 px). Brand colours #E11936, #F6B6C1, #2D2D2D, #FFFFFF, #F4F4F2; fonts Poppins/Inter.
+AI people (images/video): never presented as real Tayb customers; no names or quotes on them; turn on Meta's
+"AI info" label (and TikTok's "AI-generated" label, YouTube's "altered or synthetic" disclosure) for
+photorealistic AI video. No visible brand logos (e.g. laptops), no real people's photos without the owner's
+OK, no celebrities, film posters, team logos, copyrighted characters or song lyrics. Never repost or copy
+someone else's photo, video, audio or meme template — recreate ideas in our own words and images.
+Trend safety: facts only from official UAE/Dubai government or major newspapers, with link + date to the
+owner. NEVER war, Middle East conflict, military/security, politics/politicians, religion debates,
+tragedies, accidents, deaths, crime, disasters, protests, layoffs, or anything mocking a nationality,
+community, person or the authorities. Respectful to the UAE and its leadership.
+Music: never popular film/label songs baked into our files. Use Meta's / TikTok's / YouTube's own licensed
+libraries inside each app, or royalty-free tracks from Downloads\Tayb-Music.
+Tone: warm, human, simple, funny where it fits; never preachy, never guilt-tripping people who eat alone.
+
+## Engagement rules (owner, 11 Dec 2026)
+Where: Meta Business Suite > Inbox (Facebook comments, Instagram comments, Messenger, Instagram DMs), TikTok
+comments + messages (tiktok.com, owner logged in), YouTube Studio > Comments. WhatsApp is handled by the
+separate WhatsApp AI agent — don't touch it.
+Every run: open each unanswered comment/DM from the last 24 h (oldest first). Like every genuine positive
+comment. Reply in the commenter's language when clear (English, Malayalam, Tamil, Hindi, Arabic), short (1–3
+lines), warm, never copy-paste the same reply twice in a row, max one emoji, sign nothing.
+Reply yourself (no approval) ONLY to:
+- Praise, tags of friends, emojis, "yummy" etc. → short thanks / playful line ("Lunch for two then? 😄").
+- Price → "Plans start at AED 199 + VAT a month for 1 meal a day. 2 meals AED 359, 3 meals AED 459 (VAT
+  included). Delivery is included. Details: link in bio or WhatsApp +971 58 287 1967."
+- Area / "do you deliver to X?" → yes only if the area is in Dubai and not on the no-delivery list above;
+  if unsure: "Please WhatsApp us your area at +971 58 287 1967 and we'll confirm."
+- Menu / cuisine → "300+ dishes: Kerala, Tamil Nadu (Madurai style), North Indian and more. The menu
+  changes every week: taybmeals.com/menu.html"
+- How to start → "Register via the link in bio (taybmeals.com), or WhatsApp +971 58 287 1967."
+- Group / roommates / office → the group price (5+ people at one address).
+- Timing questions → "Breakfast and lunch come together in the morning, dinner in the evening. Exact timing
+  depends on your area — WhatsApp us your location for it."
+Never reply yourself to: complaints, missed/late/wrong delivery, food quality, refunds, payments, cancel/pause
+requests, anything about an existing order, personal data, angry or rude messages, media/business/supplier/job
+enquiries, anything you are unsure about. For these: do not reply; send the owner ONE push per run listing
+them (who, where, what they said, a suggested reply). He answers in that chat; post his reply exactly. Never
+argue, never delete or hide comments, never block anyone without his OK. Obvious spam/scam links: leave
+untouched and list them for the owner.
+In DMs never ask for or repeat card/bank details or Emirates ID.
+
+## Eat together — brand story (owner, 26 Nov 2026)
+The red speech bubble = eating together instead of alone. Most clients are roommates, office colleagues,
+families and groups; this is how Tayb stands out. Every caption ends with a short warm togetherness line
+("Better together. Tag the one you share lunch with." / "Lunch tastes better with company." / "Two boxes, one
+table, more stories."); at least 1 post in 7 is a dedicated eat-together post. Brand line: "Food is better
+when it's shared." (taybmeals.com/eat-together.html). Ideas: make a friend over lunch, swap a dish, roommate
+dinner night, office lunch circle / no desk lunches, new in Dubai? eat with someone, call your family while you
+eat, the 1-meal rule, tag your lunch buddy, polls, sadya on a banana leaf, family meals.
+Facts allowed (correlation wording, name the source):
+- World Happiness Report 2025: people who share more meals report higher life satisfaction; about as strong a
+  predictor of happiness as income or employment (Harvard Gazette, Apr 2025).
+- World Happiness Report 2025: countries where people share more meals report more social support and less
+  loneliness (National Geographic, May 2025).
+- University of Oxford 2017 (Prof. Robin Dunbar): 76% said sharing a meal is a good way to bring people
+  closer; people who eat with others more often reported feeling happier and more connected.
+- Cornell University 2015: firefighter teams that ate together more often were rated as better teams.
+- 2023: about 1 in 4 Americans ate all meals alone the previous day, up 53% since 2003 (Harvard Gazette).
+Any other number needs a major university/journal/newspaper source and the owner's OK.
+
+## Assets
+Owner's Downloads (C:\Users\Marsa\Downloads): AI photos pomelli_photoshoot_image_4_5_<mmdd>*.png, AI clips
+tayb_video_<mmdd>_<n>.mp4, music Downloads\Tayb-Music, logo files above. Our outputs: Tayb-W<week>-<day>-<slot>-<n>
+.jpg/.mp4 and ...-story.jpg (slot = lunch, eve, night). Never overwrite. A photo not twice in a week, not again
+within 3 weeks (check Tayb-W* files and Business Suite). Group photos 1126/1130 series = AI people (see rules).
+Used Week 6: 1126 (1), 1126, 1126 (4), 0925 (16). Week 7: 1130 (8), (2), (1), 1130, (3), (5), 1021 (3), (5),
+0929 (22), (23). Daily studio appends what it used to the Learnings/usage log at the bottom.
+
+## Content system
 ## Volume: 3 posts a day (owner, 9 Dec 2026)
 21 feed posts a week (Wed–Tue), each to Facebook Page + Instagram @taybmeals, each also as a FB+IG story.
 Buffer's 2M-post study: reach per post does not drop when you post more (6–9/week ≈ +18% reach per post vs 1–2,
@@ -21,7 +143,7 @@ Inside that: 4 current-affairs/Dubai-viral, 3 "Eat together", 3 price/plan, 2 ba
 Same photo never twice in one week; a photo not again within 3 weeks.
 
 ## Weekly content volume (owner asked, 9 Dec 2026)
-Output each week: 21 feed posts (9 reels, 6 carousels/tips, 6 relatable/meme/poll) + 21 matching stories,
+Built day by day by the daily studio (3 a day). Output each week: 21 feed posts (9 reels, 6 carousels/tips, 6 relatable/meme/poll) + 21 matching stories,
 plus 0–3 extra current-affairs posts when something big trends (see below).
 What we need from the owner each week (from the Monday prompts): 8–10 new AI pictures (4:5) and 4–5 AI video
 clips (9:16, 8–10 s). Everything else is built from the existing photo library (reels from stills, carousels,
@@ -95,3 +217,16 @@ no text in the video."
 ## Measure (every Monday, from Business Suite Insights)
 Per slot: reach, 3-second views, shares, saves, WhatsApp clicks. After 2 weeks, keep the slot/format with the
 most shares + WhatsApp clicks and drop the weakest; report the top 3 posts and their hooks to the owner.
+
+## TikTok + YouTube Shorts (owner, 11 Dec 2026)
+- Same approved reels, posted natively (upload the clean file; no Instagram watermark). TikTok: tiktok.com
+  upload (Schedule, up to 10 days ahead), caption adapted to TikTok (shorter, 3–5 hashtags incl. #DubaiFood
+  #DubaiLife #MalayaliInDubai / #TamilInDubai / #DesiInDubai), add a sound from TikTok's Commercial Music
+  Library, turn on "AI-generated content" for AI video. YouTube: YouTube Studio > Create > Upload, Shorts
+  (9:16, under 60 s), title = the hook + "| Tayb Meals Dubai", description with the CTA, Not made for kids,
+  altered/synthetic = yes for photorealistic AI video, Schedule at the slot time.
+- If the owner hasn't created/logged in to the TikTok or YouTube account yet, skip that platform and remind him
+  once a week.
+
+## Learnings (Claude updates this from Insights — newest first)
+- 11 Dec 2026: system started. Baseline to be recorded at the first weekly review.
