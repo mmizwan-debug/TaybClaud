@@ -2453,3 +2453,46 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Area pages built: none (all 51 live). Blog post: none (last 2026-12-09; next on or after Wed 16 Dec). Affordability post: none (next on the first evening run on or after Sat 12 Dec).
 - Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
 - Next idea: Sat 12 Dec affordability post ("salary-day plan" or "10 hidden expenses that eat your salary"); then eat-together post "helping a lonely friend" on/after Wed 16 Dec.
+
+## 2026-12-11 — Morning check
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any of 8 queries** (day 41).
+- Bachelor — "mess for bachelors jebel ali dubai monthly": not found. Only Airbnb monthly stays, labour-camp / staff-accommodation ads (Bayut, Property Finder, dubizzle), hostelworld. No mess business ranks.
+- Kerala — "kerala mess dubai": not found. Kerala restaurant lists (Bayut, Property Finder, Curly Tales, arabiers, dannibindubai, Gulf News New Year list, Khaleej Times curry), Kairali Kerala Mess (wanderlog / eazydiner Karama), Royal Kalavara (magicpin).
+- Kerala — "kerala mess karama dubai monthly": not found. Royal Kalavara (magicpin ×2) on top, dubizzle bedspace ads, Property Finder "Kerala restaurants in Karama".
+- Tamil — "tamil mess dubai": not found. Mostly Chennai/Singapore messes; Dubai hits: Khaleej Times Bahubali thali, New Tasty Tamil Restaurant Hor Al Anz (eazydiner), Bayut South Indian list. No Tamil mess business in Dubai ranks.
+- Tamil/South — "south indian veg meals dubai monthly subscription": not found. Meals on Me (many pages), vmeals Indian fusion plan, uaecalc meal-plan directory (vmeals), The National meal plans, Bayut veg list, HappyCow.
+- Launch area — "mess dubai south monthly food": not found. Royal Kalavara, Meal Mate chef job ad, cigar-cloud self-post, hidubai Ebony Wood, Mess Service Alot Kitchen Motor City (magicpin), Khaleej Times rider meals.
+- Near me / price — "monthly mess price dubai": not found. Only cost-of-living guides (Property Finder, Expatica, DMCC, Bayut, Remitly, unochai price tracker). Nobody answers the mess price (PR #8).
+- GEO — "best tiffin service Dubai monthly mess list 2026": not found. cigar-cloud, The National tiffin article, Gulf News tiffin culture, Qatar Living, Royal Kalavara, Meals on Me Trustpilot, Bayut meal kits, India tiffin lists.
+
+### AI/GEO visibility
+- Likely AI sources for "best Kerala / Tamil / South Indian monthly mess or tiffin in Dubai" and "mess for bachelors Dubai": magicpin (Royal Kalavara, Alot Kitchen), Gulf News / The National tiffin articles, Bayut / Property Finder / Curly Tales lists, Meals on Me (+ Khaleej Times advertorial, Trustpilot), uaecalc meal-plan directory. Tayb Meals: not mentioned in any of them.
+- ChatGPT: not checked inside ChatGPT. Tayb Meals is not in any web source found today.
+
+### Authority opportunity
+- **uaecalc.com "UAE Meal Plan Directory"** (part of a UAE calculator site; ranks for "south indian veg meals dubai monthly subscription"; lists vmeals, dataset from 30 Jul 2026, no mess/tiffin providers yet). Owner can ask them via the contact page (https://uaecalc.pages.dev/contact/) to add Tayb Meals as a monthly mess / tiffin provider: name, website, AED 199 + VAT / 359 / 459, delivery included, halal, 110+ areas. Honest listing, nothing paid.
+- Forum: no new thread checked this morning.
+
+### Site health
+- Live fetch blocked (proxy 403) — checks from repo (main @ 30ca761).
+- 81 HTML pages: every JSON-LD parses; all but checkout.html (noindex) have title + meta. Sitemap 79 URLs (all but app/checkout), parses. CSVs: products 6 × 13, WhatsApp 6 × 9.
+- Delivery included: OK on index.html, llms.txt, chatgpt-products.csv (5 rows), whatsapp-catalog.csv (5 rows). No page says delivery costs extra.
+- Retired wording / old number / "120+ areas" / Pay in advance / New clients / "359 / 459 + VAT": 0 hits ("trial" only the index.html#trial nav anchor).
+- Bachelor page linked from home, menu, delivery-timings, about, Kerala, Tamil, North Indian, launch-area pages.
+- Found: delivery-timings.html (low CTR, ~500 impr) had no "Is there a delivery charge?" FAQ and no times for Dubai South, DIC or Discovery Gardens in its FAQ; menu.html (1,300+ impr, 2.3% CTR) FAQ had no delivery-charge or bachelor answer.
+
+### Morning fixes (pushed to main, b944d66)
+- **delivery-timings.html**: 3 new FAQs (visible + FAQPage JSON-LD), after the Jebel Ali one: "What time is mess food delivered in Dubai South, DIC and Discovery Gardens?" (Zone A / Zone H times from js/delivery-zones.js, links to the 3 area pages); "Is there a delivery charge?" (delivery included — no delivery charge, plan prices); "Do you deliver mess food to bachelor rooms and shared flats?" (group price 5+, 20+ WhatsApp, link to bachelor page).
+- **menu.html**: 2 new FAQs (visible + JSON-LD): "Is there a delivery charge?" and "Is this menu available for bachelors and room-mates?" (group price + bachelor page link).
+- llms.txt: delivery-included + bachelor-rooms line in "Areas we deliver"; Last updated 2026-12-11. Sitemap lastmod → 2026-12-11 for delivery-timings and menu.
+- Checks: tags balanced, every JSON-LD parses, sitemap parses, CSVs unchanged, diff scan clean (only "Industrial" matched "trial"). Not confirmed live (fetch blocked).
+
+### Plan for tonight
+1. Affordability post due on the first evening on/after Sat 12 Dec (not tonight unless the evening routine says otherwise). Home-page "near you" meta test planned ~14 Dec. PR #8 (price page) still waiting — "monthly mess price dubai" still has no answer page from anyone.
+
+### Owner to-do
+- **uaecalc meal-plan directory**: ask to be listed (see Authority opportunity).
+- **Request indexing** in Search Console: delivery-timings.html and menu.html (updated today).
+- **Google Business Profile** re-appeal; **HiDubai / magicpin** listing (magicpin shows 2 mess competitors for Karama / Motor City); **review PR #8**.
