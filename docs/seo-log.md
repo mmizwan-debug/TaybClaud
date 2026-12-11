@@ -2496,3 +2496,8 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - **uaecalc meal-plan directory**: ask to be listed (see Authority opportunity).
 - **Request indexing** in Search Console: delivery-timings.html and menu.html (updated today).
 - **Google Business Profile** re-appeal; **HiDubai / magicpin** listing (magicpin shows 2 mess competitors for Karama / Motor City); **review PR #8**.
+
+## 2026-12-11 — Forum reply list
+- Quora — "I got an offer to work in Dubai with 2500 AED per month (except food expenses)… 300 AED separate for food, accommodation, and transport is free." — https://www.quora.com/unanswered/I-got-an-offer-to-work-in-Dubai-with-2500-AED-per-month-except-food-expenses-Is-it-a-good-amount-to-survive-in-the-city-300-AED-separate-for-food-accommodation-and-transport-is-free (SUGGESTED — waiting for owner OK)
+  - Reply: "With your room and transport covered, 2,500 is tight but workable… the 300 for food is the part to plan… cooking with room-mates, bulk rice/dal/eggs… AED 199 + VAT, Mon–Sat, no delivery charge… WhatsApp link."
+- Checked and skipped: expat.com Dubai + UAE lists (no new food/salary thread; "Al Barsha to Ajman" is Ajman; 1111348 already suggested), britishexpats (bot-check page), Expat Exchange 3380519 (12 years old), Quora 2000-AED question (2 years, 14 answers). Reddit can't be opened from here.
