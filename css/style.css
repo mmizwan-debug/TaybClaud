@@ -1516,7 +1516,7 @@ header .header-cta a, header .header-cta .btn{white-space:nowrap}
 /* ===== Premium: themes + motion ===== */
 :root{--ease:cubic-bezier(.22,1,.36,1);--surface-glass:rgba(255,255,255,.96)}
 :root[data-theme="dark"]{color-scheme:dark;--color-white:#17171b;--color-offwhite:#0d0d10;--color-dark:#ececf0;--color-ink:#050507;--color-soft:#b8b8c2;--color-pink:#5a1f2b;--shadow-soft:0 10px 30px rgba(0,0,0,.5);--shadow-hover:0 15px 40px rgba(225,25,54,.25);--surface-glass:rgba(23,23,27,.94)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--color-white:#17171b;--color-offwhite:#0d0d10;--color-dark:#ececf0;--color-ink:#050507;--color-soft:#b8b8c2;--color-pink:#5a1f2b;--shadow-soft:0 10px 30px rgba(0,0,0,.5);--shadow-hover:0 15px 40px rgba(225,25,54,.25);--surface-glass:rgba(23,23,27,.94)}}
+
 .glass-panel{background:var(--surface-glass)}
 html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:background-color .45s ease,color .45s ease,border-color .45s ease,box-shadow .45s ease!important}
 /* dark fixes */
@@ -1524,15 +1524,13 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
 :root[data-theme="dark"] .trial-gradient-bg{background:radial-gradient(circle at 15% 20%,rgba(225,25,54,.22),transparent 45%),radial-gradient(circle at 85% 80%,rgba(120,40,60,.35),transparent 50%),var(--color-offwhite)}
 :root[data-theme="dark"] img{filter:brightness(.92)}
 :root[data-theme="dark"] .logo-container img{filter:none}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) [style*="background: var(--color-dark)"]{background:var(--color-ink)!important}
-:root:not([data-theme="light"]) .trial-gradient-bg{background:radial-gradient(circle at 15% 20%,rgba(225,25,54,.22),transparent 45%),radial-gradient(circle at 85% 80%,rgba(120,40,60,.35),transparent 50%),var(--color-offwhite)}
-:root:not([data-theme="light"]) img{filter:brightness(.92)}:root:not([data-theme="light"]) .logo-container img{filter:none}}
+
 /* theme toggle */
 .theme-toggle{width:38px;height:38px;border-radius:50%;border:1.5px solid rgba(255,255,255,.7);background:transparent;color:#fff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;transition:transform .4s var(--ease),background .3s}
 .theme-toggle:hover{background:rgba(255,255,255,.18);transform:rotate(18deg) scale(1.08)}
 .theme-toggle svg{width:19px;height:19px}.theme-toggle .i-sun{display:none}
 :root[data-theme="dark"] .theme-toggle .i-sun{display:block}:root[data-theme="dark"] .theme-toggle .i-moon{display:none}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .theme-toggle .i-sun{display:block}:root:not([data-theme="light"]) .theme-toggle .i-moon{display:none}}
+
 /* motion */
 #scrollBar{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--color-red),#ff7a8e);transform:scaleX(0);transform-origin:0 50%;z-index:2000;pointer-events:none}
 header{transition:box-shadow .4s var(--ease),background-color .4s}
@@ -1566,15 +1564,15 @@ nav a{position:relative}
 :root[data-theme="dark"] .hero-greeting{color:#ffd3da}
 
 :root[data-theme="dark"] [style*="color: #666"],:root[data-theme="dark"] [style*="color: #888"]{color:#b8b8c2!important}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) [style*="color: #666"],:root:not([data-theme="light"]) [style*="color: #888"]{color:#b8b8c2!important}}
+
 :root[data-theme="dark"] [style*="color: var(--color-pink)"],:root[data-theme="dark"] .footer-col h4{color:#F6B6C1!important}
 :root[data-theme="dark"] main a:not([class]){color:#ff8a9c}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) [style*="color: var(--color-pink)"],:root:not([data-theme="light"]) .footer-col h4{color:#F6B6C1!important}:root:not([data-theme="light"]) main a:not([class]){color:#ff8a9c}}
+
 .theme-toggle.tt-mobile{display:none}
 @media(max-width:768px){.header-cta .theme-toggle{display:none}.theme-toggle.tt-mobile{display:inline-flex;position:absolute;right:68px;top:50%;margin-top:-19px}}
 .btn-outline-white{border-color:#fff}.btn-outline-white:hover{background-color:#fff}.btn-highlight{background-color:#fff}
 :root[data-theme="dark"] .about-facts th{background:#2b1b20}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .about-facts th{background:#2b1b20}}
+
 /* Price calculator */
 .calc{max-width:560px;margin:2.5rem auto 0;background:var(--color-white);border-radius:var(--radius-lg);padding:1.75rem;box-shadow:var(--shadow-soft);text-align:center}
 .calc h3{font-size:1.15rem;margin-bottom:1.25rem}

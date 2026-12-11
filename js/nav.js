@@ -104,7 +104,7 @@ document.addEventListener('click', function (e) {
   function isDark() {
     var t = root.getAttribute("data-theme");
     if (t) return t === "dark";
-    return window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches;
+    return false;
   }
   var s = stored();
   if (s === "dark" || s === "light") root.setAttribute("data-theme", s);
