@@ -95,3 +95,78 @@ document.addEventListener('click', function (e) {
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', decorate); else decorate();
 })();
+
+/* Premium: theme toggle + motion */
+(function () {
+  var root = document.documentElement;
+  var KEY = "tayb-theme";
+  function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function isDark() {
+    var t = root.getAttribute("data-theme");
+    if (t) return t === "dark";
+    return window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  var s = stored();
+  if (s === "dark" || s === "light") root.setAttribute("data-theme", s);
+
+  var moon = '<svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+  var sun = '<svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  var cta = document.querySelector("header .header-cta");
+  var btn = document.createElement("button");
+  btn.type = "button"; btn.className = "theme-toggle";
+  btn.setAttribute("aria-label", "Switch dark / light theme");
+  btn.innerHTML = moon + sun;
+  btn.addEventListener("click", function () {
+    var next = isDark() ? "light" : "dark";
+    root.classList.add("theme-anim");
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+    setTimeout(function () { root.classList.remove("theme-anim"); }, 600);
+  });
+  if (cta) cta.insertBefore(btn, cta.firstChild);
+  var hh = document.querySelector("header");
+  if (hh) {
+    var mb = btn.cloneNode(true); mb.classList.add("tt-mobile");
+    mb.addEventListener("click", function () { btn.click(); });
+    if (!cta) btn.classList.add("tt-desktop-only");
+    hh.appendChild(mb);
+  }
+
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || !("IntersectionObserver" in window)) return;
+  root.classList.add("m-on");
+
+  var bar = document.createElement("div"); bar.id = "scrollBar"; document.body.appendChild(bar);
+  var hdr = document.querySelector("header");
+  var heroImg = document.querySelector(".hero-image-wrapper");
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () {
+      var y = window.pageYOffset, max = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0) + ")";
+      if (hdr) hdr.classList.toggle("scrolled", y > 10);
+      if (heroImg && y < 900 && innerWidth > 768) heroImg.style.transform = "translateY(" + (y * 0.06).toFixed(1) + "px)";
+      ticking = false;
+    });
+  }
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.08, rootMargin: "0px 0px -6% 0px" });
+
+  var sel = "main section .container > *, section .container > *, .action-card, .testimonial-card, .pricing-card, .et-card, .zone-time-card, footer .footer-col";
+  var seen = new Set();
+  document.querySelectorAll(sel).forEach(function (el) {
+    if (seen.has(el) || el.closest("#hero") || el.closest("header")) return;
+    seen.add(el);
+    var sib = Array.prototype.indexOf.call(el.parentNode.children, el);
+    el.style.setProperty("--i", Math.min(sib, 6));
+    el.classList.add("reveal");
+    if (/action-card|testimonial-card|pricing-card|et-card|zone-time-card/.test(el.className)) el.classList.add("lift");
+    io.observe(el);
+  });
+  // safety: never leave content hidden
+  setTimeout(function () { document.querySelectorAll(".reveal:not(.in)").forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < innerHeight) el.classList.add("in"); }); }, 2500);
+})();
