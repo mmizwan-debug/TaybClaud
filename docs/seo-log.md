@@ -2501,3 +2501,14 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Quora — "I got an offer to work in Dubai with 2500 AED per month (except food expenses)… 300 AED separate for food, accommodation, and transport is free." — https://www.quora.com/unanswered/I-got-an-offer-to-work-in-Dubai-with-2500-AED-per-month-except-food-expenses-Is-it-a-good-amount-to-survive-in-the-city-300-AED-separate-for-food-accommodation-and-transport-is-free (POSTED 11 Dec, owner OK — live: https://www.quora.com/I-got-an-offer-to-work-in-Dubai-with-2500-AED-per-month-except-food-expenses-Is-it-a-good-amount-to-survive-in-the-city-300-AED-separate-for-food-accommodation-and-transport-is-free/answer/Mizwan-Mohd)
   - Reply: "With your room and transport covered, 2,500 is tight but workable… the 300 for food is the part to plan… cooking with room-mates, bulk rice/dal/eggs… AED 199 + VAT, Mon–Sat, no delivery charge… WhatsApp link."
 - Checked and skipped: expat.com Dubai + UAE lists (no new food/salary thread; "Al Barsha to Ajman" is Ajman; 1111348 already suggested), britishexpats (bot-check page), Expat Exchange 3380519 (12 years old), Quora 2000-AED question (2 years, 14 answers). Reddit can't be opened from here.
+
+## 2026-12-11 — Evening
+
+- Evening — changed (pushed to main):
+  - **Homepage price calculator** (owner added it this morning): the 1-meal plan showed "AED 199" with no "+ VAT" (2 and 3 meals include VAT, 1 meal does not). js/nav.js now changes the small note under the total to "Delivery is included. The 1-meal plan is AED 199 + VAT." when 1 meal is picked, and the WhatsApp message says "AED 199 + VAT (+ add-on)/month". Big number, layout and button unchanged; checked at 375px — no overflow.
+  - **Banned word "free" removed**: blog.html card and blog-feeling-low-lonely-dubai.html (meta, og, twitter, JSON-LD description, H2 "Free support in the UAE" → "Support you can reach in the UAE", Gulf News link text). The Gulf News URL itself still contains "free" (can't change). Sitemap lastmod → 2026-12-11 for both.
+  - Checks: JSON-LD parses, sitemap parses, no new tag errors (both pages had the same 1 parser warning before), diff scan clean.
+  - Left as is: checkout.html (noindex payment page) error messages say "try again" — owner's payment flow, not changed. Owner may want "Please pay again, or choose bank transfer".
+- Area pages built: none (all 51 live). Blog post: none (last 2026-12-09; next on or after Wed 16 Dec). Affordability post: none (due on the first evening run on or after Sat 12 Dec — tomorrow).
+- Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
+- Next idea: Sat 12 Dec affordability post ("salary-day plan" or "10 hidden expenses that eat your salary"); eat-together post "helping a lonely friend" on/after Wed 16 Dec.

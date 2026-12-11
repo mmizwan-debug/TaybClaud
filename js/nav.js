@@ -178,8 +178,9 @@ document.addEventListener('click', function (e) {
     var meals = 199, sun = 0, labels = { 199: "1 meal a day", 359: "2 meals a day", 459: "3 meals a day" };
     var out = document.getElementById("calcTotal"), cta = document.getElementById("calcCta");
     function upd() {
-      var t = meals + sun; out.textContent = t;
-      var msg = "Hi Tayb Meals, I'd like to start the " + labels[meals] + " plan" + (sun ? " with the Sunday add-on (AED " + sun + ")" : "") + " - AED " + t + "/month.";
+      var t = meals + sun, shown = meals === 199 ? (sun ? "199 + VAT + " + sun : "199 + VAT") : t; out.textContent = t;
+      var note = c.querySelector(".calc-note"); if (note) note.textContent = meals === 199 ? "Delivery is included. The 1-meal plan is AED 199 + VAT." : "Delivery is included. Prices as listed above.";
+      var msg = "Hi Tayb Meals, I'd like to start the " + labels[meals] + " plan" + (sun ? " with the Sunday add-on (AED " + sun + ")" : "") + " - AED " + shown + "/month.";
       cta.href = "https://wa.me/971582871967?text=" + encodeURIComponent(msg);
     }
     c.querySelectorAll("[data-meals],[data-sun]").forEach(function (b) {
