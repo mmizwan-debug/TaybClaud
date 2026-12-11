@@ -170,3 +170,44 @@ document.addEventListener('click', function (e) {
   // safety: never leave content hidden
   setTimeout(function () { document.querySelectorAll(".reveal:not(.in)").forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < innerHeight) el.classList.add("in"); }); }, 2500);
 })();
+
+/* Price calculator + install prompt */
+(function () {
+  var c = document.getElementById("priceCalc");
+  if (c) {
+    var meals = 199, sun = 0, labels = { 199: "1 meal a day", 359: "2 meals a day", 459: "3 meals a day" };
+    var out = document.getElementById("calcTotal"), cta = document.getElementById("calcCta");
+    function upd() {
+      var t = meals + sun; out.textContent = t;
+      var msg = "Hi Tayb Meals, I'd like to start the " + labels[meals] + " plan" + (sun ? " with the Sunday add-on (AED " + sun + ")" : "") + " - AED " + t + "/month.";
+      cta.href = "https://wa.me/971582871967?text=" + encodeURIComponent(msg);
+    }
+    c.querySelectorAll("[data-meals],[data-sun]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var grp = b.parentNode; grp.querySelectorAll("button").forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on");
+        if (b.hasAttribute("data-meals")) meals = +b.getAttribute("data-meals"); else sun = +b.getAttribute("data-sun");
+        upd();
+      });
+    });
+    upd();
+  }
+
+  var KEY = "tayb-install-dismissed", dp = null;
+  function store(get, v) { try { return get ? localStorage.getItem(KEY) : localStorage.setItem(KEY, v); } catch (e) { return null; } }
+  if (window.matchMedia && matchMedia("(display-mode: standalone)").matches) return;
+  if (navigator.standalone) return;
+  if (innerWidth > 768 || !/(^|\/)(index\.html)?$/.test(location.pathname)) return;
+  var last = +store(true); if (last && Date.now() - last < 14 * 864e5) return;
+  var ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  function show(text, withBtn) {
+    var d = document.createElement("div"); d.className = "install-chip";
+    d.innerHTML = '<img src="images/app-icon-192.png" alt=""><p>' + text + '</p>' + (withBtn ? '<button class="ic-go" type="button">Install</button>' : '') + '<button class="ic-x" type="button" aria-label="Close">&#10005;</button>';
+    document.body.appendChild(d);
+    setTimeout(function () { d.classList.add("show"); }, 50);
+    d.querySelector(".ic-x").onclick = function () { store(false, Date.now()); d.remove(); };
+    var go = d.querySelector(".ic-go");
+    if (go) go.onclick = function () { if (dp) { dp.prompt(); dp.userChoice.then(function () { store(false, Date.now()); d.remove(); }); } };
+  }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); dp = e; setTimeout(function () { show("Add Tayb Meals to your home screen for quick ordering.", true); }, 8000); });
+  if (ios) setTimeout(function () { show("Add Tayb Meals to your home screen: tap Share, then &ldquo;Add to Home Screen&rdquo;.", false); }, 10000);
+})();

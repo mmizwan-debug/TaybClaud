@@ -813,7 +813,7 @@
                     </div>
                 </div>
                 <div class="hero-image-wrapper">
-                    <img src="images/hero-meal.jpg" alt="Fried fish rice, biryani, mutton curry and parotta — a full Tayb Meals mess food spread delivered in Dubai">
+                    <img fetchpriority="high" decoding="async" src="images/hero-meal.jpg" alt="Fried fish rice, biryani, mutton curry and parotta — a full Tayb Meals mess food spread delivered in Dubai">
                 </div>
             </div>
             <div class="container">
@@ -992,6 +992,32 @@
                             AED 459 <span style="font-size: 1rem; color: #888; font-weight: 500;">/ Month</span>
                         </div>
                     </div>
+                </div>
+
+                <div class="calc" id="priceCalc">
+                    <h3>Plan your month</h3>
+                    <div class="calc-row">
+                        <span class="calc-label">Meals per day</span>
+                        <div class="calc-seg" role="group" aria-label="Meals per day">
+                            <button type="button" class="on" data-meals="199">1</button>
+                            <button type="button" data-meals="359">2</button>
+                            <button type="button" data-meals="459">3</button>
+                        </div>
+                    </div>
+                    <div class="calc-row">
+                        <span class="calc-label">Sunday add-on</span>
+                        <div class="calc-seg" role="group" aria-label="Sunday add-on">
+                            <button type="button" class="on" data-sun="0">None</button>
+                            <button type="button" data-sun="30">Lunch</button>
+                            <button type="button" data-sun="50">Lunch + Dinner</button>
+                        </div>
+                    </div>
+                    <div class="calc-total">
+                        <span>Your monthly price</span>
+                        <strong>AED <span id="calcTotal">199</span></strong>
+                    </div>
+                    <a class="btn btn-primary" id="calcCta" href="#" target="_blank" rel="noopener">Start this plan on WhatsApp</a>
+                    <p class="calc-note">Delivery is included. Prices as listed above.</p>
                 </div>
 
                 <div class="pricing-features">
