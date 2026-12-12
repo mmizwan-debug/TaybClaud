@@ -190,6 +190,12 @@ Business Suite can't schedule a reel once music is added in its composer, so mus
    owner to post THAT reel himself from the Instagram app: upload the file Claude sends, add the sound, set it low
    under the voice, and use the app's own schedule option (Advanced settings > Schedule) for the slot time. Those
    reels are then not scheduled in Business Suite (to avoid double posting) — Facebook gets the baked-music version.
+2b. OWNER PERMISSION (12 Dec 2026): if a reel can't get its music through scheduling, Claude may post it directly
+   from his Facebook / Instagram accounts in his Chrome (e.g. Business Suite "Share now" WITH a Meta library track
+   at the slot time, or instagram.com if it offers music) — only for posts he already approved in the daily batch,
+   exactly as approved. Music research every week: which sounds/genres are getting the most views for Indian /
+   Malayali / Tamil food and Dubai-life reels (Instagram trending audio lists, Later / Virlo / SocialBee weekly
+   lists, top Malayalam/Tamil/Hindi songs of the week), and design our ElevenLabs tracks to match those tempos/styles.
 3. Never put popular film/label songs inside our files. Royalty-free (Pixabay) only as a backup.
 
 ## What the algorithm rewards in 2026 (Hootsuite, Jul 2026; CreatorHouse, Jun 2026)
