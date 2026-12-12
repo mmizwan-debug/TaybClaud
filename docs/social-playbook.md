@@ -23,8 +23,11 @@ REPLIES (owner, 11 Dec 2026): Claude may reply to SIMPLE comments and DMs as Tay
 below). Complaints, refunds, payments, delivery problems, angry or unclear messages go to the owner.
 BUDGET (owner, 11 Dec 2026): up to about AED 100 a month for AI tools. The owner signs up and pays himself;
 Claude uses the tools in his Chrome. Claude never pays, signs up or types passwords.
-PLATFORMS (owner, 11 Dec 2026): Instagram @taybmeals + Facebook Page "Tayb meals" (main), TikTok (new account),
-YouTube Shorts (new channel). Every approved reel also goes to TikTok and YouTube Shorts (same day, same slot).
+PLATFORMS (owner, 11 Dec 2026): Instagram @taybmeals + Facebook Page "Tayb meals" (main) and YouTube Shorts (new
+channel). Every approved reel also goes to YouTube Shorts (same day, same slot). TIKTOK IS ON HOLD (owner, 12 Dec
+2026) — don't post, check or remind about TikTok until he says so.
+TOOLS (owner, 12 Dec 2026): he is signing up himself for ElevenLabs (voiceovers in Malayalam/Tamil/Hindi/English)
+and Kling or Google AI Plus (AI video), logged in in his Chrome. Use whichever he is logged in to.
 
 ## STRICT RULES (from the owner — never break)
 Contact: the ONLY number is WhatsApp +971 58 287 1967, WhatsApp only, no calls (never "call us", "call",
