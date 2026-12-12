@@ -2570,3 +2570,13 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Every 2nd post: no website link, only the WhatsApp line. Advice = at least 2/3 of the reply; Tayb = one sentence.
 - Each run: re-open the last 3 posted replies and check they are still live. If one was removed, hidden, collapsed or flagged, tell the owner, add it here, and stop posting on that site.
 - Live check 12 Dec: Quora 10, 11 and 12 Dec answers live (12 Dec checked right after posting).
+
+## 2026-12-12 — Evening
+
+- Evening — changed (pushed to main, 70a7e16):
+  - **Affordability post: https://taybmeals.com/blog-hidden-expenses-dubai-salary.html (2026-12-12)** — "10 Hidden Expenses That Eat Your Salary in Dubai (2026)". About 960 words in the main text. Move-in costs: security deposit 5%/10%, agent fee ~5% (min AED 5,000), Ejari ~AED 177.75 online, DEWA deposit AED 2,000 + ~AED 155 activation, movers/cleaning/gas. Monthly costs: housing fee 5% of annual rent on the DEWA bill, Salik AED 6/4, nol single fares 3/5/7.5 + 30-min transfer, bank minimum-balance fees (KT May 2025; Central Bank halt, GN May 2025), money transfer fees (~AED 18/25 to India, GN Jul 2025). Plus a food section: cooking is cheapest, mess is the middle option, Tayb per-meal maths. 3 FAQs (visible + FAQPage JSON-LD), BlogPosting JSON-LD, Sources list (Gulf News, DEWA, Dubai.ae, RTA, Khaleej Times). Links to save-money-in-dubai, the budget calculator, the bachelor page, the room-mates split-costs post and the food-cost post.
+  - Added to: top of blog.html grid + blogPost JSON-LD, save-money-in-dubai.html "More guides", sitemap.xml (new URL + blog/save-money lastmod 2026-12-12), llms.txt (link + "hidden costs" Q&A), llms-full.txt.
+  - Checks: 0 tag errors, all JSON-LD parses, sitemap parses, links exist, scan clean (only the existing nav anchor index.html#trial). Could not check the live site — the page fetch was blocked again.
+- Area pages built: none (all 51 live). Blog post: none (last 2026-12-09; next on or after Wed 16 Dec). Affordability post: above (next on or after Sat 19 Dec).
+- Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
+- Next idea: eat-together post "helping a lonely friend" on or after Wed 16 Dec; affordability post "emergency fund on a small salary" or "salary-day plan" on or after Sat 19 Dec.
