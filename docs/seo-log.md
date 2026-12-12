@@ -2512,3 +2512,45 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Area pages built: none (all 51 live). Blog post: none (last 2026-12-09; next on or after Wed 16 Dec). Affordability post: none (due on the first evening run on or after Sat 12 Dec — tomorrow).
 - Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
 - Next idea: Sat 12 Dec affordability post ("salary-day plan" or "10 hidden expenses that eat your salary"); eat-together post "helping a lonely friend" on/after Wed 16 Dec.
+
+## 2026-12-12 — Morning check
+
+### Google data used
+- No "GSC daily" entry in this log yet (the evening GSC task hasn't written one). Used the 7 Dec baseline in docs/seo-strategy.md: launch-area queries (Karama ~100 impr, Bur Dubai ~55, pos 4–7, few clicks) and the "near me" CTR gap.
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any of 8 queries**.
+- Bachelor — "bachelor mess dubai monthly food": not found. Royal Kalavara (magicpin ×2), cigar-cloud self-post, hidubai Ebony Wood, Mess Service Alot Kitchen Motor City (magicpin), Gulf News bachelors iftar, Property Finder "areas for bachelors".
+- Kerala — "malayali mess dubai": not found. Kerala restaurant lists (Bayut, Curly Tales, arabiers, Gulf News, Khaleej Times, dannibindubai, eazydiner Kairali).
+- Kerala — "kerala mess near me dubai": not found. Same lists + Property Finder "Kerala restaurants in Karama".
+- Tamil — "tamil food delivery dubai monthly": not found. Royal Kalavara (magicpin), Deliveroo Meenatshi Chettinadu (Al Quoz), bbcgoodfoodme, Swiggy (India).
+- Tamil — "chennai mess dubai": not found. Almost all Chennai (India) results; Chennai Park Restaurant Satwa (magicpin), Khaleej Times Bahubali thali.
+- Launch area — "mess discovery gardens dubai": not found. Only area guides (Wikipedia, Expedia, Bayut, Khaleej Times, dubizzle).
+- Near me / price — "tiffin service near me dubai price": not found. The National + Gulf News tiffin articles, Mavalli Tiffin Rooms, mapthemeal Ghar ka Tiffin, hidubai Tiffin Wala Bur Dubai, Batliwala dabba lunch, Khaleej Times "where delivery riders eat".
+- GEO — "best south indian tiffin service dubai monthly mess": not found. The National, Gulf News tiffin culture, hackmd advert, Mavalli, Curly Tales South Indian restaurants, Property Finder.
+
+### AI/GEO visibility
+- Likely AI sources: magicpin (Royal Kalavara, Alot Kitchen), Gulf News / The National tiffin articles, Bayut / Property Finder / Curly Tales Kerala lists, hidubai. Tayb Meals: not mentioned in any of them.
+- ChatGPT: not checked inside ChatGPT.
+
+### Authority opportunity
+- **Gulf News "tiffin culture in the UAE" story** (ranks for "tiffin service near me dubai price" and "best south indian tiffin service dubai") is old; Khaleej Times "where do delivery riders eat for Dh4" ranks too. Owner can pitch Gulf News / Khaleej Times community desk a short, honest story: "What a monthly mess really costs a bachelor in Dubai" using our published food-cost post (AED 6–8 a meal, cooking can be cheaper). Not paid, no link request — a mention is enough.
+- mapthemeal.com (lists Ghar ka Tiffin, Dubai Marina): page loads only with JavaScript — couldn't see if it takes submissions. Owner can open it and look for "add a place".
+
+### Site health
+- Live fetch not tried (blocked on earlier days) — checks from repo (main).
+- 81 HTML pages: every JSON-LD parses; all except checkout.html (noindex) have title + meta. Sitemap 79 URLs, parses. CSVs: products 6 × 13, WhatsApp 6 × 9.
+- Delivery included: OK on index.html, llms.txt, chatgpt-products.csv (5 rows), whatsapp-catalog.csv (5 rows).
+- Retired wording / old number / "120+ areas" / Pay in advance / New clients / "359 / 459 + VAT": 0 hits.
+- Bachelor page linked from home, menu, delivery-timings, about and every area + blog page.
+
+### Morning fixes (pushed to main, 8a505f3)
+- Meta / og / twitter descriptions of 6 launch-area pages now follow the Al Furjan / Karama pattern: "Mess near you in <area>: halal Kerala, Tamil & North Indian meals for bachelors and room-mates, delivery included, from AED 199 + VAT/month. Flexible plans. Cancel anytime — unused meals refunded within 48 hours." Pages: mess-in-bur-dubai, mess-in-jebel-ali, mess-in-dubai-south, mess-in-discovery-gardens, mess-in-dic, mess-in-dip. Targets "mess near me" + launch-area queries (Karama/Bur Dubai pos 4–7, low clicks).
+- Sitemap lastmod → 2026-12-12 for those 6; llms.txt Last updated 2026-12-12.
+- Checks: tags balanced (0 errors), every JSON-LD parses, sitemap parses, CSVs unchanged, diff scan clean (only "Industrial" matched "trial").
+
+### Plan for tonight
+1. Affordability post due tonight (first evening on/after Sat 12 Dec). Home-page "near you" meta test planned ~14 Dec. PR #8 (price page) still waiting.
+
+### Owner to-do
+- Pitch Gulf News / Khaleej Times (see Authority opportunity). Google Business Profile re-appeal; HiDubai + magicpin listing; uaecalc meal-plan directory; review PR #8.
