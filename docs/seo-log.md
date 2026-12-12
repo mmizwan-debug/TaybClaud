@@ -2560,3 +2560,13 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
   - Reply: "Dubai costs clearly more than Mumbai, Bengaluru or Delhi, and rent is the biggest gap… judge the offer by what's left after rent… food can stay close to what you'd spend at home if you cook… monthly mess is the middle option, AED 199 + VAT, Mon–Sat… budget calculator link + WhatsApp link."
 - Backup (not suggested, same site): Quora — "What makes people in Dubai, especially from the middle and lower classes, choose to stay despite the high cost of living…" — https://www.quora.com/unanswered/What-makes-people-in-Dubai-especially-from-the-middle-and-lower-classes-choose-to-stay-despite-the-high-cost-of-living-and-crowded-living-conditions
 - Checked and skipped: expat.com Dubai + UAE lists (no new food/salary thread; 1108035 "Considering a move to Dubai" is a couple with dogs, off topic; 1089328 family offer, off topic), expatforum.com (Dubai forum and threads show "Oops! We ran into some problems" error page), britishexpats (bot-check page), Quora "17,000 AED salary with free accommodation" (high salary, off topic). Reddit can't be opened from here.
+
+## ANTI-SPAM rules — Forum reply list (owner's order, 12 Dec 2026: "don't be a spam") — EVERY forum run must follow these
+- Found 12 Dec: the owner's 9 Dec reply on expat.com "Monthly expense in Dubai" (95180) is GONE — thread shows only the 21 old posts (last one 11 years ago). expat.com removed it as spam. **Do NOT post on expat.com again.**
+- Why it was spam: business reply with links, on an 11-year-old dead thread. Never reply to threads older than 12 months, or where the last reply is more than 6 months old.
+- Max 1 post per day in total, max 3 per week across all sites, max 1 per week on the same site (Quora had 3 in 4 days: 10, 11, 12 Dec — next Quora post not before 19 Dec).
+- Only threads where food / mess / tiffin / food cost is really part of the question.
+- Read the site's rules on self-promotion and links first; skip sites that ban business posts or links.
+- Every 2nd post: no website link, only the WhatsApp line. Advice = at least 2/3 of the reply; Tayb = one sentence.
+- Each run: re-open the last 3 posted replies and check they are still live. If one was removed, hidden, collapsed or flagged, tell the owner, add it here, and stop posting on that site.
+- Live check 12 Dec: Quora 10, 11 and 12 Dec answers live (12 Dec checked right after posting).
