@@ -2613,7 +2613,7 @@ Data: Search Console, Web search. Last 7 days = 4–10 Dec 2026 vs previous 7 da
 - Position 4–15 push candidates (≥20 impr): tiffin service dubai (6.0), monthly mess near me (4.1), mess near me (6.1), mess in karama (4.4), mess food (4.5), dubai tiffin service (5.9), meals near me (4.9), food mess near me (7.7), tiffin service in dubai (5.6), is 3000 aed a good salary in dubai (5.6, 20 impr), dubai mess menu (10.1), malayali delivery dubai (10.8).
 - Target queries: Kerala — kerala mess near me 64 impr pos 5.5; malayali delivery dubai/uae 20+19 impr pos ~10 (0 clicks); malayali mess near me 11 impr pos 6.5; kerala executive mess in dubai 7 impr pos 7.9. Tamil — tamil monthly mess near me 3 clicks pos 6.0; tamil mess near me 2 clicks pos 2.4. Launch areas — mess in karama 4 clicks pos 4.4; tiffin service discovery gardens 4 clicks pos 1.5; dip mess / dip mess food 1+1 clicks; monthly mess in bur dubai 1 click; mess in bur dubai 9 impr pos 3.2 (0 clicks); tiffin service in bur dubai pos 9.0. No Dubai South / DIC / Jebel Ali queries in the table yet. Bachelor — only "bachelor mess" 1 impr (pos 2.0).
 
-### Indexing requested (10, quota then reached)
+### Indexing requested (9 pages, 11 requests — quota then reached)
 - blog-hidden-expenses-dubai-salary.html (was "URL is unknown to Google"), blog.html, save-money-in-dubai.html, mess-in-bur-dubai.html, mess-in-jebel-ali.html, mess-in-dubai-south.html, mess-in-discovery-gardens.html, mess-in-dic.html, mess-in-dip.html. (Dubai South + Discovery Gardens were sent twice after a browser timeout, which used the last quota.)
 ### Already indexed
 - blog.html, save-money-in-dubai.html, all 6 launch-area pages, blog-feeling-low-lonely-dubai.html (requested anyway as changed pages).
