@@ -28,6 +28,11 @@ channel). Every approved reel also goes to YouTube Shorts (same day, same slot).
 2026) — don't post, check or remind about TikTok until he says so.
 TOOLS (owner, 12 Dec 2026): he is signing up himself for ElevenLabs (voiceovers in Malayalam/Tamil/Hindi/English)
 and Kling or Google AI Plus (AI video), logged in in his Chrome. Use whichever he is logged in to.
+Status 12 Dec 2026: ElevenLabs STARTER is active on hello@taybmeals.com (30k credits/month, commercial licence;
+model Eleven v4, 90+ languages; Malayalam voice "Ajay - Engaging Malayalam tone" tested; for Tamil/Hindi search
+the voice library by language). Kling is on a FREE trial account (66 credits until 12 Jan 2027, no plan yet):
+Kling 4.0 Flash 5 s 720p 9:16 = 30 credits, Kling 4.0 = 50 credits — don't spend Kling credits on posts until the
+owner buys a plan; ask first. Download ElevenLabs audio / Kling clips only for approved content.
 
 ## STRICT RULES (from the owner — never break)
 Contact: the ONLY number is WhatsApp +971 58 287 1967, WhatsApp only, no calls (never "call us", "call",
