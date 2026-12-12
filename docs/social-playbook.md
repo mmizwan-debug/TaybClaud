@@ -30,7 +30,11 @@ TOOLS (owner, 12 Dec 2026): he is signing up himself for ElevenLabs (voiceovers 
 and Kling or Google AI Plus (AI video), logged in in his Chrome. Use whichever he is logged in to.
 Status 12 Dec 2026 (both paid by the owner, logged in on hello@taybmeals.com in his Chrome):
 - ElevenLabs STARTER: 30k credits/month, commercial licence, model Eleven v4 (90+ languages). Owner-approved
-  Malayalam voice: "Ajay - Engaging Malayalam tone" (he liked it). For Tamil/Hindi/English search the voice
+  Malayalam voice: "Ajay - Engaging Malayalam tone" (he liked it).
+  VOICEOVER STYLE (owner, 12 Dec 2026): Malayalam + English mix (natural "Manglish", the way Malayalis in
+  Dubai talk — e.g. "Dubai-il nalla homestyle food, 2 meals a day, monthly plan…"). In voiceovers say
+  "free delivery" (owner's exception to the no-"free" rule, spoken voiceover only) instead of "delivery charge
+  illa". Written captions and on-screen text still never use "free" — there it stays "Delivery included". For Tamil/Hindi/English search the voice
   library by language and pick a warm, energetic voice. Use [excited] style tags sparingly.
 - Kling STANDARD (monthly, renews 12 Jan 2027): ~660 credits/month (721 on 12 Dec). Kling 4.0 Flash, 5 s, 720p,
   9:16 = 30 credits (default; no watermark on paid plan); Kling 4.0 = 50 credits for hero clips. Budget: about
