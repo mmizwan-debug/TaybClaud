@@ -240,4 +240,13 @@ most shares + WhatsApp clicks and drop the weakest; report the top 3 posts and t
   once a week.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 12 Dec 2026 (scheduling 13 Dec): Adding music inside the Business Suite reel composer makes the reel
+  "edited" — then Business Suite says "Your edited Instagram reel can't be scheduled" (and edits only show on
+  Facebook). So for SCHEDULED reels: no music in the composer. Instead give every reel sound in the file itself:
+  ElevenLabs voiceover + the AI clip's own sound, and/or a royalty-free track baked in from Downloads\Tayb-Music.
+  The Business Suite reel composer has no "AI info" switch — not possible to set when scheduling.
+- 12 Dec 2026: Kling downloads carry a watermark unless you hover Download and switch on "Remove Watermark"
+  (paid plan) before clicking Video/MP4. Always check the frames for the Kling logo before using a clip.
+- 12 Dec 2026: Used for 13 Dec: 0929 (24) (Kling biryani clip, Ajay Malayalam voiceover "about AED 7 a meal"),
+  1126 (2) (roommate rule post; shoe rack + shopping bag blurred for brand logos).
 - 11 Dec 2026: system started. Baseline to be recorded at the first weekly review.
