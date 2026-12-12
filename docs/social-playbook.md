@@ -203,6 +203,21 @@ Curiosity / list: "3 things every new Dubai bachelor gets wrong about food." / "
 Tag/share: "Send this to the person you always share lunch with." / "Tag the roommate who never washes the vessels."
 Question/poll: "Puttu or appam on a Monday morning?" / "Biryani Friday or parotta Friday?"
 Never: "free", "try", fake reviews, invented numbers, health claims, mocking any community.
+Hook patterns from the owner's reference (Instagram carousel "200 Reel ideas", 12 Dec 2026) — rewritten for
+Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person customer story ("I joined Tayb and…"
+= invented testimonial, not allowed):
+- New-to-Dubai: "New to Dubai? Read this before you spend on food." / "What nobody tells new bachelors about food in Dubai."
+- Mistake: "The mistake every new bachelor makes with food." / "Cooking after a 10-hour shift? Don't do this to yourself."
+- Myth / truth: "The myth about mess food that keeps you cooking every night." / "Mess food gets boring? Not when the menu changes every week."
+- "You're doing it wrong": "You're probably spending too much on lunch (and don't know it)." / "Why your Dubai food budget isn't working."
+- Do this instead: "Ordering delivery every night? Do this instead." / "Stop overcomplicating lunch."
+- Tips / save-bait: "3 small habits that cut your Dubai food bill." / "The lazy way to eat homestyle food every day." /
+  "The checklist before you join any mess in Dubai." / "Your first month in Dubai: food sorted in 3 steps."
+- Human side (eat together): "No one talks about how quiet dinner alone in Dubai can feel." / "The day you stop eating lunch at your desk."
+- Comment-to-get (engagement): "Comment MENU and we'll send you this week's menu." — the engagement task replies to
+  each "MENU" comment with the menu link taybmeals.com/menu.html (public reply; DM only if the platform offers it to
+  everyone who commented). Use max once a week.
+
 
 ## Creative rules that stop the scroll
 - Frame 1: big readable text (max 7 words) + food in motion (steam, pour, lid opening, hand tearing parotta).
