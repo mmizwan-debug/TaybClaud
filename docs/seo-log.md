@@ -2580,3 +2580,47 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Area pages built: none (all 51 live). Blog post: none (last 2026-12-09; next on or after Wed 16 Dec). Affordability post: above (next on or after Sat 19 Dec).
 - Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
 - Next idea: eat-together post "helping a lonely friend" on or after Wed 16 Dec; affordability post "emergency fund on a small salary" or "salary-day plan" on or after Sat 19 Dec.
+
+## 2026-12-12 — GSC daily
+
+Data: Search Console, Web search. Last 7 days = 4–10 Dec 2026 vs previous 7 days = 27 Nov–3 Dec.
+
+### KPIs
+- Clicks **882** (prev 697, **+27%**). Impressions **11.6k** (prev 7.27k, +60%). CTR **7.6%** (prev 9.6%). Avg position **5.8** (prev 6.4).
+- Non-brand clicks (queries without "tayb"/"taybmeals", from the query table only — Google hides many queries): **143** (prev 128). Brand clicks in table: 147 (prev 133). Query table sums to 290 of 882 clicks.
+- Brand misspelling seen: "taby meals" 2 clicks.
+
+### Indexing (sitemap pages, report last updated 7 Dec)
+- Indexed **43**, not indexed **40**: Discovered – currently not indexed 35, Alternative page with proper canonical 5.
+
+### Top 10 queries (clicks | impr | CTR | pos)
+1. tayb meals — 128 | 198 | 64.6% | 1.0
+2. tiffin service dubai — 13 | 75 | 17.3% | 6.0
+3. monthly mess near me — 12 | 190 | 6.3% | 4.1
+4. mess near me — 7 | 210 | 3.3% | 6.1
+5. tayb — 7 | 31 | 22.6% | 4.6
+6. tayb meals review — 5 | 53 | 9.4% | 1.3
+7. tayb meals dubai — 5 | 5 | 100% | 1.0
+8. mess in dubai — 4 | 47 | 8.5% | 3.4
+9. mess in karama — 4 | 20 | 20% | 4.4
+10. monthly mess dubai — 4 | 19 | 21.1% | 2.4
+
+### Top pages (clicks | impr | CTR | pos)
+/ 452 | 4,690 | 9.6% | 5.4 · kerala-mess-dubai 55 | 1,357 | 4.1% | 6.0 · tamil-mess-dubai 45 | 537 | 8.4% | 5.6 · mess-in-dip 42 | 226 | 18.6% | 3.1 · mess-in-discovery-gardens 38 | 231 | 16.5% | 4.8 · mess-in-deira 33 | 428 | 7.7% | 6.4 · north-indian-tiffin-service-dubai 31 | 744 | 4.2% | 8.3 · mess-in-bur-dubai 24 | 308 | 7.8% | 5.6 · mess-in-karama 21 | 439 | 4.8% | 6.0 · mess-in-al-barsha 19 | 154 | 12.3% | 4.1 · menu 18 | 615 | 2.9% | 6.8 · mess-in-international-city 18 | 405 | 4.4% | 5.4 · mess-in-al-qusais 18 | 241 | 7.5% | 7.0 · mess-in-jebel-ali 17 | 119 | 14.3% | 3.9 · about 10 | 392 | 2.6% | 5.0
+
+### Flagged queries (ranking page per query not checked this run — see top pages)
+- Low CTR (>50 impr, CTR <3%): tiffin service near me 2 | 118 | 1.7% | 7.5 · kerala mess near me 1 | 64 | 1.6% | 5.5 · mess 0 | 160 | 0% | 8.9 · mess food near me 0 | 118 | 0% | 7.1 · pandhi 0 | 145 | 0% | 8.9 (+ "pandhi in tamil" 10 impr — not our topic, ignore).
+- Position 4–15 push candidates (≥20 impr): tiffin service dubai (6.0), monthly mess near me (4.1), mess near me (6.1), mess in karama (4.4), mess food (4.5), dubai tiffin service (5.9), meals near me (4.9), food mess near me (7.7), tiffin service in dubai (5.6), is 3000 aed a good salary in dubai (5.6, 20 impr), dubai mess menu (10.1), malayali delivery dubai (10.8).
+- Target queries: Kerala — kerala mess near me 64 impr pos 5.5; malayali delivery dubai/uae 20+19 impr pos ~10 (0 clicks); malayali mess near me 11 impr pos 6.5; kerala executive mess in dubai 7 impr pos 7.9. Tamil — tamil monthly mess near me 3 clicks pos 6.0; tamil mess near me 2 clicks pos 2.4. Launch areas — mess in karama 4 clicks pos 4.4; tiffin service discovery gardens 4 clicks pos 1.5; dip mess / dip mess food 1+1 clicks; monthly mess in bur dubai 1 click; mess in bur dubai 9 impr pos 3.2 (0 clicks); tiffin service in bur dubai pos 9.0. No Dubai South / DIC / Jebel Ali queries in the table yet. Bachelor — only "bachelor mess" 1 impr (pos 2.0).
+
+### Indexing requested (10, quota then reached)
+- blog-hidden-expenses-dubai-salary.html (was "URL is unknown to Google"), blog.html, save-money-in-dubai.html, mess-in-bur-dubai.html, mess-in-jebel-ali.html, mess-in-dubai-south.html, mess-in-discovery-gardens.html, mess-in-dic.html, mess-in-dip.html. (Dubai South + Discovery Gardens were sent twice after a browser timeout, which used the last quota.)
+### Already indexed
+- blog.html, save-money-in-dubai.html, all 6 launch-area pages, blog-feeling-low-lonely-dubai.html (requested anyway as changed pages).
+### Left for tomorrow
+- blog-feeling-low-lonely-dubai.html ("Quota exceeded"), then "Discovered – currently not indexed" pages (35): monthly-mess-for-bachelors-dubai.html, newest blog posts, other area pages.
+
+### Ideas for the morning run
+1. "kerala mess near me" (64 impr, 1.6% CTR, pos 5.5) and "malayali delivery dubai/uae" (~40 impr, pos ~10): kerala-mess-dubai.html title/description — lead with "Kerala mess near you" + "Malayali food delivery in Dubai", delivery included.
+2. "tiffin service near me" (118 impr, 1.7%) / "mess food near me" (118 impr, 0%): north-indian-tiffin-service-dubai.html (744 impr, 4.2% CTR, pos 8.3) — rewrite title/description with "tiffin service near you" + price from AED 199 + VAT.
+3. Rising "is 3000 aed a good salary in dubai" (20 impr, pos 5.6): add a short FAQ on the save-money / hidden-expenses pages answering it with a simple budget.
