@@ -28,11 +28,14 @@ channel). Every approved reel also goes to YouTube Shorts (same day, same slot).
 2026) — don't post, check or remind about TikTok until he says so.
 TOOLS (owner, 12 Dec 2026): he is signing up himself for ElevenLabs (voiceovers in Malayalam/Tamil/Hindi/English)
 and Kling or Google AI Plus (AI video), logged in in his Chrome. Use whichever he is logged in to.
-Status 12 Dec 2026: ElevenLabs STARTER is active on hello@taybmeals.com (30k credits/month, commercial licence;
-model Eleven v4, 90+ languages; Malayalam voice "Ajay - Engaging Malayalam tone" tested; for Tamil/Hindi search
-the voice library by language). Kling is on a FREE trial account (66 credits until 12 Jan 2027, no plan yet):
-Kling 4.0 Flash 5 s 720p 9:16 = 30 credits, Kling 4.0 = 50 credits — don't spend Kling credits on posts until the
-owner buys a plan; ask first. Download ElevenLabs audio / Kling clips only for approved content.
+Status 12 Dec 2026 (both paid by the owner, logged in on hello@taybmeals.com in his Chrome):
+- ElevenLabs STARTER: 30k credits/month, commercial licence, model Eleven v4 (90+ languages). Owner-approved
+  Malayalam voice: "Ajay - Engaging Malayalam tone" (he liked it). For Tamil/Hindi/English search the voice
+  library by language and pick a warm, energetic voice. Use [excited] style tags sparingly.
+- Kling STANDARD (monthly, renews 12 Jan 2027): ~660 credits/month (721 on 12 Dec). Kling 4.0 Flash, 5 s, 720p,
+  9:16 = 30 credits (default; no watermark on paid plan); Kling 4.0 = 50 credits for hero clips. Budget: about
+  20 Flash clips a month — keep ~5 credits a day for the daily studio, more for hero reels. Image-to-video from
+  our food/group photos works well (steam, spoon lift, slow push-in). Download only clips used in posts.
 
 ## STRICT RULES (from the owner — never break)
 Contact: the ONLY number is WhatsApp +971 58 287 1967, WhatsApp only, no calls (never "call us", "call",
