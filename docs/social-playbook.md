@@ -173,18 +173,24 @@ When a big Dubai/UAE or community moment trends (holiday announcement, big match
 change, big film release), add up to 3 extra posts a week on top of the 21, made by Claude from existing photos
 and our own design (same safety rules). Each still goes to the owner for a quick OK before scheduling.
 
-## Music (owner, 9 Dec 2026 — every reel gets music)
-Silent reels are retired. Music keeps people watching and makes reels shareable. Order of choice:
-1. Meta's own sound library inside the Business Suite reel scheduler (music/audio option): pick the most
-   upbeat, trending-sounding track that fits (Malayalam/Tamil/Hindi beats for identity posts, upbeat pop for
-   price/lunch reels). These tracks are cleared for use on Facebook/Instagram.
-2. If the scheduler shows no music option for a reel: bake a royalty-free track into the video file from the
-   owner's Downloads\Tayb-Music folder (Pixabay Music tracks: commercial use, no credit needed; skip tracks marked
-   with the Content ID shield). Never put popular film/label songs inside our files — business accounts can get
-   them muted or removed.
-3. For 2 hero reels a week the approval message may suggest a trending song for the owner to add himself in the
-   Instagram app at posting time, if the app offers it to the business account.
-Music level: start on the beat in frame 1, keep voice/sound effects audible, fade out over the last 0.5 s.
+## Music — hook music system (owner, 12 Dec 2026: "very important")
+Business Suite can't schedule a reel once music is added in its composer, so music goes INSIDE our file.
+1. HOOK TRACKS WE OWN — ElevenLabs Music (Starter plan includes commercial use): generate 30 s instrumental
+   tracks made for our reels — beat drops in the first second, catchy riff, no vocals (or Malayalam/English hook
+   vocals for special reels). Keep a library in Downloads\Tayb-Music, named <name>-<mood>.mp3, 2–4 new tracks a
+   week (~900 credits per generation of 2 x 30 s). Moods to cover: Kerala chenda + pop (Kerala posts), Tamil kuthu
+   / nadaswaram beat (Tamil posts), Bollywood dhol / bhangra pop (North Indian), upbeat lo-fi / chill (office,
+   eat-together), cricket / festival energy (trends). First tracks (12 Dec): Spice-Rush-1-kerala-chenda-pop.mp3,
+   Spice-Rush-2-indian-pop.mp3. Prompt pattern: "Instrumental hook for a 15-second food reel. Starts on a big punchy
+   beat in the first second. [STYLE/INSTRUMENTS], festive and energetic. No vocals." Mix: music ~-11 dB (0.25–0.3)
+   under voiceover, louder (0.8) when there is no voiceover; cut visuals on the beat; fade the last 0.6 s.
+2. TRENDING SOUNDS for 2–3 hero reels a week: trending audio only exists inside the Instagram app. The approval
+   message names the exact trending sound (from the weekly research: Instagram Reels "trending" arrow lists,
+   Later / Virlo / SocialBee weekly trending-audio lists, Malayalam/Tamil/Hindi hits of the week) and asks the
+   owner to post THAT reel himself from the Instagram app: upload the file Claude sends, add the sound, set it low
+   under the voice, and use the app's own schedule option (Advanced settings > Schedule) for the slot time. Those
+   reels are then not scheduled in Business Suite (to avoid double posting) — Facebook gets the baked-music version.
+3. Never put popular film/label songs inside our files. Royalty-free (Pixabay) only as a backup.
 
 ## What the algorithm rewards in 2026 (Hootsuite, Jul 2026; CreatorHouse, Jun 2026)
 - Watch time, rewatches, and especially **sends/shares to friends** (stronger than saves). Design every post so a
