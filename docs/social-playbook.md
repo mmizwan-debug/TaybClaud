@@ -129,6 +129,10 @@ Facts allowed (correlation wording, name the source):
 Any other number needs a major university/journal/newspaper source and the owner's OK.
 
 ## Assets
+REAL FOOD FIRST (owner, 12 Dec 2026): build food content from our own real food photos and videos and only
+enhance them with AI (animate, add steam/motion, light, camera move, clean background) — don't invent dishes
+or food from scratch, so posts stay close to the real food customers receive. Fully AI-generated food is a last
+resort. AI people/scenes (roommates, office, family) are still fine as before.
 Owner's Downloads (C:\Users\Marsa\Downloads): AI photos pomelli_photoshoot_image_4_5_<mmdd>*.png, AI clips
 tayb_video_<mmdd>_<n>.mp4, music Downloads\Tayb-Music, logo files above. Our outputs: Tayb-W<week>-<day>-<slot>-<n>
 .jpg/.mp4 and ...-story.jpg (slot = lunch, eve, night). Never overwrite. A photo not twice in a week, not again
