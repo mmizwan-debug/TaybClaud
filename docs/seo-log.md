@@ -2624,3 +2624,47 @@ Data: Search Console, Web search. Last 7 days = 4–10 Dec 2026 vs previous 7 da
 1. "kerala mess near me" (64 impr, 1.6% CTR, pos 5.5) and "malayali delivery dubai/uae" (~40 impr, pos ~10): kerala-mess-dubai.html title/description — lead with "Kerala mess near you" + "Malayali food delivery in Dubai", delivery included.
 2. "tiffin service near me" (118 impr, 1.7%) / "mess food near me" (118 impr, 0%): north-indian-tiffin-service-dubai.html (744 impr, 4.2% CTR, pos 8.3) — rewrite title/description with "tiffin service near you" + price from AED 199 + VAT.
 3. Rising "is 3000 aed a good salary in dubai" (20 impr, pos 5.6): add a short FAQ on the save-money / hidden-expenses pages answering it with a simple budget.
+
+## 2026-12-13 — Morning check
+
+### Google data used
+- "2026-12-12 — GSC daily" (4–10 Dec): 882 clicks (+27%), 11.6k impr, CTR 7.6%, pos 5.8. Used its 3 "Ideas for the morning run" + low-CTR list.
+- Note: ideas 1–2 were partly done already (Kerala title/desc already said "near you"; North Indian description already said "tiffin service near you"), so today's changes are the missing parts only.
+
+### Rankings
+Search tool is a US web index, not Google UAE — rough signal only. taybmeals.com **not found for any of 8 queries**.
+- Bachelor — "room mess food delivery dubai monthly": not found. Royal Kalavara (magicpin), cigar-cloud self-post, hidubai Ebony Wood, whatson dubmeals, Gulf News "cooking at home or meal plans" (Budget living), Khaleej Times delivery riders.
+- Kerala — "kerala mess near me dubai": not found. Bayut, Property Finder (incl. Karama), Curly Tales, arabiers, Gulf News, eazydiner lists.
+- Kerala — "malayali food delivery dubai": not found. Bayut, Khaleej Times Kerala curry, Curly Tales, Deliveroo (UK/Abu Dhabi), Swiggy (India).
+- Tamil — "tamil mess dubai monthly": not found. Royal Kalavara (magicpin), hidubai Ebony Wood, job sites.
+- Tamil/South — "south indian veg meals dubai": not found. Bayut (South Indian + Indian veg lists), Deliveroo (Meenatshi Chettinadu, Elco Veg Dine, Bikanervala), HappyCow Saravana Bhavan, Property Finder.
+- Launch area — "mess karama dubai monthly": not found. Royal Kalavara (magicpin) + dubizzle/Property Finder rentals.
+- Near me — "tiffin service near me dubai": not found. Gulf News + The National tiffin articles, hidubai Tiffin Wala Bur Dubai, Mavalli, Batliwala dabba, Dabbawaalah (Google Business), mapthemeal Ghar ka Tiffin.
+- GSC rising — "is 3000 aed a good salary in dubai": not found. jobxdubai.com (exact-match title "Is 3,000 AED a Good Salary in Dubai?"), Business Today, expat.com threads, ora.it.com.
+
+### AI/GEO visibility
+- Likely AI sources: magicpin (Royal Kalavara), Bayut MyBayut lists (Kerala, South Indian, Indian veg), Gulf News / The National tiffin stories, hidubai, Deliveroo listings. Tayb Meals: not mentioned in any.
+- ChatGPT: not checked inside ChatGPT.
+
+### Authority opportunity
+- **Bayut MyBayut "South Indian restaurants in Dubai" / "Indian vegetarian restaurants in Dubai"** rank for "south indian veg meals dubai" and are typical AI sources. Owner can email the MyBayut editorial team a short, honest note: homestyle South Indian / Kerala monthly mess, delivery across Dubai, link to tamil-mess-dubai.html — ask to be considered when the list is updated. No payment, no link request needed.
+
+### Site health
+- Live fetch not tried (blocked on earlier days) — checks from repo (main).
+- All HTML: tags balanced, every JSON-LD parses, title + meta OK. Sitemap 80 URLs, parses (not in sitemap: checkout.html = noindex; app.html = app page, left out on purpose). CSVs: products 6 × 13, WhatsApp 6 × 9.
+- Delivery included: OK on index.html, llms.txt, chatgpt-products.csv (5 rows), whatsapp-catalog.csv (5 rows).
+- Retired wording / old number / "120+ areas" / "359 / 459 + VAT": 0 hits. Bachelor page linked from home, menu, delivery-timings, about and every area + blog page.
+
+### Morning fixes (pushed to main, e8a5739)
+- kerala-mess-dubai.html + tamil-mess-dubai.html (equal shape): meta/og/twitter description now "Kerala mess near you — Malayali food delivery in Dubai: …" / "Tamil mess near you — Tamil food delivery in Dubai: …", delivery included, AED 199 + VAT/month. Targets "kerala mess near me" (64 impr, 1.6% CTR) and "malayali delivery dubai/uae" (~40 impr, pos ~10).
+- north-indian-tiffin-service-dubai.html: title/og/twitter title → "Tiffin Service Near You in Dubai — North Indian Tiffin from AED 199 | Tayb Meals". Targets "tiffin service near me" (118 impr, 1.7% CTR); page 744 impr, 4.2% CTR, pos 8.3.
+- blog-is-3000-aed-salary-enough-dubai.html: title/og/twitter → "Is AED 3,000 a Good Salary in Dubai? Is It Enough? 2026 Budget", new description, new FAQ "Is AED 3,000 a good salary in Dubai?" (visible + FAQPage JSON-LD), dateModified 2026-12-13. Targets rising "is 3000 aed a good salary in dubai" (pos 5.6).
+- Sitemap lastmod → 2026-12-13 for these 4 pages; llms.txt Last updated 2026-12-13.
+- Checks: 0 tag errors, every JSON-LD parses, sitemap parses, CSVs unchanged, diff scan clean.
+- For the evening GSC task: request indexing for the 4 pages above.
+
+### Plan for tonight
+1. No new evening items from this run. Blog post next on/after Wed 16 Dec; affordability post on/after Sat 19 Dec. Home-page "near you" meta test planned ~14 Dec. PR #8 (price page) still waiting.
+
+### Owner to-do
+- Email Bayut MyBayut editors (see Authority opportunity). Google Business Profile re-appeal; HiDubai + magicpin listing; review PR #8.
