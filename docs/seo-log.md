@@ -2704,3 +2704,12 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
   - Videos 0.2–0.5 MB each (544x680, no sound, autoplay muted loop playsinline, poster image). Placed under the page intro (menu-hero); home hero, buttons and prices unchanged.
 - Sitemap lastmod 2026-12-13 for the 6 pages. Checks: tags balanced, JSON-LD parses, scan clean, phone-width screenshots OK (video plays).
 - For the GSC task: request indexing for these 6 pages. Watch GSC "Videos" report and GA engagement on these pages over the next 2 weeks.
+
+## 2026-12-13 — Evening
+
+- Evening — changed (pushed to main): menu.html — PUSH target "dubai mess menu" (GSC 4–10 Dec pos 10.1) and menu page low CTR (615 impr, 2.9%, pos 6.8). Title/og/twitter → "Dubai Mess Menu — Kerala, Tamil & North Indian Tiffin Weekly Menu | Tayb Meals"; description (meta/og/twitter/JSON-LD) → "Dubai mess menu, changes every week: … 300+ dishes. From AED 199 + VAT/month, delivery included." New FAQ "Does the Dubai mess menu change every week?" (visible + FAQPage JSON-LD; uses the live menu-change line). Sitemap lastmod menu.html → 2026-12-13. H1, buttons, prices unchanged.
+- Checks: 0 tag errors, JSON-LD parses, sitemap parses, diff scan clean.
+- Area pages built: none (all 51 live). Blog post: none (last 2026-12-09; next on or after Wed 16 Dec). Affordability post: none (last 2026-12-12; next on or after Sat 19 Dec).
+- Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
+- For the GSC task: request indexing for menu.html. Watch "dubai mess menu" position and menu CTR over the next week.
+- Next idea: eat-together post "helping a lonely friend" on or after Wed 16 Dec; affordability post "emergency fund on a small salary" or "salary-day plan" on or after Sat 19 Dec.
