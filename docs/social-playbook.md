@@ -260,7 +260,8 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
    icon + number and "Message us on WhatsApp" (owner 13 Dec). Icon: outputs/Tayb-WhatsApp-icon-white.png.
    HIGHLIGHT "Delivering all over Dubai" in EVERY creative (owner 13 Dec: "highlight" it) — make it a hero line, not small:
    - Video: its own big beat (size ≥84, brand-red pill, white text, ~1.5 s, can add a small map-pin/scooter icon),
-     plus say it in the voiceover when possible ("Dubai-ൽ എല്ലായിടത്തും delivery").
+     plus ALWAYS say "Delivering all across Dubai" in the voiceover (owner's exact words, in English, every video
+     from 14 Dec 2026 on; the Mon 14 Dec 12:30 reel is already done — leave it).
    - End card: biggest line after the prices (large red/white band), not a small pill.
    - Posters/stories: a bold banner or badge ("Delivering all over Dubai") clearly visible at first glance.
    - Post caption: in the first 2 lines.
