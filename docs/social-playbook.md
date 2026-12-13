@@ -48,8 +48,10 @@ hello@taybmeals.com. Website taybmeals.com, registration taybmeals.paperform.co 
 Words: never "free" or "try"; never "Starter Plan", "trial", "pay on the 2nd day", "pay only for meals
 received", "Pay in advance" or "New clients". "Mess food" for Kerala/South Indian, "tiffin service" for North
 Indian. Tamil food = Madurai style.
-Prices (per month): AED 199 + VAT (1 meal a day), AED 359 VAT included (2 meals), AED 459 VAT included (3
-meals) — never "199 / 359 / 459 + VAT"; no "+ VAT" on images. Per meal about AED 8 / 6.90 / 5.90. Group, 5+
+Prices in POSTS (owner, 13 Dec 2026): always say the monthly plans only — "AED 199 / 359 / 459 a month"
+(1 / 2 / 3 meals a day). NO VAT words anywhere in posts, voiceovers or images. NO per-meal prices ("AED 7 a meal",
+"about AED 6/8") — never. (Billing fact for DM replies only: 199 is + VAT, 359 and 459 include VAT.)
+Use a DIFFERENT dish each post — don't repeat the same photo/dish (biryani 0929 set already used). Group, 5+
 people at one address: AED 340/person (2 meals), AED 440/person (3 meals). Delivery included — no delivery
 charge in any area. Mon–Sat delivery, Sunday add-on. Delivers on public holidays. 300+ dishes, menu changes
 every week. All food halal. Referral: AED 10 off the referrer's next bill per referred client who completes
@@ -95,8 +97,7 @@ comment. Reply in the commenter's language when clear (English, Malayalam, Tamil
 lines), warm, never copy-paste the same reply twice in a row, max one emoji, sign nothing.
 Reply yourself (no approval) ONLY to:
 - Praise, tags of friends, emojis, "yummy" etc. → short thanks / playful line ("Lunch for two then? 😄").
-- Price → "Plans start at AED 199 + VAT a month for 1 meal a day. 2 meals AED 359, 3 meals AED 459 (VAT
-  included). Delivery is included. Details: link in bio or WhatsApp +971 58 287 1967."
+- Price → "Monthly plans: AED 199 (1 meal a day), AED 359 (2 meals), AED 459 (3 meals). Delivery is included. Details: link in bio or WhatsApp +971 58 287 1967."
 - Area / "do you deliver to X?" → yes only if the area is in Dubai and not on the no-delivery list above;
   if unsure: "Please WhatsApp us your area at +971 58 287 1967 and we'll confirm."
 - Menu / cuisine → "300+ dishes: Kerala, Tamil Nadu (Madurai style), North Indian and more. The menu
