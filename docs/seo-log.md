@@ -2678,3 +2678,9 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 
 ### Owner note — 13 Dec 2026
 - Owner checked real Google (UAE) himself: for area searches like "tiffin service in Deira" and "mess service in International City", Tayb Meals is the first result after the sponsored listings. The "not found" lines in the morning "Rankings" section come from a US web index, not Google UAE. Use GSC positions as the real ranking signal.
+
+## Owner instruction (permanent) — Google Analytics (13 Dec 2026)
+- Owner: "From now on, you have to use the Google Analytics tool for the future improvements and reports." Every SEO report and improvement uses Google Analytics (GA4 property 358882618 "Mizwan", web stream "taybmeals" https://www.taybmeals.com, G-TC0PL992N7) together with Search Console.
+- The daily 7:47 PM task now also reads GA4 (channels, landing pages, WhatsApp clicks, AI referrals) and writes it under "### Google Analytics" in the daily entry. Morning/evening/weekly runs: use that GA part when choosing fixes.
+- 13 Dec: Search Console linked to GA4 (owner asked) — domain property taybmeals.com ↔ web stream taybmeals. Search Console reports appear in GA within about a day.
+- GA shows Key events 0: the site sends whatsapp_click, but it is not marked as a key event. Marking it is the owner's choice (GA Admin > Events).
