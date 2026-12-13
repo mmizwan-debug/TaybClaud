@@ -2668,3 +2668,10 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 
 ### Owner to-do
 - Email Bayut MyBayut editors (see Authority opportunity). Google Business Profile re-appeal; HiDubai + magicpin listing; review PR #8.
+
+## 2026-12-13 — Forum reply list
+- POSTED: none. Weekly cap already reached (4 posts 10–12 Dec; anti-spam rule max 3/week). Quora not before 19 Dec; expat.com never.
+- **expatforum.com: our account is BANNED for "Spam"** (Dubai forum page shows "You have been banned for the following reason: Spam"). This is why the 12 Dec run saw "Oops! We ran into some problems". The 10 Dec reply (thread 1554751) is likely hidden. **Do NOT post on expatforum.com again.** Owner told 13 Dec.
+- Live check 13 Dec: Quora 10, 11 and 12 Dec answers all live (1 of 1 answer each, 2 views).
+- SUGGESTED: none new. Backup for 19 Dec or later (Quora): "What makes people in Dubai, especially from the middle and lower classes, choose to stay despite the high cost of living…" — https://www.quora.com/unanswered/What-makes-people-in-Dubai-especially-from-the-middle-and-lower-classes-choose-to-stay-despite-the-high-cost-of-living-and-crowded-living-conditions
+- Checked and skipped: expatforum.com (banned), expat.com (removed our post, banned by rule). Reddit can't be opened from here.
