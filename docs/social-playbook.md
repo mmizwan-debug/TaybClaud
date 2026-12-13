@@ -256,7 +256,9 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
    Inter Display ExtraBold/Black, rounded pills (white pill + dark text, brand-red pill + white text for the key
    words/prices, pink pill + red text for "Delivery included"), soft shadow, pop-in slide-up 0.18 s.
    End card "Pick your plan": 3 white rounded rows (1/2/3 meals a day — AED 199/359/459), dark WhatsApp pill.
-   Script: scratchpad d13c/mk.py pattern (pills()).
+   Script: scratchpad d13c/mk.py pattern (pills()). End card always has a GREEN WhatsApp button with the WhatsApp
+   icon + number and "Message us on WhatsApp" (owner 13 Dec). Icon: outputs/Tayb-WhatsApp-icon-white.png.
+   ffmpeg: looped caption images need overlay `shortest=1`, or the end card never shows — check the last 2 s.
 7. Don't just animate one downloaded photo — remake it to the mood: several Kling scenes from our real photos
    (e.g. 1 meal = office lunch, 2 meals = family table, 3 meals = roommates' dinner, food close-up hook).
 
