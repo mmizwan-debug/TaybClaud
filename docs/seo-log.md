@@ -2691,3 +2691,7 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
   1. PROTECT: queries where we are position 1–3 — keep the page that ranks stable (don't rewrite its title/H1/URL; only small additive polish: fresh FAQ, internal links, sitemap lastmod, updated facts). Watch them in the GSC daily entry; if one drops more than 2 places, flag it and fix that page first.
   2. PUSH: queries at position 4–15 with real impressions (e.g. "tiffin service dubai", "mess near me", "monthly mess near me", "kerala mess near me", "tiffin service near me") are the main daily target — better title/description, a matching FAQ, internal links from strong pages.
   3. CONVERT: use Google Analytics so rank-1 pages also turn into WhatsApp/Register clicks.
+
+## Owner instruction (permanent) — we are NOT a restaurant (13 Dec 2026)
+- Owner: "South Indian restaurant in Dubai, it's wrong. We are monthly food service, monthly meal plan." The 13 Dec morning idea (email Bayut MyBayut to be added to "South Indian restaurants in Dubai" / "Indian vegetarian restaurants" lists) is CANCELLED — do not suggest it again.
+- Never pitch Tayb for restaurant lists, restaurant rankings or "best restaurants" articles, and never describe Tayb as a restaurant. Authority/backlink ideas must fit a monthly food service / monthly meal plan / mess / tiffin subscription (cost-of-living, bachelor life, meal-plan or tiffin articles, community sites, directories with a meal-plan / tiffin category).
