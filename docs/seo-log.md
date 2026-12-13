@@ -2675,3 +2675,6 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Live check 13 Dec: Quora 10, 11 and 12 Dec answers all live (1 of 1 answer each, 2 views).
 - SUGGESTED: none new. Backup for 19 Dec or later (Quora): "What makes people in Dubai, especially from the middle and lower classes, choose to stay despite the high cost of living…" — https://www.quora.com/unanswered/What-makes-people-in-Dubai-especially-from-the-middle-and-lower-classes-choose-to-stay-despite-the-high-cost-of-living-and-crowded-living-conditions
 - Checked and skipped: expatforum.com (banned), expat.com (removed our post, banned by rule). Reddit can't be opened from here.
+
+### Owner note — 13 Dec 2026
+- Owner checked real Google (UAE) himself: for area searches like "tiffin service in Deira" and "mess service in International City", Tayb Meals is the first result after the sponsored listings. The "not found" lines in the morning "Rankings" section come from a US web index, not Google UAE. Use GSC positions as the real ranking signal.
