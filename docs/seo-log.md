@@ -2695,3 +2695,12 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 ## Owner instruction (permanent) — we are NOT a restaurant (13 Dec 2026)
 - Owner: "South Indian restaurant in Dubai, it's wrong. We are monthly food service, monthly meal plan." The 13 Dec morning idea (email Bayut MyBayut to be added to "South Indian restaurants in Dubai" / "Indian vegetarian restaurants" lists) is CANCELLED — do not suggest it again.
 - Never pitch Tayb for restaurant lists, restaurant rankings or "best restaurants" articles, and never describe Tayb as a restaurant. Authority/backlink ideas must fit a monthly food service / monthly meal plan / mess / tiffin subscription (cost-of-living, bachelor life, meal-plan or tiffin articles, community sites, directories with a meal-plan / tiffin category).
+
+## 2026-12-13 — Search look: large previews + food videos (owner approved)
+- All 80 indexable pages: robots meta now "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" (fbacdf3).
+- Owner asked for "GIFs" in Google; Google doesn't show GIFs, so (owner OK, clips picked from his Downloads and approved 13 Dec) added short silent looping videos + VideoObject JSON-LD + own share image (og/twitter 1200x630) on 6 pages:
+  - index.html (in "Freshly cooked homestyle meals", above the carousel) + north-indian-tiffin-service-dubai.html: images/video/puri-dal.mp4
+  - tamil-mess-dubai.html: tamil-breakfast.mp4 · kerala-mess-dubai.html: kerala-biryani.mp4 (Kling logo cropped out) · monthly-mess-for-bachelors-dubai.html: roommates-eating-together.mp4 · eat-together.html: family-sharing-food.mp4
+  - Videos 0.2–0.5 MB each (544x680, no sound, autoplay muted loop playsinline, poster image). Placed under the page intro (menu-hero); home hero, buttons and prices unchanged.
+- Sitemap lastmod 2026-12-13 for the 6 pages. Checks: tags balanced, JSON-LD parses, scan clean, phone-width screenshots OK (video plays).
+- For the GSC task: request indexing for these 6 pages. Watch GSC "Videos" report and GA engagement on these pages over the next 2 weeks.

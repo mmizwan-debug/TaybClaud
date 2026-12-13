@@ -1596,3 +1596,8 @@ nav a{position:relative}
 .install-chip .ic-go{background:var(--color-red);color:#fff}
 .install-chip .ic-x{background:transparent;color:var(--color-soft);padding:.5rem}
 .calc-total strong span{color:inherit;font-weight:inherit}
+/* Short food video loops (13 Dec 2026) */
+.page-video{margin:1.5rem auto 0;max-width:340px;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);background:#f3efe9}
+.page-video video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.food-gallery-section .page-video{margin:1rem auto 1.5rem}
+@media (prefers-reduced-motion:reduce){.page-video video{animation:none}}
