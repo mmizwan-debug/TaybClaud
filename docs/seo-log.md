@@ -2684,3 +2684,10 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - The daily 7:47 PM task now also reads GA4 (channels, landing pages, WhatsApp clicks, AI referrals) and writes it under "### Google Analytics" in the daily entry. Morning/evening/weekly runs: use that GA part when choosing fixes.
 - 13 Dec: Search Console linked to GA4 (owner asked) — domain property taybmeals.com ↔ web stream taybmeals. Search Console reports appear in GA within about a day.
 - GA shows Key events 0: the site sends whatsapp_click, but it is not marked as a key event. Marking it is the owner's choice (GA Admin > Events).
+
+## Owner instruction (permanent) — keep rank 1 (13 Dec 2026)
+- Owner: "Most of the organic searches we are coming first (tiffin service, mess service, tiffin service in International City, mess service in Jebel Ali). Keep going, keep polishing every day, keep rank first every day."
+- Every daily run (morning, evening, GSC + GA): 
+  1. PROTECT: queries where we are position 1–3 — keep the page that ranks stable (don't rewrite its title/H1/URL; only small additive polish: fresh FAQ, internal links, sitemap lastmod, updated facts). Watch them in the GSC daily entry; if one drops more than 2 places, flag it and fix that page first.
+  2. PUSH: queries at position 4–15 with real impressions (e.g. "tiffin service dubai", "mess near me", "monthly mess near me", "kerala mess near me", "tiffin service near me") are the main daily target — better title/description, a matching FAQ, internal links from strong pages.
+  3. CONVERT: use Google Analytics so rank-1 pages also turn into WhatsApp/Register clicks.
