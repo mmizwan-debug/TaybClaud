@@ -258,8 +258,12 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
    End card "Pick your plan": 3 white rounded rows (1/2/3 meals a day — AED 199/359/459), dark WhatsApp pill.
    Script: scratchpad d13c/mk.py pattern (pills()). End card always has a GREEN WhatsApp button with the WhatsApp
    icon + number and "Message us on WhatsApp" (owner 13 Dec). Icon: outputs/Tayb-WhatsApp-icon-white.png.
-   Always say "Delivering all over Dubai" (owner 13 Dec) — a caption pill near the end + a pink pill on the end card,
-   and in the post caption.
+   HIGHLIGHT "Delivering all over Dubai" in EVERY creative (owner 13 Dec: "highlight" it) — make it a hero line, not small:
+   - Video: its own big beat (size ≥84, brand-red pill, white text, ~1.5 s, can add a small map-pin/scooter icon),
+     plus say it in the voiceover when possible ("Dubai-ൽ എല്ലായിടത്തും delivery").
+   - End card: biggest line after the prices (large red/white band), not a small pill.
+   - Posters/stories: a bold banner or badge ("Delivering all over Dubai") clearly visible at first glance.
+   - Post caption: in the first 2 lines.
    ffmpeg: looped caption images need overlay `shortest=1`, or the end card never shows — check the last 2 s.
 7. Don't just animate one downloaded photo — remake it to the mood: several Kling scenes from our real photos
    (e.g. 1 meal = office lunch, 2 meals = family table, 3 meals = roommates' dinner, food close-up hook).
