@@ -323,3 +323,4 @@ most shares + WhatsApp clicks and drop the weakest; report the top 3 posts and t
   1126 (2) (roommate rule post; shoe rack + shopping bag blurred for brand logos).
 - 11 Dec 2026: system started. Baseline to be recorded at the first weekly review.
 - 13 Dec 2026: Mon 14 Dec 12:30 reel = fish meals (owner photos pomelli 0907 set, Kling clips 192/200) + office/family/roommates scenes (1130 set). Owner approved fish meals in it; ask before treating Fish Fry as off hold.
+- 13 Dec 2026: Language reels (owner asked for Tamil and Hindi reels). ElevenLabs voices added: Tamil = "Suri - Conversational Tamil" (Madurai accent), Hindi = "Sudhir - Warm & Expressive Hindi Voice"; Malayalam stays Ajay. Same script pattern in each language + English; VO says "Delivering all across Dubai". Files: outputs/Tayb-Reel-Tamil-1.mp4, Tayb-Reel-Hindi-1.mp4 (waiting for OK). Hindi needs a real North Indian food photo from owner for the hook.
