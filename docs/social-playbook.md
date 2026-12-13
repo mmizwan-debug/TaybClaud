@@ -258,6 +258,8 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
    End card "Pick your plan": 3 white rounded rows (1/2/3 meals a day — AED 199/359/459), dark WhatsApp pill.
    Script: scratchpad d13c/mk.py pattern (pills()). End card always has a GREEN WhatsApp button with the WhatsApp
    icon + number and "Message us on WhatsApp" (owner 13 Dec). Icon: outputs/Tayb-WhatsApp-icon-white.png.
+   Always say "Delivering all over Dubai" (owner 13 Dec) — a caption pill near the end + a pink pill on the end card,
+   and in the post caption.
    ffmpeg: looped caption images need overlay `shortest=1`, or the end card never shows — check the last 2 s.
 7. Don't just animate one downloaded photo — remake it to the mood: several Kling scenes from our real photos
    (e.g. 1 meal = office lunch, 2 meals = family table, 3 meals = roommates' dinner, food close-up hook).
@@ -315,3 +317,4 @@ most shares + WhatsApp clicks and drop the weakest; report the top 3 posts and t
 - 12 Dec 2026: Used for 13 Dec: 0929 (24) (Kling biryani clip, Ajay Malayalam voiceover "about AED 7 a meal"),
   1126 (2) (roommate rule post; shoe rack + shopping bag blurred for brand logos).
 - 11 Dec 2026: system started. Baseline to be recorded at the first weekly review.
+- 13 Dec 2026: Mon 14 Dec 12:30 reel = fish meals (owner photos pomelli 0907 set, Kling clips 192/200) + office/family/roommates scenes (1130 set). Owner approved fish meals in it; ask before treating Fish Fry as off hold.
