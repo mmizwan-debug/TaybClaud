@@ -239,6 +239,19 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
 - End card 1 s: speech-bubble lockup + "WhatsApp +971 58 287 1967" (WhatsApp only, never "call").
 - Captions: line 1 repeats the hook, then 2–3 short lines, CTA, togetherness line, 5–10 hashtags.
 
+## VIDEO QUALITY GATE (owner was NOT satisfied, 13 Dec 2026 — check every reel before sending)
+1. **Voice must be easy to understand.** Remove the AI clip's own audio completely (`-an` on the Kling/Veo clip).
+   Voiceover loudnorm about -15 LUFS; music sidechain-ducked under it (music ~16–20 dB below the voice);
+   final loudnorm -14 LUFS. Use `apad` so the music doesn't stop when the voice ends. Listen-check with volumedetect.
+2. **Language must be clear.** Say the language in the approval message ("Malayalam + English mix voice").
+   Burn big English captions on screen for every spoken line, timed to the voice.
+3. **No AI food mistakes.** Never prompt hands tearing, biting, breaking or opening food — AI invents wrong insides
+   (13 Dec: puri showed bread/bun inside). Use only: steam, slow push-in, spoon lifting rice/curry, pour on top,
+   lid opening. Keep puri, parotta, chapati, samosa whole.
+4. **Frame check:** look at a frame every ~0.5 s (strip image) before sending. Any odd food, extra fingers,
+   melting objects or text glitches → cut that part or regenerate.
+5. Hook text on screen from frame 1; red end card with the speech-bubble lockup.
+
 ## AI video tools (checked 9 Dec 2026)
 | Tool | Cost | Use it for |
 |---|---|---|
@@ -259,6 +272,8 @@ Owner saves clips in Downloads as tayb_video_<mmdd>_<n>.mp4 (images stay pomelli
 "Vertical 9:16, 8 seconds, handheld phone-style, warm evening light. [SCENE]. Close-up of [DISH] in a plain clear
 takeaway box / steel bowl, steam rising, [ACTION]. Natural sound of [SOUND]. Realistic, no logos, no brand names,
 no text in the video."
+[ACTION] must be a safe one from the Video Quality Gate (steam, slow push-in, spoon lift, pour, lid opening) —
+never tearing or biting. Add: "food stays whole and unchanged".
 
 ## Measure (every Monday, from Business Suite Insights)
 Per slot: reach, 3-second views, shares, saves, WhatsApp clicks. After 2 weeks, keep the slot/format with the
