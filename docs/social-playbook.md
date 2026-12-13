@@ -252,6 +252,13 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
 4. **Frame check:** look at a frame every ~0.5 s (strip image) before sending. Any odd food, extra fingers,
    melting objects or text glitches → cut that part or regenerate.
 5. Hook text on screen from frame 1; red end card with the speech-bubble lockup.
+6. TEXT STYLE (owner 13 Dec: old stroke/outline text looks "old style" — don't use it). Use modern pill labels:
+   Inter Display ExtraBold/Black, rounded pills (white pill + dark text, brand-red pill + white text for the key
+   words/prices, pink pill + red text for "Delivery included"), soft shadow, pop-in slide-up 0.18 s.
+   End card "Pick your plan": 3 white rounded rows (1/2/3 meals a day — AED 199/359/459), dark WhatsApp pill.
+   Script: scratchpad d13c/mk.py pattern (pills()).
+7. Don't just animate one downloaded photo — remake it to the mood: several Kling scenes from our real photos
+   (e.g. 1 meal = office lunch, 2 meals = family table, 3 meals = roommates' dinner, food close-up hook).
 
 ## AI video tools (checked 9 Dec 2026)
 | Tool | Cost | Use it for |
