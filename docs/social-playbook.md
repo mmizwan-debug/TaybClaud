@@ -275,6 +275,11 @@ most shares + WhatsApp clicks and drop the weakest; report the top 3 posts and t
   once a week.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 13 Dec 2026 (building 14 Dec, waiting for OK): Used 1021 (8) (puri + dal, Kling 4.0 Flash 5 s clip
+  kling_20261213_VIDEO_Vertical_9_3650_0.mp4, 30 credits, 631 left) and 1024 (5) (DSF post). Kling download:
+  hover Download, then click the word "Video" in the menu (clicking "MP4" alone did nothing). Many 1024 photos
+  have old baked-in text ("AED 199/MONTH", no + VAT) — don't use 1024, (2), (8), (11), (14), (17), (20).
+  1021 (12) and (15) show a dark fried chicken dish that looks like an on-hold dish — avoid.
 - 12 Dec 2026 (scheduling 13 Dec): Adding music inside the Business Suite reel composer makes the reel
   "edited" — then Business Suite says "Your edited Instagram reel can't be scheduled" (and edits only show on
   Facebook). So for SCHEDULED reels: no music in the composer. Instead give every reel sound in the file itself:
