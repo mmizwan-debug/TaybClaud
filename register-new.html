@@ -122,6 +122,21 @@ textarea{min-height:84px;resize:vertical}
 .btn.p:hover{background:var(--red2)}
 .btn.g{background:#fff;border:1.5px solid var(--line)}
 .btn[disabled]{opacity:.6;cursor:default}
+.mtools{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.mtools button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;font:500 13px Inter,sans-serif;cursor:pointer;color:inherit}
+.mtools button:hover{border-color:var(--red)}
+.mset{font-size:13px;color:#1a7f37;margin:4px 0 0}.mset a{color:var(--red)}
+.mapbox{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:12px}
+.mapcard{background:#fff;color:#2D2D2D;border-radius:18px;width:100%;max-width:560px;overflow:hidden;display:flex;flex-direction:column;max-height:92vh}
+.mapcard .mh{padding:12px 14px;display:flex;gap:8px;align-items:center}
+.mapcard .mh input{flex:1;border:1.5px solid #ddd;border-radius:10px;padding:10px 12px;font-size:15px}
+.mapcard .mh button,.mapcard .mf button{border:0;border-radius:10px;padding:10px 14px;font-weight:600;cursor:pointer}
+#tmap{height:56vh;min-height:300px;position:relative}
+.mpin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);z-index:500;font-size:38px;pointer-events:none;filter:drop-shadow(0 2px 2px rgba(0,0,0,.4))}
+.mapcard .mf{padding:12px 14px;display:flex;gap:8px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.mapcard .hint2{font-size:13px;color:#666;padding:0 14px}
+.notif{display:flex;gap:12px;align-items:center;background:#fff7f8;border:1.5px solid var(--pink,#F6B6C1);border-radius:14px;padding:12px 14px;margin:0 0 14px}
+.notif .nb{display:flex;gap:6px;flex-shrink:0}.notif button{border:0;border-radius:10px;padding:9px 12px;font-weight:600;cursor:pointer}
 .btn.wa{background:#25D366;color:#fff;display:block;text-align:center;text-decoration:none}
 
 /* chat */
@@ -223,6 +238,7 @@ if (!s || q.get('new') === '1') {
 var srcParam = q.get('src') || q.get('utm_source') || '';
 if (srcParam) s.src = srcParam;
 if (!s.src) s.src = document.referrer && !/taybmeals\.com/.test(document.referrer) ? 'ref:' + (document.referrer.split('/')[2]||'') : (s.src || 'direct');
+var origId = s.id;
 if (q.get('rid') && q.get('rid') !== s.id) { /* came back from Nomod on another device: keep id from URL */ s.id = q.get('rid'); }
 function persist(){ try { localStorage.setItem(STORE, JSON.stringify(s)); } catch(e){} }
 
@@ -300,6 +316,72 @@ function ping(){ if(document.visibilityState!=='visible') return; try{ fetch(API
 setTimeout(ping,1500); setInterval(ping,45000); document.addEventListener('visibilitychange',ping);
 function track(ev,params){ try{ gtag('event',ev,params||{}); }catch(e){} }
 
+/* ================= MAP LOCATION (paste / current location / pick on map) ================= */
+function gmaps(lat,lng){ return 'https://www.google.com/maps?q='+(+lat).toFixed(6)+','+(+lng).toFixed(6); }
+function mapTools(k){ var v=s[k]||''; return '<div class="mtools"><button type="button" data-map="'+k+'" data-mact="paste">📋 Paste link</button><button type="button" data-map="'+k+'" data-mact="gps">📍 Use my current location</button><button type="button" data-map="'+k+'" data-mact="pick">🗺️ Pick on map</button></div>'+(/^https?:\/\//.test(v)?'<div class="mset">✅ Location added · <a href="'+esc(v)+'" target="_blank" rel="noopener">check it on Google Maps</a></div>':''); }
+function setMap(k,v){ s[k]=v; delete errors[k]; sync(); render(); track('map_location',{field:k}); }
+function mapAct(k,a){
+  if(a==='paste'){
+    if(!navigator.clipboard||!navigator.clipboard.readText){ var el=$(k); if(el){ el.focus(); } alert2('Long-press the box and choose Paste.'); return; }
+    navigator.clipboard.readText().then(function(t){ t=(t||'').trim(); var m=t.match(/https?:\/\/\S+/); if(m) setMap(k,m[0]); else if(/^-?\d+\.\d+\s*,\s*-?\d+\.\d+$/.test(t)){ var p=t.split(','); setMap(k,gmaps(p[0],p[1])); } else alert2('No map link found. In Google Maps tap Share → Copy link, then try again.'); }).catch(function(){ var el=$(k); if(el) el.focus(); alert2('Long-press the box and choose Paste.'); });
+  }
+  if(a==='gps'){
+    if(!navigator.geolocation){ alert2('Your browser can\'t share location. Use "Pick on map".'); return; }
+    alert2('Getting your location… use this only if you are at the delivery address now.');
+    navigator.geolocation.getCurrentPosition(function(p){ setMap(k,gmaps(p.coords.latitude,p.coords.longitude)); }, function(){ alert2('Location not allowed. Use "Pick on map" instead.'); }, {enableHighAccuracy:true,timeout:15000,maximumAge:0});
+  }
+  if(a==='pick') openMap(k);
+}
+function alert2(t){ var el=$('saveState'); if(el){ el.textContent=t; } }
+function loadLeaflet(cb){
+  if(window.L) return cb();
+  var c=document.createElement('link'); c.rel='stylesheet'; c.href='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css'; document.head.appendChild(c);
+  var j=document.createElement('script'); j.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'; j.onload=cb; document.head.appendChild(j);
+}
+function openMap(k){
+  var box=document.createElement('div'); box.className='mapbox';
+  box.innerHTML='<div class="mapcard"><div class="mh"><input id="mq" placeholder="Search building or area, e.g. Discovery Gardens"><button id="mgo" style="background:#2D2D2D;color:#fff">Search</button></div><div class="hint2">Move the map so the 📍 pin sits on your building. Pinch or scroll to zoom.</div><div id="tmap"><div class="mpin">📍</div></div><div class="mf"><span><button id="msat" style="background:#eee">🛰️ Satellite</button> <button id="mme" style="background:#eee">📍 Me</button></span><span><button id="mx" style="background:#eee">Cancel</button> <button id="mok" style="background:#E11936;color:#fff">Use this location</button></span></div></div>';
+  document.body.appendChild(box);
+  var close=function(){ box.remove(); };
+  box.addEventListener('click',function(e){ if(e.target===box) close(); });
+  box.querySelector('#mx').onclick=close;
+  loadLeaflet(function(){
+    var start=[25.2048,55.2708], z=11, m0=String(s[k]||'').match(/(-?\d+\.\d+)\s*,\s*(-?\d+\.\d+)/);
+    if(m0){ start=[+m0[1],+m0[2]]; z=17; }
+    var map=L.map('tmap',{zoomControl:true,attributionControl:true}).setView(start,z);
+    var street=L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+    var sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'© Esri'});
+    var onSat=false;
+    box.querySelector('#msat').onclick=function(){ onSat=!onSat; if(onSat){ map.removeLayer(street); sat.addTo(map); this.textContent='🗺️ Map'; } else { map.removeLayer(sat); street.addTo(map); this.textContent='🛰️ Satellite'; } };
+    box.querySelector('#mme').onclick=function(){ if(!navigator.geolocation) return; navigator.geolocation.getCurrentPosition(function(p){ map.setView([p.coords.latitude,p.coords.longitude],18); },function(){},{enableHighAccuracy:true,timeout:15000}); };
+    var search=function(){ var qq=box.querySelector('#mq').value.trim(); if(!qq) return; fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=ae&q='+encodeURIComponent(qq+', Dubai')).then(function(r){return r.json();}).then(function(a){ if(a&&a[0]) map.setView([+a[0].lat,+a[0].lon],17); else box.querySelector('#mq').value=qq+' (not found, move the map)'; }).catch(function(){}); };
+    box.querySelector('#mgo').onclick=search;
+    box.querySelector('#mq').addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); search(); } });
+    box.querySelector('#mok').onclick=function(){ var c=map.getCenter(); close(); setMap(k,gmaps(c.lat,c.lng)); };
+    setTimeout(function(){ map.invalidateSize(); },200);
+  });
+}
+
+/* ================= NOTIFICATIONS (follow-ups + order updates) ================= */
+function pushOk(){ return 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window; }
+function notifCard(){
+  if(!pushOk() || Notification.permission!=='default' || s.notifAsked) return '';
+  return '<div class="notif"><div style="font-size:26px">🔔</div><div style="flex:1;font-size:14px"><b>Turn on notifications</b><br>So we can help you finish and send your order updates.</div><div class="nb"><button type="button" id="nNo" style="background:#eee">Later</button><button type="button" id="nYes" style="background:#E11936;color:#fff">Allow</button></div></div>';
+}
+function b64u(b){ var p='='.repeat((4-b.length%4)%4), r=atob((b+p).replace(/-/g,'+').replace(/_/g,'/')), a=new Uint8Array(r.length); for(var i=0;i<r.length;i++) a[i]=r.charCodeAt(i); return a; }
+function enablePush(){
+  s.notifAsked=true; persist(); render();
+  Notification.requestPermission().then(function(p){
+    track('notif_permission',{result:p});
+    if(p!=='granted') return;
+    return navigator.serviceWorker.register('/sw.js').then(function(){ return navigator.serviceWorker.ready; }).then(function(reg){
+      return fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'vapid'})}).then(function(r){return r.json();}).then(function(d){
+        return reg.pushManager.getSubscription().then(function(old){ return old || reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(d.key)}); });
+      });
+    }).then(function(sub){ return fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'push_sub',id:s.id,sub:sub.toJSON()})}); }).then(function(){ alert2('🔔 Notifications on'); });
+  }).catch(function(){});
+}
+
 /* ================= RENDER ================= */
 var app=$('app');
 function media(i){ var m=MEDIA[i]; if(!m) return ''; var inner = m.video ? '<video autoplay muted loop playsinline preload="metadata" poster="'+esc(m.poster||'')+'"><source src="'+esc(m.video)+'" type="video/mp4"></video>' : '<img src="'+esc(m.img)+'" alt="" loading="lazy">'; return '<div class="media">'+inner+(m.cap?'<div class="cap">'+esc(m.cap)+'</div>':'')+'</div>'; }
@@ -349,19 +431,19 @@ function render(){
   }
   if(st===4){
     var needD = s.multi==='Yes' && has(s.meals,'Dinner') && (has(s.meals,'Breakfast')||has(s.meals,'Lunch')), needS = s.multi==='Yes' && wantsSunday();
-    h += '<div class="step">'+media(4)+'<div class="eyebrow">Step 4 of 6</div><h2>Where do we deliver?</h2><div class="card">'+
+    h += '<div class="step">'+media(4)+'<div class="eyebrow">Step 4 of 6</div>'+notifCard()+'<h2>Where do we deliver?</h2><div class="card">'+
       '<div class="row2"><div>'+input('flat','Flat/Room Number','text',true,'e.g. 406')+errBox('flat')+'</div><div>'+input('building','Building Name','text',true,'Your building name')+errBox('building')+'</div></div>'+
       input('area','Area / City','text',true,'e.g. Discovery Gardens')+errBox('area')+
-      input('maps','Google Maps Location','url',false,'Paste your Google Maps link','Optional. Open Google Maps, find your building, tap Share, then Copy link and paste it here.')+
+      input('maps','Google Maps Location','url',false,'Paste your Google Maps link','Optional. Paste a Google Maps link, use your current location, or pick your building on the map.')+mapTools('maps')+
       '<label class="f">Drop My Food Delivery <span class="req">*</span></label>'+chipGroup('drop',DROPS,s.drop,false)+errBox('drop')+
       '<label class="f">Do you need delivery to more than one address?</label><div class="hint">Keep No if all deliveries go to the address above. Choose Yes only if dinner or Sunday goes to a different address.</div>'+chipGroup('multi',['No','Yes'],s.multi,false)+(s.multi==='Yes'?'<div class="info" style="margin:12px 0 0">'+(needD||needS?'🌅 The address above is your <b>morning</b> address (Breakfast & Lunch). Add your '+(needD?'<b>evening (dinner)</b>':'')+(needD&&needS?' and ':'')+(needS?'<b>Sunday</b>':'')+' address below.':'A second address is for <b>dinner</b> (when you also take breakfast or lunch) or for <b>Sunday</b>. Your plan has neither, so all meals go to the address above. Add Dinner or a Sunday meal to use a second address.')+'</div>':'')+'</div>'+
-      (needD?'<div class="card"><h3>🌙 Evening (Dinner) Address</h3><div class="hint">Only if your dinner goes to a different place, e.g. your room when lunch goes to the office.</div><div class="row2"><div>'+input('dFlat','Flat/Room','text',false)+'</div><div>'+input('dBuilding','Building Name','text',false)+'</div></div>'+input('dArea','Area / City','text',false)+input('dMaps','Google Maps Location','url',false)+'</div>':'')+
-      (needS?'<div class="card"><h3>📅 Sunday Address</h3><div class="hint">Only if Sunday meals go to a different address.</div><div class="row2"><div>'+input('sFlat','Flat/Room','text',false)+'</div><div>'+input('sBuilding','Building Name','text',false)+'</div></div>'+input('sArea','Area / City','text',false)+input('sMaps','Google Maps Location','url',false)+'</div>':'')+
+      (needD?'<div class="card"><h3>🌙 Evening (Dinner) Address</h3><div class="hint">Only if your dinner goes to a different place, e.g. your room when lunch goes to the office.</div><div class="row2"><div>'+input('dFlat','Flat/Room','text',false)+'</div><div>'+input('dBuilding','Building Name','text',false)+'</div></div>'+input('dArea','Area / City','text',false)+input('dMaps','Google Maps Location','url',false)+mapTools('dMaps')+'</div>':'')+
+      (needS?'<div class="card"><h3>📅 Sunday Address</h3><div class="hint">Only if Sunday meals go to a different address.</div><div class="row2"><div>'+input('sFlat','Flat/Room','text',false)+'</div><div>'+input('sBuilding','Building Name','text',false)+'</div></div>'+input('sArea','Area / City','text',false)+input('sMaps','Google Maps Location','url',false)+mapTools('sMaps')+'</div>':'')+
       '<div class="card"><label class="f" for="notes">Special notes (timings / instructions)</label><div class="hint">Optional. Delivery times are confirmed by our delivery team and may vary by area and building. Breakfast and lunch come together in the morning; dinner in the evening.</div><textarea id="notes" data-k="notes" placeholder="e.g. leave at security">'+esc(s.notes)+'</textarea>'+
       '<label class="f" for="heard">How did you hear about us? <span class="req">*</span></label><select id="heard" data-k="heard"><option value="">Choose one</option>'+HEARD.map(function(o){return '<option'+(s.heard===o?' selected':'')+'>'+esc(o)+'</option>';}).join('')+'</select>'+errBox('heard')+'</div>'+
       '<div class="info warn">⚠ Delivery times are confirmed by our delivery team and all timings are approximate. They may vary with traffic and road conditions. Breakfast and Lunch are delivered together in the morning – there is no afternoon delivery. Dinner is delivered in the evening.</div></div>';
   }
-  if(st===5){ h += '<div class="step">'+media(5)+'<div class="eyebrow">Step 5 of 6</div>'+(s.menuType==='Fixed Menu'?fixedView():customView())+'</div>'; }
+  if(st===5){ h += '<div class="step">'+media(5)+'<div class="eyebrow">Step 5 of 6</div>'+notifCard()+(s.menuType==='Fixed Menu'?fixedView():customView())+'</div>'; }
   if(st===6){ h += '<div class="step">'+payView()+'</div>'; }
   if(st===7){ h += '<div class="step">'+doneView()+'</div>'; }
   app.innerHTML=h;
@@ -473,6 +555,9 @@ function bind(){
   app.querySelectorAll('[data-tab]').forEach(function(b){ b.addEventListener('click',function(){ s.mealTab=b.getAttribute('data-tab'); persist(); render(); window.scrollTo({top:0,behavior:'smooth'}); }); });
   app.querySelectorAll('[data-day]').forEach(function(b){ b.addEventListener('click',function(){ s.dayTab=b.getAttribute('data-day'); persist(); render(); }); });
   var vo=$('vegOnly'); if(vo) vo.addEventListener('click',function(){ s.veg=!s.veg; persist(); render(); });
+  app.querySelectorAll('[data-map]').forEach(function(b){ b.addEventListener('click',function(){ mapAct(b.getAttribute('data-map'),b.getAttribute('data-mact')); }); });
+  var ny=$('nYes'); if(ny) ny.addEventListener('click',enablePush);
+  var nn=$('nNo'); if(nn) nn.addEventListener('click',function(){ s.notifAsked=true; persist(); render(); track('notif_later',{}); });
   app.querySelectorAll('.dish').forEach(function(el){
     var act=function(){ var k=el.getAttribute('data-f'); s.picks[k]=window.TAYB_DISHES[k][+el.getAttribute('data-i')]; delete errors[k]; sync(); render();
       var all=dishFields(), next=all.filter(function(f){ return (f.day==='Sunday'?'Sunday':f.meal)===s.mealTab && !s.picks[f.key]; })[0] || all.filter(function(f){ return !s.picks[f.key]; })[0];
@@ -618,6 +703,12 @@ if(s.status==='submitted' && s.step!==7){ s.step=7; }
 if(q.get('new')==='1'){ history.replaceState(null,'',location.pathname); }
 render();
 if(s.step>0 && s.step<7){ $('saveState').textContent='Welcome back — your answers are saved'; }
+if(q.get('resume')==='1' && q.get('rid')){
+  var greet=function(){ setTimeout(function(){ if(!chatOpen) $('chatBtn').click(); chatAdd('a','Welcome back'+(s.name?', '+s.name.split(' ')[0]:'')+'! 👋 How can I help you finish? Ask me anything here, or WhatsApp us at +971 58 287 1967.'); },900); track('followup_return',{}); };
+  if(origId===q.get('rid') && s.maxStep>0){ greet(); }
+  else fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'load',id:q.get('rid')})}).then(function(r){return r.json();}).then(function(d){ if(d.ok&&d.data){ var ch=s.chat||[]; for(var k in d.data){ s[k]=d.data[k]; } s.id=q.get('rid'); s.chat=ch; delete s.fee; delete s.planName; persist(); render(); } greet(); }).catch(greet);
+  history.replaceState(null,'',location.pathname);
+}
 sync();
 })();
 </script>
