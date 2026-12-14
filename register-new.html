@@ -587,24 +587,28 @@ function waHandoff(t){
 function context(){ return { step:STEPS[s.step], meals:s.meals.join(', '), start:s.start, startProblem:s.start?startCheck():'', menuType:s.menuType, fixedStyle:s.fixedStyle, days:s.days.join(', '), fee:fee(), pay:s.pay, area:s.area, errors:errors, picked:Object.keys(s.picks).length, needed:dishFields().length }; }
 $('chatBtn').addEventListener('click',function(){
   chatOpen=true; $('chat').classList.remove('hidden'); $('chatBtn').classList.add('hidden');
-  if(!(s.chat&&s.chat.length)) chatAdd('a','Hi'+(s.name?' '+s.name.split(' ')[0]:'')+'! 👋 I\'m from the Tayb Meals team. Stuck anywhere in the form, or have a question about plans, menu or delivery? Ask me here.'+(phoneNorm(s.contact||s.whatsapp)?'':'\n\nPlease type your WhatsApp number first, so we can continue on WhatsApp if needed.'));
+  if(!(s.chat&&s.chat.length)) chatAdd('a','Hi'+(s.name?' '+s.name.split(' ')[0]:'')+'! 👋 I\'m the Tayb registration assistant. Stuck anywhere in the form, or have a question about plans, menu, delivery or payment? Ask me here.');
   drawChat(); $('chatIn').focus(); track('chat_open',{step:s.step});
 });
 $('chatX').addEventListener('click',function(){ chatOpen=false; $('chat').classList.add('hidden'); $('chatBtn').classList.remove('hidden'); });
 $('chatForm').addEventListener('submit',function(e){
   e.preventDefault(); var t=$('chatIn').value.trim(); if(!t) return; $('chatIn').value='';
-  chatAdd('u',t);
-  var phone=phoneNorm(s.whatsapp||s.contact);
-  if(!phone){ var p=phoneNorm(t); if(p.length>=10){ s.whatsapp=s.whatsapp||''; s.chatPhone=p; persist(); chatAdd('a','Thanks! How can I help you?'); return; } }
-  phone=phone||s.chatPhone||'';
-  if(!phone){ chatAdd('a','Please share your WhatsApp number first (e.g. 05X XXX XXXX), then your question.'); return; }
-  chatAdd('t','typing…');
-  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'chat',id:s.id,phone:phone,name:s.name,text:t,ctx:context()})})
+  chatAdd('u',t); chatAdd('t','typing…');
+  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'chat',id:s.id,phone:phoneNorm(s.whatsapp||s.contact),name:s.name,text:t,ctx:context()})})
     .then(function(r){return r.json();})
-    .then(function(d){ s.chat=s.chat.filter(function(x){return x.r!=='t';}); if(!d.ok||!d.reply) throw new Error('x'); chatAdd('a',d.reply); })
+    .then(function(d){ s.chat=s.chat.filter(function(x){return x.r!=='t';}); if(!d.ok||!d.reply) throw new Error('x'); chatAdd('a',d.reply); if(d.ownerCheck){ s.waitOwner=Date.now(); persist(); startPoll(); } })
     .catch(function(){ s.chat=s.chat.filter(function(x){return x.r!=='t';}); waHandoff(t); });
   sync();
 });
+var pollT=null;
+function startPoll(){ if(pollT) return; pollT=setInterval(poll,15000); }
+function poll(){
+  if(!s.waitOwner){ clearInterval(pollT); pollT=null; return; }
+  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'chatpoll',id:s.id,since:s.lastOwner||0})})
+    .then(function(r){return r.json();}).then(function(d){ (d.msgs||[]).forEach(function(m){ chatAdd('a','💬 '+m.t); s.lastOwner=Math.max(s.lastOwner||0,m.at); });
+      if((d.msgs||[]).length){ s.waitOwner=0; persist(); if(!chatOpen){ $('chatBtn').click(); } } }).catch(function(){});
+}
+if(s.waitOwner && Date.now()-s.waitOwner < 2*864e5) startPoll();
 if(location.hostname==='taybmeals.com'||location.hostname==='www.taybmeals.com'){ /* test flag stays visible during testing */ }
 
 if(s.status==='submitted' && s.step!==7){ s.step=7; }
