@@ -2768,3 +2768,46 @@ Data: Search Console (last 7 days vs previous 7 days, compare view) + Google Ana
 1. "mess food near me" (110 impr, 0.9% CTR) + "mess" (173 impr, 0%): home ranks (pos 7.0 / 8.3). Home is a rank-1 page — no title change; add a short FAQ "Is there a mess food service near me in Dubai?" (delivery to 50+ areas, from AED 199 + VAT, WhatsApp button) — small additive polish only.
 2. about.html: 394 impr, 2.3% CTR, pos 4.9 (GSC) — rewrite its title/description to say what Tayb is (monthly mess / tiffin service in Dubai, delivery included, from AED 199 + VAT).
 3. GA: /index.html gets 37 landing sessions and 169 views as a separate URL from "/" — change internal links that point to index.html to "/" so all signals go to one URL (check canonical on index.html is "/").
+
+## 2026-12-14 — Morning check
+
+### Google data used
+- "2026-12-13 — GSC + GA daily" (SC last 7 days: 846 clicks +12%, 11.7k impr, CTR 7.2%, pos 5.9; GA: Organic 1,138 sessions, ChatGPT 289, whatsapp_click 436). Did all 3 of its "Ideas for the morning run".
+
+### Rankings
+Search tool = US web index, not Google UAE — rough signal only (owner confirmed 13 Dec we rank #1 on real Google UAE for several area/tiffin queries). taybmeals.com **not found for any of 7 queries**.
+- Bachelor — "bachelor mess dubai monthly": not found. Only dubizzle bed-space ads, hostelworld, old Gulf News "Bachelors only".
+- Kerala — "malayali mess dubai": not found. Bayut, Curly Tales, arabiers, Gulf News, Khaleej Times, dannibindubai (all restaurant lists).
+- Kerala — "kerala mess food delivery dubai monthly": not found. **YallaMess "Monthly mess finder" iOS app (#1)**, Royal Kalavara Karama (magicpin), cigar-cloud self-post, qatarliving, Property Finder.
+- Tamil — "tamil food delivery dubai": not found. Swiggy, 2GIS ×2, Deliveroo (Meenatshi Chettinadu), eazydiner New Tasty Tamil.
+- Tamil — "chennai mess dubai": not found. Results are mostly Chennai (India) messes; Chennai Park Restaurant Satwa (magicpin).
+- Launch area — "mess food dubai south": not found. Mess Service Alot Kitchen Motor City (magicpin ×4), hidubai Ebony Wood, mapthemeal Erode Amman Mess.
+- Near me — "mess food near me dubai": not found. Same magicpin Alot Kitchen, opentable, hidubai, mapthemeal, Khaleej Times Dh4 meals.
+
+### AI/GEO visibility
+- Likely AI sources for mess/tiffin: magicpin store pages (Royal Kalavara, Alot Kitchen), YallaMess app listing, hidubai, mapthemeal, 2GIS, Bayut/Curly Tales restaurant lists. Tayb Meals: not mentioned in any seen.
+- GA shows ChatGPT already sends ~13% of sessions (289/week).
+- ChatGPT: not checked inside ChatGPT.
+
+### Authority opportunity
+- **YallaMess — "Monthly mess finder" app** (apps.apple.com/st/app/yallamess/id6618156166) ranks #1 for "kerala mess food delivery dubai monthly". It is a mess directory, not a restaurant list — fits our "monthly food service" rule. Owner: open the app / its contact and ask to list Tayb Meals (monthly mess, Kerala/Tamil/North Indian, delivery all across Dubai, +971 58 287 1967). No payment.
+
+### Site health
+- Live fetch not tried (blocked on earlier days) — checks from repo (main).
+- Changed pages: tags balanced, every JSON-LD parses. Sitemap 80 URLs, parses. CSVs: products 6 × 13, WhatsApp 6 × 9 (unchanged).
+- Delivery included: OK on index.html, llms.txt, chatgpt-products.csv (5 rows), whatsapp-catalog.csv (5 rows).
+- Old number / retired wording / "120+ areas": 0 hits. Bachelor page linked from every page except app.html + checkout.html (by design).
+
+### Morning fixes (pushed to main, 16fe96a)
+- index.html: new FAQ "Is there a mess food service near me in Dubai?" (visible + FAQPage JSON-LD) — 110+ areas, AED 199 + VAT, delivery included — no delivery charge, links to bachelor page + 7 launch-area pages. Title/H1 unchanged (rank-1 page, protect rule). Targets "mess food near me" (110 impr, 0.9% CTR, pos 7.0) and "mess" (173 impr, 0%).
+- about.html: title/og/twitter → "Tayb Meals — Monthly Mess & Tiffin Service in Dubai | About Us"; description (meta/og/twitter/JSON-LD) → "Who we are: Tayb Meals is a monthly mess and tiffin service in Dubai — …AED 199 + VAT/month, delivery included." Targets about page low CTR (394 impr, 2.3%, pos 4.9).
+- All 80 pages: nav/footer links `index.html`, `index.html#…` → `/`, `/#…` (canonical is "/"), so GA no longer splits "/" and "/index.html". llms-full.txt plan link → https://taybmeals.com/.
+- Sitemap lastmod 2026-12-14 for / and about.html; llms.txt Last updated 2026-12-14.
+- Checks: 0 tag errors, all JSON-LD parses, sitemap parses, CSVs unchanged, diff scan clean (only "trial" = existing #trial anchor id, not copy).
+- For the evening GSC task: request indexing for https://taybmeals.com/ and about.html. Watch GA: /index.html landing sessions should fall over the next week.
+
+### Plan for tonight
+1. Nothing left from this morning. Blog post on/after Wed 16 Dec; affordability post on/after Sat 19 Dec. PR #8 (price page) still waiting.
+
+### Owner to-do
+- Ask YallaMess to list Tayb Meals (see Authority opportunity). Google Business Profile re-appeal; HiDubai + magicpin listing; review PR #8. Optional: mark whatsapp_click as a key event in GA.
