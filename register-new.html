@@ -184,6 +184,7 @@ var PAY = {
   tabby: 'Tabby - pay in installments (payment link sent on WhatsApp)',
   tamara:'Tamara - pay in installments (payment link sent on WhatsApp)'
 };
+var BNPL = { '208.95':'https://pay.nomodapp.com/en/l/1d681e0205ea465b', '233.95':'https://pay.nomodapp.com/en/l/b8f8706f56194855', '238.95':'https://pay.nomodapp.com/en/l/6271a18602cd428a', '258.95':'https://pay.nomodapp.com/en/l/c701e0ab99c84145', '359':'https://pay.nomodapp.com/en/l/2ce6879a83d64e64', '389':'https://pay.nomodapp.com/en/l/cb0efa64d9cf4540', '409':'https://pay.nomodapp.com/en/l/3b9fb6a0ba114537', '459':'https://pay.nomodapp.com/en/l/a030c66b4edb4bfc', '489':'https://pay.nomodapp.com/en/l/91609118939847af', '509':'https://pay.nomodapp.com/en/l/dc05d5dcd6924ee3' };
 var BANK = { bank:'Mashreq Bank', name:'Tayb Meals for Purchasing Through Catalogue Service', iban:'AE180330000019102142319', cdm:'019102142319', aani:'XI776SO' };
 var MEDIA = { // pictures / GIFs / videos per step (swap any time)
   0: { video:'images/video/family-sharing-food.mp4', poster:'images/video/family-sharing-food.jpg', cap:'Homestyle meals, delivered daily. Food is better when it\'s shared.' },
@@ -212,7 +213,7 @@ function rid(){ var c='abcdefghijkmnpqrstuvwxyz23456789',s='W'; for(var i=0;i<15
 function load(){ try { return JSON.parse(localStorage.getItem(STORE)||'null'); } catch(e){ return null; } }
 var q = new URLSearchParams(location.search);
 var s = load();
-if (!s || s.status === 'submitted' && !q.get('paid')) {
+if (!s || q.get('new') === '1') {
   var keepChat = s && s.chat;
   s = { id: rid(), step: 0, maxStep: 0, lang:'English', meals:[], start:'', menuType:'', days: WEEK.slice(), fixedStyle:'', northSun:'',
         name:'', email:'', contact:'', whatsapp:'', flat:'', building:'', area:'', maps:'', drop:'', multi:'No',
@@ -344,15 +345,15 @@ function render(){
       '<div class="row2"><div>'+input('contact','Contact Number','tel',true,'05X XXX XXXX','Your mobile number for all future communication.')+errBox('contact')+'</div><div>'+input('whatsapp','WhatsApp Number','tel',false,'If different','If different from contact number.')+'</div></div></div></div>';
   }
   if(st===4){
-    var needD = s.multi==='Yes' && has(s.meals,'Dinner'), needS = s.multi==='Yes' && wantsSunday();
+    var needD = s.multi==='Yes' && has(s.meals,'Dinner') && (has(s.meals,'Breakfast')||has(s.meals,'Lunch')), needS = s.multi==='Yes' && wantsSunday();
     h += '<div class="step">'+media(4)+'<div class="eyebrow">Step 4 of 6</div><h2>Where do we deliver?</h2><div class="card">'+
       '<div class="row2"><div>'+input('flat','Flat/Room Number','text',true,'e.g. 406')+errBox('flat')+'</div><div>'+input('building','Building Name','text',true,'Your building name')+errBox('building')+'</div></div>'+
       input('area','Area / City','text',true,'e.g. Discovery Gardens')+errBox('area')+
       input('maps','Google Maps Location','url',false,'Paste your Google Maps link','Optional. Open Google Maps, find your building, tap Share, then Copy link and paste it here.')+
       '<label class="f">Drop My Food Delivery <span class="req">*</span></label>'+chipGroup('drop',DROPS,s.drop,false)+errBox('drop')+
-      '<label class="f">Do you need delivery to more than one address?</label><div class="hint">Keep No if all deliveries go to the address above. Choose Yes only if dinner or Sunday goes to a different address.</div>'+chipGroup('multi',['No','Yes'],s.multi,false)+'</div>'+
-      (needD?'<div class="card"><h3>🍽️ Dinner Address (Optional)</h3><div class="row2"><div>'+input('dFlat','Flat/Room','text',false)+'</div><div>'+input('dBuilding','Building Name','text',false)+'</div></div>'+input('dArea','Area / City','text',false)+input('dMaps','Google Maps Location','url',false)+'</div>':'')+
-      (needS?'<div class="card"><h3>📅 Sunday Address (Optional)</h3><div class="row2"><div>'+input('sFlat','Flat/Room','text',false)+'</div><div>'+input('sBuilding','Building Name','text',false)+'</div></div>'+input('sArea','Area / City','text',false)+input('sMaps','Google Maps Location','url',false)+'</div>':'')+
+      '<label class="f">Do you need delivery to more than one address?</label><div class="hint">Keep No if all deliveries go to the address above. Choose Yes only if dinner or Sunday goes to a different address.</div>'+chipGroup('multi',['No','Yes'],s.multi,false)+(s.multi==='Yes'?'<div class="info" style="margin:12px 0 0">'+(needD||needS?'🌅 The address above is your <b>morning</b> address (Breakfast & Lunch). Add your '+(needD?'<b>evening (dinner)</b>':'')+(needD&&needS?' and ':'')+(needS?'<b>Sunday</b>':'')+' address below.':'A second address is for <b>dinner</b> (when you also take breakfast or lunch) or for <b>Sunday</b>. Your plan has neither, so all meals go to the address above. Add Dinner or a Sunday meal to use a second address.')+'</div>':'')+'</div>'+
+      (needD?'<div class="card"><h3>🌙 Evening (Dinner) Address</h3><div class="hint">Only if your dinner goes to a different place, e.g. your room when lunch goes to the office.</div><div class="row2"><div>'+input('dFlat','Flat/Room','text',false)+'</div><div>'+input('dBuilding','Building Name','text',false)+'</div></div>'+input('dArea','Area / City','text',false)+input('dMaps','Google Maps Location','url',false)+'</div>':'')+
+      (needS?'<div class="card"><h3>📅 Sunday Address</h3><div class="hint">Only if Sunday meals go to a different address.</div><div class="row2"><div>'+input('sFlat','Flat/Room','text',false)+'</div><div>'+input('sBuilding','Building Name','text',false)+'</div></div>'+input('sArea','Area / City','text',false)+input('sMaps','Google Maps Location','url',false)+'</div>':'')+
       '<div class="card"><label class="f" for="notes">Special notes (timings / instructions)</label><div class="hint">Optional. Delivery times are confirmed by our delivery team and may vary by area and building. Breakfast and lunch come together in the morning; dinner in the evening.</div><textarea id="notes" data-k="notes" placeholder="e.g. leave at security">'+esc(s.notes)+'</textarea>'+
       '<label class="f" for="heard">How did you hear about us? <span class="req">*</span></label><select id="heard" data-k="heard"><option value="">Choose one</option>'+HEARD.map(function(o){return '<option'+(s.heard===o?' selected':'')+'>'+esc(o)+'</option>';}).join('')+'</select>'+errBox('heard')+'</div>'+
       '<div class="info warn">⚠ Delivery times are confirmed by our delivery team and all timings are approximate. They may vary with traffic and road conditions. Breakfast and Lunch are delivered together in the morning – there is no afternoon delivery. Dinner is delivered in the evening.</div></div>';
@@ -409,20 +410,40 @@ function payView(){
     h+='<div class="card"><h3>Upload your payment receipt</h3><div class="hint">Paid already? Upload the receipt here so we can start your plan faster. Not paid yet? Submit now and send the receipt later on WhatsApp +971 58 287 1967.</div>'+
       '<label class="drop'+(s.receipt?' has':'')+'" for="rcpt">'+(s.receipt?'✅ '+esc(s.receipt.name)+' uploaded — tap to change':'📎 Tap to upload a photo or PDF')+'</label><input id="rcpt" type="file" accept="image/*,application/pdf" class="hidden"><div class="err" id="rcptErr"></div></div>';
   }
-  if(s.pay===PAY.tabby||s.pay===PAY.tamara) h+='<div class="info">We will send your '+(s.pay===PAY.tabby?'Tabby':'Tamara')+' payment link on WhatsApp after you submit. Instalment providers add their own charges.</div>';
+  if(s.pay===PAY.tabby||s.pay===PAY.tamara) h+='<div class="info">Submit your registration, then pay with '+(s.pay===PAY.tabby?'Tabby':'Tamara')+' on the next screen. Instalment providers add their own charges (non-refundable).</div>';
   if(card) h+='<div class="info">You will pay on our secure Nomod checkout page. Your plan is confirmed as soon as the payment goes through. The 3.1% gateway charge is non-refundable.</div>';
   h+='<div class="hint">By submitting you agree to our <a href="https://taybmeals.com/faq" target="_blank" rel="noopener">terms</a>. Changes or cancellations must be told before 10:00 AM, otherwise the next day\'s meal is also delivered. No cash on delivery.</div><div class="err" id="submitErr"></div>';
   return h;
 }
+function bnplLink(){ return BNPL[money(fee())] || ''; }
+function payBox(){
+  var p=s.pay, h='';
+  if(p===PAY.bank||p===PAY.cdm){
+    h+='<div class="card"><h3>'+(p===PAY.cdm?'Cash deposit (CDM) or exchange house':'Pay by bank transfer / AANI')+'</h3>'+(p===PAY.cdm?'<div class="hint">Deposit cash at any Mashreq CDM, or go to any exchange house (e.g. Al Ansari Exchange), give them these details and pay in cash as a transfer.</div>':'')+
+      [['Amount','AED '+money(fee())],['Bank',BANK.bank],['Account name',BANK.name],['IBAN',BANK.iban],['Account no. (CDM)',BANK.cdm],['AANI merchant tag',BANK.aani]].map(function(r){return '<div class="copyrow"><span>'+r[0]+'<br><b>'+esc(r[1])+'</b></span>'+(r[0]==='Amount'?'':'<button type="button" class="copy" data-c="'+esc(r[1])+'">Copy</button>')+'</div>';}).join('')+'</div>';
+  }
+  if(p===PAY.botim) h+='<div class="card"><h3>Pay with Botim</h3><div class="hint">At any payment kiosk choose Botim, deposit your cash and pay to our Botim account.</div><div class="copyrow"><span>Amount<br><b>AED '+money(fee())+'</b></span></div><div class="copyrow"><span>Botim number<br><b>+971 52 598 0829</b></span><button type="button" class="copy" data-c="+971525980829">Copy</button></div><div class="copyrow"><span>Name<br><b>MOHAMED MIZWAN</b></span></div></div>';
+  if(p===PAY.tabby||p===PAY.tamara){ var L=bnplLink(), nm=p===PAY.tabby?'Tabby':'Tamara';
+    h+='<div class="card"><h3>Pay with '+nm+'</h3>'+(L?'<div class="hint">Open the secure Nomod page and choose '+nm+' to split your AED '+money(fee())+' into instalments. '+nm+' charges are added on the payment page and are non-refundable.</div><a class="btn p" style="display:block;text-align:center;text-decoration:none" href="'+L+'" target="_blank" rel="noopener">Pay AED '+money(fee())+' with '+nm+'</a>':'<div class="hint">We will send your '+nm+' payment link on WhatsApp shortly.</div>')+'</div>'; }
+  return h;
+}
+function receiptBox(){
+  if(!(s.pay===PAY.bank||s.pay===PAY.cdm||s.pay===PAY.botim||s.pay===PAY.tabby||s.pay===PAY.tamara)) return '';
+  return '<div class="card"><h3>'+(s.receipt?'✅ Receipt received':'Upload your payment receipt')+'</h3><div class="hint">'+(s.receipt?'Thank you! We will verify it and confirm your plan on WhatsApp.':'Paid already? Upload the receipt here. Paying later today or tomorrow? No problem — this page stays open in your browser. Come back any time and upload it here.')+'</div>'+
+    '<label class="drop'+(s.receipt?' has':'')+'" for="rcpt">'+(s.receipt?'✅ '+esc(s.receipt.name)+' — tap to upload another':'📎 Tap to upload a photo or PDF')+'</label><input id="rcpt" type="file" accept="image/*,application/pdf" class="hidden"><div class="err" id="rcptErr"></div></div>';
+}
 function doneView(){
   var card=s.pay===PAY.card, first=(s.name||'').split(' ')[0];
   var msg='Hi Tayb Meals, I have submitted my registration'+(s.name?' ('+s.name+')':'')+'.';
-  return '<div class="done-hero"><div class="big">'+(s.paid||!card?'🎉':'⏳')+'</div><h2>'+(card&&!s.paid?'Checking your payment…':'Registration received!')+'</h2>'+
-    '<p class="lead">Thank you'+(first?', '+esc(first):'')+'! '+(card&&s.paid?'Your payment is received and your plan is confirmed. ':'')+'You will get a confirmation message on WhatsApp. Tap the button below to confirm, then share your building location pin with us.</p></div>'+
-    '<a class="btn wa" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">✅ Confirm on WhatsApp</a>'+
-    '<p class="hint" style="text-align:center;margin-top:14px"><a href="'+THANKS_REDIRECT+'">Read our food safety tips</a></p>';
+  var offline=!card, paidDone=card&&s.paid;
+  var h='<div class="done-hero"><div class="big">'+(paidDone?'🎉':card?'⏳':(s.receipt?'✅':'🎉'))+'</div><h2>'+(card&&!s.paid?'Checking your payment…':'Registration received!')+'</h2>'+
+    '<p class="lead">Thank you'+(first?', '+esc(first):'')+'! '+(paidDone?'Your payment is received and your plan is confirmed. ':'')+(offline&&!s.receipt?'<b>One last step: complete your payment of AED '+money(fee())+'</b> — your plan starts once we receive it. ':'')+'You will get a confirmation message on WhatsApp.</p></div>';
+  if(offline){ h+=payBox()+receiptBox(); }
+  h+='<a class="btn wa" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">✅ Confirm on WhatsApp</a>'+
+    '<div class="card" style="margin-top:14px"><div class="sum"><div class="r"><span>Plan</span><span>'+esc(planName())+'</span></div><div class="r"><span>Start date</span><span>'+esc(niceDate(s.start))+'</span></div><div class="r"><span>Payment</span><span>'+esc((s.pay||'').replace(/ -.*| \(.*/,''))+'</span></div><div class="r"><span>Amount</span><span>AED '+money(card?fee()*1.031:fee())+'</span></div></div></div>'+
+    '<p class="hint" style="text-align:center;margin-top:14px"><a href="'+THANKS_REDIRECT+'">Read our food safety tips</a> · <a href="?new=1">Register another person</a></p>';
+  return h;
 }
-
 /* ================= EVENTS ================= */
 function bind(){
   app.querySelectorAll('[data-g]').forEach(function(g){
@@ -586,6 +607,8 @@ $('chatForm').addEventListener('submit',function(e){
 });
 if(location.hostname==='taybmeals.com'||location.hostname==='www.taybmeals.com'){ /* test flag stays visible during testing */ }
 
+if(s.status==='submitted' && s.step!==7){ s.step=7; }
+if(q.get('new')==='1'){ history.replaceState(null,'',location.pathname); }
 render();
 if(s.step>0 && s.step<7){ $('saveState').textContent='Welcome back — your answers are saved'; }
 sync();
