@@ -2852,3 +2852,15 @@ Data: Search Console (URL-prefix property https://taybmeals.com/, Web). 28-day c
 - SUGGESTED: none new. Backup for 19 Dec or later (Quora) unchanged: https://www.quora.com/unanswered/What-makes-people-in-Dubai-especially-from-the-middle-and-lower-classes-choose-to-stay-despite-the-high-cost-of-living-and-crowded-living-conditions
 - Live check 14 Dec (Chrome): Quora 10 Dec (7000 AED, 4 views, 1 of 18 answers), 11 Dec (2500 AED, 3 views) and 12 Dec (cost of living vs India, 3 views) answers all live, not collapsed.
 - Checked and skipped: no new thread search today (cap reached). expat.com + expatforum.com banned by rule. Reddit can't be opened from here.
+
+## 2026-12-14 — Evening
+- Evening — changed (pushed to main): weekly-review priorities 1 + 3.
+  - kerala-mess-dubai.html: new FAQ "Is there Malayali food delivery in Dubai?" (visible + FAQPage JSON-LD) — Kerala dishes, 110+ areas, delivery included, prices, billed-upfront/cancel wording; contextual links to not-yet-indexed area pages JVC, Al Garhoud, Oud Metha, Al Warqa, Muhaisnah + delivery-timings. Targets "malayali delivery" (~170 impr/28 d, 0 clicks). Title not touched (changed 13 Dec).
+  - north-indian-tiffin-service-dubai.html: new FAQ "Is there a tiffin service near me in Dubai?" (visible + JSON-LD) — links JVC, Dubai Marina, Satwa, Silicon Oasis, Al Rigga, Mirdif + delivery-timings. Targets "tiffin service near me" (284 impr, 2.5%). Title not touched.
+  - Tamil page skipped: it already has a near-me FAQ and links 32 area pages.
+  - Sitemap lastmod 2026-12-14 for both pages.
+- Checks: JSON-LD parses, no new tag errors (only the existing noscript pixel <img>), sitemap parses, diff scan clean.
+- Area pages built: none (all 51 live). Blog post: none (last 2026-12-09; next on or after Wed 16 Dec). Affordability post: none (last 2026-12-12; next on or after Sat 19 Dec).
+- Proposed (PR): none new — PR #8 (monthly mess price page) still waiting.
+- For the GSC task: request indexing for kerala-mess-dubai.html and north-indian-tiffin-service-dubai.html after the area-page queue.
+- Next idea: priority 2 — snippet fix for blog-is-3000-aed (give the answer + number) and save-money-in-dubai-hindi; eat-together post "helping a lonely friend" on/after Wed 16 Dec.
