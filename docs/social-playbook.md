@@ -165,9 +165,14 @@ Same photo never twice in one week; a photo not again within 3 weeks.
 ## Weekly content volume (owner asked, 9 Dec 2026)
 Built day by day by the daily studio (3 a day). Output each week: 21 feed posts (9 reels, 6 carousels/tips, 6 relatable/meme/poll) + 21 matching stories,
 plus 0–3 extra current-affairs posts when something big trends (see below).
-What we need from the owner each week (from the Monday prompts): 8–10 new AI pictures (4:5) and 4–5 AI video
-clips (9:16, 8–10 s). Everything else is built from the existing photo library (reels from stills, carousels,
-text-led meme posts). If fewer arrive, the week is still built — new pictures and clips just get the 8 PM slots.
+CLAUDE MAKES THE PICTURES AND VIDEOS ITSELF (owner, 14 Dec 2026 — replaces "ask the owner for pictures"):
+use the tools signed in in his Chrome — Pomelli (pictures, and now video; no cost), Kling (video), ElevenLabs
+(voice, music). Each week: 8–10 new 4:5 pictures + 4–5 9:16 clips (8–10 s), made from the weekly plan's prompts,
+built from our REAL food photos where possible (Pomelli photoshoot from a real photo, Kling image-to-video).
+Save in Downloads as pomelli_photoshoot_image_4_5_<mmdd>*.png and tayb_video_<mmdd>_<n>.mp4. Don't send the owner
+prompts to make them; only ask him for REAL food photos we don't have (e.g. North Indian tiffin). Pomelli video
+first (no cost), Kling when Pomelli can't do it (watch credits). Same quality gate and AI-people rules.
+Everything else is built from the existing photo library (reels from stills, carousels, text-led meme posts).
 
 ## Extra current-affairs posts (owner, 9 Dec 2026)
 When a big Dubai/UAE or community moment trends (holiday announcement, big match, viral Dubai moment, weather
@@ -283,7 +288,7 @@ Not available: Sora (OpenAI shut it down in 2026). Prices from aitoolsbakery.com
 AI video rules: photorealistic AI people are never presented as real Tayb customers, no names or quotes on them;
 switch on Meta's "AI info" label when posting photorealistic AI video; no logos/brand names in frame;
 no dishes on hold (Chicken 65, Chicken Masala, Prawns Masala, Fish Fry, Egg Roast).
-Owner saves clips in Downloads as tayb_video_<mmdd>_<n>.mp4 (images stay pomelli_photoshoot_image_4_5_<mmdd>*.png).
+Claude saves clips in Downloads as tayb_video_<mmdd>_<n>.mp4 (images pomelli_photoshoot_image_4_5_<mmdd>*.png) — made by Claude in Pomelli/Kling (owner, 14 Dec 2026).
 
 ## Video prompt template (for Veo / Kling)
 "Vertical 9:16, 8 seconds, handheld phone-style, warm evening light. [SCENE]. Close-up of [DISH] in a plain clear
