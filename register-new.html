@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cut">
+<title>Register | Tayb Meals</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#E11936">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<!-- Google Analytics 4 + Google Ads -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TC0PL992N7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TC0PL992N7');
+  gtag('config', 'AW-18529136473');
+</script>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2105430750001737');
+fbq('track', 'PageView');
+</script>
+<style>
+:root{--red:#E11936;--red2:#c3122c;--pink:#F6B6C1;--pink2:#fde8ec;--dark:#2D2D2D;--off:#F4F4F2;--muted:#6b6b6b;--line:#e6e6e2;--ok:#1f8a4c;--card:#fff;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--off);color:var(--dark);line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.25;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:var(--red)}
+.hidden{display:none!important}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{max-width:760px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.top img{height:34px;width:auto}
+.top .ttl{font-family:'Poppins';font-weight:600;font-size:15px;flex:1}
+.top .save{font-size:12px;color:var(--muted);white-space:nowrap}
+.bar{height:4px;background:var(--line)}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),#ff6f85);transition:width .6s var(--ease)}
+
+main{max-width:760px;margin:0 auto;padding:18px 16px 120px}
+.step{animation:in .5s var(--ease) both}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;font-weight:600;color:var(--red);letter-spacing:.08em;text-transform:uppercase}
+.step h2{font-size:24px;margin:4px 0 6px}
+.lead{color:var(--muted);margin:0 0 16px}
+
+.media{border-radius:18px;overflow:hidden;margin:0 0 18px;background:#ddd;position:relative;aspect-ratio:16/8}
+.media img,.media video{width:100%;height:100%;object-fit:cover;display:block}
+.media .cap{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;color:#fff;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+.card h3{font-size:16px;margin-bottom:4px}
+.hint{font-size:13px;color:var(--muted);margin:2px 0 10px}
+.info{background:var(--pink2);border-radius:12px;padding:12px 14px;font-size:14px;margin:0 0 14px}
+.info.ok{background:#e7f5ec;color:#145c32}
+.info.warn{background:#fff4e0;color:#7a4b00}
+.err{color:var(--red2);font-size:13px;margin-top:6px;font-weight:500}
+
+label.f{display:block;font-weight:600;font-size:14px;margin:12px 0 6px}
+label.f .req{color:var(--red)}
+input[type=text],input[type=email],input[type=tel],input[type=date],input[type=url],select,textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;outline:none;transition:border-color .2s,box-shadow .2s;font-size:16px}
+input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0 4px rgba(225,25,54,.1)}
+textarea{min-height:84px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+
+/* choice chips / tiles */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 15px;cursor:pointer;font-weight:500;font-size:14px;transition:all .2s var(--ease);user-select:none}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{position:relative;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:14px;cursor:pointer;transition:all .25s var(--ease);user-select:none}
+.tile:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.06)}
+.tile .t{font-weight:600}
+.tile .s{font-size:12.5px;color:var(--muted)}
+.tile .ic{font-size:24px;line-height:1;margin-bottom:6px}
+.tile.on{border-color:var(--red);background:var(--pink2)}
+.tile.on::after{content:'✓';position:absolute;top:8px;right:10px;width:22px;height:22px;border-radius:50%;background:var(--red);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+
+/* fee */
+.fee{display:flex;align-items:center;justify-content:space-between;background:var(--dark);color:#fff;border-radius:14px;padding:14px 16px;margin:6px 0 14px}
+.fee b{font-family:'Poppins';font-size:22px}
+.fee small{opacity:.75}
+
+/* dishes */
+.mtabs{display:flex;gap:8px;overflow-x:auto;margin-bottom:10px;padding-bottom:2px}
+.dayblock{margin-bottom:16px}
+.dayblock h4{margin:0 0 8px;font-family:'Poppins';font-size:15px;display:flex;align-items:center;gap:8px}
+.dayblock h4 .done{font-size:12px;color:var(--ok);font-family:'Inter';font-weight:600}
+.dishes{display:grid;gap:8px}
+.dish{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:11px 12px;cursor:pointer;transition:all .2s var(--ease)}
+.dish .e{font-size:18px;line-height:1.2}
+.dish .n{font-weight:600;font-size:14px}
+.dish .d{font-size:12.5px;color:var(--muted)}
+.dish .c{font-size:11px;color:#999}
+.dish.on{border-color:var(--red);background:var(--pink2)}
+.vegtoggle{display:flex;gap:8px;margin:0 0 12px}
+
+/* summary */
+.sum .r{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.sum .r span:first-child{color:var(--muted)}
+.sum .r span:last-child{text-align:right;font-weight:500}
+.copyrow{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.copyrow b{word-break:break-all}
+.copy{border:1px solid var(--line);background:#fff;border-radius:8px;padding:4px 10px;font-size:12px;cursor:pointer}
+.drop{border:2px dashed var(--line);border-radius:14px;padding:18px;text-align:center;cursor:pointer;background:#fff}
+.drop.has{border-color:var(--ok);background:#f1faf4}
+
+/* nav */
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:15;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.nav .in{max-width:760px;margin:0 auto;display:flex;gap:10px}
+.btn{border:0;border-radius:12px;padding:14px 18px;font-weight:600;font-size:16px;cursor:pointer;transition:transform .2s var(--ease),background .2s,opacity .2s}
+.btn:active{transform:scale(.98)}
+.btn.p{background:var(--red);color:#fff;flex:1}
+.btn.p:hover{background:var(--red2)}
+.btn.g{background:#fff;border:1.5px solid var(--line)}
+.btn[disabled]{opacity:.6;cursor:default}
+.btn.wa{background:#25D366;color:#fff;display:block;text-align:center;text-decoration:none}
+
+/* chat */
+.chatbtn{position:fixed;right:16px;bottom:88px;z-index:30;background:var(--dark);color:#fff;border:0;border-radius:999px;padding:12px 16px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25);cursor:pointer;display:flex;gap:8px;align-items:center}
+.chatbtn .dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 3px rgba(61,220,132,.25)}
+.chat{position:fixed;right:16px;bottom:88px;z-index:40;width:min(380px,calc(100vw - 32px));height:min(560px,calc(100vh - 140px));background:#fff;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.3);display:flex;flex-direction:column;overflow:hidden;animation:in .35s var(--ease)}
+.chat .h{background:var(--red);color:#fff;padding:12px 14px;display:flex;align-items:center;gap:10px}
+.chat .h b{flex:1;font-family:'Poppins'}
+.chat .h button{background:transparent;border:0;color:#fff;font-size:20px;cursor:pointer}
+.chat .msgs{flex:1;overflow-y:auto;padding:12px;background:var(--off);display:flex;flex-direction:column;gap:8px}
+.chat .m{max-width:85%;padding:9px 12px;border-radius:14px;font-size:14px;white-space:pre-wrap;word-wrap:break-word}
+.chat .m.a{background:#fff;border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px}
+.chat .m.u{background:var(--red);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.chat .m.t{color:var(--muted);font-style:italic;background:transparent;border:0}
+.chat form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+.chat form input{flex:1;padding:11px 12px;font-size:15px}
+.chat form button{background:var(--red);color:#fff;border:0;border-radius:10px;padding:0 14px;font-weight:600;cursor:pointer}
+
+.done-hero{text-align:center;padding:24px 8px}
+.done-hero .big{font-size:56px}
+.lang-info{white-space:pre-line}
+.test-flag{position:fixed;left:12px;bottom:88px;z-index:25;background:#fff4e0;color:#7a4b00;border:1px solid #f0d49a;border-radius:8px;font-size:11px;padding:4px 8px}
+@media(max-width:520px){.chatbtn{padding:10px 13px;font-size:14px;bottom:84px}.chatbtn .lbl{display:none}.chatbtn::after{content:'Help'}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="top"><div class="in"><img src="images/logo.png" alt="Tayb Meals"><div class="ttl">Registration</div><div class="save" id="saveState"></div></div><div class="bar"><i id="prog"></i></div></div>
+<main id="app"></main>
+<div class="nav" id="nav"><div class="in"><button class="btn g" id="back" type="button">Back</button><button class="btn p" id="next" type="button">Continue</button></div></div>
+<button class="chatbtn" id="chatBtn" type="button"><span class="dot"></span><span class="lbl">Need help? Chat</span></button>
+<div class="chat hidden" id="chat">
+  <div class="h"><b>Tayb Meals team</b><button type="button" id="chatX" aria-label="Close">×</button></div>
+  <div class="msgs" id="msgs"></div>
+  <form id="chatForm"><input id="chatIn" type="text" autocomplete="off" placeholder="Type your question..."><button type="submit">Send</button></form>
+</div>
+<div class="test-flag" id="testFlag">TEST FORM</div>
+
+<script src="register/dishes.js"></script>
+<script src="register/fixed.js"></script>
+<script>
+(function(){
+'use strict';
+/* ================= CONFIG ================= */
+var API = 'https://europe-west1-tayb-app.cloudfunctions.net/webreg';
+var CHECKOUT = 'https://tayb-ai.mmizwan.workers.dev';
+var WA = '971582871967';
+var MIN_START = '2026-12-12';          // earliest start date (same as the Paperform rule)
+var THANKS_REDIRECT = 'https://tayb-food-safety.pages.dev/';
+var STORE = 'tayb_reg_v1';
+var DAYS = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+var WEEK = DAYS.slice(0,6);
+var MEALS = ['Breakfast','Lunch','Dinner'];
+var SUN_L = 'Sunday Lunch (Optional) +AED30/M', SUN_D = 'Sunday Dinner (Optional) +AED50/M';
+var PAY = {
+  card:  'Pay now - online (credit/debit card)',
+  bank:  'Bank transfer',
+  cdm:   'Cash payment (cash deposit CDM)',
+  botim: 'Botim - pay cash at a payment kiosk (Botim wallet)',
+  tabby: 'Tabby - pay in installments (payment link sent on WhatsApp)',
+  tamara:'Tamara - pay in installments (payment link sent on WhatsApp)'
+};
+var BANK = { bank:'Mashreq Bank', name:'Tayb Meals for Purchasing Through Catalogue Service', iban:'AE180330000019102142319', cdm:'019102142319', aani:'XI776SO' };
+var MEDIA = { // pictures / GIFs / videos per step (swap any time)
+  0: { video:'images/video/family-sharing-food.mp4', poster:'images/video/family-sharing-food.jpg', cap:'Homestyle meals, delivered daily. Food is better when it\'s shared.' },
+  1: { img:'images/hero-meal.jpg', cap:'Breakfast & lunch come together in the morning, dinner in the evening.' },
+  2: { img:'images/weekly-menu-spread.jpg' },
+  3: { img:'images/eat-together/roommates.jpg' },
+  4: { img:'images/dubai-delivery.svg' },
+  5: { img:'images/menu-variety-white.jpg' },
+  6: { img:'images/meal-spread-white.jpg' }
+};
+var LANGS = ['English','Malayalam','Tamil','Telugu','Hindi','Arabic'];
+var LANG_INFO = {
+  Hindi: '📅 अपने डिलीवरी के दिन और भोजन चुनें, फिर सबमिट करें। प्लान की फीस वही रहती है – आपको हमेशा 26 डिलीवरी दिन मिलते हैं।\n🟢 रजिस्ट्रेशन के बाद आपको WhatsApp पर ऑर्डर कन्फर्मेशन मैसेज मिलेगा।\nप्लान (VAT सहित): दिन में 1 भोजन AED 208.95 · 2 भोजन AED 359 · 3 भोजन AED 459।\n🚚 डिलीवरी: नाश्ता और लंच सुबह एक साथ आते हैं। डिनर शाम को आता है।\n💳 भुगतान पहले करें; पेमेंट मिलने पर आपका प्लान शुरू होगा। कैंसल करने पर बचे हुए भोजन का पैसा 48 घंटे में लौटाया जाता है। मेन्यू बदलने या कैंसल करने की जानकारी सुबह 10:00 बजे से पहले दें। कार्ड पेमेंट पर 3.1% गेटवे चार्ज लगता है। बैंक ट्रांसफर, CDM, एक्सचेंज हाउस या Botim पर कोई अतिरिक्त चार्ज नहीं।\n🚫 कैश ऑन डिलीवरी नहीं है।\n⏰ डिलीवरी का समय अनुमानित है और ट्रैफिक व इलाके के अनुसार बदल सकता है।',
+  Tamil: '📅 உங்கள் டெலிவரி நாட்கள் மற்றும் உணவுகளைத் தேர்ந்தெடுத்து சமர்ப்பிக்கவும். திட்டக் கட்டணம் மாறாது – எப்போதும் 26 டெலிவரி நாட்கள் கிடைக்கும்.\n🟢 பதிவுக்குப் பிறகு உங்கள் WhatsApp-க்கு ஆர்டர் உறுதிப்படுத்தும் செய்தி வரும்.\nதிட்டங்கள் (VAT உட்பட): ஒரு நாளைக்கு 1 உணவு AED 208.95 · 2 உணவுகள் AED 359 · 3 உணவுகள் AED 459.\n🚚 டெலிவரி: காலை உணவும் மதிய உணவும் காலையில் ஒன்றாக வரும். இரவு உணவு மாலையில் வரும்.\n💳 முன்கூட்டியே பணம் செலுத்துங்கள்; பணம் கிடைத்ததும் உங்கள் திட்டம் தொடங்கும். ரத்து செய்தால் பயன்படுத்தாத உணவுகளுக்கான தொகை 48 மணி நேரத்திற்குள் திருப்பித் தரப்படும். மெனு மாற்றம் அல்லது ரத்து காலை 10:00 மணிக்கு முன் தெரிவிக்கவும். கார்டு கட்டணத்திற்கு 3.1% கேட்வே கட்டணம் உண்டு. வங்கி பரிமாற்றம், CDM, எக்ஸ்சேஞ்ச் ஹவுஸ் அல்லது Botim-க்கு கூடுதல் கட்டணம் இல்லை.\n🚫 டெலிவரியில் பணம் வாங்கப்படாது.\n⏰ டெலிவரி நேரம் தோராயமானது; போக்குவரத்து மற்றும் பகுதியைப் பொறுத்து மாறலாம்.',
+  Malayalam: '📅 നിങ്ങളുടെ ഡെലിവറി ദിവസങ്ങളും ഭക്ഷണവും തിരഞ്ഞെടുത്ത് സമർപ്പിക്കുക. പ്ലാൻ ഫീസ് മാറില്ല – എപ്പോഴും 26 ഡെലിവറി ദിവസങ്ങൾ ലഭിക്കും.\n🟢 രജിസ്ട്രേഷനു ശേഷം നിങ്ങളുടെ WhatsApp-ൽ ഓർഡർ സ്ഥിരീകരണ സന്ദേശം ലഭിക്കും.\nപ്ലാനുകൾ (VAT ഉൾപ്പെടെ): ദിവസം 1 ഭക്ഷണം AED 208.95 · 2 ഭക്ഷണം AED 359 · 3 ഭക്ഷണം AED 459.\n🚚 ഡെലിവറി: പ്രഭാതഭക്ഷണവും ഉച്ചഭക്ഷണവും രാവിലെ ഒരുമിച്ച് എത്തും. അത്താഴം വൈകുന്നേരം എത്തും.\n💳 മുൻകൂട്ടി പണമടയ്ക്കുക; പണം ലഭിച്ചാൽ നിങ്ങളുടെ പ്ലാൻ തുടങ്ങും. റദ്ദാക്കിയാൽ ഉപയോഗിക്കാത്ത ഭക്ഷണത്തിന്റെ തുക 48 മണിക്കൂറിനുള്ളിൽ തിരികെ നൽകും. മെനു മാറ്റമോ റദ്ദാക്കലോ രാവിലെ 10:00 ന് മുമ്പ് അറിയിക്കുക. കാർഡ് പേയ്‌മെന്റിന് 3.1% ഗേറ്റ്‌വേ ചാർജ് ഉണ്ട്. ബാങ്ക് ട്രാൻസ്ഫർ, CDM, എക്സ്ചേഞ്ച് ഹൗസ്, Botim എന്നിവയ്ക്ക് അധിക ചാർജ് ഇല്ല.\n🚫 ഡെലിവറിയിൽ പണം വാങ്ങില്ല.\n⏰ ഡെലിവറി സമയം ഏകദേശമാണ്; ട്രാഫിക്കും സ്ഥലവും അനുസരിച്ച് മാറാം.',
+  Telugu: '📅 మీ డెలివరీ రోజులు మరియు భోజనాలను ఎంచుకుని సమర్పించండి. ప్లాన్ ఫీజు మారదు – ఎల్లప్పుడూ 26 డెలివరీ రోజులు లభిస్తాయి.\n🟢 రిజిస్ట్రేషన్ తర్వాత మీ WhatsAppకు ఆర్డర్ నిర్ధారణ సందేశం వస్తుంది.\nప్లాన్లు (VAT తో సహా): రోజుకు 1 భోజనం AED 208.95 · 2 భోజనాలు AED 359 · 3 భోజనాలు AED 459.\n🚚 డెలివరీ: ఉదయం భోజనం మరియు మధ్యాహ్న భోజనం ఉదయం కలిపి వస్తాయి. రాత్రి భోజనం సాయంత్రం వస్తుంది.\n💳 ముందుగానే చెల్లించండి; చెల్లింపు అందిన తర్వాత మీ ప్లాన్ మొదలవుతుంది. రద్దు చేస్తే వాడని భోజనాల మొత్తం 48 గంటల్లో తిరిగి ఇవ్వబడుతుంది. మెనూ మార్పు లేదా రద్దు ఉదయం 10:00 గంటలకు ముందే తెలియజేయండి. కార్డ్ చెల్లింపుకు 3.1% గేట్‌వే ఛార్జ్ ఉంటుంది. బ్యాంక్ ట్రాన్స్‌ఫర్, CDM, ఎక్స్ఛేంజ్ హౌస్ లేదా Botimకు అదనపు ఛార్జ్ లేదు.\n🚫 డెలివరీలో నగదు తీసుకోము.\n⏰ డెలివరీ సమయం సుమారుగా ఉంటుంది; ట్రాఫిక్ మరియు ప్రదేశాన్ని బట్టి మారవచ్చు.',
+  Arabic: '📅 اختر أيام التوصيل والوجبات ثم أرسل النموذج. رسوم الخطة لا تتغير – دائماً 26 يوم توصيل.\n🟢 بعد التسجيل ستصلك رسالة تأكيد الطلب على واتساب.\nالخطط (شاملة ضريبة القيمة المضافة): وجبة واحدة يومياً 208.95 درهم · وجبتان 359 درهم · 3 وجبات 459 درهم.\n🚚 التوصيل: وجبتا الفطور والغداء تصلان معاً في الصباح، والعشاء يصل في المساء.\n💳 ادفع مقدماً؛ تبدأ خطتك بعد استلام الدفع. عند الإلغاء تُعاد قيمة الوجبات غير المستخدمة خلال 48 ساعة. أبلغنا بتغيير القائمة أو الإلغاء قبل الساعة 10:00 صباحاً. الدفع بالبطاقة عليه رسوم بوابة 3.1%. لا رسوم إضافية على التحويل البنكي أو CDM أو بيت الصرافة أو Botim.\n🚫 لا يوجد دفع نقدي عند التوصيل.\n⏰ أوقات التوصيل تقريبية وقد تتغير حسب الازدحام والموقع.'
+};
+var HEARD = ['Instagram / Facebook','Google search','Friend or colleague','WhatsApp group','Flyer / poster','Saw our delivery in my building'];
+var DROPS = ['Inside my room','Outside my room','Security desk'];
+var FIXED_KEYS = { 'Kerala':'kerala', 'South Indian':'southindian', 'North Indian':'northindian' };
+var STEPS = ['Welcome','Your plan','Schedule','Your details','Address','Menu','Payment','Done'];
+
+/* ================= STATE ================= */
+function rid(){ var c='abcdefghijkmnpqrstuvwxyz23456789',s='W'; for(var i=0;i<15;i++) s+=c[Math.floor(Math.random()*c.length)]; return s; }
+function load(){ try { return JSON.parse(localStorage.getItem(STORE)||'null'); } catch(e){ return null; } }
+var q = new URLSearchParams(location.search);
+var s = load();
+if (!s || s.status === 'submitted' && !q.get('paid')) {
+  var keepChat = s && s.chat;
+  s = { id: rid(), step: 0, maxStep: 0, lang:'English', meals:[], start:'', menuType:'', days: WEEK.slice(), fixedStyle:'', northSun:'',
+        name:'', email:'', contact:'', whatsapp:'', flat:'', building:'', area:'', maps:'', drop:'', multi:'No',
+        dFlat:'', dBuilding:'', dArea:'', dMaps:'', sFlat:'', sBuilding:'', sArea:'', sMaps:'', notes:'', heard:'',
+        picks:{}, ack:false, pay:'', receipt:null, src:'', status:'partial', veg:false, mealTab:'', chat: [] };
+}
+var srcParam = q.get('src') || q.get('utm_source') || '';
+if (srcParam) s.src = srcParam;
+if (!s.src) s.src = document.referrer && !/taybmeals\.com/.test(document.referrer) ? 'ref:' + (document.referrer.split('/')[2]||'') : (s.src || 'direct');
+if (q.get('rid') && q.get('rid') !== s.id) { /* came back from Nomod on another device: keep id from URL */ s.id = q.get('rid'); }
+function persist(){ try { localStorage.setItem(STORE, JSON.stringify(s)); } catch(e){} }
+
+/* ================= HELPERS ================= */
+var $ = function(id){ return document.getElementById(id); };
+function esc(t){ return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+function has(a,v){ return a.indexOf(v) !== -1; }
+function toggle(a,v){ var i=a.indexOf(v); if(i===-1) a.push(v); else a.splice(i,1); return a; }
+function dubaiNow(){ var p = new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Dubai',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hour12:false}).formatToParts(new Date()); var o={}; p.forEach(function(x){o[x.type]=x.value;}); return { date: o.year+'-'+o.month+'-'+o.day, hour: +o.hour }; }
+function addDays(iso,n){ var d=new Date(iso+'T00:00:00Z'); d.setUTCDate(d.getUTCDate()+n); return d.toISOString().slice(0,10); }
+function diffDays(a,b){ return Math.round((new Date(a+'T00:00:00Z')-new Date(b+'T00:00:00Z'))/864e5); }
+function weekday(iso){ return DAYS[(new Date(iso+'T00:00:00Z').getUTCDay()+6)%7]; }
+function niceDate(iso){ if(!iso) return ''; var d=new Date(iso+'T00:00:00Z'); return d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}); }
+function ddmmyyyy(iso){ return iso ? iso.slice(8,10)+'-'+iso.slice(5,7)+'-'+iso.slice(0,4) : ''; }
+function phoneNorm(v){ var d=String(v||'').replace(/\D/g,''); if(!d) return ''; if(d.indexOf('00')===0) d=d.slice(2); if(d.length===10 && d[0]==='0') d='971'+d.slice(1); else if(d.length===9 && d[0]==='5') d='971'+d; return d; }
+function money(n){ return (Math.round(n*100)/100).toFixed(2).replace(/\.00$/,''); }
+
+/* ===== plan fee: same formula as the Paperform calculation ===== */
+function fee(){
+  var m=s.meals, d=s.days;
+  var b=has(m,'Breakfast')?1:0, l=has(m,'Lunch')?1:0, dn=has(m,'Dinner')?1:0, n=b+l+dn;
+  var sl=has(m,SUN_L)?1:0, sd=has(m,SUN_D)?1:0, ticked=sl+sd, sunDay=has(d,'Sunday');
+  var autoS = ticked>0 ? ticked : (l+dn>0 ? l+dn : 1);
+  var custFee = n===1 ? (autoS>=2?233.95:208.95) : n===2 ? 359 : n>=3 ? 459 : 0;
+  var stdFee = n===1 ? (ticked===0?208.95:ticked===1?238.95:258.95) : n===2 ? (ticked===0?359:ticked===1?389:409) : n>=3 ? (ticked===0?459:ticked===1?489:509) : 0;
+  var wk=0; WEEK.forEach(function(x){ if(has(d,x)) wk++; });
+  var base = n===1?208.95:n===2?359:n>=3?459:0;
+  var fee7 = base + (autoS>=2?50:30);
+  return sunDay ? (wk===6 ? fee7 : custFee) : stdFee;
+}
+/* ===== start date rule: same as the Paperform "Start date check" ===== */
+function startCheck(){
+  if(!s.start) return 'Please choose your start date.';
+  var now=dubaiNow(), cut = now.hour<12 ? 1 : 2, d = diffDays(s.start, now.date);
+  if (s.start < MIN_START) return 'The earliest start date is ' + niceDate(MIN_START) + '. Please choose that date or later.';
+  if (weekday(s.start)==='Sunday') return 'Service cannot start on a Sunday. Please choose Monday or a later date.';
+  if (d < cut) return cut===1 ? 'Earliest start is tomorrow. Please choose tomorrow or a later date.' : 'It is after 12 PM - the earliest start is the day after tomorrow. Please choose a later date.';
+  return '';
+}
+function earliest(){ var now=dubaiNow(), e=addDays(now.date, now.hour<12?1:2); if(e<MIN_START) e=MIN_START; if(weekday(e)==='Sunday') e=addDays(e,1); return e; }
+function mealCount(){ return MEALS.filter(function(m){return has(s.meals,m);}).length; }
+function planName(){ var n=mealCount(); return n ? n+' meal'+(n>1?'s':'')+' a day' : ''; }
+function fieldKey(day,meal){ return day.toLowerCase()+'_'+meal.toLowerCase(); }
+/* which dish questions are shown (Paperform visibility rules) */
+function dishFields(){
+  if (s.menuType!=='Custom Menu') return [];
+  var out=[];
+  MEALS.forEach(function(meal){ if(!has(s.meals,meal)) return; WEEK.forEach(function(day){ if(has(s.days,day)) out.push({day:day,meal:meal,key:fieldKey(day,meal)}); }); });
+  if (has(s.meals,SUN_L) || (has(s.days,'Sunday') && has(s.meals,'Lunch'))) out.push({day:'Sunday',meal:'Lunch',key:'sunday_lunch'});
+  if (has(s.meals,SUN_D) || (has(s.days,'Sunday') && has(s.meals,'Dinner'))) out.push({day:'Sunday',meal:'Dinner',key:'sunday_dinner'});
+  return out;
+}
+function wantsSunday(){ return has(s.meals,SUN_L)||has(s.meals,SUN_D)||has(s.days,'Sunday'); }
+function needsAck(){ return Object.keys(s.picks).some(function(k){ return dishFields().some(function(f){return f.key===k;}) && /PROTEIN BOX|DIET BOX/.test(s.picks[k]); }); }
+function parseDish(o){ var m=o.match(/^(\S+)\s+\*\*(.+?)\*\*\s+-\s+(.*)\s+-\s+\*\*(.+?)\*\*$/); return m ? {e:m[1],n:m[2],d:m[3],c:m[4],veg:m[1]==='🥦'} : {e:'',n:o,d:'',c:'',veg:false}; }
+function cap(t){ return t.toLowerCase().replace(/\b\w/g,function(c){return c.toUpperCase();}); }
+
+/* ================= SERVER SYNC (auto-save, partials, analytics) ================= */
+var saveT=null, lastSent='';
+function payload(){ var c={}; for(var k in s){ if(k!=='chat') c[k]=s[k]; } c.fee=fee(); c.planName=planName(); return c; }
+function sync(now){
+  persist();
+  clearTimeout(saveT);
+  saveT=setTimeout(function(){
+    var body=JSON.stringify({ action:'save', id:s.id, data:payload() });
+    if(body===lastSent) return; lastSent=body;
+    $('saveState').textContent='Saving…';
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true})
+      .then(function(r){ $('saveState').textContent = r.ok ? 'Saved ✓' : 'Saved on this device'; })
+      .catch(function(){ $('saveState').textContent='Saved on this device'; });
+  }, now?0:1200);
+}
+function track(ev,params){ try{ gtag('event',ev,params||{}); }catch(e){} }
+
+/* ================= RENDER ================= */
+var app=$('app');
+function media(i){ var m=MEDIA[i]; if(!m) return ''; var inner = m.video ? '<video autoplay muted loop playsinline preload="metadata" poster="'+esc(m.poster||'')+'"><source src="'+esc(m.video)+'" type="video/mp4"></video>' : '<img src="'+esc(m.img)+'" alt="" loading="lazy">'; return '<div class="media">'+inner+(m.cap?'<div class="cap">'+esc(m.cap)+'</div>':'')+'</div>'; }
+function chipGroup(id,opts,val,multi){ return '<div class="chips" data-g="'+id+'">'+opts.map(function(o){ var on = multi ? has(val,o) : val===o; return '<button type="button" class="chip'+(on?' on':'')+'" data-v="'+esc(o)+'">'+esc(o)+'</button>'; }).join('')+'</div>'; }
+function input(id,label,type,req,ph,hint){ return '<label class="f" for="'+id+'">'+esc(label)+(req?' <span class="req">*</span>':'')+'</label>'+(hint?'<div class="hint">'+esc(hint)+'</div>':'')+'<input id="'+id+'" data-k="'+id+'" type="'+type+'" value="'+esc(s[id])+'" placeholder="'+esc(ph||'')+'"'+(type==='tel'?' inputmode="tel" autocomplete="tel"':'')+(id==='name'?' autocomplete="name"':'')+(id==='email'?' autocomplete="email"':'')+'>'; }
+var errors={};
+function errBox(k){ return errors[k] ? '<div class="err">'+esc(errors[k])+'</div>' : ''; }
+
+function render(){
+  var st=s.step;
+  $('prog').style.width = Math.round(st/(STEPS.length-1)*100)+'%';
+  $('back').style.visibility = st>0 && st<7 ? 'visible':'hidden';
+  $('nav').classList.toggle('hidden', st===7);
+  $('next').textContent = st===0 ? "Let's start" : st===6 ? (s.pay===PAY.card ? 'Pay AED '+money(fee()*1.031)+' securely' : 'Submit registration') : 'Continue';
+  var h='';
+  if(st===0){
+    h += '<div class="step">'+media(0)+'<div class="eyebrow">Tayb Meals</div><h2>Your monthly meal plan in a few taps</h2>'+
+      '<p class="lead">Choose your meals, days and dishes. Your answers are saved as you go, so you can come back any time and continue.</p>'+
+      '<div class="card"><h3>Plans (VAT included)</h3><div class="sum">'+
+      '<div class="r"><span>1 meal a day</span><span>AED 208.95</span></div><div class="r"><span>2 meals a day</span><span>AED 359</span></div><div class="r"><span>3 meals a day</span><span>AED 459</span></div></div>'+
+      '<div class="hint" style="margin-top:10px">26 delivery days · Delivery included · Breakfast and Lunch come together in the morning, Dinner in the evening. After registration you get a confirmation message on WhatsApp.</div></div>'+
+      '<div class="card"><h3>Preferred language for verbal communication</h3><div class="hint">Choose Hindi, Tamil, Malayalam, Telugu or Arabic to see the key instructions in your language.</div>'+chipGroup('lang',LANGS,s.lang,false)+
+      (LANG_INFO[s.lang]?'<div class="info lang-info" style="margin-top:12px" dir="'+(s.lang==='Arabic'?'rtl':'ltr')+'">'+esc(LANG_INFO[s.lang])+'</div>':'')+'</div></div>';
+  }
+  if(st===1){
+    var tiles=[['Breakfast','🍳','Morning delivery'],['Lunch','🍛','Comes with breakfast, in the morning'],['Dinner','🍲','Evening delivery'],[SUN_L,'☀️','Sunday lunch +AED 30/month'],[SUN_D,'🌙','Sunday dinner +AED 50/month']];
+    h += '<div class="step">'+media(1)+'<div class="eyebrow">Step 1 of 6</div><h2>Which meals would you like?</h2><p class="lead">Pick one, two or all three. Only menus for the meals you pick will show.</p>'+
+      '<div class="tiles" data-g="meals">'+tiles.map(function(t){ return '<div class="tile'+(has(s.meals,t[0])?' on':'')+'" data-v="'+esc(t[0])+'" role="button" tabindex="0"><div class="ic">'+t[1]+'</div><div class="t">'+esc(t[0].replace(' (Optional) +AED30/M','').replace(' (Optional) +AED50/M',''))+'</div><div class="s">'+esc(t[2])+'</div></div>'; }).join('')+'</div>'+errBox('meals')+
+      '<div class="fee" style="margin-top:16px"><div><small>Your monthly plan fee</small><br><b>AED '+money(fee())+'</b></div><small>'+esc(planName()||'Pick your meals')+'<br>26 delivery days</small></div></div>';
+  }
+  if(st===2){
+    var e=earliest(), chk=s.start?startCheck():'';
+    h += '<div class="step">'+media(2)+'<div class="eyebrow">Step 2 of 6</div><h2>When should we start?</h2>'+
+      '<div class="card"><label class="f" for="start">Start my service from <span class="req">*</span></label><div class="hint">Order before 12 PM: delivery can start from tomorrow. After 12 PM: from the day after tomorrow. Service cannot start on a Sunday. Earliest: '+esc(niceDate(e))+'.</div>'+
+      '<input id="start" data-k="start" type="date" min="'+e+'" value="'+esc(s.start)+'">'+(s.start? (chk?'<div class="err">'+esc(chk)+'</div>':'<div class="info ok" style="margin-top:10px">✅ Start date OK — '+esc(niceDate(s.start))+'</div>'):'')+errBox('start')+'</div>'+
+      '<div class="card"><h3>How would you like to choose your menu? <span class="req" style="color:var(--red)">*</span></h3><div class="hint">Custom Menu: pick your dishes day by day. Fixed Menu: a ready-made weekly menu in your favourite style, so checkout is faster. The plan fee is the same.</div>'+
+      '<div class="tiles" data-g="menuType">'+[['Custom Menu','🧑‍🍳','Pick dishes day by day'],['Fixed Menu','📋','Ready-made weekly menu']].map(function(t){ return '<div class="tile'+(s.menuType===t[0]?' on':'')+'" data-v="'+t[0]+'" role="button" tabindex="0"><div class="ic">'+t[1]+'</div><div class="t">'+t[0]+'</div><div class="s">'+t[2]+'</div></div>'; }).join('')+'</div>'+errBox('menuType')+
+      (s.menuType==='Fixed Menu'?'<label class="f">Choose your fixed menu style <span class="req">*</span></label>'+chipGroup('fixedStyle',['Kerala','South Indian','North Indian'],s.fixedStyle,false)+errBox('fixedStyle'):'')+'</div>'+
+      ('<div class="card"><h3>Delivery days</h3><div class="hint">Untick any day you do not want (min 4 days). You always get 26 delivery days. Swap a weekday for Sunday: same fee (1 time plan +AED 25 if Lunch & Dinner on Sunday). All 7 days: Sunday is extra, +AED 30 (1 meal) or +AED 50 (Lunch & Dinner).</div>'+chipGroup('days',DAYS,s.days,true)+errBox('days')+'</div>')+
+      '<div class="fee"><div><small>Your monthly plan fee</small><br><b>AED '+money(fee())+'</b></div><small>'+esc(planName())+'</small></div></div>';
+  }
+  if(st===3){
+    h += '<div class="step">'+media(3)+'<div class="eyebrow">Step 3 of 6</div><h2>Your details</h2><p class="lead">We send your order confirmation and updates on WhatsApp.</p><div class="card">'+
+      input('name','Name','text',true,'Your full name')+errBox('name')+
+      input('email','Email','email',true,'you@example.com','For order confirmations and receipts.')+errBox('email')+
+      '<div class="row2"><div>'+input('contact','Contact Number','tel',true,'05X XXX XXXX','Your mobile number for all future communication.')+errBox('contact')+'</div><div>'+input('whatsapp','WhatsApp Number','tel',false,'If different','If different from contact number.')+'</div></div></div></div>';
+  }
+  if(st===4){
+    var needD = s.multi==='Yes' && has(s.meals,'Dinner'), needS = s.multi==='Yes' && wantsSunday();
+    h += '<div class="step">'+media(4)+'<div class="eyebrow">Step 4 of 6</div><h2>Where do we deliver?</h2><div class="card">'+
+      '<div class="row2"><div>'+input('flat','Flat/Room Number','text',true,'e.g. 406')+errBox('flat')+'</div><div>'+input('building','Building Name','text',true,'Your building name')+errBox('building')+'</div></div>'+
+      input('area','Area / City','text',true,'e.g. Discovery Gardens')+errBox('area')+
+      input('maps','Google Maps Location','url',false,'Paste your Google Maps link','Optional. Open Google Maps, find your building, tap Share, then Copy link and paste it here.')+
+      '<label class="f">Drop My Food Delivery <span class="req">*</span></label>'+chipGroup('drop',DROPS,s.drop,false)+errBox('drop')+
+      '<label class="f">Do you need delivery to more than one address?</label><div class="hint">Keep No if all deliveries go to the address above. Choose Yes only if dinner or Sunday goes to a different address.</div>'+chipGroup('multi',['No','Yes'],s.multi,false)+'</div>'+
+      (needD?'<div class="card"><h3>🍽️ Dinner Address (Optional)</h3><div class="row2"><div>'+input('dFlat','Flat/Room','text',false)+'</div><div>'+input('dBuilding','Building Name','text',false)+'</div></div>'+input('dArea','Area / City','text',false)+input('dMaps','Google Maps Location','url',false)+'</div>':'')+
+      (needS?'<div class="card"><h3>📅 Sunday Address (Optional)</h3><div class="row2"><div>'+input('sFlat','Flat/Room','text',false)+'</div><div>'+input('sBuilding','Building Name','text',false)+'</div></div>'+input('sArea','Area / City','text',false)+input('sMaps','Google Maps Location','url',false)+'</div>':'')+
+      '<div class="card"><label class="f" for="notes">Special notes (timings / instructions)</label><div class="hint">Optional. Delivery times are confirmed by our delivery team and may vary by area and building. Breakfast and lunch come together in the morning; dinner in the evening.</div><textarea id="notes" data-k="notes" placeholder="e.g. leave at security">'+esc(s.notes)+'</textarea>'+
+      '<label class="f" for="heard">How did you hear about us? <span class="req">*</span></label><select id="heard" data-k="heard"><option value="">Choose one</option>'+HEARD.map(function(o){return '<option'+(s.heard===o?' selected':'')+'>'+esc(o)+'</option>';}).join('')+'</select>'+errBox('heard')+'</div>'+
+      '<div class="info warn">⚠ Delivery times are confirmed by our delivery team and all timings are approximate. They may vary with traffic and road conditions. Breakfast and Lunch are delivered together in the morning – there is no afternoon delivery. Dinner is delivered in the evening.</div></div>';
+  }
+  if(st===5){ h += '<div class="step">'+media(5)+'<div class="eyebrow">Step 5 of 6</div>'+(s.menuType==='Fixed Menu'?fixedView():customView())+'</div>'; }
+  if(st===6){ h += '<div class="step">'+payView()+'</div>'; }
+  if(st===7){ h += '<div class="step">'+doneView()+'</div>'; }
+  app.innerHTML=h;
+  bind();
+}
+
+function customView(){
+  var fs=dishFields(); var meals=[]; fs.forEach(function(f){ var k=f.day==='Sunday'?'Sunday':f.meal; if(meals.indexOf(k)===-1) meals.push(k); });
+  if(!s.mealTab || meals.indexOf(s.mealTab)===-1) s.mealTab=meals[0]||'';
+  var doneCount=fs.filter(function(f){return s.picks[f.key];}).length;
+  var h='<h2>Choose your dishes</h2><p class="lead">'+doneCount+' of '+fs.length+' picked. 🥦 = Veg, 🍗 = Non-Veg.</p>'+
+    '<div class="mtabs">'+meals.map(function(m){ var n=fs.filter(function(f){return (f.day==='Sunday'?'Sunday':f.meal)===m;}); var d=n.filter(function(f){return s.picks[f.key];}).length; return '<button type="button" class="chip'+(s.mealTab===m?' on':'')+'" data-tab="'+m+'">'+m+' '+d+'/'+n.length+'</button>'; }).join('')+'</div>'+
+    '<div class="vegtoggle"><button type="button" class="chip'+(s.veg?' on':'')+'" id="vegOnly">🥦 Veg only</button></div>';
+  var inTab=fs.filter(function(f){ return (f.day==='Sunday'?'Sunday':f.meal)===s.mealTab; });
+  if(!s.dayTab || !inTab.some(function(f){return f.key===s.dayTab;})){ var firstOpen=inTab.filter(function(f){return !s.picks[f.key];})[0]; s.dayTab=(firstOpen||inTab[0]||{}).key||''; }
+  if(inTab.length>1) h+='<div class="mtabs">'+inTab.map(function(f){ var ok=!!s.picks[f.key]; return '<button type="button" class="chip'+(s.dayTab===f.key?' on':'')+'" data-day="'+f.key+'">'+(ok?'✓ ':'')+(f.day==='Sunday'?'Sunday '+f.meal:f.day.slice(0,3))+'</button>'; }).join('')+'</div>';
+  inTab.filter(function(f){ return f.key===s.dayTab; }).forEach(function(f){
+    var opts=(window.TAYB_DISHES[f.key]||[]);
+    var picked=s.picks[f.key];
+    h+='<div class="dayblock" id="blk-'+f.key+'"><h4>'+(f.day==='Sunday'?'Sunday '+f.meal+' (Optional)':f.day+' '+f.meal)+(picked?' <span class="done">✓ '+esc(cap(parseDish(picked).n))+'</span>':'')+'</h4>'+errBox(f.key)+'<div class="dishes">'+
+      opts.map(function(o,i){ var d=parseDish(o); if(s.veg && !d.veg && picked!==o) return ''; return '<div class="dish'+(picked===o?' on':'')+'" data-f="'+f.key+'" data-i="'+i+'" role="button" tabindex="0"><div class="e">'+d.e+'</div><div><div class="n">'+esc(cap(d.n))+'</div><div class="d">'+esc(d.d)+'</div><div class="c">'+esc(d.c)+'</div></div></div>'; }).join('')+'</div></div>';
+  });
+  if(needsAck()) h+='<div class="card"><h3>⚠️ IMPORTANT – Diet Box / Protein Box</h3><div class="hint">Cooked without oil (boiled only). Keep it in the fridge immediately after you receive it, or eat it right away. Otherwise the food can spoil.</div>'+chipGroup('ack',['✅ I understand – I will refrigerate it immediately'],s.ack?'✅ I understand – I will refrigerate it immediately':'',false)+errBox('ack')+'</div>';
+  return h;
+}
+function fixedView(){
+  var key=FIXED_KEYS[s.fixedStyle]; var F=window.TAYB_FIXED&&window.TAYB_FIXED[key];
+  var h='<h2>Your '+esc(s.fixedStyle)+' fixed menu</h2><p class="lead">View only. Same plan fee. Only the meals you picked are delivered.</p>';
+  if(F){ F.days.forEach(function(d){ var ms=d.meals.filter(function(m){return has(s.meals,m.label);}); if(!ms.length) return; h+='<div class="card"><h3>'+esc(d.name)+' <span class="hint" style="display:inline">· '+esc(d.tag||'')+'</span></h3>'+ms.map(function(m){ return '<div class="sum"><div class="r"><span>'+esc(m.label)+'</span><span>'+(m.vnv==='Veg'?'🥦 ':'🍗 ')+esc(m.dish)+'</span></div></div><div class="hint">'+esc(m.sub)+'</div>'; }).join('')+'</div>'; });
+    if(F.addon && wantsSunday()) h+='<div class="info">'+F.addon+'</div>'; }
+  if(s.fixedStyle==='North Indian' && wantsSunday()) h+='<div class="card"><h3>Sunday add-on: choose your biriyani <span class="req" style="color:var(--red)">*</span></h3>'+chipGroup('northSun',['Chicken Biriyani','Veg Biriyani'],s.northSun,false)+errBox('northSun')+'</div>';
+  return h;
+}
+function payView(){
+  var f=fee(), card=s.pay===PAY.card, tot=card? f*1.031 : f;
+  var rows=[['Name',s.name],['Plan',planName()+' · '+s.meals.map(function(m){return m.replace(' (Optional) +AED30/M','').replace(' (Optional) +AED50/M','');}).join(', ')],['Start date',niceDate(s.start)],['Menu',s.menuType+(s.menuType==='Fixed Menu'?' · '+s.fixedStyle:'')],['Delivery days',s.days.join(', ')],['Address',[s.flat,s.building,s.area].filter(Boolean).join(', ')],['Duration','26 delivery days'],['Plan fee','AED '+money(f)]];
+  if(card) rows.push(['Card gateway charge (3.1%)','AED '+money(f*0.031)]);
+  var h='<div class="eyebrow">Step 6 of 6</div><h2>Review & pay</h2><p class="lead">Flexible plans. Cancel anytime — unused meals are refunded within 48 hours.</p>'+
+    '<div class="card sum">'+rows.map(function(r){return '<div class="r"><span>'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></div>';}).join('')+'<div class="fee" style="margin:12px 0 0"><div><small>Total to pay</small><br><b>AED '+money(tot)+'</b></div><small>Delivery included</small></div></div>'+
+    '<div class="card"><h3>How would you like to pay? <span class="req" style="color:var(--red)">*</span></h3><div class="tiles" data-g="pay">'+
+    [[PAY.card,'💳','Card, Apple Pay, Google Pay','+3.1% gateway charge'],[PAY.bank,'🏦','Bank transfer / AANI','No extra charge'],[PAY.cdm,'💵','Cash deposit (CDM) or exchange house','No extra charge'],[PAY.botim,'📱','Botim at a payment kiosk','No extra charge'],[PAY.tabby,'🟢','Tabby (instalments)','Link sent on WhatsApp'],[PAY.tamara,'🟣','Tamara (instalments)','Link sent on WhatsApp']]
+      .map(function(t){ return '<div class="tile'+(s.pay===t[0]?' on':'')+'" data-v="'+esc(t[0])+'" role="button" tabindex="0"><div class="ic">'+t[1]+'</div><div class="t">'+esc(t[2])+'</div><div class="s">'+esc(t[3])+'</div></div>'; }).join('')+'</div>'+errBox('pay')+'</div>';
+  if(s.pay===PAY.bank||s.pay===PAY.cdm){
+    h+='<div class="card"><h3>'+(s.pay===PAY.cdm?'Cash deposit (CDM) or exchange house':'Our bank account details')+'</h3>'+(s.pay===PAY.cdm?'<div class="hint">No bank account? No problem. Deposit cash at any CDM, or go to any exchange house in Dubai (e.g. Al Ansari Exchange), give them the details below and pay in cash as a transfer.</div>':'')+
+      [['Bank',BANK.bank],['Account name',BANK.name],['IBAN',BANK.iban],['CDM account no.',BANK.cdm],['AANI merchant tag',BANK.aani]].map(function(r){return '<div class="copyrow"><span>'+r[0]+'<br><b>'+esc(r[1])+'</b></span><button type="button" class="copy" data-c="'+esc(r[1])+'">Copy</button></div>';}).join('')+'</div>';
+  }
+  if(s.pay===PAY.botim) h+='<div class="card"><h3>Pay with Botim</h3><div class="hint">Go to any payment kiosk, choose Botim, deposit your cash and pay to our Botim account.</div><div class="copyrow"><span>Botim number<br><b>+971 52 598 0829</b></span><button type="button" class="copy" data-c="+971525980829">Copy</button></div><div class="copyrow"><span>Name<br><b>MOHAMED MIZWAN</b></span></div></div>';
+  if(s.pay===PAY.bank||s.pay===PAY.cdm||s.pay===PAY.botim){
+    h+='<div class="card"><h3>Upload your payment receipt</h3><div class="hint">Paid already? Upload the receipt here so we can start your plan faster. Not paid yet? Submit now and send the receipt later on WhatsApp +971 58 287 1967.</div>'+
+      '<label class="drop'+(s.receipt?' has':'')+'" for="rcpt">'+(s.receipt?'✅ '+esc(s.receipt.name)+' uploaded — tap to change':'📎 Tap to upload a photo or PDF')+'</label><input id="rcpt" type="file" accept="image/*,application/pdf" class="hidden"><div class="err" id="rcptErr"></div></div>';
+  }
+  if(s.pay===PAY.tabby||s.pay===PAY.tamara) h+='<div class="info">We will send your '+(s.pay===PAY.tabby?'Tabby':'Tamara')+' payment link on WhatsApp after you submit. Instalment providers add their own charges.</div>';
+  if(card) h+='<div class="info">You will pay on our secure Nomod checkout page. Your plan is confirmed as soon as the payment goes through. The 3.1% gateway charge is non-refundable.</div>';
+  h+='<div class="hint">By submitting you agree to our <a href="https://taybmeals.com/faq" target="_blank" rel="noopener">terms</a>. Changes or cancellations must be told before 10:00 AM, otherwise the next day\'s meal is also delivered. No cash on delivery.</div><div class="err" id="submitErr"></div>';
+  return h;
+}
+function doneView(){
+  var card=s.pay===PAY.card, first=(s.name||'').split(' ')[0];
+  var msg='Hi Tayb Meals, I have submitted my registration'+(s.name?' ('+s.name+')':'')+'.';
+  return '<div class="done-hero"><div class="big">'+(s.paid||!card?'🎉':'⏳')+'</div><h2>'+(card&&!s.paid?'Checking your payment…':'Registration received!')+'</h2>'+
+    '<p class="lead">Thank you'+(first?', '+esc(first):'')+'! '+(card&&s.paid?'Your payment is received and your plan is confirmed. ':'')+'You will get a confirmation message on WhatsApp. Tap the button below to confirm, then share your building location pin with us.</p></div>'+
+    '<a class="btn wa" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">✅ Confirm on WhatsApp</a>'+
+    '<p class="hint" style="text-align:center;margin-top:14px"><a href="'+THANKS_REDIRECT+'">Read our food safety tips</a></p>';
+}
+
+/* ================= EVENTS ================= */
+function bind(){
+  app.querySelectorAll('[data-g]').forEach(function(g){
+    var key=g.getAttribute('data-g');
+    g.querySelectorAll('[data-v]').forEach(function(el){
+      var act=function(){
+        var v=el.getAttribute('data-v');
+        if(key==='meals'){ toggle(s.meals,v); }
+        else if(key==='days'){ toggle(s.days,v); }
+        else if(key==='ack'){ s.ack=!s.ack; }
+        else { s[key]=v; }
+        delete errors[key]; sync(); render();
+        if(key==='lang') track('form_language',{lang:v});
+      };
+      el.addEventListener('click',act);
+      el.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); act(); } });
+    });
+  });
+  app.querySelectorAll('[data-k]').forEach(function(el){
+    var k=el.getAttribute('data-k');
+    var h=function(){ s[k]=el.value; delete errors[k]; sync(); if(k==='start') render(); };
+    el.addEventListener(el.tagName==='SELECT'||el.type==='date'?'change':'input',h);
+  });
+  app.querySelectorAll('[data-tab]').forEach(function(b){ b.addEventListener('click',function(){ s.mealTab=b.getAttribute('data-tab'); persist(); render(); window.scrollTo({top:0,behavior:'smooth'}); }); });
+  app.querySelectorAll('[data-day]').forEach(function(b){ b.addEventListener('click',function(){ s.dayTab=b.getAttribute('data-day'); persist(); render(); }); });
+  var vo=$('vegOnly'); if(vo) vo.addEventListener('click',function(){ s.veg=!s.veg; persist(); render(); });
+  app.querySelectorAll('.dish').forEach(function(el){
+    var act=function(){ var k=el.getAttribute('data-f'); s.picks[k]=window.TAYB_DISHES[k][+el.getAttribute('data-i')]; delete errors[k]; sync(); render();
+      var all=dishFields(), next=all.filter(function(f){ return (f.day==='Sunday'?'Sunday':f.meal)===s.mealTab && !s.picks[f.key]; })[0] || all.filter(function(f){ return !s.picks[f.key]; })[0];
+      setTimeout(function(){ if(next){ s.mealTab=(next.day==='Sunday'?'Sunday':next.meal); s.dayTab=next.key; persist(); render(); window.scrollTo({top:0,behavior:'smooth'}); } }, 350); };
+    el.addEventListener('click',act);
+    el.addEventListener('keydown',function(e){ if(e.key==='Enter'){ act(); } });
+  });
+  app.querySelectorAll('.copy').forEach(function(b){ b.addEventListener('click',function(){ var t=b.getAttribute('data-c'); (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){ b.textContent='Copied'; setTimeout(function(){b.textContent='Copy';},1500); }).catch(function(){}); }); });
+  var r=$('rcpt'); if(r) r.addEventListener('change',function(){ if(r.files&&r.files[0]) uploadReceipt(r.files[0]); });
+}
+
+/* receipt upload: images are compressed in the browser first */
+function uploadReceipt(file){
+  var errEl=$('rcptErr'); errEl.textContent='';
+  if(file.size>8*1024*1024){ errEl.textContent='File is too big. Please use a file under 8 MB.'; return; }
+  var label=document.querySelector('label.drop'); label.textContent='Uploading…';
+  var send=function(b64,type,name){
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'receipt',id:s.id,name:name,type:type,b64:b64})})
+      .then(function(x){return x.json();}).then(function(d){ if(!d.ok) throw new Error(d.error||'failed'); s.receipt={name:name,path:d.path,at:Date.now()}; sync(true); render(); track('receipt_uploaded'); })
+      .catch(function(){ label.textContent='📎 Tap to upload a photo or PDF'; errEl.textContent='Upload failed. Please try again, or send the receipt on WhatsApp.'; });
+  };
+  if(/^image\//.test(file.type)){
+    var img=new Image(), url=URL.createObjectURL(file);
+    img.onload=function(){ var m=1600, w=img.width, h=img.height, k=Math.min(1,m/Math.max(w,h)); var c=document.createElement('canvas'); c.width=Math.round(w*k); c.height=Math.round(h*k); c.getContext('2d').drawImage(img,0,0,c.width,c.height); var d=c.toDataURL('image/jpeg',0.8); URL.revokeObjectURL(url); send(d.split(',')[1],'image/jpeg',(file.name||'receipt').replace(/\.\w+$/,'')+'.jpg'); };
+    img.onerror=function(){ errEl.textContent='Could not read this image. Please try another file.'; label.textContent='📎 Tap to upload a photo or PDF'; };
+    img.src=url;
+  } else {
+    if(file.size>5*1024*1024){ errEl.textContent='PDF is too big. Please use a file under 5 MB or upload a photo.'; return; }
+    var fr=new FileReader(); fr.onload=function(){ send(String(fr.result).split(',')[1],file.type||'application/pdf',file.name||'receipt.pdf'); }; fr.readAsDataURL(file);
+  }
+}
+
+/* ================= VALIDATION ================= */
+function validate(st){
+  errors={};
+  if(st===1 && !mealCount()) errors.meals='Please choose at least one of Breakfast, Lunch or Dinner.';
+  if(st===2){ var c=startCheck(); if(c) errors.start=c; if(!s.menuType) errors.menuType='Please choose Custom Menu or Fixed Menu.'; if(s.menuType==='Fixed Menu'&&!s.fixedStyle) errors.fixedStyle='Please choose your menu style.';
+    if(s.days.length<4) errors.days='Please keep at least 4 delivery days.'; }
+  if(st===3){ if(s.name.trim().length<2) errors.name='Please enter your full name.'; if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s.email.trim())) errors.email='Please enter a valid email.'; if(phoneNorm(s.contact).length<10) errors.contact='Please enter a valid mobile number.'; }
+  if(st===4){ ['flat','building','area'].forEach(function(k){ if(!String(s[k]).trim()) errors[k]='This question is required.'; }); if(!s.drop) errors.drop='Please choose where to drop your food.'; if(!s.heard) errors.heard='Please tell us how you heard about us.'; }
+  if(st===5){
+    if(s.menuType==='Custom Menu'){ var miss=dishFields().filter(function(f){return !s.picks[f.key];}); miss.forEach(function(f){ errors[f.key]='Please choose a dish.'; }); if(miss.length){ s.mealTab=(miss[0].day==='Sunday'?'Sunday':miss[0].meal); s.dayTab=miss[0].key; } if(needsAck()&&!s.ack) errors.ack='Please confirm you will refrigerate it.'; }
+    if(s.menuType==='Fixed Menu' && s.fixedStyle==='North Indian' && wantsSunday() && !s.northSun) errors.northSun='Please choose one.';
+  }
+  if(st===6 && !s.pay) errors.pay='Please choose how you would like to pay.';
+  return !Object.keys(errors).length;
+}
+
+/* ================= NAV ================= */
+function go(n){ s.step=n; if(n>s.maxStep) s.maxStep=n; sync(true); render(); window.scrollTo({top:0,behavior:'smooth'}); track('form_step',{step:n,name:STEPS[n]}); if(n===6){ try{ fbq('track','InitiateCheckout',{currency:'AED',value:fee()}); }catch(e){} track('begin_checkout',{currency:'AED',value:fee()}); } }
+$('back').addEventListener('click',function(){ if(s.step>0) go(s.step-1); });
+$('next').addEventListener('click',function(){
+  if(!validate(s.step)){ render(); var e=document.querySelector('.err'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); track('form_error',{step:s.step,fields:Object.keys(errors).join(',')}); return; }
+  if(s.step===6) return submit();
+  go(s.step+1);
+});
+
+/* ================= SUBMIT ================= */
+function busy(on,txt){ var b=$('next'); b.disabled=on; if(txt) b.textContent=txt; }
+function submit(){
+  for(var i=1;i<=5;i++){ if(!validate(i)){ go(i); return; } }
+  var err=$('submitErr'); err.textContent='';
+  busy(true,'Submitting…');
+  var data=payload();
+  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'submit',id:s.id,data:data})})
+    .then(function(r){return r.json();})
+    .then(function(d){
+      if(!d.ok) throw new Error(d.error||'failed');
+      if(s.pay===PAY.card) return startCheckout();
+      s.status='submitted'; persist(); finish(false);
+    })
+    .catch(function(e){ busy(false); render(); var x=$('submitErr'); if(x) x.textContent='Sorry, something went wrong. Please try again, or chat with us below. ('+e.message+')'; });
+}
+function startCheckout(){
+  busy(true,'Opening secure payment…');
+  var ret=location.origin+location.pathname+'?rid='+encodeURIComponent(s.id);
+  fetch(CHECKOUT+'/checkout/create',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({amount:money(fee()),name:s.name,email:s.email,phone:phoneNorm(s.contact),plan:planName()+' monthly plan',start:ddmmyyyy(s.start),sid:s.id,returnUrl:ret})})
+    .then(function(r){return r.json();})
+    .then(function(d){ if(!d||!d.ok||!d.url) throw new Error(d&&d.error||'checkout'); s.checkout={id:d.id,ref:d.ref}; s.status='awaiting_card'; persist();
+      fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'checkout',id:s.id,checkout:s.checkout}),keepalive:true}).catch(function(){});
+      location.href=d.url; })
+    .catch(function(){ busy(false); render(); var x=$('submitErr'); if(x) x.textContent='The payment page could not open. Please try again, or choose bank transfer.'; });
+}
+function finish(paid){
+  s.step=7; s.status='submitted'; if(paid) s.paid=true; persist(); render();
+  try{ fbq('track','CompleteRegistration',{currency:'AED',value:fee()}); if(paid) fbq('track','Purchase',{currency:'AED',value:fee()}); }catch(e){}
+  track('generate_lead',{currency:'AED',value:fee()}); if(paid) track('purchase',{currency:'AED',value:fee(),transaction_id:s.checkout&&s.checkout.ref});
+  track('conversion',{send_to:'AW-18529136473'});
+  window.scrollTo({top:0});
+}
+/* back from Nomod */
+(function(){
+  var paid=q.get('paid');
+  if(!paid) return;
+  history.replaceState(null,'',location.pathname);
+  if(paid==='1'){
+    s.step=7; render();
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'paid',id:s.id,ref:q.get('ref')||'',checkoutId:(s.checkout&&s.checkout.id)||''})})
+      .then(function(r){return r.json();}).then(function(d){ finish(!!(d&&d.paid)); }).catch(function(){ finish(false); });
+  } else {
+    s.step=6; persist(); render(); var x=$('submitErr'); if(x) x.textContent = paid==='c' ? 'Payment was cancelled. You can try again or choose bank transfer.' : 'Payment did not go through. Please try again, use another card, or choose bank transfer.';
+  }
+})();
+
+/* ================= LIVE CHAT (same AI agent as WhatsApp) ================= */
+var chatOpen=false;
+function chatAdd(role,text){ s.chat=s.chat||[]; s.chat.push({r:role,t:text}); if(s.chat.length>60) s.chat=s.chat.slice(-60); persist(); drawChat(); }
+function drawChat(){ var m=$('msgs'); m.innerHTML=(s.chat||[]).map(function(x){ return '<div class="m '+(x.r==='u'?'u':x.r==='t'?'t':'a')+'">'+esc(x.t)+'</div>'; }).join(''); m.scrollTop=m.scrollHeight; }
+function context(){ return { step:STEPS[s.step], meals:s.meals.join(', '), start:s.start, startProblem:s.start?startCheck():'', menuType:s.menuType, fixedStyle:s.fixedStyle, days:s.days.join(', '), fee:fee(), pay:s.pay, area:s.area, errors:errors, picked:Object.keys(s.picks).length, needed:dishFields().length }; }
+$('chatBtn').addEventListener('click',function(){
+  chatOpen=true; $('chat').classList.remove('hidden'); $('chatBtn').classList.add('hidden');
+  if(!(s.chat&&s.chat.length)) chatAdd('a','Hi'+(s.name?' '+s.name.split(' ')[0]:'')+'! 👋 I\'m from the Tayb Meals team. Stuck anywhere in the form, or have a question about plans, menu or delivery? Ask me here.'+(phoneNorm(s.contact||s.whatsapp)?'':'\n\nPlease type your WhatsApp number first, so we can continue on WhatsApp if needed.'));
+  drawChat(); $('chatIn').focus(); track('chat_open',{step:s.step});
+});
+$('chatX').addEventListener('click',function(){ chatOpen=false; $('chat').classList.add('hidden'); $('chatBtn').classList.remove('hidden'); });
+$('chatForm').addEventListener('submit',function(e){
+  e.preventDefault(); var t=$('chatIn').value.trim(); if(!t) return; $('chatIn').value='';
+  chatAdd('u',t);
+  var phone=phoneNorm(s.whatsapp||s.contact);
+  if(!phone){ var p=phoneNorm(t); if(p.length>=10){ s.whatsapp=s.whatsapp||''; s.chatPhone=p; persist(); chatAdd('a','Thanks! How can I help you?'); return; } }
+  phone=phone||s.chatPhone||'';
+  if(!phone){ chatAdd('a','Please share your WhatsApp number first (e.g. 05X XXX XXXX), then your question.'); return; }
+  chatAdd('t','typing…');
+  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'chat',id:s.id,phone:phone,name:s.name,text:t,ctx:context()})})
+    .then(function(r){return r.json();})
+    .then(function(d){ s.chat=s.chat.filter(function(x){return x.r!=='t';}); if(!d.ok||!d.reply) throw new Error('x'); chatAdd('a',d.reply); })
+    .catch(function(){ s.chat=s.chat.filter(function(x){return x.r!=='t';}); chatAdd('a','Sorry, I could not reply right now. Please message us on WhatsApp: https://wa.me/'+WA); });
+  sync();
+});
+if(location.hostname==='taybmeals.com'||location.hostname==='www.taybmeals.com'){ /* test flag stays visible during testing */ }
+
+render();
+if(s.step>0 && s.step<7){ $('saveState').textContent='Welcome back — your answers are saved'; }
+sync();
+})();
+</script>
+</body>
+</html>

@@ -3,6 +3,10 @@
     {
       "source": "/app",
       "destination": "/app.html"
+    },
+    {
+      "source": "/register-new",
+      "destination": "/register-new.html"
     }
   ]
 }
