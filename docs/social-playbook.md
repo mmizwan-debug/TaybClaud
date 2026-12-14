@@ -306,7 +306,48 @@ most shares + WhatsApp clicks and drop the weakest; report the top 3 posts and t
 - If the owner hasn't created/logged in to the TikTok or YouTube account yet, skip that platform and remind him
   once a week.
 
+## Next week plan — Wed 16 Dec to Tue 22 Dec 2026 (weekly review 14 Dec; daily studio builds from this)
+Slots: 12:30 PM reel (hunger/price) · 5:30 PM share-bait (meme/poll/carousel) · 8:00 PM hero (best reel/eat-together).
+Rule this week: every post opens with a hook that names a REAL moment or a "send this to…" line. New owner pictures
+(pomelli 1214 set) and clips (tayb_video_1214_*) go to the 8 PM slots first. Every video says "Delivering all across Dubai".
+| Day | 12:30 PM | 5:30 PM | 8:00 PM |
+|---|---|---|---|
+| Wed 16 | 2nd ODI starts 12:30 Dubai: office lunch reel — "Match at 12:30. Lunch already on the desk." | Poll/meme — "Every office has one cricket commentator. Tag yours." | Kerala meals reel, winter balcony (1214 img 1 / video 1) — "Malayali in Dubai? This weather needs sambar." |
+| Thu 17 | Tamil Madurai meal reel (video 3) — "Rasam weather is here, Dubai." (Tamil words on screen) | Carousel (save) — "Kids home for 3 weeks? Dinner sorted in 3 steps." (winter break) | Eat-together family reel (img 4 / video 5) — "School's out. Family dinner is back." + Oxford 2017 fact |
+| Fri 18 | North Indian tiffin reel (Hindi VO; needs owner's real tiffin photo) — "Ghar ka khana, Dubai address." | DSF weekend meme — "Drone show at 8 or 10? Dinner's already home." | Roommate carpet dinner reel (img 8 / video 4) — "Send this to the room that always eats together." |
+| Sat 19 | 3rd ODI starts 12:30 Dubai: match-day lunch post — "Series decider? Lunch is sorted." | Poll — "Puttu or appam on a cold Dubai morning?" | Price reel — "What AED 359 a month looks like." (2 meals; plans 199/359/459, no VAT words) |
+| Sun 20 | Carousel (save) — "Your first month in Dubai: food sorted in 3 steps." | Relatable — "Sunday in a bachelor room: who's cooking? 👀 Tag him." | Eat-together reel (img 10, video call home) — "Far from home? Call them while you eat." |
+| Mon 21 | Office pantry reel (img 2 / video 2) — "Stop eating lunch at your desk." | Comment-to-get — "Comment MENU and we'll send this week's menu." (once this week) | Group price reel — "5+ at one address? 2 meals AED 340 each." |
+| Tue 22 | Kerala breakfast puttu-kadala post (img 7) — "Cold morning, hot puttu." | 1st T20I starts 5:30 PM Dubai — "T20 at 5:30. Dinner at 8. Sorted." (share-bait) | Longest night of the year (solstice 22 Dec) — "Longest night. Longest dinner talk." roommates eat-together |
+Trend list (facts only, with sources):
+- UAE school winter break Mon 14 Dec 2026 – Sun 3 Jan 2027, schools reopen 4 Jan (public + Dubai private) — Gulf News, updated 23 Nov 2026: https://gulfnews.com/living-in-uae/education/uae-school-winter-break-2026-2027-calendar-1.500733406
+- India vs Sri Lanka: 2nd ODI Wed 16 Dec (Bengaluru), 3rd ODI Sat 19 Dec (Ahmedabad), both 2 PM IST = 12:30 PM Dubai; 1st T20I Tue 22 Dec (Rajkot) 7 PM IST = 5:30 PM Dubai — Outlook India, 3 Dec 2026: https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-odi-and-t20i-series-full-schedule . Sri Lanka won the 1st ODI — keep posts fun and neutral, no mocking any team/country.
+- DSF 4 Dec 2026 – 17 Jan 2027; drone/light shows nightly 8 PM and 10 PM between The Beach JBR and Bluewaters; DSF Auto Season opens 19–20 Dec (City Walk) — Khaleej Times, 23 Nov + 1 Dec 2026: https://www.khaleejtimes.com/uae/dubai-shopping-festival-2026-dates-events-guide , https://www.khaleejtimes.com/uae/dubai-shopping-festival-dsf-light-show-2026-jbr-bluewaters-where-to-watch
+- Winter: solstice 22 Dec; NCM December averages highs 21.7–27.4°C, lows 12.9–17.8°C, rain possible — Gulf News, 5 Dec 2026: https://gulfnews.com/uae/weather/uae-temperature-drops-below-10c-more-rain-and-cooler-weather-ahead-1.500772064 ; NCM: astronomical winter starts 23 Dec — Emirates 24|7, 6 Dec 2026: https://www.emirates247.com/uae/uae-winter-begins-on-december-23-temperatures-to-drop-by-up-to-6c/8523 . Only post "rain today" if the daily studio sees it in that day's NCM/news.
+- Heads-up for the week after (24 Dec): King (Hindi), Athimanoharam (Malayalam), Thagappan (Tamil) release in UAE — tbreak 29 Nov 2026 / The National 2 Dec 2026: https://tbreak.com/uae-cinema-releases-december-2026/ . "Movie night + dinner" idea only — no titles on images, no posters, no actor names/photos.
+Music this week: cricket/festival energy track for 16/19/22 Dec; Tamil kuthu for 17 Dec; lo-fi for office/eat-together.
+
 ## Learnings (Claude updates this from Insights — newest first)
+- 14 Dec 2026 — WEEKLY REVIEW #1 (baseline). Followers now: Facebook 114, Instagram 421 (no earlier count recorded;
+  IG 30 days to 12 Dec: 18 follows, 17 unfollows; FB 30 days: 2 follows). IG account (daily sums, Business Suite
+  overview): views 1,413 (6–12 Dec) vs 1,935 (29 Nov–5 Dec) = −27%; reach 519 vs 599 = −13%; interactions 5 vs 5;
+  conversations started 4 vs 1. Per post (IG+FB views): week 30 Nov–6 Dec IG feed ~522 views on 6 posts (avg ~87);
+  week 7–13 Dec IG feed ~169 on 6 posts (avg ~28). IG stories ~55–90 views each, steady. Shares 0 and saves 0 on
+  every post both weeks; link clicks not shown; FB reach not shown (Meta retired it), FB uses Viewers.
+  Top posts (last 14 days): 1) 4 Dec "Rain clouds and cooler evenings this week in Dubai…" photo — 123 IG + 27 FB
+  views; 2) 30 Nov reel "Starting is simple ✅ 1) Re…" — 81 + 26; 3) 2 Dec "Happy Eid Al Etihad…" — 101 IG.
+  Also 3 Dec "Breakfast of the…" reel 80 + 21 (7 FB 3-second views). Last week best: 7 Dec reel "Back to work
+  after the…" 43 + 14; 11 Dec "DSF weekend plan" got the only comments (2 on FB).
+  Weakest: 13 Dec 8 PM cricket post (16 IG views, 0 FB), 13 Dec 5:30 roommate rule (25 IG, 1 FB).
+  Slots: until 12 Dec almost everything was 8 PM only — no fair slot comparison yet. 13 Dec 12:30 feed reel is NOT in
+  Published (only its story) and 8 Dec had no post — daily studio: check Published after each slot.
+  No "Failed to publish" stories. YouTube Studio is logged in as channel "Mizwan Moh'd" (7 subscribers, no
+  Shorts yet) — Shorts copies are not going out. TikTok on hold.
+  WHAT CHANGES: (1) Timely, real-moment posts (weather, national day) won — every day gets at least one post tied
+  to a dated moment (cricket times, school break, DSF, solstice). (2) Zero shares = hooks must ask to SEND/TAG a
+  specific person ("Send this to…", "Tag the office commentator"), and the 5:30 slot is share-bait only.
+  (3) Keep 3 slots; compare slots fairly next Monday now that 12:30 and 5:30 run. (4) Upload every reel to YouTube
+  Shorts (owner to confirm the channel). (5) Compare the 14 Dec Malayalam/Tamil/Hindi reels next Monday.
 - 14 Dec 2026 (building Tue 15 Dec, waiting for OK): Used 0926 (1), (4), (8), (9), (10), 0828 (3) (lunch reel),
   0919 (1) (winter post), 1214 16:9 (2), (3), base + 0919 (night reel). New owner photos 16:9 1214 set: (1) spread has
   a fried piece that may be fish fry, so crop it or skip it. 0828 (1), (2), (4) show the old "tayb" text logo; 0927
