@@ -2846,3 +2846,9 @@ Data: Search Console (URL-prefix property https://taybmeals.com/, Web). 28-day c
 - Ask YallaMess app to list Tayb Meals (monthly mess directory).
 - Review PR #8 (price page) — ~150 price-search impressions a month waiting.
 - Optional: mark whatsapp_click as a key event in GA.
+
+## 2026-12-14 — Forum reply list
+- POSTED: none. Weekly cap still reached (posts 10 Dec ×2, 11 Dec, 12 Dec in the last 7 days; anti-spam rule max 3/week). Next post allowed on or after 17 Dec (any site except Quora/expat.com/expatforum.com); Quora not before 19 Dec.
+- SUGGESTED: none new. Backup for 19 Dec or later (Quora) unchanged: https://www.quora.com/unanswered/What-makes-people-in-Dubai-especially-from-the-middle-and-lower-classes-choose-to-stay-despite-the-high-cost-of-living-and-crowded-living-conditions
+- Live check 14 Dec (Chrome): Quora 10 Dec (7000 AED, 4 views, 1 of 18 answers), 11 Dec (2500 AED, 3 views) and 12 Dec (cost of living vs India, 3 views) answers all live, not collapsed.
+- Checked and skipped: no new thread search today (cap reached). expat.com + expatforum.com banned by rule. Reddit can't be opened from here.
