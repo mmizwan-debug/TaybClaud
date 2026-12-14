@@ -172,6 +172,14 @@ built from our REAL food photos where possible (Pomelli photoshoot from a real p
 Save in Downloads as pomelli_photoshoot_image_4_5_<mmdd>*.png and tayb_video_<mmdd>_<n>.mp4. Don't send the owner
 prompts to make them; only ask him for REAL food photos we don't have (e.g. North Indian tiffin). Pomelli video
 first (no cost), Kling when Pomelli can't do it (watch credits). Same quality gate and AI-people rules.
+1214 SET (made by Claude in Pomelli, 14 Dec 2026, all AI people/food — use with AI rules): pomelli_photoshoot_image_4_5_1214
+(1)–(4) winter balcony Kerala meals roommates, (5)–(8) office pantry chapati/dal, (9)–(12) Madurai banana-leaf meal (food
+only), (13)–(16) North Indian family dinner, (17)–(20) friends' carpet dinner parotta/kurma, (21)–(24) Kerala puttu-kadala
+breakfast (food only). tayb_video_1214_1.mp4 = 8 s 9:16 720p Pomelli Animate of the breakfast (steam only, food unchanged).
+POMELLI HOW-TO: Photoshoot > "Generate or edit an image" > aspect Feed (4:5) > prompt > Generate (4 variations, ~30 s).
+Save > "Download 4 assets" gives pomelli_photoshoot_assets_<mmdd>.zip (unzip + rename to the naming above).
+Video: open an image (pencil) > set Story (9:16) and ask "same photo as vertical 9:16, keep food the same" > apply >
+Animate (only works on 9:16) > ~60 s > Download video (8 s, 720x1280, no prompt, gentle motion). Also "Promo Video" tab.
 Everything else is built from the existing photo library (reels from stills, carousels, text-led meme posts).
 
 ## Extra current-affairs posts (owner, 9 Dec 2026)
@@ -317,13 +325,13 @@ Rule this week: every post opens with a hook that names a REAL moment or a "send
 (pomelli 1214 set) and clips (tayb_video_1214_*) go to the 8 PM slots first. Every video says "Delivering all across Dubai".
 | Day | 12:30 PM | 5:30 PM | 8:00 PM |
 |---|---|---|---|
-| Wed 16 | 2nd ODI starts 12:30 Dubai: office lunch reel — "Match at 12:30. Lunch already on the desk." | Poll/meme — "Every office has one cricket commentator. Tag yours." | Kerala meals reel, winter balcony (1214 img 1 / video 1) — "Malayali in Dubai? This weather needs sambar." |
-| Thu 17 | Tamil Madurai meal reel (video 3) — "Rasam weather is here, Dubai." (Tamil words on screen) | Carousel (save) — "Kids home for 3 weeks? Dinner sorted in 3 steps." (winter break) | Eat-together family reel (img 4 / video 5) — "School's out. Family dinner is back." + Oxford 2017 fact |
-| Fri 18 | North Indian tiffin reel (Hindi VO; needs owner's real tiffin photo) — "Ghar ka khana, Dubai address." | DSF weekend meme — "Drone show at 8 or 10? Dinner's already home." | Roommate carpet dinner reel (img 8 / video 4) — "Send this to the room that always eats together." |
+| Wed 16 | 2nd ODI starts 12:30 Dubai: office lunch reel — "Match at 12:30. Lunch already on the desk." | Poll/meme — "Every office has one cricket commentator. Tag yours." | Kerala meals reel, winter balcony (1214 (1)–(4) balcony; animate one in Pomelli) — "Malayali in Dubai? This weather needs sambar." |
+| Thu 17 | Tamil Madurai meal reel (1214 (9)–(12) banana leaf; animate in Pomelli) — "Rasam weather is here, Dubai." (Tamil words on screen) | Carousel (save) — "Kids home for 3 weeks? Dinner sorted in 3 steps." (winter break) | Eat-together family reel (1214 (13)–(16) family table) — "School's out. Family dinner is back." + Oxford 2017 fact |
+| Fri 18 | North Indian tiffin reel (Hindi VO; needs owner's real tiffin photo) — "Ghar ka khana, Dubai address." | DSF weekend meme — "Drone show at 8 or 10? Dinner's already home." | Roommate carpet dinner reel (1214 (17)–(20) carpet dinner) — "Send this to the room that always eats together." |
 | Sat 19 | 3rd ODI starts 12:30 Dubai: match-day lunch post — "Series decider? Lunch is sorted." | Poll — "Puttu or appam on a cold Dubai morning?" | Price reel — "What AED 359 a month looks like." (2 meals; plans 199/359/459, no VAT words) |
-| Sun 20 | Carousel (save) — "Your first month in Dubai: food sorted in 3 steps." | Relatable — "Sunday in a bachelor room: who's cooking? 👀 Tag him." | Eat-together reel (img 10, video call home) — "Far from home? Call them while you eat." |
-| Mon 21 | Office pantry reel (img 2 / video 2) — "Stop eating lunch at your desk." | Comment-to-get — "Comment MENU and we'll send this week's menu." (once this week) | Group price reel — "5+ at one address? 2 meals AED 340 each." |
-| Tue 22 | Kerala breakfast puttu-kadala post (img 7) — "Cold morning, hot puttu." | 1st T20I starts 5:30 PM Dubai — "T20 at 5:30. Dinner at 8. Sorted." (share-bait) | Longest night of the year (solstice 22 Dec) — "Longest night. Longest dinner talk." roommates eat-together |
+| Sun 20 | Carousel (save) — "Your first month in Dubai: food sorted in 3 steps." | Relatable — "Sunday in a bachelor room: who's cooking? 👀 Tag him." | Eat-together reel (video-call image still to make in Pomelli) — "Far from home? Call them while you eat." |
+| Mon 21 | Office pantry reel (1214 (5)–(8) office pantry) — "Stop eating lunch at your desk." | Comment-to-get — "Comment MENU and we'll send this week's menu." (once this week) | Group price reel — "5+ at one address? 2 meals AED 340 each." |
+| Tue 22 | Kerala breakfast puttu-kadala post (1214 (21)–(24) + tayb_video_1214_1.mp4 steam clip) — "Cold morning, hot puttu." | 1st T20I starts 5:30 PM Dubai — "T20 at 5:30. Dinner at 8. Sorted." (share-bait) | Longest night of the year (solstice 22 Dec) — "Longest night. Longest dinner talk." roommates eat-together |
 Trend list (facts only, with sources):
 - UAE school winter break Mon 14 Dec 2026 – Sun 3 Jan 2027, schools reopen 4 Jan (public + Dubai private) — Gulf News, updated 23 Nov 2026: https://gulfnews.com/living-in-uae/education/uae-school-winter-break-2026-2027-calendar-1.500733406
 - India vs Sri Lanka: 2nd ODI Wed 16 Dec (Bengaluru), 3rd ODI Sat 19 Dec (Ahmedabad), both 2 PM IST = 12:30 PM Dubai; 1st T20I Tue 22 Dec (Rajkot) 7 PM IST = 5:30 PM Dubai — Outlook India, 3 Dec 2026: https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-odi-and-t20i-series-full-schedule . Sri Lanka won the 1st ODI — keep posts fun and neutral, no mocking any team/country.
