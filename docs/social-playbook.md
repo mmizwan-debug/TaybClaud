@@ -307,6 +307,12 @@ most shares + WhatsApp clicks and drop the weakest; report the top 3 posts and t
   once a week.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 14 Dec 2026 (building Tue 15 Dec, waiting for OK): Used 0926 (1), (4), (8), (9), (10), 0828 (3) (lunch reel),
+  0919 (1) (winter post), 1214 16:9 (2), (3), base + 0919 (night reel). New owner photos 16:9 1214 set: (1) spread has
+  a fried piece that may be fish fry, so crop it or skip it. 0828 (1), (2), (4) show the old "tayb" text logo; 0927
+  (7)–(10) and 0927 show red fried chicken that looks like Chicken 65, so avoid them. 16:9 photos in 9:16 reels:
+  put the photo in a band over a blurred copy and pan across it (no heavy upscaling). ElevenLabs: typing a long
+  script freezes the tab for 20–40 s, so just wait; then download Generation 1 with its download icon.
 - 13 Dec 2026 (building 14 Dec, waiting for OK): Used 1021 (8) (puri + dal, Kling 4.0 Flash 5 s clip
   kling_20261213_VIDEO_Vertical_9_3650_0.mp4, 30 credits, 631 left) and 1024 (5) (DSF post). Kling download:
   hover Download, then click the word "Video" in the menu (clicking "MP4" alone did nothing). Many 1024 photos
