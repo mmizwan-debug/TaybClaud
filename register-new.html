@@ -17,7 +17,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-TC0PL992N7');
-  gtag('config', 'AW-18529136473');
+  gtag('config', 'AW-18529136473', {allow_enhanced_conversions: true});
 </script>
 <!-- Meta Pixel -->
 <script>
@@ -644,6 +644,12 @@ function startCheckout(){
 function finish(paid){
   s.step=7; s.status='submitted'; if(paid) s.paid=true; persist(); render();
   try{ history.replaceState(null,'',location.pathname+'#thank-you'); }catch(e){}
+  /* Advanced matching (Meta) + enhanced conversions (Google): the ad platforms hash these in the browser */
+  try{
+    var em=String(s.email||'').trim().toLowerCase(), ph=phoneNorm(s.whatsapp||s.contact), nm=String(s.name||'').trim().toLowerCase().split(/\s+/);
+    gtag('set','user_data',{email:em||undefined, phone_number:ph?'+'+ph:undefined, address:{first_name:nm[0]||undefined, last_name:nm.slice(1).join(' ')||undefined, city:'dubai', country:'AE'}});
+    fbq('init','2105430750001737',{em:em||undefined, ph:ph||undefined, fn:nm[0]||undefined, ln:nm.slice(1).join(' ')||undefined, ct:'dubai', country:'ae', external_id:s.id});
+  }catch(e){}
   track('page_view',{page_title:'Registration thank you',page_location:location.origin+'/register-new/thank-you',page_path:'/register-new/thank-you'});
   try{ fbq('track','CompleteRegistration',{currency:'AED',value:fee(),content_name:planName()},{eventID:'reg-'+s.id}); if(paid) fbq('track','Purchase',{currency:'AED',value:fee()},{eventID:'pay-'+s.id}); }catch(e){}
   track('generate_lead',{currency:'AED',value:fee()}); if(paid) track('purchase',{currency:'AED',value:fee(),transaction_id:s.checkout&&s.checkout.ref});
