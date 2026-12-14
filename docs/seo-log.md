@@ -2811,3 +2811,38 @@ Search tool = US web index, not Google UAE — rough signal only (owner confirme
 
 ### Owner to-do
 - Ask YallaMess to list Tayb Meals (see Authority opportunity). Google Business Profile re-appeal; HiDubai + magicpin listing; review PR #8. Optional: mark whatsapp_click as a key event in GA.
+
+## Weekly review 2026-12-14
+
+Data: Search Console (URL-prefix property https://taybmeals.com/, Web). 28-day compare is empty (site data starts ~9 Nov), so week-on-week uses last 7 vs previous 7 days.
+
+### KPIs
+- 7 vs 7: clicks **814** (prev 798, +2%) · impressions **11.7k** (prev 8.44k, +39%) · CTR 6.9% (prev 9.5%) · position 5.9 (prev 6.1).
+- Non-brand clicks (query table, no "tayb"): **143** (prev 134, +7%). Brand in table 139 (prev 147).
+- 28 days: 2.36k clicks, 27k impressions, CTR 8.7%, position 5.8. Query table: brand 451, non-brand 409 clicks.
+- Best movers: "mess food" 5.8→4.9 (1→3 clicks); "kerala mess near me" 6.4→5.4; "food mess near me" 14.4→7.0; "mess near me" 6.2→5.9 (5→9 clicks).
+- Weak CTR (28 d, >50 impr, <3%): mess 302/0% · tiffin service near me 284/2.5% · mess food near me 264/1.9% · kerala mess near me 162/1.2% · tiffin 103/1% · food mess near me 102/2% · meals near me 88/1.1% (pos 4.4) · tiffin service in dubai 64/1.6% · malayali delivery (dubai/uae/plain) ~170 impr, 0 clicks.
+- Weak pages: blog-is-3000-aed 878 impr 0.3% (pos 4.3) · delivery-timings 775/1.2% (4.2) · save-money-in-dubai-hindi 759/0.7% · blog-food-cost 729/0.8% (5.4) · menu 1,871/2.6% · about 928/2.5% · mess-in-al-furjan 548/2%.
+- Launch areas: tiffin service discovery gardens 8 clicks pos 2.0 · mess in karama 5 clicks / 56 impr pos 4.9 · monthly mess in bur dubai pos 2.7 · DIP queries pos 1–4 · Dubai South + DIC pages 8–9 clicks each but pos 8–10 (push).
+- Indexing (report 11 Dec): **44 indexed, 42 not** — 36 Discovered (blog-team-lunch-real-team + 35 area pages), 5 alternate canonical, 1 crawled-not-indexed. Launch areas + bachelor page are on Google.
+
+### Indexing requested
+- blog-team-lunch-real-team.html ("URL is unknown to Google") — Indexing requested.
+- mess-in-al-nahda.html and mess-in-silicon-oasis.html → **"Quota exceeded"** (daily quota already used today). Nothing else sent.
+- Next (GSC daily task, in this order): al-nahda, silicon-oasis, jvc, dubai-marina, al-quoz, satwa, muhaisnah, jlt, al-rigga, mirdif — then the rest of the 35 "Discovered" area pages.
+
+### Changed (pushed to main)
+- blog-food-cost-dubai-cooking-vs-eating-out-vs-mess.html: title/og/twitter → "Food Cost in Dubai Per Month (2026): Cooking vs Eating Out vs Mess | Tayb Meals"; description (meta/og/twitter/JSON-LD) now gives the numbers: cooking ~AED 800, cafeteria ~AED 600–720 for 60 meals, monthly mess AED 359 for 2 meals (VAT included). H1 unchanged. Target: 729 impr, 0.8% CTR, queries "food cost in dubai per month", "one month food expense in dubai", "dubai monthly food cost".
+- sitemap lastmod 2026-12-14 for that post. JSON-LD parses, sitemap parses.
+
+### Priorities this week (morning/evening tasks: work through these)
+1. **"Near me" + Malayali push** (biggest non-brand demand, pos 5–8, CTR <3%): kerala-mess-dubai.html — add a short visible FAQ "Malayali food delivery in Dubai?" (~170 impr/28 d, 0 clicks); tamil + north-indian pages — FAQ "tiffin/mess near me" with launch areas + delivery included. Titles of kerala/north-indian were changed 13 Dec — do NOT rewrite again this week, just measure.
+2. **Affordability posts → clicks + conversions**: same fix as food-cost for delivery-timings (check its queries first), save-money-in-dubai-hindi, blog-is-3000-aed (snippet should give the answer + number). Make sure each post has one clear link to monthly-mess-for-bachelors-dubai.html near the top.
+3. **Indexing of 35 area pages**: GSC daily task requests 8–10 a day (list above). Evening: add 1 contextual link to 5–6 of those pages from strong indexed pages (kerala, tamil, deira, international-city, al-qusais) — nearby-area links, not footer.
+
+### Owner to-do
+- Google Business Profile re-appeal (biggest lever for "near me").
+- Ask 3–5 happy customers for a Google review (once GBP is back) — and a short testimonial for the site.
+- Ask YallaMess app to list Tayb Meals (monthly mess directory).
+- Review PR #8 (price page) — ~150 price-search impressions a month waiting.
+- Optional: mark whatsapp_click as a key event in GA.
