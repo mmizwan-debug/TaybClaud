@@ -643,7 +643,9 @@ function startCheckout(){
 }
 function finish(paid){
   s.step=7; s.status='submitted'; if(paid) s.paid=true; persist(); render();
-  try{ fbq('track','CompleteRegistration',{currency:'AED',value:fee()}); if(paid) fbq('track','Purchase',{currency:'AED',value:fee()}); }catch(e){}
+  try{ history.replaceState(null,'',location.pathname+'#thank-you'); }catch(e){}
+  track('page_view',{page_title:'Registration thank you',page_location:location.origin+'/register-new/thank-you',page_path:'/register-new/thank-you'});
+  try{ fbq('track','CompleteRegistration',{currency:'AED',value:fee(),content_name:planName()},{eventID:'reg-'+s.id}); if(paid) fbq('track','Purchase',{currency:'AED',value:fee()},{eventID:'pay-'+s.id}); }catch(e){}
   track('generate_lead',{currency:'AED',value:fee()}); if(paid) track('purchase',{currency:'AED',value:fee(),transaction_id:s.checkout&&s.checkout.ref});
   track('conversion',{send_to:'AW-18529136473'});
   window.scrollTo({top:0});
