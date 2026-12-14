@@ -395,6 +395,7 @@ function render(){
   $('prog').style.width = Math.round(st/(STEPS.length-1)*100)+'%';
   $('back').style.visibility = st>0 && st<7 ? 'visible':'hidden';
   $('nav').classList.toggle('hidden', st===7);
+  if(!inflight) $('next').disabled=false;
   $('next').textContent = st===0 ? "Let's start" : st===6 ? (s.pay===PAY.card ? 'Pay AED '+money(fee()*1.031)+' securely' : 'Submit registration') : 'Continue';
   var h='';
   if(st===0){
@@ -539,7 +540,7 @@ function bind(){
         if(key==='meals'){ toggle(s.meals,v); }
         else if(key==='days'){ toggle(s.days,v); }
         else if(key==='ack'){ s.ack=!s.ack; }
-        else { s[key]=v; }
+        else { if(key==='pay' && v!==PAY.card && s.status==='awaiting_card'){ s.status='partial'; delete s.checkout; var se=$('submitErr'); if(se) se.textContent=''; } s[key]=v; }
         delete errors[key]; sync(); render();
         if(key==='lang') track('form_language',{lang:v});
       };
@@ -575,14 +576,14 @@ function uploadReceipt(file){
   if(file.size>8*1024*1024){ errEl.textContent='File is too big. Please use a file under 8 MB.'; return; }
   var label=document.querySelector('label.drop'); label.textContent='Uploading…';
   var send=function(b64,type,name){
-    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'receipt',id:s.id,name:name,type:type,b64:b64})})
+    fetchT(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'receipt',id:s.id,name:name,type:type,b64:b64})},90000)
       .then(function(x){return x.json();}).then(function(d){ if(!d.ok) throw new Error(d.error||'failed'); s.receipt={name:name,path:d.path,at:Date.now()}; sync(true); render(); track('receipt_uploaded'); })
-      .catch(function(){ label.textContent='📎 Tap to upload a photo or PDF'; errEl.textContent='Upload failed. Please try again, or send the receipt on WhatsApp.'; });
+      .catch(function(){ render(); var e2=$('rcptErr'); if(e2) e2.textContent='Upload failed. Please try again, or send the receipt on WhatsApp.'; });
   };
   if(/^image\//.test(file.type)){
     var img=new Image(), url=URL.createObjectURL(file);
     img.onload=function(){ var m=1600, w=img.width, h=img.height, k=Math.min(1,m/Math.max(w,h)); var c=document.createElement('canvas'); c.width=Math.round(w*k); c.height=Math.round(h*k); c.getContext('2d').drawImage(img,0,0,c.width,c.height); var d=c.toDataURL('image/jpeg',0.8); URL.revokeObjectURL(url); send(d.split(',')[1],'image/jpeg',(file.name||'receipt').replace(/\.\w+$/,'')+'.jpg'); };
-    img.onerror=function(){ errEl.textContent='Could not read this image. Please try another file.'; label.textContent='📎 Tap to upload a photo or PDF'; };
+    img.onerror=function(){ render(); var e2=$('rcptErr'); if(e2) e2.textContent='Could not read this image (iPhone HEIC photos: take a screenshot of it and upload that). Or send it on WhatsApp.'; };
     img.src=url;
   } else {
     if(file.size>5*1024*1024){ errEl.textContent='PDF is too big. Please use a file under 5 MB or upload a photo.'; return; }
@@ -616,25 +617,28 @@ $('next').addEventListener('click',function(){
 });
 
 /* ================= SUBMIT ================= */
-function busy(on,txt){ var b=$('next'); b.disabled=on; if(txt) b.textContent=txt; }
+var inflight=false;
+function busy(on,txt){ inflight=!!on; var b=$('next'); b.disabled=!!on; if(txt) b.textContent=txt; }
+/* fetch with a time limit, so a slow network never leaves the button stuck */
+function fetchT(url,opt,ms){ var c=window.AbortController?new AbortController():null; var tm=setTimeout(function(){ if(c) c.abort(); },ms||25000); opt=opt||{}; if(c) opt.signal=c.signal; return fetch(url,opt).finally(function(){ clearTimeout(tm); }); }
 function submit(){
   for(var i=1;i<=5;i++){ if(!validate(i)){ go(i); return; } }
   var err=$('submitErr'); err.textContent='';
   busy(true,'Submitting…');
   var data=payload();
-  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'submit',id:s.id,data:data})})
+  fetchT(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'submit',id:s.id,data:data})})
     .then(function(r){return r.json();})
     .then(function(d){
       if(!d.ok) throw new Error(d.error||'failed');
       if(s.pay===PAY.card) return startCheckout();
       s.status='submitted'; persist(); finish(false);
     })
-    .catch(function(e){ busy(false); render(); var x=$('submitErr'); if(x) x.textContent='Sorry, something went wrong. Please try again, or chat with us below. ('+e.message+')'; });
+    .catch(function(e){ busy(false); render(); var x=$('submitErr'); if(x) x.textContent=(e&&e.name==='AbortError')?'The connection is slow. Please tap the button again.':'Sorry, something went wrong. Please try again, or chat with us below. ('+e.message+')'; });
 }
 function startCheckout(){
   busy(true,'Opening secure payment…');
   var ret=location.origin+location.pathname+'?rid='+encodeURIComponent(s.id);
-  fetch(CHECKOUT+'/checkout/create',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({amount:money(fee()),name:s.name,email:s.email,phone:phoneNorm(s.contact),plan:planName()+' monthly plan',start:ddmmyyyy(s.start),sid:s.id,returnUrl:ret})})
+  fetchT(CHECKOUT+'/checkout/create',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({amount:money(fee()),name:s.name,email:s.email,phone:phoneNorm(s.contact),plan:planName()+' monthly plan',start:ddmmyyyy(s.start),sid:s.id,returnUrl:ret})})
     .then(function(r){return r.json();})
     .then(function(d){ if(!d||!d.ok||!d.url) throw new Error(d&&d.error||'checkout'); s.checkout={id:d.id,ref:d.ref}; s.status='awaiting_card'; persist();
       fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'checkout',id:s.id,checkout:s.checkout}),keepalive:true}).catch(function(){});
@@ -656,6 +660,13 @@ function finish(paid){
   track('conversion',{send_to:'AW-18529136473/1Q2sCKPv66QdENnesINF',value:fee(),currency:'AED',transaction_id:s.id}); // Google Ads "Submit lead form"
   window.scrollTo({top:0});
 }
+/* page restored by the browser Back button (e.g. back from the payment page): unlock the button and reload saved answers */
+window.addEventListener('pageshow',function(e){
+  if(!e.persisted) return;
+  inflight=false; var saved=load(); if(saved && saved.id===s.id){ for(var k in saved) s[k]=saved[k]; }
+  if(s.status==='awaiting_card' && s.step!==7){ var x0=$('submitErr'); render(); x0=$('submitErr'); if(x0) x0.textContent='Card payment not finished. Pay again, or choose another way to pay.'; } else render();
+});
+
 /* back from Nomod */
 (function(){
   var paid=q.get('paid');
