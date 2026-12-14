@@ -557,6 +557,12 @@ function finish(paid){
 var chatOpen=false;
 function chatAdd(role,text){ s.chat=s.chat||[]; s.chat.push({r:role,t:text}); if(s.chat.length>60) s.chat=s.chat.slice(-60); persist(); drawChat(); }
 function drawChat(){ var m=$('msgs'); m.innerHTML=(s.chat||[]).map(function(x){ return '<div class="m '+(x.r==='u'?'u':x.r==='t'?'t':'a')+'">'+esc(x.t)+'</div>'; }).join(''); m.scrollTop=m.scrollHeight; }
+function waHandoff(t){
+  var msg='Hi Tayb Meals, I am registering on your website and need help: '+t+' (I am at the "'+STEPS[s.step]+'" step'+(s.name?', name: '+s.name:'')+')';
+  var m=$('msgs'); s.chat=s.chat||[]; s.chat.push({r:'a',t:'Our team will answer you on WhatsApp right away. Tap the button below. Your form answers stay saved here.'}); persist(); drawChat();
+  var a=document.createElement('a'); a.className='btn wa'; a.style.margin='4px 0'; a.target='_blank'; a.rel='noopener'; a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg); a.textContent='💬 Continue on WhatsApp'; m.appendChild(a); m.scrollTop=m.scrollHeight;
+  track('chat_whatsapp_handoff',{step:s.step});
+}
 function context(){ return { step:STEPS[s.step], meals:s.meals.join(', '), start:s.start, startProblem:s.start?startCheck():'', menuType:s.menuType, fixedStyle:s.fixedStyle, days:s.days.join(', '), fee:fee(), pay:s.pay, area:s.area, errors:errors, picked:Object.keys(s.picks).length, needed:dishFields().length }; }
 $('chatBtn').addEventListener('click',function(){
   chatOpen=true; $('chat').classList.remove('hidden'); $('chatBtn').classList.add('hidden');
@@ -575,7 +581,7 @@ $('chatForm').addEventListener('submit',function(e){
   fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'chat',id:s.id,phone:phone,name:s.name,text:t,ctx:context()})})
     .then(function(r){return r.json();})
     .then(function(d){ s.chat=s.chat.filter(function(x){return x.r!=='t';}); if(!d.ok||!d.reply) throw new Error('x'); chatAdd('a',d.reply); })
-    .catch(function(){ s.chat=s.chat.filter(function(x){return x.r!=='t';}); chatAdd('a','Sorry, I could not reply right now. Please message us on WhatsApp: https://wa.me/'+WA); });
+    .catch(function(){ s.chat=s.chat.filter(function(x){return x.r!=='t';}); waHandoff(t); });
   sync();
 });
 if(location.hostname==='taybmeals.com'||location.hostname==='www.taybmeals.com'){ /* test flag stays visible during testing */ }
