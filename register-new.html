@@ -295,6 +295,9 @@ function sync(now){
       .catch(function(){ $('saveState').textContent='Saved on this device'; });
   }, now?0:1200);
 }
+/* live-visitor heartbeat for the console "Online now" count */
+function ping(){ if(document.visibilityState!=='visible') return; try{ fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'ping',id:s.id,step:s.step}),keepalive:true}).catch(function(){}); }catch(e){} }
+setTimeout(ping,1500); setInterval(ping,45000); document.addEventListener('visibilitychange',ping);
 function track(ev,params){ try{ gtag('event',ev,params||{}); }catch(e){} }
 
 /* ================= RENDER ================= */
