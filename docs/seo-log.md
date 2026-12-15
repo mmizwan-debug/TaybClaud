@@ -2968,3 +2968,18 @@ Search tool = US web index, not Google UAE — rough signal only. taybmeals.com 
 - SUGGESTED: none new. Backup for 19 Dec or later (Quora) unchanged: https://www.quora.com/unanswered/What-makes-people-in-Dubai-especially-from-the-middle-and-lower-classes-choose-to-stay-despite-the-high-cost-of-living-and-crowded-living-conditions
 - Live check 15 Dec (Chrome): Quora 10 Dec (7000 AED), 11 Dec (2500 AED) and 12 Dec (cost of living vs India, 4 views, 1 of 1 answer) answers all live, not collapsed.
 - Checked and skipped: no new thread search today (cap reached). expat.com + expatforum.com banned by rule. Reddit can't be opened from here.
+
+## Owner instruction (permanent) — "near me" push twice a day (15 Dec 2026)
+- Owner: push "monthly mess near me", "mess near me", "tiffin service near me", "mess food near me" — "very important", polish **every day, 2 times** (morning AND evening runs), on the South Indian (Kerala, Tamil) and North Indian pages (+ home, additive only).
+- Each run: one small, real improvement aimed at these queries (a new FAQ answering a real query from GSC, fresher delivery times, a contextual link from a strong page, a nearby-area line). Additive only — no title/H1/URL rewrites on rank-1 pages (keep-rank-1 rule); kerala/north-indian titles changed 13 Dec, measure before changing again. No filler or keyword stuffing; don't repeat the same FAQ in new words.
+- Log what changed under "Near-me polish" in each morning/evening entry. Watch the 4 queries' positions in the GSC daily entry.
+
+## 2026-12-15 — Near-me push (owner asked, live session)
+- kerala-mess-dubai, tamil-mess-dubai, north-indian-tiffin-service-dubai: new visible section high on the page (before "dishes on our weekly menu"): H2 "Kerala mess food near you in Dubai" / "Tamil and South Indian mess food near you in Dubai" / "Tiffin service and mess food near you in Dubai" — "monthly mess near you" + "mess food near you", 110+ areas, delivery included, AED 199 + VAT / 359 / 459, links to 10 launch/popular area pages, delivery-timings and the bachelor page.
+- New FAQ (visible + FAQPage JSON-LD) as 2nd question on each: "Is there a monthly mess food service near me in Dubai?" (Kerala) · "Is there a South Indian mess food service near me in Dubai?" (Tamil) · "Is there North Indian mess food or a monthly tiffin near me in Dubai?" (North Indian).
+- Titles/H1 unchanged. Sitemap lastmod 2026-12-15. Checks: JSON-LD parses, visible FAQ = JSON-LD FAQ on all 3, 0 tag errors, banned-word scan clean.
+- GSC daily task: request indexing for these 3 URLs (changed pages).
+
+## Owner decision — competitor ads (15 Dec 2026)
+- Owner: test Google Ads on a competitor's name with a small budget, **from next week (week of 21 Dec), not before**. Competitor name: owner to confirm.
+- Rules: competitor name as KEYWORD only — never in ad text/headlines (trademark complaints). Ad text = our own offer (monthly mess from AED 199 + VAT, delivery included). Small daily budget, 2 weeks, judge by WhatsApp clicks/registrations; stop if none. Also: pause ads on our own brand name ("tayb meals") after checking no competitor bids on it; keep "near me"/generic ads until the Google profile is verified.
