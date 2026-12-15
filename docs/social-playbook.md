@@ -28,6 +28,9 @@ channel). Every approved reel also goes to YouTube Shorts (same day, same slot).
 2026) — don't post, check or remind about TikTok until he says so.
 TOOLS (owner, 12 Dec 2026): he is signing up himself for ElevenLabs (voiceovers in Malayalam/Tamil/Hindi/English)
 and Kling or Google AI Plus (AI video), logged in in his Chrome. Use whichever he is logged in to.
+POMELLI (owner, 15 Dec 2026): Pomelli (Google Labs, the tool behind our pomelli_photoshoot_* photos) is logged in
+in his Chrome. Owner: "I love the quality". Photo creation looks unlimited. Use it first for new pictures AND
+videos, starting from our real food photos (same REAL FOOD FIRST and AI-people rules). Kling is the backup for clips.
 Status 12 Dec 2026 (both paid by the owner, logged in on hello@taybmeals.com in his Chrome):
 - ElevenLabs STARTER: 30k credits/month, commercial licence, model Eleven v4 (90+ languages). Owner-approved
   Malayalam voice: "Ajay - Engaging Malayalam tone" (he liked it).
@@ -361,7 +364,11 @@ Music this week: cricket/festival energy track for 16/19/22 Dec; Tamil kuthu for
   specific person ("Send this to…", "Tag the office commentator"), and the 5:30 slot is share-bait only.
   (3) Keep 3 slots; compare slots fairly next Monday now that 12:30 and 5:30 run. (4) Upload every reel to YouTube
   Shorts (owner to confirm the channel). (5) Compare the 14 Dec Malayalam/Tamil/Hindi reels next Monday.
-- 14 Dec 2026 (building Tue 15 Dec, waiting for OK): Used 0926 (1), (4), (8), (9), (10), 0828 (3) (lunch reel),
+- 15 Dec 2026: Owner OK'd the Tue 15 batch. Scheduled in Business Suite: 2 reels + 1 photo + 3 stories on FB and IG
+  (12:30, 5:30, 8:00). All 12 items were checked in Scheduled. YouTube Shorts was skipped again: the only channel is
+  "Mizwan Moh'd" (@mizwanmohd), so we're waiting for the owner to confirm. Photo composer: when you switch "Share to
+  Facebook story" off, a popup asks; pick "Don't share this post", then Confirm.
+- 14 Dec 2026 (building Tue 15 Dec): Used 0926 (1), (4), (8), (9), (10), 0828 (3) (lunch reel),
   0919 (1) (winter post), 1214 16:9 (2), (3), base + 0919 (night reel). New owner photos 16:9 1214 set: (1) spread has
   a fried piece that may be fish fry, so crop it or skip it. 0828 (1), (2), (4) show the old "tayb" text logo; 0927
   (7)–(10) and 0927 show red fried chicken that looks like Chicken 65, so avoid them. 16:9 photos in 9:16 reels:
