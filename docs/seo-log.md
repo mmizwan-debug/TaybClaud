@@ -3010,3 +3010,4 @@ Search tool = US web index, not Google UAE — rough signal only. taybmeals.com 
 - Proposed (PR): #9 https://github.com/mmizwan-debug/TaybClaud/pull/9 — Register + WhatsApp buttons right under the intro on Tamil, Kerala and North Indian pages (plan item 1). PR #8 (price page) still open.
 - Next idea: staff-meals FAQ on the staff page per industrial area (Al Quoz, Ras Al Khor); GSC: request indexing for north-indian + staff page first.
 - PR #9 merged by owner approval (15 Dec, f1272a5): Register + WhatsApp buttons near the top of Tamil, Kerala, North Indian pages.
+- PR #8 approved by owner (15 Dec): monthly-mess-price-dubai.html published to main by hand (branch had unrelated history — GitHub merge would have reverted 128 files). Header/footer from kerala page, festive.js dropped, dateModified 2026-12-15. Linked from bachelor FAQ, sitemap (82 URLs), llms.txt. PR #8 closed. GSC: request indexing for it.
