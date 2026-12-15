@@ -2962,3 +2962,9 @@ Search tool = US web index, not Google UAE — rough signal only. taybmeals.com 
 
 ### Owner to-do
 - Email MyBayut about the cost-of-living guide (see Authority opportunity). Ask YallaMess to list Tayb Meals. Google Business Profile re-appeal; HiDubai + magicpin listing; review PR #8.
+
+## 2026-12-15 — Forum reply list
+- POSTED: none. Weekly cap still reached (posts 10 Dec ×2, 11 Dec, 12 Dec in the last 7 days; anti-spam rule max 3/week). Next post allowed on or after 17 Dec (any site except Quora/expat.com/expatforum.com); Quora not before 19 Dec.
+- SUGGESTED: none new. Backup for 19 Dec or later (Quora) unchanged: https://www.quora.com/unanswered/What-makes-people-in-Dubai-especially-from-the-middle-and-lower-classes-choose-to-stay-despite-the-high-cost-of-living-and-crowded-living-conditions
+- Live check 15 Dec (Chrome): Quora 10 Dec (7000 AED), 11 Dec (2500 AED) and 12 Dec (cost of living vs India, 4 views, 1 of 1 answer) answers all live, not collapsed.
+- Checked and skipped: no new thread search today (cap reached). expat.com + expatforum.com banned by rule. Reddit can't be opened from here.
