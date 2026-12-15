@@ -3009,3 +3009,4 @@ Search tool = US web index, not Google UAE — rough signal only. taybmeals.com 
 - Area pages built: none (all 51 live). Blog post: none (last 2026-12-09; next on or after Wed 16 Dec — "helping a lonely friend"). Affordability post: none (last 2026-12-12; next on or after Sat 19 Dec).
 - Proposed (PR): #9 https://github.com/mmizwan-debug/TaybClaud/pull/9 — Register + WhatsApp buttons right under the intro on Tamil, Kerala and North Indian pages (plan item 1). PR #8 (price page) still open.
 - Next idea: staff-meals FAQ on the staff page per industrial area (Al Quoz, Ras Al Khor); GSC: request indexing for north-indian + staff page first.
+- PR #9 merged by owner approval (15 Dec, f1272a5): Register + WhatsApp buttons near the top of Tamil, Kerala, North Indian pages.
