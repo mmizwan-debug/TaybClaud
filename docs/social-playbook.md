@@ -341,9 +341,14 @@ Trend list (facts only, with sources):
 - DSF 4 Dec 2026 – 17 Jan 2027; drone/light shows nightly 8 PM and 10 PM between The Beach JBR and Bluewaters; DSF Auto Season opens 19–20 Dec (City Walk) — Khaleej Times, 23 Nov + 1 Dec 2026: https://www.khaleejtimes.com/uae/dubai-shopping-festival-2026-dates-events-guide , https://www.khaleejtimes.com/uae/dubai-shopping-festival-dsf-light-show-2026-jbr-bluewaters-where-to-watch
 - Winter: solstice 22 Dec; NCM December averages highs 21.7–27.4°C, lows 12.9–17.8°C, rain possible — Gulf News, 5 Dec 2026: https://gulfnews.com/uae/weather/uae-temperature-drops-below-10c-more-rain-and-cooler-weather-ahead-1.500772064 ; NCM: astronomical winter starts 23 Dec — Emirates 24|7, 6 Dec 2026: https://www.emirates247.com/uae/uae-winter-begins-on-december-23-temperatures-to-drop-by-up-to-6c/8523 . Only post "rain today" if the daily studio sees it in that day's NCM/news.
 - Heads-up for the week after (24 Dec): King (Hindi), Athimanoharam (Malayalam), Thagappan (Tamil) release in UAE — tbreak 29 Nov 2026 / The National 2 Dec 2026: https://tbreak.com/uae-cinema-releases-december-2026/ . "Movie night + dinner" idea only — no titles on images, no posters, no actor names/photos.
-Music this week: cricket/festival energy track for 16/19/22 Dec; Tamil kuthu for 17 Dec; lo-fi for office/eat-together.
+Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1 / Homely-Hook-2 (tabla-flute) or new tracks.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 15 Dec 2026 (owner): "Try to use another background music. I didn't like this one." → STOP using Spice-Rush-1 and
+  Spice-Rush-2. New tracks in Downloads\Tayb-Music: Homely-Tadka-1-tabla-flute.mp3 and Homely-Hook-2-tabla-flute.mp3
+  (ElevenLabs Music v2.5, warm tabla + acoustic guitar + bansuri flute, ~100 BPM, 30 s). Use these from now on and keep
+  making new, varied tracks; say the track name in the approval message so the owner can react.
+  Owner OK'd the Wed 16 batch: scheduled 2 reels + 1 photo + 3 stories on FB + IG (12:30, 5:30, 8:00), all 12 checked in Scheduled.
 - 15 Dec 2026 (building Wed 16 Dec, Week 8 starts): Used 1214 (5), (6) (lunch reel), 1214 (7) (5:30 post), 1214 (2), (3), (4)
   (night reel), 1215 3-meal spread (pomelli_photoshoot_assets_1215 (1) #2 + kling_20261215_..._3137 steam clip) and
   pomelli_animation_video_9_16_1215.mp4 (idli-sambar steam). Mon 21 office reel has only 1214 (8) left from the pantry set, so make
