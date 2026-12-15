@@ -2983,3 +2983,4 @@ Search tool = US web index, not Google UAE — rough signal only. taybmeals.com 
 ## Owner decision — competitor ads (15 Dec 2026)
 - Owner: test Google Ads on a competitor's name with a small budget, **from next week (week of 21 Dec), not before**. Competitor name: owner to confirm.
 - Rules: competitor name as KEYWORD only — never in ad text/headlines (trademark complaints). Ad text = our own offer (monthly mess from AED 199 + VAT, delivery included). Small daily budget, 2 weeks, judge by WhatsApp clicks/registrations; stop if none. Also: pause ads on our own brand name ("tayb meals") after checking no competitor bids on it; keep "near me"/generic ads until the Google profile is verified.
+- Indexing requested 15 Dec (live session): kerala-mess-dubai ✔, tamil-mess-dubai ✔. north-indian-tiffin-service-dubai → "Quota exceeded" — GSC daily task: request it first next run.
