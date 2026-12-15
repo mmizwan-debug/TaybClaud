@@ -344,6 +344,11 @@ Trend list (facts only, with sources):
 Music this week: cricket/festival energy track for 16/19/22 Dec; Tamil kuthu for 17 Dec; lo-fi for office/eat-together.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 15 Dec 2026 (building Wed 16 Dec, Week 8 starts): Used 1214 (5), (6) (lunch reel), 1214 (7) (5:30 post), 1214 (2), (3), (4)
+  (night reel), 1215 3-meal spread (pomelli_photoshoot_assets_1215 (1) #2 + kling_20261215_..._3137 steam clip) and
+  pomelli_animation_video_9_16_1215.mp4 (idli-sambar steam). Mon 21 office reel has only 1214 (8) left from the pantry set, so make
+  new office images in Pomelli. ElevenLabs voice "Sid - Young Friendly Indian" (English) is good for mixed office audiences.
+  End card lockup: use the -Dark lockup on a #2D2D2D panel (the pink "meals" fades on white). Builder: scratchpad w8/lib.py pattern.
 - 14 Dec 2026 — WEEKLY REVIEW #1 (baseline). Followers now: Facebook 114, Instagram 421 (no earlier count recorded;
   IG 30 days to 12 Dec: 18 follows, 17 unfollows; FB 30 days: 2 follows). IG account (daily sums, Business Suite
   overview): views 1,413 (6–12 Dec) vs 1,935 (29 Nov–5 Dec) = −27%; reach 519 vs 599 = −13%; interactions 5 vs 5;
