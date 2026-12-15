@@ -344,6 +344,20 @@ Trend list (facts only, with sources):
 Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1 / Homely-Hook-2 (tabla-flute) or new tracks.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 15 Dec 2026 (owner, MUSIC TASTE): disliked Spice-Rush-1/2 AND the tabla-flute tracks (Homely-Tadka/Homely-Hook).
+  "Use Western music… don't want the flute sound." His own past reels used: Company Money "Hypnotized (Instrumental)"
+  (hip-hop), Sugartapes "All I Am (Instrumental)", Portiz Music "Order Now", Global Genius "Crazy" (photo-dump pop).
+  → Default = modern WESTERN instrumentals: smooth hip-hop/trap beats, upbeat pop/house, photo-dump pop. NO flute, no
+  Indian folk instruments, no vocals (turn ElevenLabs Music "Lyrics" switch OFF = Instrumental). New tracks in
+  Downloads\Tayb-Music: Premium-Bite-hiphop, Premium-Plate-hiphop, Snack-Table-pop-house, Snack-Time-Groove-pop-house.
+  Never use Spice-Rush or Homely tracks again. Instagram web is now logged in (taybmeals) in his Chrome.
+- 15 Dec 2026: Instagram highlights created (Business Suite > Content > Stories > Instagram Highlights > New; covers can
+  only be picked from the chosen stories): Together, Menu, How to start, Office lunch. Proposed new Plans + Areas
+  highlight stories (Downloads\Tayb-Highlight-Plans-story.jpg / -Areas-story.jpg) — waiting for OK; emoji cover images
+  Tayb-Highlight-<name>.jpg in Downloads for the owner to set in the app. Bio: owner OK'd removing "DFA certified";
+  instagram.com web edit failed twice ("problem saving") — owner to paste the new bio in the app.
+  Stories NOT to reuse in highlights: Dec 13 "Dubai lunch for about AED 7?" (per-meal price), Nov 25 "Pay upfront",
+  Dec 7 (text glitch), Kerala chicken-fry stories (look like an on-hold dish), Dec 14 fried-fish story.
 - 15 Dec 2026 (owner): "Try to use another background music. I didn't like this one." → STOP using Spice-Rush-1 and
   Spice-Rush-2. New tracks in Downloads\Tayb-Music: Homely-Tadka-1-tabla-flute.mp3 and Homely-Hook-2-tabla-flute.mp3
   (ElevenLabs Music v2.5, warm tabla + acoustic guitar + bansuri flute, ~100 BPM, 30 s). Use these from now on and keep
