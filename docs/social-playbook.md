@@ -353,6 +353,14 @@ Trend list (facts only, with sources):
 Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1 / Homely-Hook-2 (tabla-flute) or new tracks.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 15 Dec 2026 (owner): "All the musics look good" (Premium-Bite, Premium-Plate, Snack-Table, Snack-Time-Groove).
+  STANDING: create NEW Western-style instrumental tracks EVERY WEEK (weekly task; 2–4 per week, Lyrics OFF, no flute).
+  Wed 16 reels re-done with new music: 12:30 = Tayb-W8-Wed-lunch-2.mp4 (Premium-Bite), 8 PM = Tayb-W8-Wed-night-2.mp4
+  (Snack-Time-Groove); old versions moved to Drafts (they show "Failed to publish" in Scheduled — ignore).
+  Plans + Areas stories posted 15 Dec and added as highlights → 6 highlights: Areas, Plans, Office lunch, How to start,
+  Menu, Together. Owner: connect MCP options wherever available to save credits — ElevenLabs MCP server
+  https://api.elevenlabs.io/v1/mcp (50% fewer credits until 31 Dec); Claude can't open claude.ai Settings/Connectors,
+  so the owner must finish "Add" + "Connect" there. Use the ElevenLabs connector instead of the web app once it shows.
 - 15 Dec 2026 (owner, MUSIC TASTE): disliked Spice-Rush-1/2 AND the tabla-flute tracks (Homely-Tadka/Homely-Hook).
   "Use Western music… don't want the flute sound." His own past reels used: Company Money "Hypnotized (Instrumental)"
   (hip-hop), Sugartapes "All I Am (Instrumental)", Portiz Music "Order Now", Global Genius "Crazy" (photo-dump pop).
