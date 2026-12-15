@@ -319,6 +319,15 @@ most shares + WhatsApp clicks and drop the weakest; report the top 3 posts and t
   Library, turn on "AI-generated content" for AI video. YouTube: YouTube Studio > Create > Upload, Shorts
   (9:16, under 60 s), title = the hook + "| Tayb Meals Dubai", description with the CTA, Not made for kids,
   altered/synthetic = yes for photorealistic AI video, Schedule at the slot time.
+- YOUTUBE IS LIVE (owner OK, 15 Dec 2026): channel renamed from "Mizwan Moh'd" to "Tayb Meals", handle @taybmealsdubai
+  (@taybmeals was taken), red speech-bubble profile picture (Downloads\Tayb-YouTube-Profile.png), description with plans,
+  WhatsApp, website. Same Google login as Pomelli (hello@taybmeals.com). Upload EVERY approved reel as a Short at its slot time.
+  How: studio.youtube.com/channel/UCF5WcFmzpVHemvwZ5_wyfPQ/videos/upload?d=ud > stage the reel from Downloads into the session
+  (Chrome file_upload only takes staged/outputs paths, not C:\ paths) > title "<hook> | Tayb Meals Dubai #Shorts" >
+  description (hook, "Delivering all over Dubai", plans 199/359/459, taybmeals.com + WhatsApp, togetherness line, 5-6 hashtags) >
+  Not made for kids > Show advanced: "Yes, AI was used" for AI video, no paid promotion > Next x3 > Schedule > date + time
+  box (type 20:00 then Enter; zone default GMT+4 = Dubai) > Schedule.
+  First Shorts scheduled 15 Dec: Tue 15 8 PM (winter break), Wed 16 12:30 (match lunch), Wed 16 8 PM (sambar weather).
 - If the owner hasn't created/logged in to the TikTok or YouTube account yet, skip that platform and remind him
   once a week.
 
