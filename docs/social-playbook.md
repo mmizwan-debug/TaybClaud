@@ -353,6 +353,11 @@ Trend list (facts only, with sources):
 Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1 / Homely-Hook-2 (tabla-flute) or new tracks.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 15 Dec 2026: ElevenLabs MCP CONNECTED (owner added it in claude.ai; tools mcp__Elevenlabs_MCP__*, 50% fewer credits until
+  31 Dec). Use it first instead of the web app: voiceovers = creative_generate_speech (Ajay Malayalam voice_id
+  yK5OyHRDkLof80lsqkUP; look up Sid/Suri/Sudhir with creative_list_voices), music = flow node type "music" (model
+  eleven_music_v2_5, instrumental=true / lyrics_type instrumental), poll creative_get_flow_run_status, then download.
+  It also has image/video models (Kling, Veo, Seedance) — prefer Pomelli (no cost) for food pictures.
 - 15 Dec 2026 (owner): "All the musics look good" (Premium-Bite, Premium-Plate, Snack-Table, Snack-Time-Groove).
   STANDING: create NEW Western-style instrumental tracks EVERY WEEK (weekly task; 2–4 per week, Lyrics OFF, no flute).
   Wed 16 reels re-done with new music: 12:30 = Tayb-W8-Wed-lunch-2.mp4 (Premium-Bite), 8 PM = Tayb-W8-Wed-night-2.mp4
