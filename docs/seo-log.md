@@ -2920,3 +2920,45 @@ Data: Search Console 6–12 Dec vs 29 Nov–5 Dec (custom compare; 13 Dec not co
 1. **Tamil page is slipping in both sources** (GSC clicks 54→31, "tamil mess near me" 6→0 clicks though pos 2.6; GA sessions 67→39): check tamil-mess-dubai.html title/description (does the snippet say "Tamil mess near you — delivered, from AED …"?), and add a clear WhatsApp/Register button near the top. Don't add another near-me FAQ (one exists).
 2. **save-money-in-dubai-hindi** (754 impr, 0.7% CTR, pos 6.2 — Hindi cost queries "dubai me khane ka kharcha 1 month"): rewrite title/description in Hinglish with the number answer (e.g. khane ka kharcha ~AED 600–800/month vs mess AED 359 with delivery), plus one link to the bachelor page near the top — same fix as blog-food-cost.
 3. **"malayali delivery dubai" fell pos 2.0 → 9.7** (66 impr on Kerala page, 0 clicks) — the new FAQ went live this evening, so just measure; if no clicks by Thursday, add "Malayali food delivery" to the kerala-mess-dubai meta description (title stays — changed 13 Dec).
+
+## 2026-12-15 — Morning check
+
+### Google data used
+- "2026-12-14 — GSC + GA daily" (SC 6–12 Dec: 814 clicks +2%, 11.7k impr, CTR 6.9%, pos 5.9; non-brand 143; GA: Organic 1,105 sessions −7%, ChatGPT 270, whatsapp_click 431). Did idea 2; idea 1 checked (button part left for tonight); idea 3 = measure only.
+
+### Rankings
+Search tool = US web index, not Google UAE — rough signal only. taybmeals.com **not found for any of 7 queries**.
+- Bachelor — "room mess food delivery dubai": not found. Gulf News "food at your doorstep", hotel room-service pages, Bayut delivery apps, hidubai Ebony Wood (Intl City), magicpin Royal Kalavara Karama, Khaleej Times Dh4 meals.
+- Kerala — "kerala mess near me dubai": not found. Only Kerala restaurant lists (Bayut, Property Finder, arabiers, Curly Tales, Gulf News, eazydiner).
+- Kerala — "malayali food delivery dubai monthly": not found. magicpin Royal Kalavara monthly mess Karama; rest is Deliveroo/Swiggy noise.
+- Tamil — "tamil mess near me dubai": not found. eazydiner New Tasty Tamil (Deira), mapthemeal Erode Amman Mess, wanderlog Tamil Dhaba, Bayut/Curly Tales/arabiers South Indian lists.
+- Tamil — "south indian veg meals monthly dubai": not found. vmeals.ae Indian fusion meal plan (#1), mavallitiffinrooms.com/dubai, Bayut veg list, Deliveroo Meenatshi Chettinadu, Saravana Bhavan (HappyCow).
+- Launch area — "mess food jebel ali dubai": not found. OpenTable/eatapp restaurant pages, hidubai JAFZA cafeterias, Bayut Jebel Ali restaurants. No mess competitor.
+- Price/affordability — "dubai me khane ka kharcha 1 month": not found. realting, Bayut cost of living, bhomes food cost, wise, remitly, shiksha, policybazaar.
+
+### AI/GEO visibility
+- Likely AI sources: magicpin (Royal Kalavara), hidubai, mapthemeal/wanderlog, Bayut/Property Finder/Curly Tales lists, vmeals.ae + Mavalli for "meal plan" wording, Bayut/remitly cost-of-living guides for budget questions. Tayb Meals: not mentioned in any seen.
+- ChatGPT: not checked inside ChatGPT (GA shows chatgpt.com sends ~12% of sessions).
+
+### Authority opportunity
+- **Bayut MyBayut "What you need to know about the cost of living in Dubai"** (bayut.com/mybayut/cost-of-living-dubai/) ranks for the Hindi food-cost query. It is a cost-of-living guide, not a restaurant list. Owner can email the MyBayut editorial team a short, honest data note: monthly food cost options for a single person — cooking ~AED 800, cafeteria ~AED 600–720, monthly mess/tiffin AED 359 for 2 meals a day (VAT included, delivery included) — with a link to taybmeals.com/blog-food-cost-dubai-cooking-vs-eating-out-vs-mess.html. No payment.
+
+### Site health
+- Live fetch not tried (blocked on earlier days) — checks from repo (main).
+- Delivery included: OK on index.html (8), llms.txt (9), chatgpt-products.csv (5 rows), whatsapp-catalog.csv (5 rows).
+- Old number / retired wording / "120+ areas": 0 hits. Sitemap 80 URLs, parses; every indexable page in it.
+- Bachelor page linked from every page except app.html, checkout.html and register-new.html (noindex form pages — by design).
+- Tamil page title/description already say "Tamil Mess Near You … AED 199 + VAT, delivery included" — snippet is fine; not changed.
+
+### Morning fixes (pushed to main, eae3ba9)
+- save-money-in-dubai-hindi.html: title/og/twitter → "Dubai Me Rahne-Khane Ka Kharcha 2026 — कम सैलरी में दुबई में कैसे रहें | Tayb Meals"; description (meta/og/twitter/JSON-LD) now gives the number answer: cooking ~AED 800, cafeteria (2×/day) ~AED 600–720, tiffin/mess AED 359 (2 meals, VAT included, delivery included). New "Key facts" line with the same numbers + link to monthly-mess-for-bachelors-dubai.html near the top. dateModified 2026-12-15. H1 unchanged. Targets "dubai me rahne khane ka kharcha", "dubai me khane ka kharcha 1 month" (page: 754 impr, 0.7% CTR, pos 6.2).
+- Sitemap lastmod 2026-12-15 for that page; llms.txt Last updated 2026-12-15.
+- Checks: 0 tag errors, JSON-LD parses, sitemap parses, CSVs untouched, diff scan clean.
+- For the evening GSC task: request indexing for save-money-in-dubai-hindi.html.
+
+### Plan for tonight
+1. Tamil page (GSC clicks 54→31, GA 67→39): add a clear WhatsApp/Register button near the top of tamil-mess-dubai.html (button change = evening/PR, not morning). If added, do the same on kerala-mess-dubai.html to keep them equal.
+2. Blog post on/after Wed 16 Dec (eat-together "helping a lonely friend"); affordability post on/after Sat 19 Dec. PR #8 (price page) still waiting.
+
+### Owner to-do
+- Email MyBayut about the cost-of-living guide (see Authority opportunity). Ask YallaMess to list Tayb Meals. Google Business Profile re-appeal; HiDubai + magicpin listing; review PR #8.
