@@ -65,6 +65,11 @@ replaces every older price/payment/refund/group rule below and in the rest of th
 - Keep: homestyle Kerala, South Indian (Madurai-style Tamil) and North Indian food, 300+ dishes, delivery included
   across Dubai, Mon–Sat (Sunday add-on), "Food is better when it's shared."
 - EVERY creative goes to the owner for approval before posting (daily batch approval stays).
+- NEVER create, reuse, repost or update any creative, reel, story, voiceover, end card or post with the old prices or old
+  terms (owner, 16 Dec 2026). Leave old live posts as they are unless the owner asks. Quality bar: the owner liked the
+  16 Dec reels Tayb-W8-Wed-lunch-2.mp4 / -night-2.mp4 ("amazing") — keep that style and make each new reel even better.
+- These rules are also written into the scheduled tasks: Tayb social daily studio, Tayb social engagement, Tayb weekly
+  social media, Daily forum replies (updated 16 Dec 2026).
 Contact: WhatsApp +971 58 287 1967 (WhatsApp only) can still be given for questions; email hello@taybmeals.com;
 website taybmeals.com. Never the retired 050 948 7880.
 Words: never "try", "trial", "Starter Plan", "pay on the 2nd day", "pay only for meals received", "Pay in advance",
