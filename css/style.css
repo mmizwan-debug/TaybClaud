@@ -1601,3 +1601,25 @@ nav a{position:relative}
 .page-video video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
 .food-gallery-section .page-video{margin:1rem auto 1.5rem}
 @media (prefers-reduced-motion:reduce){.page-video video{animation:none}}
+
+/* ===== Big WhatsApp + Register buttons (owner, 16 Dec 2026) ===== */
+.cta-big{margin:1.75rem auto;max-width:720px;text-align:center}
+.cta-big-row{display:flex;gap:.85rem;justify-content:center;flex-wrap:wrap}
+.cta-big-btn{flex:1 1 260px;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:60px;padding:1rem 1.5rem;border-radius:14px;font-family:var(--font-heading);font-weight:800;font-size:1.1rem;letter-spacing:.02em;text-decoration:none;color:#fff!important;box-shadow:0 8px 22px rgba(0,0,0,.14);transition:transform .2s ease,box-shadow .2s ease}
+.cta-big-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.2)}
+.cta-big-wa{background:#25D366}
+.cta-big-wa:hover{background:#1ebe5a}
+.cta-big-reg{background:var(--color-red,#E11936)}
+.cta-big-reg:hover{background:#c01430}
+.cta-big-btn svg{width:26px;height:26px;flex:0 0 auto}
+.cta-big-price{display:inline-block;margin-top:.9rem;padding:.45rem 1rem;border-radius:999px;background:#fff3c4;color:#5a3b00;font-weight:700;font-size:.95rem}
+.cta-big-price strong{color:#b3001b;font-size:1.05rem}
+:root[data-theme="dark"] .cta-big-price{background:#3a2f0a;color:#ffe9a8}
+:root[data-theme="dark"] .cta-big-price strong{color:#ff8a9a}
+.cta-big-section{padding:2.5rem 0}
+.photo-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin:1.75rem auto;max-width:720px}
+.photo-strip img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.1)}
+.photo-wide{margin:1.75rem 0}
+.photo-wide img{width:100%;height:auto;max-height:520px;object-fit:cover;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.1)}
+.photo-wide figcaption{font-size:.85rem;color:var(--color-soft);margin-top:.4rem;text-align:center}
+@media(max-width:600px){.cta-big-btn{flex-basis:100%;font-size:1.05rem;min-height:56px}.photo-strip{gap:.4rem}.photo-strip img{border-radius:10px}}
