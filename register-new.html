@@ -164,7 +164,7 @@ textarea{min-height:84px;resize:vertical}
 </style>
 </head>
 <body>
-<div class="top"><div class="in"><img src="images/logo.png" alt="Tayb Meals"><div class="ttl">Registration</div><div class="save" id="saveState"></div></div><div class="bar"><i id="prog"></i></div></div>
+<div class="top"><div class="in"><img src="images/logo.png" alt="Tayb Meals"><div class="ttl">Registration<small style="display:block;font-size:11px;font-weight:500;opacity:.75;line-height:1.2">Partner kitchen: Mealato Kitchen</small></div><div class="save" id="saveState"></div></div><div class="bar"><i id="prog"></i></div></div>
 <main id="app"></main>
 <div class="nav" id="nav"><div class="in"><button class="btn g" id="back" type="button">Back</button><button class="btn p" id="next" type="button">Continue</button></div></div>
 <button class="chatbtn" id="chatBtn" type="button"><span class="dot"></span><span class="lbl">Need help? Chat</span></button>
@@ -192,7 +192,8 @@ var WEEK = DAYS.slice(0,6);
 var MEALS = ['Breakfast','Lunch','Dinner'];
 var SUN_L = 'Sunday Lunch (Optional) +AED30/M', SUN_D = 'Sunday Dinner (Optional) +AED50/M';
 var PAY = {
-  card:  'Pay now - online (credit/debit card)',
+  card:  'Pay now - online (credit/debit card)', /* no longer offered (16 Dec 2026) */
+  link:  'Payment link',
   bank:  'Bank transfer',
   cdm:   'Cash payment (cash deposit CDM)',
   botim: 'Botim - pay cash at a payment kiosk (Botim wallet)',
@@ -239,6 +240,7 @@ var srcParam = q.get('src') || q.get('utm_source') || '';
 if (srcParam) s.src = srcParam;
 if (!s.src) s.src = document.referrer && !/taybmeals\.com/.test(document.referrer) ? 'ref:' + (document.referrer.split('/')[2]||'') : (s.src || 'direct');
 var origId = s.id;
+if (s.status!=='submitted' && [PAY.link,PAY.bank,PAY.cdm].indexOf(s.pay)<0) { s.pay=''; if(s.status==='awaiting_card') s.status='partial'; } /* card / Tabby / Tamara / Botim removed 16 Dec 2026 */
 if (q.get('rid') && q.get('rid') !== s.id) { /* came back from Nomod on another device: keep id from URL */ s.id = q.get('rid'); }
 function persist(){ try { localStorage.setItem(STORE, JSON.stringify(s)); } catch(e){} }
 
@@ -524,22 +526,12 @@ function payView(){
   var f=fee(), card=s.pay===PAY.card, tot=card? f*1.031 : f;
   var rows=[['Name',s.name],['Plan',planName()+' · '+s.meals.map(function(m){return m.replace(' (Optional) +AED30/M','').replace(' (Optional) +AED50/M','');}).join(', ')],['Start date',niceDate(s.start)],['Menu',s.menuType+(s.menuType==='Fixed Menu'?' · '+s.fixedStyle:'')],['Delivery days',s.days.join(', ')],['Address',[s.flat,s.building,s.area].filter(Boolean).join(', ')],['Duration','26 delivery days'],['Plan fee','AED '+money(f)]];
   if(card) rows.push(['Card gateway charge (3.1%)','AED '+money(f*0.031)]);
-  var h='<div class="eyebrow">Step 6 of 6</div><h2>Review & pay</h2><p class="lead">Flexible plans. Cancel anytime — unused meals are refunded within 48 hours.</p>'+
-    '<div class="card sum">'+rows.map(function(r){return '<div class="r"><span>'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></div>';}).join('')+'<div class="fee" style="margin:12px 0 0"><div><small>Total to pay</small><br><b>AED '+money(tot)+'</b></div><small>Delivery included</small></div></div>'+
+  var h='<div class="eyebrow">Step 6 of 6</div><h2>Review & submit</h2><p class="lead">Flexible plans. Cancel anytime — unused meals are refunded within 48 hours.</p>'+
+    '<div class="card sum">'+rows.map(function(r){return '<div class="r"><span>'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></div>';}).join('')+'<div class="fee" style="margin:12px 0 0"><div><small>Monthly plan fee</small><br><b>AED '+money(tot)+'</b></div><small>Delivery included</small></div></div>'+
     '<div class="card"><h3>How would you like to pay? <span class="req" style="color:var(--red)">*</span></h3><div class="tiles" data-g="pay">'+
-    [[PAY.card,'💳','Card, Apple Pay, Google Pay','+3.1% gateway charge'],[PAY.bank,'🏦','Bank transfer / AANI','No extra charge'],[PAY.cdm,'💵','Cash deposit (CDM) or exchange house','No extra charge'],[PAY.botim,'📱','Botim at a payment kiosk','No extra charge'],[PAY.tabby,'🟢','Tabby (instalments)','Link sent on WhatsApp'],[PAY.tamara,'🟣','Tamara (instalments)','Link sent on WhatsApp']]
+    [[PAY.link,'🔗','Payment link','Card, Apple Pay, Google Pay'],[PAY.bank,'🏦','Bank transfer','No extra charge'],[PAY.cdm,'💵','Cash payment (CDM)','Cash deposit machine']]
       .map(function(t){ return '<div class="tile'+(s.pay===t[0]?' on':'')+'" data-v="'+esc(t[0])+'" role="button" tabindex="0"><div class="ic">'+t[1]+'</div><div class="t">'+esc(t[2])+'</div><div class="s">'+esc(t[3])+'</div></div>'; }).join('')+'</div>'+errBox('pay')+'</div>';
-  if(s.pay===PAY.bank||s.pay===PAY.cdm){
-    h+='<div class="card"><h3>'+(s.pay===PAY.cdm?'Cash deposit (CDM) or exchange house':'Our bank account details')+'</h3>'+(s.pay===PAY.cdm?'<div class="hint">No bank account? No problem. Deposit cash at any CDM, or go to any exchange house in Dubai (e.g. Al Ansari Exchange), give them the details below and pay in cash as a transfer.</div>':'')+
-      [['Bank',BANK.bank],['Account name',BANK.name],['IBAN',BANK.iban],['CDM account no.',BANK.cdm],['AANI merchant tag',BANK.aani]].map(function(r){return '<div class="copyrow"><span>'+r[0]+'<br><b>'+esc(r[1])+'</b></span><button type="button" class="copy" data-c="'+esc(r[1])+'">Copy</button></div>';}).join('')+'</div>';
-  }
-  if(s.pay===PAY.botim) h+='<div class="card"><h3>Pay with Botim</h3><div class="hint">Go to any payment kiosk, choose Botim, deposit your cash and pay to our Botim account.</div><div class="copyrow"><span>Botim number<br><b>+971 52 598 0829</b></span><button type="button" class="copy" data-c="+971525980829">Copy</button></div><div class="copyrow"><span>Name<br><b>MOHAMED MIZWAN</b></span></div></div>';
-  if(s.pay===PAY.bank||s.pay===PAY.cdm||s.pay===PAY.botim){
-    h+='<div class="card"><h3>Upload your payment receipt</h3><div class="hint">Paid already? Upload the receipt here so we can start your plan faster. Not paid yet? Submit now and send the receipt later on WhatsApp +971 58 287 1967.</div>'+
-      '<label class="drop'+(s.receipt?' has':'')+'" for="rcpt">'+(s.receipt?'✅ '+esc(s.receipt.name)+' uploaded — tap to change':'📎 Tap to upload a photo or PDF')+'</label><input id="rcpt" type="file" accept="image/*,application/pdf" class="hidden"><div class="err" id="rcptErr"></div></div>';
-  }
-  if(s.pay===PAY.tabby||s.pay===PAY.tamara) h+='<div class="info">Submit your registration, then pay with '+(s.pay===PAY.tabby?'Tabby':'Tamara')+' on the next screen. Instalment providers add their own charges (non-refundable).</div>';
-  if(card) h+='<div class="info">You will pay on our secure Nomod checkout page. Your plan is confirmed as soon as the payment goes through. The 3.1% gateway charge is non-refundable.</div>';
+  h+='<div class="info">No payment now. Our partner kitchen, <b>Mealato Kitchen</b>, will call you to confirm your order and share the payment details. Your plan starts once the payment is received.</div>';
   h+='<div class="hint">By submitting you agree to our <a href="https://taybmeals.com/faq" target="_blank" rel="noopener">terms</a>. Changes or cancellations must be told before 10:00 AM, otherwise the next day\'s meal is also delivered. No cash on delivery.</div><div class="err" id="submitErr"></div>';
   return h;
 }
@@ -560,15 +552,15 @@ function receiptBox(){
   return '<div class="card"><h3>'+(s.receipt?'✅ Receipt received':'Upload your payment receipt')+'</h3><div class="hint">'+(s.receipt?'Thank you! We will verify it and confirm your plan on WhatsApp.':'Paid already? Upload the receipt here. Paying later today or tomorrow? No problem — this page stays open in your browser. Come back any time and upload it here.')+'</div>'+
     '<label class="drop'+(s.receipt?' has':'')+'" for="rcpt">'+(s.receipt?'✅ '+esc(s.receipt.name)+' — tap to upload another':'📎 Tap to upload a photo or PDF')+'</label><input id="rcpt" type="file" accept="image/*,application/pdf" class="hidden"><div class="err" id="rcptErr"></div></div>';
 }
+function waMsg(){ return 'Hi Tayb Meals, I have submitted my registration'+(s.name?' ('+s.name+')':'')+'.'; }
+function waLink(){ return 'https://wa.me/'+WA+'?text='+encodeURIComponent(waMsg()); }
 function doneView(){
-  var card=s.pay===PAY.card, first=(s.name||'').split(' ')[0];
-  var msg='Hi Tayb Meals, I have submitted my registration'+(s.name?' ('+s.name+')':'')+'.';
-  var offline=!card, paidDone=card&&s.paid;
-  var h='<div class="done-hero"><div class="big">'+(paidDone?'🎉':card?'⏳':(s.receipt?'✅':'🎉'))+'</div><h2>'+(card&&!s.paid?'Checking your payment…':'Registration received!')+'</h2>'+
-    '<p class="lead">Thank you'+(first?', '+esc(first):'')+'! '+(paidDone?'Your payment is received and your plan is confirmed. ':'')+(offline&&!s.receipt?'<b>One last step: complete your payment of AED '+money(fee())+'</b> — your plan starts once we receive it. ':'')+'You will get a confirmation message on WhatsApp.</p></div>';
-  if(offline){ h+=payBox()+receiptBox(); }
-  h+='<a class="btn wa" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">✅ Confirm on WhatsApp</a>'+
-    '<div class="card" style="margin-top:14px"><div class="sum"><div class="r"><span>Plan</span><span>'+esc(planName())+'</span></div><div class="r"><span>Start date</span><span>'+esc(niceDate(s.start))+'</span></div><div class="r"><span>Payment</span><span>'+esc((s.pay||'').replace(/ -.*| \(.*/,''))+'</span></div><div class="r"><span>Amount</span><span>AED '+money(card?fee()*1.031:fee())+'</span></div></div></div>'+
+  var first=(s.name||'').split(' ')[0];
+  var h='<div class="done-hero"><div class="big">🎉</div><h2>Registration received!</h2>'+
+    '<p class="lead">Thank you'+(first?', '+esc(first):'')+'! Our partner kitchen, <b>Mealato Kitchen</b>, will call you shortly to confirm your order and share the payment details ('+esc(String(s.pay||'').replace(/ \(.*/,''))+'). Your plan starts once the payment is received.</p></div>'+
+    '<div class="info" id="waNote">Opening WhatsApp… please tap <b>Send</b> so we can confirm your registration.</div>'+
+    '<a class="btn wa" href="'+waLink()+'" target="_blank" rel="noopener">✅ Confirm on WhatsApp</a>'+
+    '<div class="card" style="margin-top:14px"><div class="sum"><div class="r"><span>Plan</span><span>'+esc(planName())+'</span></div><div class="r"><span>Start date</span><span>'+esc(niceDate(s.start))+'</span></div><div class="r"><span>Payment</span><span>'+esc(String(s.pay||'').replace(/ \(.*/,''))+'</span></div><div class="r"><span>Monthly plan fee</span><span>AED '+money(fee())+'</span></div><div class="r"><span>Kitchen</span><span>Mealato Kitchen (partner)</span></div></div></div>'+
     '<p class="hint" style="text-align:center;margin-top:14px"><a href="'+THANKS_REDIRECT+'">Read our food safety tips</a> · <a href="?new=1">Register another person</a></p>';
   return h;
 }
@@ -674,7 +666,6 @@ function submit(){
     .then(function(r){return r.json();})
     .then(function(d){
       if(!d.ok) throw new Error(d.error||'failed');
-      if(s.pay===PAY.card) return startCheckout();
       s.status='submitted'; persist(); finish(false);
     })
     .catch(function(e){ busy(false); render(); var x=$('submitErr'); if(x) x.textContent=(e&&e.name==='AbortError')?'The connection is slow. Please tap the button again.':'Sorry, something went wrong. Please try again, or chat with us below. ('+e.message+')'; });
@@ -702,6 +693,8 @@ function finish(paid){
   try{ fbq('track','CompleteRegistration',{currency:'AED',value:fee(),content_name:planName()},{eventID:'reg-'+s.id}); if(paid) fbq('track','Purchase',{currency:'AED',value:fee()},{eventID:'pay-'+s.id}); }catch(e){}
   track('generate_lead',{currency:'AED',value:fee()}); if(paid) track('purchase',{currency:'AED',value:fee(),transaction_id:s.checkout&&s.checkout.ref});
   track('conversion',{send_to:'AW-18529136473/1Q2sCKPv66QdENnesINF',value:fee(),currency:'AED',transaction_id:s.id}); // Google Ads "Submit lead form"
+  /* client starts the WhatsApp chat ("I have submitted my registration") - opens by itself after the tracking has gone out */
+  if(!s.waOpened){ s.waOpened=true; persist(); setTimeout(function(){ track('whatsapp_auto_open',{value:fee(),currency:'AED'}); setTimeout(function(){ location.href=waLink(); },400); },1600); }
   window.scrollTo({top:0});
 }
 /* page restored by the browser Back button (e.g. back from the payment page): unlock the button and reload saved answers */
