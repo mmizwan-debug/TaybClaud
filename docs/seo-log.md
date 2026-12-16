@@ -3154,3 +3154,9 @@ blogs, SEO, GEO, everywhere. Create a new page, index it, optimize for SEO, GEO.
 - Live URL Inspection (no quota needed) — good news, most are now on Google:
   - **On Google:** staff-meals-bulk-mess-dubai.html (new 15 Dec — already indexed), mess-in-al-nahda, silicon-oasis, jvc, dubai-marina, al-quoz, ras-al-khor.
   - **Not on Google yet:** mess-in-satwa, mess-in-muhaisnah, mess-in-jlt, mess-in-al-rigga → GSC daily task: request these 4 first next run (+ north-indian-tiffin-service-dubai.html recrawl for the 15 Dec changes).
+
+## 2026-12-16 — Owner instruction (permanent): registration paused, new form opens soon
+New registrations are paused (old Paperform closed). New form: https://taybmeals.com/register-new (opens soon). Until the
+owner says it is open: in new copy, blog CTAs and forum replies don't send people to "Register free at taybmeals.com";
+use "Our new registration form opens soon – WhatsApp us at https://wa.me/971582871967 and we'll tell you first."
+Don't change the live Register buttons on the site (owner's code). The camp/site page CTA should use this WhatsApp line too.

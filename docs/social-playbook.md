@@ -59,15 +59,19 @@ replaces every older price/payment/refund/group rule below and in the rest of th
   meals are refunded at the plan end date.
 - No trials. For trial / 7-day / 15-day requests: "Register for the 1 time plan – no fee to register – and upgrade
   later. Our team will call you."
-- CALL TO ACTION (exact): "Register free at taybmeals.com – our team calls you to confirm." (owner's exception to the
-  no-"free" and no-"call" words; only in this sentence.)
-- LINKS IN EVERY CAPTION (owner, 16 Dec 2026 — "major thing you have missed"): every caption (FB, IG, TikTok, YouTube
-  description, ads) carries BOTH lines, before the hashtags:
-  "Register free: https://taybmeals.paperform.co – our team calls you to confirm."  (the live registration form the
-  website buttons use)
-  "WhatsApp us: https://wa.me/971582871967 (+971 58 287 1967)"
-  IG captions don't make links clickable — still write both, and keep the WhatsApp button / link in bio. Stories: add a
-  link sticker to the registration form or WhatsApp when the story is a CTA.
+- REGISTRATION IS PAUSED — NEW FORM OPENS SOON (owner, 16 Dec 2026; overrides the CTA below until the owner says the new
+  form is open): the old Paperform (taybmeals.paperform.co) is closed — never link it. New form: https://taybmeals.com/register-new
+  (opens soon). Goal: never lose a viral lead — send everyone to WhatsApp so we can notify them when it opens.
+  EVERY caption (FB, IG, YouTube description, TikTok, ads) carries these 2 lines before the hashtags:
+  "New registration opens soon: https://taybmeals.com/register-new"
+  "WhatsApp us now and we'll tell you first: https://wa.me/971582871967"
+  (WhatsApp API number = +971 58 287 1967, same as on the new form.) Comment/DM replies: "Our new registration form opens
+  soon. WhatsApp us at https://wa.me/971582871967 and we'll message you first when it opens." Don't write
+  "Register free at taybmeals.com" in new captions, end cards or replies while paused; end cards say "WhatsApp us to get
+  notified" + the WhatsApp button. IG captions don't make links clickable — keep the WhatsApp link in bio.
+  Typing tip: Business Suite editors eat characters after a typed URL; paste text (JS ClipboardEvent 'paste') instead.
+- CALL TO ACTION once the new form is open (owner will say): "Register free at taybmeals.com – our team calls you to
+  confirm." (owner's exception to the no-"free" and no-"call" words; only in this sentence.)
 - CONSTRUCTION SITES + LABOUR / STAFF CAMPS (owner, 16 Dec 2026 — "very huge" segment): we deliver ANY quantity
   ("unlimited") to construction sites and labour/staff camps anywhere in Dubai, same prices, delivery included, no
   discounts. Put it in captions, reels, posts and stories: every caption gets a line like "Feeding a construction site
@@ -143,12 +147,12 @@ comment. Reply in the commenter's language when clear (English, Malayalam, Tamil
 lines), warm, never copy-paste the same reply twice in a row, max one emoji, sign nothing.
 Reply yourself (no approval) ONLY to:
 - Praise, tags of friends, emojis, "yummy" etc. → short thanks / playful line ("Lunch for two then? 😄").
-- Price → "Only about AED 5 per meal on the 3 times plan. Plans: 1 time AED 170 + VAT, 2 times AED 290 + VAT, 3 times AED 390 + VAT a month. Delivery included across Dubai. Register free at taybmeals.com – our team calls you to confirm."
+- Price → "Only about AED 5 per meal on the 3 times plan. Plans: 1 time AED 170 + VAT, 2 times AED 290 + VAT, 3 times AED 390 + VAT a month. Delivery included across Dubai." + the paused-registration line (WhatsApp https://wa.me/971582871967 to be notified first).
 - Area / "do you deliver to X?" → yes only if the area is in Dubai and not on the no-delivery list above;
   if unsure: "Please WhatsApp us your area at +971 58 287 1967 and we'll confirm."
 - Menu / cuisine → "300+ dishes: Kerala, Tamil Nadu (Madurai style), North Indian and more. The menu
   changes every week: taybmeals.com/menu.html"
-- How to start → "Register free at taybmeals.com – our team calls you to confirm."
+- How to start → WHILE REGISTRATION IS PAUSED: "Our new registration form opens soon. WhatsApp us at https://wa.me/971582871967 and we'll message you first when it opens." (after it opens: "Register free at taybmeals.com – our team calls you to confirm.")
 - Trial / 7-day / 15-day → "Register for the 1 time plan – no fee to register – and upgrade later. Our team will call you."
 - Group / roommates / office / bulk discount → "These are already bulk prices – 95% of our clients are groups." (same price for everyone)
 - Timing questions → "Breakfast and lunch come together in the morning, dinner in the evening. Exact timing
@@ -397,6 +401,9 @@ Trend list (facts only, with sources):
 Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1 / Homely-Hook-2 (tabla-flute) or new tracks.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 16 Dec 2026 REGISTRATION PAUSED (owner): all 10 scheduled FB/IG captions (Wed 5:30 PM to Thu 8 PM) now say "New registration
+  opens soon: https://taybmeals.com/register-new" + "WhatsApp us now and we'll tell you first: https://wa.me/971582871967".
+  Baked-in end cards / carousel slide 3 of those posts still say "Register free at taybmeals.com" - new creatives must not.
 - 16 Dec 2026 SCHEDULED (owner approved): Wed 8 PM = Tayb-W8-Wed-night-3.mp4 (Snack-Time-Groove; night-2 moved to Drafts,
   old YT Short set Private) on FB+IG+YT. Thu 17: 12:30 reel lunch-2 (FB+IG+YT), 5:30 carousel eve-v2-1..5 (FB+IG), 8 PM reel
   night-2 (FB+IG+YT). Links + camp line added to every scheduled FB/IG caption from Wed 5:30 on, except IG Wed 5:30
