@@ -80,7 +80,7 @@ replaces every older price/payment/refund/group rule below and in the rest of th
   ("good"), said "TAI-yib" (like "tie-yib"), not "tayb"/"tape". In ElevenLabs scripts write it phonetically ("Tayyib Meals";
   website as "tayyib meals dot com"), listen to the generation before using it, and regenerate if it sounds wrong.
   Malayalam/Tamil/Hindi scripts: write the name in that script phonetically (e.g. ത്വയ്യിബ് മീൽസ്) and listen-check.
-  Waiting for the owner to confirm the exact sound — use his version once he says it.
+  CONFIRMED by the owner (16 Dec 2026): "TAI-yib Meals" is correct.
 - These rules are also written into the scheduled tasks: Tayb social daily studio, Tayb social engagement, Tayb weekly
   social media, Daily forum replies (updated 16 Dec 2026).
 Contact: WhatsApp +971 58 287 1967 (WhatsApp only) can still be given for questions; email hello@taybmeals.com;
