@@ -124,7 +124,7 @@ No time to cook after a long shift? No kitchen space in a shared room? Our month
 
 - Delivery charge: Included in every plan — no delivery charge
 
-- 20+ people: Message us on WhatsApp (https://wa.me/971582871967) for a group plan
+- Big groups: any number of people, same price — message us on WhatsApp (https://wa.me/971582871967)
 
 Planning your month? See how to live affordably in Dubai on a small salary (https://taybmeals.com/save-money-in-dubai.html), how room-mates split costs fairly (https://taybmeals.com/blog-roommates-split-costs-dubai.html) and our budget calculator (https://taybmeals.com/dubai-budget-calculator.html).
 
@@ -170,7 +170,7 @@ Yes. Each person has their own plan and picks their own dishes from our 300+ dis
 
 Q: Is there a delivery charge?
 
-No. Delivery is included in every plan — there is no delivery charge to your room or flat in any area we deliver to across Dubai. That includes group plans for room-mates at one address.
+No. Delivery is included in every plan — there is no delivery charge to your room or flat in any area we deliver to across Dubai. That includes room-mates ordering together at one address.
 
 Q: Is the food halal?
 
@@ -652,7 +652,7 @@ Food is where small daily spending quietly adds up: a tea here, a delivery order
 
 - Eat at cafeterias: Simple meals like dal and chapati, biryani or a thali have cost about AED 7–12 at budget spots (Khaleej Times, 2023). Two meals a day for a month adds up to about AED 600–720.
 
-- Monthly mess plan: Tayb Meals: about AED 8 a meal on 1 meal a day (AED 170 + VAT), AED 5.86 on 2 meals (AED 290 + VAT) and about AED 5 on 3 meals (AED 390 + VAT). Delivery included — no delivery charge. Same price for everyone, also for groups — no bulk discounts.
+- Monthly mess plan: Tayb Meals: about AED 6.87 a meal on 1 meal a day (AED 170 + VAT), AED 5.86 on 2 meals (AED 290 + VAT) and about AED 5 on 3 meals (AED 390 + VAT). Delivery included — no delivery charge. Same price for everyone, also for groups — no bulk discounts.
 
 The honest answer: cooking can be cheaper if you are disciplined. A mess plan costs about the same as careful cooking, saves 1–2 hours a day and stops the “I’m tired, let me order” habit that breaks many budgets. Full comparison: cooking vs eating out vs monthly mess (https://taybmeals.com/blog-food-cost-dubai-cooking-vs-eating-out-vs-mess.html).
 
@@ -718,7 +718,7 @@ These are examples to help you plan, using the prices above. Change the numbers 
 
 - AED 2,000: Bed space 700 · Food: Tayb 2 meals 305 · Metro 1-zone pass 140 · Phone 79 · Personal 150 · Send home 400 · Save 172
 
-- AED 3,000: Bed space 900 · Food: Tayb 2 meals + Sundays 409 · Metro 2-zone pass 230 · Phone 79 · Personal 250 · Send home 700 · Save 432
+- AED 3,000: Bed space 900 · Food: Tayb 2 meals + Sundays 357 · Metro 2-zone pass 230 · Phone 79 · Personal 250 · Send home 700 · Save 484
 
 - AED 5,000: Shared room 1,500 · Food: Tayb 3 meals 410 · Metro 2-zone pass 230 · Phone 95 · Personal 400 · Send home 1,300 · Save 1,016
 
@@ -748,7 +748,7 @@ A single person sharing a bed space can manage on about AED 2,000–3,000 a mont
 
 Q: What is the cheapest way to eat well in Dubai?
 
-Cooking at home from discount supermarkets is cheapest if you have time and a kitchen. A monthly mess plan is close behind and saves time: Tayb Meals costs about AED 6–8 a meal (AED 170 + VAT for 1 meal a day, AED 290 + VAT for 2, AED 390 + VAT for 3), delivery included, Monday to Saturday.
+Cooking at home from discount supermarkets is cheapest if you have time and a kitchen. A monthly mess plan is close behind and saves time: Tayb Meals costs about AED 5–6.87 a meal (AED 170 + VAT for 1 meal a day, AED 290 + VAT for 2, AED 390 + VAT for 3), delivery included, Monday to Saturday.
 
 Q: How much is a metro pass in Dubai?
 
@@ -872,9 +872,9 @@ Tayb Meals · 5 December 2026 · Save money in Dubai guide (https://taybmeals.co
 
 ## Key facts (December 2026)
 
-- 2 meals a day for a month (60 meals): cooking about AED 540, cafeteria about AED 600–720, Tayb Meals mess plan AED 409 delivered.
+- 2 meals a day for a month (60 meals): cooking about AED 540, cafeteria about AED 600–720, Tayb Meals mess plan AED 357 delivered.
 
-- Tayb Meals costs about AED 8 a meal (1 meal a day, AED 170 + VAT), AED 5.86 (2 meals, AED 290 + VAT) or about AED 5 (3 meals, AED 390 + VAT), delivery included.
+- Tayb Meals costs about AED 6.87 a meal (1 meal a day, AED 170 + VAT), AED 5.86 (2 meals, AED 290 + VAT) or about AED 5 (3 meals, AED 390 + VAT), delivery included.
 
 - Cooking can be cheapest if you have time and shop at the lowest-priced stores; check the UAE Ministry of Economy price platform.
 
@@ -916,7 +916,7 @@ Estimate for 60 meals: about AED 600–720 at AED 10–12 a meal, eating at the 
 
 A mess plan is the old Gulf solution: pay once a month, and homestyle food arrives every day. Tayb Meals prices:
 
-- 1 meal a day: AED 170 + VAT (AED 178.50) · about AED 8 a meal
+- 1 meal a day: AED 170 + VAT (AED 178.50) · about AED 6.87 a meal
 
 - 2 meals a day: AED 290 + VAT · about AED 5.86 a meal
 
@@ -928,7 +928,7 @@ A mess plan is the old Gulf solution: pay once a month, and homestyle food arriv
 
 - Delivery: Included — no delivery charge, all across Dubai
 
-Estimate for 60 meals: AED 409 (2 meals a day, Monday to Saturday, plus the Sunday lunch-and-dinner add-on).
+Estimate for 60 meals: AED 357 (2 meals a day, Monday to Saturday, plus the Sunday lunch-and-dinner add-on).
 
 ## Side by side
 
@@ -936,7 +936,7 @@ Estimate for 60 meals: AED 409 (2 meals a day, Monday to Saturday, plus the Sund
 
 - Cafeteria: about AED 600–720 (more with delivery apps)
 
-- Tayb mess plan: AED 409, delivered, no cooking
+- Tayb mess plan: AED 357, delivered, no cooking
 
 These are estimates from the sources below. Your numbers will be different — put them in our budget calculator (https://taybmeals.com/dubai-budget-calculator.html).
 
@@ -970,7 +970,7 @@ Cooking is usually cheapest: about AED 800 a month for one person (Business Toda
 
 Q: How much does a monthly mess cost in Dubai?
 
-Tayb Meals costs AED 170 + VAT a month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, Monday to Saturday, with delivery included. That is about AED 6–8 a meal. A Sunday add-on is AED 30 (lunch) or AED 50 (lunch and dinner) a month.
+Tayb Meals costs AED 170 + VAT a month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, Monday to Saturday, with delivery included. That is about AED 5–6.87 a meal. A Sunday add-on is AED 30 (lunch) or AED 50 (lunch and dinner) a month.
 
 ## Food sorted for the month
 
@@ -1009,7 +1009,7 @@ Tayb Meals · 5 December 2026 · Save money in Dubai guide (https://taybmeals.co
 
 - AED 3,000 a month can work for one person sharing a bed space, with a plan.
 
-- Example budget: bed space 900, food 409, metro pass 230, phone 79, personal 250, send home 700, save 432.
+- Example budget: bed space 900, food 357, metro pass 230, phone 79, personal 250, send home 700, save 484.
 
 - A 2026 warning: without planning, an AED 3,000 salary can become a debt trap (Business Today).
 
@@ -1037,7 +1037,7 @@ He is right that it is tight. But each of those costs can be lower with careful 
 
 - Bed space: AED 900 — shared room in an older area near the metro. Some 2026 ads in Karama start around AED 650–800.
 
-- Food: AED 409 — monthly mess, 2 meals a day including Sundays (Tayb: AED 290 + VAT + AED 50 Sunday add-on). Delivery included.
+- Food: AED 357 — monthly mess, 2 meals a day including Sundays (Tayb: AED 290 + VAT + AED 50 Sunday add-on). Delivery included.
 
 - Transport: AED 230 — RTA 30-day pass, 2 zones (AED 140 for 1 zone, AED 350 for all zones).
 
@@ -1047,9 +1047,9 @@ He is right that it is tight. But each of those costs can be lower with careful 
 
 - Send home: AED 700
 
-- Savings: AED 432 (about 14%)
+- Savings: AED 484 (about 16%)
 
-Total: AED 3,000. It is tight, but it works — and AED 432 a month builds a small emergency fund within a year.
+Total: AED 3,000. It is tight, but it works — and AED 484 a month builds a small emergency fund within a year.
 
 ## Where the money usually leaks
 
@@ -1083,7 +1083,7 @@ At AED 2,000, you need a cheaper bed space (around AED 700) and a 1-zone metro p
 
 Q: Can I live in Dubai on AED 3,000 a month?
 
-Yes, as a single person sharing a bed space, if you plan carefully. A tight budget is about AED 900 for a bed space, AED 409 for food (a monthly mess plan), AED 230 for a metro pass and AED 79 for a phone plan, which leaves room to send money home and save a little. If your employer gives accommodation or transport, it is much easier.
+Yes, as a single person sharing a bed space, if you plan carefully. A tight budget is about AED 900 for a bed space, AED 357 for food (a monthly mess plan), AED 230 for a metro pass and AED 79 for a phone plan, which leaves room to send money home and save a little. If your employer gives accommodation or transport, it is much easier.
 
 Q: Is AED 3,000 enough for a family in Dubai?
 
