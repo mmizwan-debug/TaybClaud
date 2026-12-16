@@ -399,8 +399,11 @@ Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1
 ## Learnings (Claude updates this from Insights — newest first)
 - 16 Dec 2026 SCHEDULED (owner approved): Wed 8 PM = Tayb-W8-Wed-night-3.mp4 (Snack-Time-Groove; night-2 moved to Drafts,
   old YT Short set Private) on FB+IG+YT. Thu 17: 12:30 reel lunch-2 (FB+IG+YT), 5:30 carousel eve-v2-1..5 (FB+IG), 8 PM reel
-  night-2 (FB+IG+YT). Thu 5:30 + 8 PM captions have the camp/site line + registration + WhatsApp links; the Wed 5:30,
-  Wed 8 PM and Thu 12:30 captions were scheduled before the links rule — edit them if the owner wants.
+  night-2 (FB+IG+YT). Links + camp line added to every scheduled FB/IG caption from Wed 5:30 on, except IG Wed 5:30
+  (IG photo editor corrupts text when edited - left as approved). Wed 12:30 went out without links (Meta blocks edits
+  <20 min before slot). YouTube descriptions not yet updated with the links - add in the next upload.
+  HOW TO EDIT A SCHEDULED CAPTION: Scheduled > ... > Manage post > Edit post/reel; select the old CTA sentence with a JS
+  Range, then type each line and press Enter between lines (no Escape); check innerText before saving.
   Music: owner likes Western tracks (Premium-Bite, Premium-Plate, Snack-Table, Snack-Time-Groove).
 - 16 Dec 2026 THU 17 REMADE with new prices (owner asked): Tayb-W8-Thu-lunch-2.mp4 (new Suri Tamil VO via ElevenLabs MCP,
   "Only about AED 5" pills over "Monthly plan", CTA pills over "Message us on WhatsApp", new end card, Premium-Plate music),
