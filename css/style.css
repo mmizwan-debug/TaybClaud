@@ -1620,6 +1620,6 @@ nav a{position:relative}
 .photo-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin:1.75rem auto;max-width:720px}
 .photo-strip img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.1)}
 .photo-wide{margin:1.75rem 0}
-.photo-wide img{width:100%;height:auto;max-height:520px;object-fit:cover;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.1)}
+.photo-wide img{display:block;margin:0 auto;width:auto;max-width:100%;height:auto;max-height:640px;object-fit:contain;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.1)}
 .photo-wide figcaption{font-size:.85rem;color:var(--color-soft);margin-top:.4rem;text-align:center}
 @media(max-width:600px){.cta-big-btn{flex-basis:100%;font-size:1.05rem;min-height:56px}.photo-strip{gap:.4rem}.photo-strip img{border-radius:10px}}
