@@ -3111,3 +3111,13 @@ Search tool = US web index, not Google UAE — rough signal only. taybmeals.com 
 
 ### Owner to-do
 - Dinamalar Gulf NRI community note (see Authority opportunity). Still open: MyBayut email, YallaMess listing, Google Business Profile re-appeal, HiDubai + magicpin listing.
+
+## 2026-12-16 — Owner instruction (permanent): new prices and offer
+From 16 Dec 2026 (owner): 1 time plan AED 170 + VAT · 2 times plan AED 290 + VAT · 3 times plan AED 390 + VAT a month
+(178.50 / 304.50 / 409.50 with VAT); Sunday add-on +AED 30 (1 meal) / +AED 50 (2 meals) + VAT. Main hook "Only about
+AED 5 per meal" (3 times plan, delivery included). No group/bulk discounts — same price for everyone ("These are already
+bulk prices – 95% of our clients are groups."). Unused meals refunded at the plan end date (never "within 48 hours"); don't
+highlight refund/cancellation terms. No trials. CTA "Register free at taybmeals.com – our team calls you to confirm." No
+payment methods / Tabby / Tamara / card fees in copy. New segment: corporate/company team orders — push group ordering
+through "eat together", never discounts. This overrides every older price/group/refund/payment entry in this log and in
+docs/seo-strategy.md. All SEO scheduled tasks were updated with these rules on 16 Dec 2026.
