@@ -3121,3 +3121,10 @@ highlight refund/cancellation terms. No trials. CTA "Register free at taybmeals.
 payment methods / Tabby / Tamara / card fees in copy. New segment: corporate/company team orders — push group ordering
 through "eat together", never discounts. This overrides every older price/group/refund/payment entry in this log and in
 docs/seo-strategy.md. All SEO scheduled tasks were updated with these rules on 16 Dec 2026.
+
+## 2026-12-16 — Forum reply list
+- POSTED: none. Weekly cap still reached (posts 10 Dec ×2, 11 Dec, 12 Dec in the last 7 days; anti-spam rule max 3/week). Next post allowed on or after 17 Dec (any site except Quora/expat.com/expatforum.com); Quora not before 19 Dec.
+- SUGGESTED: none new. Backup for 19 Dec or later (Quora) unchanged: https://www.quora.com/unanswered/What-makes-people-in-Dubai-especially-from-the-middle-and-lower-classes-choose-to-stay-despite-the-high-cost-of-living-and-crowded-living-conditions
+- New price/offer rules from 16 Dec apply to all future replies (AED 170/290/390 + VAT, "only about AED 5 per meal", CTA "Register free at taybmeals.com – our team calls you to confirm"). Old Quora answers still show AED 199 — left as they are (owner rule: don't edit unless he asks).
+- Live check 16 Dec (Chrome): Quora 10 Dec (7000 AED, 5 views, 1 of 18 answers), 11 Dec (2500 AED, 5 views) and 12 Dec (cost of living vs India, 5 views) answers all live, not collapsed.
+- Checked and skipped: no new thread search today (cap reached). expat.com + expatforum.com banned by rule. Reddit can't be opened from here.
