@@ -3170,3 +3170,8 @@ Don't change the live Register buttons on the site (owner's code). The camp/site
 - Indexing requested: construction-site-camp-meals-dubai.html ✅ "Indexing requested". blog-site-crew-eat-together.html → "Quota exceeded" — GSC task: request it tomorrow.
 - Still open (left, owner wording): "For 20+ people, message us on WhatsApp" lines on some pages (contact path, no price).
 - Next idea: menu.html Register/WhatsApp button PR; "helping a lonely friend" post next week (needs support lines checked that day); a camp/site blog in Hindi/Malayalam.
+
+## 2026-12-16 — Owner request (live, evening): big buttons + pictures
+- Owner asked: big green WhatsApp + Register buttons everywhere (top, middle, bottom; all pages except home; Register → register-new), highlight "AED 5 a meal (3 times plan)", add blue-collar/construction content to the site-crew blog, more pictures (people don't read). Owner approved AI pictures of workers and office teams from Pomelli.
+- Done: .cta-big component (css/style.css) on 83 pages (WhatsApp green #25D366 + red Register + yellow "Only about AED 5 a meal" badge); 3-photo food row (images/gallery) on every page; 5 Pomelli pictures in images/people/ (site-crew-lunch-1/2, camp-dinner-1/2, office-team-lunch-1), captioned "(illustration)", on 27 matching pages (camp, staff meals, industrial + old-Dubai + office area pages, bachelor/roommate/team blogs, eat-together, save-money). Blog: "For every blue-collar team in Dubai" section + big AED 5 box.
+- Not done: Pomelli "product photoshoot" polish of real food photos — gallery photos are already studio-style; can do next if owner wants new ones.
