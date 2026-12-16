@@ -3066,3 +3066,48 @@ Data: Search Console 7–13 Dec vs 30 Nov–6 Dec (custom compare) + Google Anal
 1. **CTR fell 8.9% → 6.9% while impressions +20%** — biggest gap is "tiffin service near me" (85 impr, 1 click; North Indian page pos 8.4, 54 impr, 0 clicks) and "mess food near me" (97 impr, 1 click). North Indian title is on hold since 13 Dec; instead tighten the North Indian **meta description** to answer "tiffin service near me" with price + delivery (e.g. "Monthly tiffin near you in Dubai — AED 199 + VAT, delivered to 110+ areas").
 2. **Malayali queries keep falling** (pos 2.0 → 10.4, 65 impr, 0 clicks, Kerala page). Promised check is Thursday — if still no clicks, add "Malayali food delivery" to the kerala-mess-dubai meta description (title stays). Kerala page GSC clicks 66 → 40, GA 48 sessions.
 3. **app_register −33% (43 → 29) and WhatsApp −10%** while /menu.html gets 619 sessions at 58s: check the menu page has a clear "Register / WhatsApp" button near the top and after the weekly menu (no new wording on rank-1 pages; just a visible button, same style as PR #9).
+
+## 2026-12-16 — Morning check
+
+### Google data used
+- "2026-12-15 — GSC + GA daily" (SC 7–13 Dec: 776 clicks −7%, 11.3k impr +20%, CTR 6.9%, pos 5.8; non-brand 139 flat). Did idea 1. Idea 2 (Malayali) = check is Thursday 17 Dec — not changed today. Idea 3 (menu page button) = button change → tonight.
+
+### Rankings
+Search tool = US web index, not Google UAE — rough signal only. taybmeals.com **not found for any of 7 queries**.
+- Bachelor — "bachelor mess dubai monthly": not found. Only dubizzle bed-space ads, hostelworld, Gulf News "Bachelors only" (property). No mess competitor.
+- Kerala — "malayali mess dubai": not found. Bayut, Curly Tales, arabiers, Khaleej Times, Gulf News, dannibindubai Kerala restaurant lists, eazydiner Kairali Karama.
+- Kerala — "kerala mess dubai monthly": not found. **magicpin Royal Kalavara monthly mess Karama (×2)**, Property Finder / Bayut lists.
+- Tamil — "tamil mess dubai": not found. Gulf Today story, Khaleej Times Bahubali thali, eazydiner New Tasty Tamil (Hor Al Anz), wanderlog Tamil Dhaba, Bayut South Indian list, Dinamalar Gulf NRI.
+- Tamil — "chennai mess dubai": not found. All Chennai (India) mess pages + magicpin Chennai Park Restaurant, Satwa.
+- Launch area — "mess karama dubai": not found. magicpin Royal Kalavara (×2), Wikipedia, travel sites, Bayut Karama restaurants.
+- Near me — "tiffin service near me dubai": not found. Gulf News tiffin-culture article, The National, hidubai Tiffin Wala Bur Dubai, mavallitiffinrooms.com/dubai, Batliwala dabba (Zawya), Dabbawaalah Google profile, mapthemeal Ghar Ka Tiffin.
+
+### AI/GEO visibility
+- Likely AI sources: magicpin (Royal Kalavara), hidubai, mapthemeal, Google Business profiles (Dabbawaalah), Gulf News / The National tiffin articles, Bayut / Curly Tales / Property Finder lists. Tayb Meals: not mentioned in any seen.
+- ChatGPT: not checked inside ChatGPT.
+
+### Authority opportunity
+- **Dinamalar Gulf NRI news** (dinamalar.com/world-news-nri-en/gulf) shows for "tamil mess dubai" again. It prints Gulf Tamil community items. Owner can send a short, real community note (e.g. a Tamil bachelors' group eating together, a Pongal (mid-Jan) veetu saapadu day) with a photo — only real events, no paid placement. Good fit for the Tamil side, which has no Dubai mess brand on page 1.
+
+### Site health
+- Live fetch not tried (proxy blocked on earlier days) — checks from repo (main).
+- Delivery included: index.html 7, llms.txt 10, chatgpt-products.csv 5/5 rows. feeds/whatsapp-catalog.csv: plan rows OK; the 2 Sunday rows said only "No delivery charge" → fixed (below).
+- Old number / retired wording / "120+ areas" / "359|459 + VAT": 0 hits. Sitemap 82 URLs, parses.
+- Bachelor page linked from every page except app/checkout/register-new (noindex forms — by design).
+- Kerala, Tamil, North Indian pages already carry many area "near me" FAQs — no new FAQ added (avoid repeating the same FAQ in new words).
+
+### Morning fixes (pushed to main, 060744a)
+- north-indian-tiffin-service-dubai.html: meta/og/twitter description → "Tiffin service near you in 110+ Dubai areas: North Indian chappathi, dal, paneer and biryani to your room or office, Mon–Sat. AED 199 + VAT/month, delivery included. Halal." Title/H1 unchanged (on hold since 13 Dec). Targets "tiffin service near me" (85 impr, 1 click; this page pos 8.4, 54 impr, 0 clicks).
+- feeds/whatsapp-catalog.csv: Sunday rows now say "Delivery included - no delivery charge" and the price; SUN1 renamed "Sunday Add-on - Lunch Only" (was "1 Meal"; site says AED 30 = lunch only, no Sunday breakfast). Columns/rows unchanged (6 rows × 9).
+- Sitemap lastmod 2026-12-16 (north-indian); llms.txt Last updated 2026-12-16.
+- Near-me polish: the North Indian description change above.
+- Checks: 0 tag errors, JSON-LD parses, sitemap parses, CSV shapes kept, diff scan clean.
+- For the evening GSC task: request indexing for north-indian-tiffin-service-dubai.html.
+
+### Plan for tonight
+1. menu.html (619 GA sessions, app_register −33%): add a visible Register / WhatsApp button near the top and after the weekly menu (same style as PR #9) — button change, evening/PR.
+2. Blog post due on/after today (eat-together "helping a lonely friend"); affordability post on/after Sat 19 Dec.
+3. Staff-meals daily polish (one FAQ per industrial area, e.g. Al Quoz / Ras Al Khor).
+
+### Owner to-do
+- Dinamalar Gulf NRI community note (see Authority opportunity). Still open: MyBayut email, YallaMess listing, Google Business Profile re-appeal, HiDubai + magicpin listing.
