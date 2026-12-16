@@ -535,7 +535,7 @@ function payView(){
     '<div class="card"><h3>How would you like to pay? <span class="req" style="color:var(--red)">*</span></h3><div class="tiles" data-g="pay">'+
     [[PAY.link,'🔗','Payment link','Card, Apple Pay, Google Pay'],[PAY.bank,'🏦','Bank transfer','No extra charge'],[PAY.cdm,'💵','Cash payment (CDM)','Cash deposit machine']]
       .map(function(t){ return '<div class="tile'+(s.pay===t[0]?' on':'')+'" data-v="'+esc(t[0])+'" role="button" tabindex="0"><div class="ic">'+t[1]+'</div><div class="t">'+esc(t[2])+'</div><div class="s">'+esc(t[3])+'</div></div>'; }).join('')+'</div>'+errBox('pay')+'</div>';
-  h+='<div class="info">Our partner kitchen, <b>Mealato Kitchen</b>, will call you to confirm your order and share the payment details. Your plan starts once the payment is received.</div>';
+  h+='<div class="info">Our partner kitchen, <b>Mealato Kitchen</b>, will call you by the end of the day, or before 12 PM the next day, to confirm your order and share the payment details. Your plan starts once the payment is received.</div>';
   h+='<div class="hint">By submitting you agree to our <a href="https://taybmeals.com/faq" target="_blank" rel="noopener">terms</a>. Changes or cancellations must be told before 10:00 AM, otherwise the next day\'s meal is also delivered. No cash on delivery.</div><div class="err" id="submitErr"></div>';
   return h;
 }
@@ -561,7 +561,7 @@ function waLink(){ return 'https://wa.me/'+WA+'?text='+encodeURIComponent(waMsg(
 function doneView(){
   var first=(s.name||'').split(' ')[0];
   var h='<div class="done-hero"><div class="big">🎉</div><h2>Registration received!</h2>'+
-    '<p class="lead">Thank you'+(first?', '+esc(first):'')+'! Our partner kitchen, <b>Mealato Kitchen</b>, will call you shortly to confirm your order and share the payment details ('+esc(String(s.pay||'').replace(/ \(.*/,''))+'). Your plan starts once the payment is received.</p></div>'+
+    '<p class="lead">Thank you'+(first?', '+esc(first):'')+'! Our partner kitchen, <b>Mealato Kitchen</b>, will call you by the end of the day, or before 12 PM the next day, to confirm your order and share the payment details ('+esc(String(s.pay||'').replace(/ \(.*/,''))+'). Your plan starts once the payment is received.</p></div>'+
     '<div class="info" id="waNote">Opening WhatsApp… please tap <b>Send</b> so we can confirm your registration.</div>'+
     '<a class="btn wa" href="'+waLink()+'" target="_blank" rel="noopener">✅ Confirm on WhatsApp</a>'+
     '<div class="card" style="margin-top:14px"><div class="sum"><div class="r"><span>Plan</span><span>'+esc(planName())+'</span></div><div class="r"><span>Start date</span><span>'+esc(niceDate(s.start))+'</span></div><div class="r"><span>Payment</span><span>'+esc(String(s.pay||'').replace(/ \(.*/,''))+'</span></div><div class="r"><span>Monthly plan fee</span><span>AED '+money(fee())+'</span></div><div class="r"><span>Kitchen</span><span>Mealato Kitchen (partner)</span></div></div></div>'+
