@@ -178,7 +178,7 @@ document.addEventListener('click', function (e) {
     var meals = 170, sun = 0, labels = { 170: "1 time", 290: "2 times", 390: "3 times" };
     var out = document.getElementById("calcTotal"), cta = document.getElementById("calcCta");
     function upd() {
-      var base = meals + sun, total = (base * 1.05).toFixed(2), shown = base + " + VAT (total " + total + ")"; out.textContent = shown;
+      var base = meals + sun, shown = base + " + VAT"; out.innerHTML = base + ' <small style="font-size:.55em;font-weight:500;opacity:.7">+ VAT</small>';
       var note = c.querySelector(".calc-note"); if (note) note.textContent = "Delivery is included. All prices + 5% VAT. Same price for everyone, also for groups.";
       var msg = "Hi Tayb Meals, I'd like to start the " + labels[meals] + " plan" + (sun ? " with the Sunday add-on (AED " + sun + " + VAT)" : "") + " - AED " + shown + "/month.";
       cta.href = "https://wa.me/971582871967?text=" + encodeURIComponent(msg);
