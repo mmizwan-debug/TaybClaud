@@ -3148,3 +3148,9 @@ blogs, SEO, GEO, everywhere. Create a new page, index it, optimize for SEO, GEO.
 - Blogs: add posts for this audience (e.g. "How to feed a construction crew in Dubai", "Labour camp food: what workers
   really want – home food"), and link to the new page.
 - Every page/blog CTA: registration link + WhatsApp link (owner 16 Dec).
+
+## 2026-12-16 — Indexing (scheduled, 12:15 Dubai)
+- Request indexing → **"Quota exceeded"** on the first try (staff-meals page) — today's quota was already used. No requests sent.
+- Live URL Inspection (no quota needed) — good news, most are now on Google:
+  - **On Google:** staff-meals-bulk-mess-dubai.html (new 15 Dec — already indexed), mess-in-al-nahda, silicon-oasis, jvc, dubai-marina, al-quoz, ras-al-khor.
+  - **Not on Google yet:** mess-in-satwa, mess-in-muhaisnah, mess-in-jlt, mess-in-al-rigga → GSC daily task: request these 4 first next run (+ north-indian-tiffin-service-dubai.html recrawl for the 15 Dec changes).
