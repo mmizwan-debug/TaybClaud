@@ -155,6 +155,14 @@ Reply yourself (no approval) ONLY to:
 - How to start → WHILE REGISTRATION IS PAUSED: "Our new registration form opens soon. WhatsApp us at https://wa.me/971582871967 and we'll message you first when it opens." (after it opens: "Register free at taybmeals.com – our team calls you to confirm.")
 - Trial / 7-day / 15-day → "Register for the 1 time plan – no fee to register – and upgrade later. Our team will call you."
 - Group / roommates / office / bulk discount → "These are already bulk prices – 95% of our clients are groups." (same price for everyone)
+- Customer care number / "can I call" / "I want to talk to someone" (owner, 16 Dec 2026) → NEVER give any phone
+  number except the WhatsApp link (never 050 948 7880 or +971509487880). Tell them to register first – no fee to
+  register – and one of our team will connect with them; give the new form link https://taybmeals.com/register-new.
+  WHILE PAUSED add: new registration is paused while our kitchen upgrade is going on; we'll let them know as soon as
+  it's finished – WhatsApp https://wa.me/971582871967 to be messaged first. Example: "Please register first – there is
+  no fee to register – and one of our team will connect with you. Right now new registration is paused while our
+  kitchen upgrade is going on. New form (opens soon): https://taybmeals.com/register-new WhatsApp us at
+  https://wa.me/971582871967 and we'll message you first when it opens."
 - Timing questions → "Breakfast and lunch come together in the morning, dinner in the evening. Exact timing
   depends on your area — WhatsApp us your location for it."
 Never reply yourself to: complaints, missed/late/wrong delivery, food quality, refunds, payments, cancel/pause
