@@ -45,26 +45,36 @@ Status 12 Dec 2026 (both paid by the owner, logged in on hello@taybmeals.com in 
   our food/group photos works well (steam, spoon lift, slow push-in). Download only clips used in posts.
 
 ## STRICT RULES (from the owner — never break)
-Contact: the ONLY number is WhatsApp +971 58 287 1967, WhatsApp only, no calls (never "call us", "call",
-"phone" or a phone icon). The old 050 948 7880 / +971 50 948 7880 is retired — never use it. Email
-hello@taybmeals.com. Website taybmeals.com, registration taybmeals.paperform.co ("link in bio").
-Words: never "free" or "try"; never "Starter Plan", "trial", "pay on the 2nd day", "pay only for meals
-received", "Pay in advance" or "New clients". "Mess food" for Kerala/South Indian, "tiffin service" for North
-Indian. Tamil food = Madurai style.
-Prices in POSTS (owner, 13 Dec 2026): always say the monthly plans only — "AED 199 / 359 / 459 a month"
-(1 / 2 / 3 meals a day). NO VAT words anywhere in posts, voiceovers or images. NO per-meal prices ("AED 7 a meal",
-"about AED 6/8") — never. (Billing fact for DM replies only: 199 is + VAT, 359 and 459 include VAT.)
-Use a DIFFERENT dish each post — don't repeat the same photo/dish (biryani 0929 set already used). Group, 5+
-people at one address: AED 340/person (2 meals), AED 440/person (3 meals). Delivery included — no delivery
-charge in any area. Mon–Sat delivery, Sunday add-on. Delivers on public holidays. 300+ dishes, menu changes
-every week. All food halal. Referral: AED 10 off the referrer's next bill per referred client who completes
-their first month (only use if the owner OKs a referral post).
-Payment wording (from 10 Nov 2026): plans are billed upfront ("Flexible plans. Cancel anytime." / "Your plan
-is billed upfront. We cook, you enjoy." / "Cancel any time. Unused meals are refunded within 48 hours.").
-Cancel/stop/pause before 10:00 AM for the next day. Menu changes take 1 working day. Payment: card online
-(3.1% gateway charge), bank transfer, cash deposit (CDM), Tabby, Tamara; no cash on delivery. One payment
-message per post; never bank details; never the old day-2 system. Terms:
-https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view
+PRICE + OFFER UPDATE (owner, 16 Dec 2026 — applies from 16 Dec in ALL posts, reels, stories, captions, ads, replies;
+replaces every older price/payment/refund/group rule below and in the rest of this file):
+- Plans (all + 5% VAT): 1 time plan AED 170 + VAT · 2 times plan AED 290 + VAT · 3 times plan AED 390 + VAT.
+  Sunday add-on: +AED 30 (1 meal) or +AED 50 (2 meals) + VAT. Always write "+ VAT" with a price.
+- DELETE every old price (199, 208.95, 359, 459, group 340/440) and the names Tayb Starter / Special / Pro. Never reuse a
+  photo, video, end card or story that shows an old price (check baked-in text and voiceovers before reusing anything).
+- MAIN HOOK: "Only about AED 5 per meal" (3 times plan, delivery included). Use it in headlines, ads, thumbnails and
+  the first line of captions. (Replaces the old "no per-meal prices" rule — only this exact claim.)
+- No group or bulk discounts; same price for everyone. If asked: "These are already bulk prices – 95% of our clients
+  are groups." (Group / roommate posts still fine, just no special group price.)
+- Never highlight refund or cancellation terms in posts. Never mention "refunded within 48 hours". If asked: unused
+  meals are refunded at the plan end date.
+- No trials. For trial / 7-day / 15-day requests: "Register for the 1 time plan – no fee to register – and upgrade
+  later. Our team will call you."
+- CALL TO ACTION (exact): "Register free at taybmeals.com – our team calls you to confirm." (owner's exception to the
+  no-"free" and no-"call" words; only in this sentence.) Registration link = taybmeals.com (not paperform).
+- Never mention payment methods, bank details, Tabby/Tamara, card fees or "billed upfront" in posts/replies.
+- Keep: homestyle Kerala, South Indian (Madurai-style Tamil) and North Indian food, 300+ dishes, delivery included
+  across Dubai, Mon–Sat (Sunday add-on), "Food is better when it's shared."
+- EVERY creative goes to the owner for approval before posting (daily batch approval stays).
+Contact: WhatsApp +971 58 287 1967 (WhatsApp only) can still be given for questions; email hello@taybmeals.com;
+website taybmeals.com. Never the retired 050 948 7880.
+Words: never "try", "trial", "Starter Plan", "pay on the 2nd day", "pay only for meals received", "Pay in advance",
+"New clients"; "free" only in the CTA above (and "free delivery" stays allowed only in spoken voiceover — prefer
+"delivery included"). "Mess food" for Kerala/South Indian, "tiffin service" for North Indian. Tamil food = Madurai style.
+Use a DIFFERENT dish each post — don't repeat the same photo/dish. Delivery included — no delivery charge in any
+area. Mon–Sat delivery, Sunday add-on. Delivers on public holidays. 300+ dishes, menu changes every week. All food
+halal. Referral: only if the owner OKs a referral post.
+Cancel/stop/pause before 10:00 AM for the next day, menu changes take 1 working day (DM facts only, never in posts).
+Terms: https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view
 Areas: Dubai only. Never Abu Dhabi/Sharjah, Expo City, Dubai Creek Harbour (Creek Harbour metro area in Al
 Jaddaf is fine), Arabian Ranches, Palm Jumeirah, Remraam, Emirates Hills, Media City, Jumeirah Islands, The
 Greens, The Lakes, The Meadows, The Springs, The Views, Bluewaters Island, Al Sufouh, Living Legends, Mudon,
@@ -100,13 +110,14 @@ comment. Reply in the commenter's language when clear (English, Malayalam, Tamil
 lines), warm, never copy-paste the same reply twice in a row, max one emoji, sign nothing.
 Reply yourself (no approval) ONLY to:
 - Praise, tags of friends, emojis, "yummy" etc. → short thanks / playful line ("Lunch for two then? 😄").
-- Price → "Monthly plans: AED 199 (1 meal a day), AED 359 (2 meals), AED 459 (3 meals). Delivery is included. Details: link in bio or WhatsApp +971 58 287 1967."
+- Price → "Only about AED 5 per meal on the 3 times plan. Plans: 1 time AED 170 + VAT, 2 times AED 290 + VAT, 3 times AED 390 + VAT a month. Delivery included across Dubai. Register free at taybmeals.com – our team calls you to confirm."
 - Area / "do you deliver to X?" → yes only if the area is in Dubai and not on the no-delivery list above;
   if unsure: "Please WhatsApp us your area at +971 58 287 1967 and we'll confirm."
 - Menu / cuisine → "300+ dishes: Kerala, Tamil Nadu (Madurai style), North Indian and more. The menu
   changes every week: taybmeals.com/menu.html"
-- How to start → "Register via the link in bio (taybmeals.com), or WhatsApp +971 58 287 1967."
-- Group / roommates / office → the group price (5+ people at one address).
+- How to start → "Register free at taybmeals.com – our team calls you to confirm."
+- Trial / 7-day / 15-day → "Register for the 1 time plan – no fee to register – and upgrade later. Our team will call you."
+- Group / roommates / office / bulk discount → "These are already bulk prices – 95% of our clients are groups." (same price for everyone)
 - Timing questions → "Breakfast and lunch come together in the morning, dinner in the evening. Exact timing
   depends on your area — WhatsApp us your location for it."
 Never reply yourself to: complaints, missed/late/wrong delivery, food quality, refunds, payments, cancel/pause
@@ -224,7 +235,7 @@ Business Suite can't schedule a reel once music is added in its composer, so mus
 - Use **Trial Reels** (shown to non-followers first) to test 2 hooks on the same video before posting widely.
 
 ## Hook bank (write fresh each week; these are patterns)
-Price shock: "This is AED 6 in Dubai." / "What AED 359 a month looks like." / "Dubai lunch under AED 8. Real."
+Price shock (MAIN HOOK from 16 Dec): "Only about AED 5 per meal." / "3 meals a day. About AED 5 a meal. Delivery included." / "Homestyle food in Dubai for about AED 5 a meal."
 Relatable bachelor life: "POV: it's day 4 of your roommate's dal." / "Bachelor fridge at 9 PM:" / "Salary day vs the 25th."
 Identity (Malayali / Tamil / North Indian): "If you're a Malayali in Dubai, you know this smell." / "Tamil in Dubai? This one's for you." / "Ghar ka khana, Dubai address."
 Contrarian: "Cooking is cheaper. Here's when it isn't." / "Stop eating lunch at your desk."
@@ -253,7 +264,7 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
 - Faces and hands > plain plates. Groups sharing > one person alone.
 - Real Dubai cues: metro, flat window with towers, bed-space bunk, office pantry, lunch box on a desk.
 - Language: English captions, plus 1–3 words of Malayalam / Tamil / Hindi in the on-screen text when it fits.
-- End card 1 s: speech-bubble lockup + "WhatsApp +971 58 287 1967" (WhatsApp only, never "call").
+- End card 1 s: speech-bubble lockup + "Register free at taybmeals.com" (from 16 Dec; WhatsApp number optional, small).
 - Captions: line 1 repeats the hook, then 2–3 short lines, CTA, togetherness line, 5–10 hashtags.
 
 ## VIDEO QUALITY GATE (owner was NOT satisfied, 13 Dec 2026 — check every reel before sending)
@@ -271,7 +282,7 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
 6. TEXT STYLE (owner 13 Dec: old stroke/outline text looks "old style" — don't use it). Use modern pill labels:
    Inter Display ExtraBold/Black, rounded pills (white pill + dark text, brand-red pill + white text for the key
    words/prices, pink pill + red text for "Delivery included"), soft shadow, pop-in slide-up 0.18 s.
-   End card "Pick your plan": 3 white rounded rows (1/2/3 meals a day — AED 199/359/459), dark WhatsApp pill.
+   End card "Pick your plan": 3 white rounded rows (1/2/3 times plan — AED 170/290/390 + VAT), "Only about AED 5 per meal" red pill, "Register free at taybmeals.com".
    Script: scratchpad d13c/mk.py pattern (pills()). End card always has a GREEN WhatsApp button with the WhatsApp
    icon + number and "Message us on WhatsApp" (owner 13 Dec). Icon: outputs/Tayb-WhatsApp-icon-white.png.
    HIGHLIGHT "Delivering all over Dubai" in EVERY creative (owner 13 Dec: "highlight" it) — make it a hero line, not small:
@@ -324,7 +335,7 @@ most shares + WhatsApp clicks and drop the weakest; report the top 3 posts and t
   WhatsApp, website. Same Google login as Pomelli (hello@taybmeals.com). Upload EVERY approved reel as a Short at its slot time.
   How: studio.youtube.com/channel/UCF5WcFmzpVHemvwZ5_wyfPQ/videos/upload?d=ud > stage the reel from Downloads into the session
   (Chrome file_upload only takes staged/outputs paths, not C:\ paths) > title "<hook> | Tayb Meals Dubai #Shorts" >
-  description (hook, "Delivering all over Dubai", plans 199/359/459, taybmeals.com + WhatsApp, togetherness line, 5-6 hashtags) >
+  description (hook, "Delivering all over Dubai", "Only about AED 5 per meal", plans 170/290/390 + VAT, "Register free at taybmeals.com – our team calls you to confirm", togetherness line, 5-6 hashtags) >
   Not made for kids > Show advanced: "Yes, AI was used" for AI video, no paid promotion > Next x3 > Schedule > date + time
   box (type 20:00 then Enter; zone default GMT+4 = Dubai) > Schedule.
   First Shorts scheduled 15 Dec: Tue 15 8 PM (winter break), Wed 16 12:30 (match lunch), Wed 16 8 PM (sambar weather).
@@ -340,9 +351,9 @@ Rule this week: every post opens with a hook that names a REAL moment or a "send
 | Wed 16 | 2nd ODI starts 12:30 Dubai: office lunch reel — "Match at 12:30. Lunch already on the desk." | Poll/meme — "Every office has one cricket commentator. Tag yours." | Kerala meals reel, winter balcony (1214 (1)–(4) balcony; animate one in Pomelli) — "Malayali in Dubai? This weather needs sambar." |
 | Thu 17 | Tamil Madurai meal reel (1214 (9)–(12) banana leaf; animate in Pomelli) — "Rasam weather is here, Dubai." (Tamil words on screen) | Carousel (save) — "Kids home for 3 weeks? Dinner sorted in 3 steps." (winter break) | Eat-together family reel (1214 (13)–(16) family table) — "School's out. Family dinner is back." + Oxford 2017 fact |
 | Fri 18 | North Indian tiffin reel (Hindi VO; needs owner's real tiffin photo) — "Ghar ka khana, Dubai address." | DSF weekend meme — "Drone show at 8 or 10? Dinner's already home." | Roommate carpet dinner reel (1214 (17)–(20) carpet dinner) — "Send this to the room that always eats together." |
-| Sat 19 | 3rd ODI starts 12:30 Dubai: match-day lunch post — "Series decider? Lunch is sorted." | Poll — "Puttu or appam on a cold Dubai morning?" | Price reel — "What AED 359 a month looks like." (2 meals; plans 199/359/459, no VAT words) |
+| Sat 19 | 3rd ODI starts 12:30 Dubai: match-day lunch post — "Series decider? Lunch is sorted." | Poll — "Puttu or appam on a cold Dubai morning?" | Price reel — "Only about AED 5 per meal." (3 times plan AED 390 + VAT, delivery included; show all 3 plans + VAT) |
 | Sun 20 | Carousel (save) — "Your first month in Dubai: food sorted in 3 steps." | Relatable — "Sunday in a bachelor room: who's cooking? 👀 Tag him." | Eat-together reel (video-call image still to make in Pomelli) — "Far from home? Call them while you eat." |
-| Mon 21 | Office pantry reel (1214 (5)–(8) office pantry) — "Stop eating lunch at your desk." | Comment-to-get — "Comment MENU and we'll send this week's menu." (once this week) | Group price reel — "5+ at one address? 2 meals AED 340 each." |
+| Mon 21 | Office pantry reel (1214 (5)–(8) office pantry) — "Stop eating lunch at your desk." | Comment-to-get — "Comment MENU and we'll send this week's menu." (once this week) | Roommates reel — "Whole flat eating homestyle for about AED 5 a meal each." (no group price; same price for everyone) |
 | Tue 22 | Kerala breakfast puttu-kadala post (1214 (21)–(24) + tayb_video_1214_1.mp4 steam clip) — "Cold morning, hot puttu." | 1st T20I starts 5:30 PM Dubai — "T20 at 5:30. Dinner at 8. Sorted." (share-bait) | Longest night of the year (solstice 22 Dec) — "Longest night. Longest dinner talk." roommates eat-together |
 Trend list (facts only, with sources):
 - UAE school winter break Mon 14 Dec 2026 – Sun 3 Jan 2027, schools reopen 4 Jan (public + Dubai private) — Gulf News, updated 23 Nov 2026: https://gulfnews.com/living-in-uae/education/uae-school-winter-break-2026-2027-calendar-1.500733406
