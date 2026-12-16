@@ -314,7 +314,49 @@ function sync(now){
 /* live-visitor heartbeat for the console "Online now" count */
 function ping(){ if(document.visibilityState!=='visible') return; try{ fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'ping',id:s.id,step:s.step}),keepalive:true}).catch(function(){}); }catch(e){} }
 setTimeout(ping,1500); setInterval(ping,45000); document.addEventListener('visibilitychange',ping);
-function track(ev,params){ try{ gtag('event',ev,params||{}); }catch(e){} }
+/* ================= TRACKING (GA4 + Google Ads + Meta) ================= */
+/* GA4 gets every event; Meta gets the ones useful for audiences and ad optimisation */
+var META_STD={chat_whatsapp_handoff:'Contact',contact_whatsapp:'Contact',contact_call:'Contact',add_payment_info:'AddPaymentInfo'};
+var META_CUSTOM={form_start:'RegFormStart',form_step:'RegStep',form_choice:'RegChoice',chat_open:'RegChatOpen',receipt_uploaded:'RegReceiptUploaded',
+  map_location:'RegMapLocation',notif_permission:'RegNotifications',form_abandon:'RegAbandon',bnpl_click:'RegBnplClick',followup_return:'RegFollowupReturn',ai_referral:'RegAIReferral'};
+function track(ev,params){
+  params=params||{};
+  try{ gtag('event',ev,params); }catch(e){}
+  try{ if(META_STD[ev]) fbq('track',META_STD[ev],params); else if(META_CUSTOM[ev]) fbq('trackCustom',META_CUSTOM[ev],params); }catch(e){}
+}
+/* where the visitor came from (first touch, saved with the registration) */
+(function(){
+  var ref=document.referrer||'', host=''; try{ host=ref?new URL(ref).hostname.replace(/^www\./,''):''; }catch(e){}
+  var AI={'chatgpt.com':'chatgpt','chat.openai.com':'chatgpt','perplexity.ai':'perplexity','claude.ai':'claude','gemini.google.com':'gemini','copilot.microsoft.com':'copilot','bing.com/chat':'copilot','meta.ai':'meta_ai','grok.com':'grok','x.ai':'grok','deepseek.com':'deepseek','chat.deepseek.com':'deepseek','you.com':'you','phind.com':'phind','poe.com':'poe','mistral.ai':'mistral','chat.mistral.ai':'mistral'};
+  var ai=AI[host]||'', us=(q.get('utm_source')||'').toLowerCase();
+  if(!ai && /chatgpt|openai|perplexity|claude|gemini|copilot|grok|deepseek/.test(us)) ai=us.replace(/\.com.*/,'');
+  if(!s.attr){
+    var a={landing:location.pathname+location.search, at:new Date().toISOString(), ref:host||''};
+    ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid','fbclid','ttclid','msclkid'].forEach(function(k){ var v=q.get(k); if(v) a[k]=v.slice(0,200); });
+    if(ai){ a.ai=ai; if(!srcParam) s.src='ai:'+ai; }
+    s.attr=a;
+  }
+  if(ai){ track('ai_referral',{ai_source:ai}); try{ gtag('set','user_properties',{ai_source:ai}); }catch(e){} }
+})();
+/* first interaction with the form */
+var formStarted=!!s.started;
+function markStart(){ if(formStarted) return; formStarted=true; s.started=Date.now(); try{persist();}catch(e){} track('form_start',{form_id:'tayb_registration'}); }
+document.addEventListener('click',function(e){
+  var t=e.target.closest('a,button,[data-v]'); if(!t) return;
+  if(t.closest('#app')||t.id==='next') markStart();
+  var href=t.getAttribute&&t.getAttribute('href')||'';
+  if(/wa\.me|whatsapp/i.test(href)) return track('contact_whatsapp',{step:s.step,link_text:(t.textContent||'').trim().slice(0,60)});
+  if(/^tel:/i.test(href)) return track('contact_call',{step:s.step});
+  if(/nomod|tabby|tamara/i.test(href)) return track('bnpl_click',{step:s.step,method:/tamara/i.test(t.textContent)?'tamara':'tabby',value:fee(),currency:'AED'});
+  if(t.tagName==='A' && /^https?:/i.test(href) && href.indexOf(location.host)<0) return track('outbound_click',{link_url:href.slice(0,150),step:s.step});
+  if(t.classList&&t.classList.contains('copy')) return track('copy_details',{step:s.step,what:(t.getAttribute('data-c')||'').slice(0,4)==='AE18'?'iban':'details'});
+  if(t.tagName==='BUTTON') track('button_click',{button_id:t.id||t.getAttribute('data-mact')||t.getAttribute('data-tab')||'',button_text:(t.textContent||'').trim().slice(0,40),step:s.step});
+},true);
+document.addEventListener('input',function(e){ if(e.target.closest&&e.target.closest('#app')) markStart(); },true);
+/* left the form before finishing */
+window.addEventListener('pagehide',function(){ if(s.step>0 && s.step<7 && s.status!=='submitted') try{ gtag('event','form_abandon',{step:s.step,step_name:STEPS[s.step],transport_type:'beacon'}); fbq('trackCustom','RegAbandon',{step:s.step}); }catch(e){} });
+/* JavaScript errors (so we can catch glitches) */
+window.addEventListener('error',function(e){ try{ gtag('event','exception',{description:String(e.message||'error').slice(0,100)+' @'+(e.lineno||''),fatal:false}); }catch(x){} });
 
 /* ================= MAP LOCATION (paste / current location / pick on map) ================= */
 function gmaps(lat,lng){ return 'https://www.google.com/maps?q='+(+lat).toFixed(6)+','+(+lng).toFixed(6); }
@@ -543,6 +585,8 @@ function bind(){
         else { if(key==='pay' && v!==PAY.card && s.status==='awaiting_card'){ s.status='partial'; delete s.checkout; var se=$('submitErr'); if(se) se.textContent=''; } s[key]=v; }
         delete errors[key]; sync(); render();
         if(key==='lang') track('form_language',{lang:v});
+        else if(key==='pay') track('add_payment_info',{payment_type:v.split(' ')[0],value:fee(),currency:'AED',step:s.step});
+        else if(key!=='ack') track('form_choice',{field:key,value:String(v).slice(0,60),step:s.step});
       };
       el.addEventListener('click',act);
       el.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); act(); } });
@@ -608,7 +652,7 @@ function validate(st){
 }
 
 /* ================= NAV ================= */
-function go(n){ s.step=n; if(n>s.maxStep) s.maxStep=n; sync(true); render(); window.scrollTo({top:0,behavior:'smooth'}); track('form_step',{step:n,name:STEPS[n]}); if(n===6){ try{ fbq('track','InitiateCheckout',{currency:'AED',value:fee()}); }catch(e){} track('begin_checkout',{currency:'AED',value:fee()}); } }
+function go(n){ s.step=n; if(n>s.maxStep) s.maxStep=n; sync(true); render(); window.scrollTo({top:0,behavior:'smooth'}); track('form_step',{step:n,name:STEPS[n]}); if(n===4 && !s.leadSent){ s.leadSent=true; persist(); try{ fbq('track','Lead',{currency:'AED',value:fee(),content_name:planName()},{eventID:'lead-'+s.id}); }catch(e){} track('form_contact_added',{value:fee(),currency:'AED'}); } if(n===6){ try{ fbq('track','InitiateCheckout',{currency:'AED',value:fee()}); }catch(e){} track('begin_checkout',{currency:'AED',value:fee()}); } }
 $('back').addEventListener('click',function(){ if(s.step>0) go(s.step-1); });
 $('next').addEventListener('click',function(){
   if(!validate(s.step)){ render(); var e=document.querySelector('.err'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); track('form_error',{step:s.step,fields:Object.keys(errors).join(',')}); return; }
@@ -636,7 +680,7 @@ function submit(){
     .catch(function(e){ busy(false); render(); var x=$('submitErr'); if(x) x.textContent=(e&&e.name==='AbortError')?'The connection is slow. Please tap the button again.':'Sorry, something went wrong. Please try again, or chat with us below. ('+e.message+')'; });
 }
 function startCheckout(){
-  busy(true,'Opening secure payment…');
+  busy(true,'Opening secure payment…'); track('card_checkout_open',{value:fee(),currency:'AED'});
   var ret=location.origin+location.pathname+'?rid='+encodeURIComponent(s.id);
   fetchT(CHECKOUT+'/checkout/create',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({amount:money(fee()),name:s.name,email:s.email,phone:phoneNorm(s.contact),plan:planName()+' monthly plan',start:ddmmyyyy(s.start),sid:s.id,returnUrl:ret})})
     .then(function(r){return r.json();})
