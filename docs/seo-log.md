@@ -3176,3 +3176,58 @@ Don't change the live Register buttons on the site (owner's code). The camp/site
 - Done: .cta-big component (css/style.css) on 83 pages (WhatsApp green #25D366 + red Register + yellow "Only about AED 5 a meal" badge); 3-photo food row (images/gallery) on every page; 5 Pomelli pictures in images/people/ (site-crew-lunch-1/2, camp-dinner-1/2, office-team-lunch-1), captioned "(illustration)", on 27 matching pages (camp, staff meals, industrial + old-Dubai + office area pages, bachelor/roommate/team blogs, eat-together, save-money). Blog: "For every blue-collar team in Dubai" section + big AED 5 box.
 - Not done: Pomelli "product photoshoot" polish of real food photos — gallery photos are already studio-style; can do next if owner wants new ones.
 - Photos round 2 (owner: "pick good pictures from Downloads by vibe"): 14 of the owner's own Pomelli/AI food & lifestyle pictures from Downloads → images/food/ (Kerala fish meal spread, parotta-fish meal, curd rice, fish curry box; dosa-idly spread, idly-sambar, masala dosa; chappathi-chana, chappathi-curry, paratha plate; family table, friends at home, delivery at door, office lunch). Photo rows now match each page (Kerala/Tamil/North/work/mixed); wide pictures (captioned "illustration") on delivery-timings, eat-together, about, menu and 4 blogs. Skipped: pictures with text/old prices, old flyers (199/359/459 + old number), stock photos (istock etc.).
+
+## 2026-12-16 — GSC + GA daily
+
+Data: Search Console 8–14 Dec vs 1–7 Dec (custom compare) + Google Analytics 4 (property 358882618) 9–15 Dec vs 2–8 Dec (each week read on its own with custom dates). Big buttons / pictures / new prices (16 Dec) are not in this data yet.
+
+### Search Console KPIs
+- Clicks **768** (prev 854, **−10%**). Impressions **11.1k** (prev 10.3k, +8%). CTR **6.9%** (prev 8.3%). Avg position **5.8** (prev 6.0).
+- Non-brand clicks (query table, without "tayb"): **140** (prev 143, flat). Brand clicks in table 136 (prev 143). Query table = 276 of 768 clicks.
+
+### Indexing (report not updated since last run)
+- Indexed **44**, not indexed **42** (Discovered – currently not indexed 36, Alternative page with proper canonical 5, Crawled – currently not indexed 1). No change.
+
+### Top 10 queries (clicks | impr | CTR | pos; prev clicks)
+1. tayb meals — 110 | 174 | 63.2% | 1.0 (112)
+2. tiffin service dubai — 14 | 70 | 20% | 5.8 (6)
+3. tayb meals review — 12 | 46 | 26.1% | 1.0 (7)
+4. monthly mess near me — 11 | 144 | 7.6% | 4.8 (12; pos was 3.8)
+5. mess near me — 8 | 157 | 5.1% | 5.5 (9)
+6. tayb — 7 | 42 | 16.7% | 4.5 (15)
+7. monthly mess dubai — 6 | 24 | 25% | 1.7 (4; pos was 7.4)
+8. mess service near me — 4 | 29 | 13.8% | 5.8 (1)
+9. tiffin service discovery gardens — 4 | 10 | 40% | 1.2 (3)
+10. taybmeals — 4 | 4 | 100% | 1.0 (2)
+
+### Top pages (clicks | impr | CTR | pos; prev clicks)
+/ 439 | 4,429 | 9.9% | 5.4 (448) · mess-in-discovery-gardens 37 | 283 | 13.1% | 4.0 (40) · mess-in-dip 35 | 215 | 16.3% | 3.3 (24) · **kerala-mess-dubai 32 | 1,163 | 2.8% | 8.1 (61)** · mess-in-deira 25 | 536 | 4.7% | 6.4 (35) · mess-in-bur-dubai 25 | 466 | 5.4% | 6.4 (21) · mess-in-karama 21 | 394 | 5.3% | 4.8 (17) · north-indian-tiffin-service-dubai 19 | 594 | 3.2% | 8.7 (36) · **tamil-mess-dubai 19 | 450 | 4.2% | 7.9 (53)** · mess-in-al-barsha 19 | 191 | 9.9% | 4.1 (12) · mess-in-al-qusais 16 | 275 | 5.8% | 7.2 (19) · menu 15 | 576 | 2.6% | 4.8 (12) · mess-in-business-bay 13 | 80 | 16.3% | 6.6 (9) · mess-in-jebel-ali 10 | 149 | 6.7% | 4.7 (12) · mess-in-international-city 8 | 273 | 2.9% | 6.0 (24) · (mess-in-dubai-south 7 | 45 | 3.4, prev 2)
+
+### Flagged queries (ranking page checked)
+- Low CTR (>50 impr, CTR <3%): **tiffin service near me 1 | 92 | 1.1% | 7.8** (prev 7 clicks) → home 54 impr pos 7.7 (1 click), north-indian 53 impr pos 8.6 (0) · **mess food near me 1 | 106 | 0.9% | 6.9** → home 45 impr pos 5.6 (1), kerala 34 (9.1), al-qusais 30 (9.7), deira 28 (7.4), tamil 8 (9.2) · mess 0 | 209 | 8.7 · pandhi 0 | 127 (not our topic).
+- Position 4–15 push (≥20 impr): mess near me (5.5) → home 113 impr pos 5.4 (7 clicks), kerala 41 (8.4), tamil 21 (11.0), deira 26 (4.0), bachelors 15 (10.0) · monthly mess near me (4.8, was 3.8) · tiffin service dubai (5.8) · mess service near me (5.8) · mess food (4.7) · kerala mess near me 39 impr pos 5.6 (2 clicks) · food mess near me 39 impr pos 6.2 (was 14.2) · meals near me (4.9) · tiffin service in dubai (4.9) · malayali delivery dubai 25 impr pos 8.7.
+- **Malayali**: all "malayali" → kerala-mess-dubai 63 impr, pos **15.9** (was 10.4), 1 click. malayali delivery 19 impr pos 23.8 (was 3.7).
+- **Tamil falling**: all "tamil" → tamil-mess-dubai 23 impr pos 5.8, 0 clicks. tamil mess near me 0 clicks (prev 4), pos 3.4; tamil monthly mess near me pos **13.7 (was 3.2)**, 0 clicks (prev 4).
+- Target queries with clicks: Kerala — kerala mess near me home delivery 2 (pos 3.5), kerala mess in dubai 2 (4.2), kerala mess dubai 2 (5.0, was 10.6), kerala mess 1 (3.8), kerala monthly mess in dubai 1 (3.3), malayali tiffin service near me 1 (new). South/North Indian — south indian monthly mess near me 1 (3.8), north indian mess near me 1 (4.0), north indian mess in karama 1 (3.4, new). Price — monthly food mess dubai price 2 (1.8). Launch areas — tiffin service discovery gardens 4 (1.2), monthly mess in deira dubai 3 (1.9, new), mess in karama 1 (4.5), mess in bur dubai 1 (2.7), dip mess food 1 (3.5), "dubai south" 1 (5.0, new), mess in discovery gardens 1. Bachelor / camp / staff / labour: no queries yet (only "jebel ali industrial area" 1 impr).
+
+### Google Analytics (9–15 Dec vs 2–8 Dec)
+- Users **1,410** (prev 1,630, **−13%**) (event-report users; active users 1,362, new users 1,180). Sessions **2,055** (prev 2,359, **−13%**). Engaged sessions 1,292 (prev 1,600, −19%). Engagement rate **62.9%** (prev 67.8%). Avg engagement per session 1m 08s.
+- Key events **0** — whatsapp_click still not marked as a key event (owner's choice: Admin > Events > mark as key event).
+- Channels (sessions | engagement rate; prev): Organic Search **1,110** | 69.9% (1,212 | 71.8%, **−8%**) · Direct 616 | 49.4% (721 | 61.9%, −15%) · **AI Assistant 230** | 69.6% (328 | 71.7%, **−30%**) · Referral 47 | 57.4% (47) · Organic Social 25 (22) · Paid Social 17 (17) · Unassigned 6 (12).
+- AI referrals: all 230 from **chatgpt.com** (11% of sessions). No perplexity / gemini / copilot / claude. Other sources: google 1,070, (direct) 616, l.wl.co 43 (WhatsApp link preview), bing 36, ig 20, facebook 17.
+- Country (active users): UAE **1,076 (79%)**, India 138, **China 90 (0 engaged sessions — bots)**, US 18. Device: **mobile 72%** (981), desktop 28% (380), tablet 2.
+- Top landing pages (sessions | avg engagement): / 694 | 1m 20s · /menu.html 561 | 55s · /app.html 105 | 43s · (not set) 60 | 4s · /mess-in-discovery-gardens.html 44 | 1m 49s · /kerala-mess-dubai.html 40 | 1m 22s · /mess-in-deira.html 40 | 1m 40s · /mess-in-dip.html 39 | 1m 29s · /mess-in-bur-dubai.html 35 | 1m 04s · /index.html 32 | 1m 45s. Key events 0 on all (not marked). WhatsApp clicks by page: not visible.
+- Events (count | users; prev): whatsapp_click **415** | 336 (501 | 421, **−17%**) · click 740 (916) · scroll 831 (1,018) · app_register **31** (43, −28%) · app_menuchange 35 (36) · form_step 76 (5 users) · app_planchange not in top 10 (19) · begin_checkout / purchase: not in list (0).
+- Flags: AI Assistant (ChatGPT) −30% and Direct −15% (>20% only for AI). Organic −8%, WhatsApp −17%, Register −28%. /menu.html 561 sessions at 55s — biggest landing page after home, gets the new big buttons from 16 Dec. China bots still ~90 users.
+
+### Indexing requested (9 — quota reached on the 10th)
+- blog-site-crew-eat-together.html (not on Google — URL unknown) · north-indian-tiffin-service-dubai.html (on Google; changed) · mess-in-satwa (not on Google — URL unknown) · mess-in-muhaisnah (not on Google — Discovered) · mess-in-jlt (not on Google — Discovered) · mess-in-al-rigga (not on Google — URL unknown) · kerala-mess-dubai, tamil-mess-dubai, monthly-mess-for-bachelors-dubai, menu.html (on Google; changed) — all "Indexing requested". (construction-site-camp-meals-dubai.html was requested by the evening task.)
+### Already indexed (not requested)
+- mess-in-dip (on Google; changed) — "Quota exceeded" on request.
+### Left for tomorrow
+- mess-in-dip, then the other 16 Dec-changed pages with traffic: mess-in-deira, mess-in-bur-dubai, mess-in-karama, mess-in-discovery-gardens, mess-in-al-qusais, mess-in-dubai-south, mess-in-dic, mess-in-jebel-ali, staff-meals-bulk-mess-dubai, eat-together, then the remaining "Discovered – currently not indexed" area pages.
+
+### Ideas for the morning run
+1. **Malayali check is due Thursday 17 Dec — still no clicks and worse** (pos 10.4 → 15.9, 63 impr; Kerala page 1,163 impr at 2.8% CTR, clicks 61 → 32; GA 40 sessions). Add "Malayali food delivery" to the kerala-mess-dubai meta description (title stays), with the new hook "only about AED 5 a meal".
+2. **Tamil page falling** (GSC 53 → 19 clicks; "tamil monthly mess near me" pos 3.2 → 13.7; "tamil mess near me" 4 → 0 clicks). Check tamil-mess-dubai title/description still says "Tamil mess near you" + price; add one short Tamil-area "near me" FAQ only if the page has none for that phrase (don't repeat existing FAQs).
+3. **menu.html: many sessions, few clicks** (GA 561 sessions, 55s; GSC 576 impr, CTR 2.6% at pos 4.8). Big buttons went live 16 Dec — watch WhatsApp/app_register next week; now rewrite the menu meta description for CTR ("This week's Kerala / South / North Indian mess menu in Dubai — only about AED 5 a meal, delivered").
