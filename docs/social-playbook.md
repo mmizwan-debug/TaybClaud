@@ -382,6 +382,14 @@ Trend list (facts only, with sources):
 Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1 / Homely-Hook-2 (tabla-flute) or new tracks.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 16 Dec 2026 THU 17 REMADE with new prices (owner asked): Tayb-W8-Thu-lunch-2.mp4 (new Suri Tamil VO via ElevenLabs MCP,
+  "Only about AED 5" pills over "Monthly plan", CTA pills over "Message us on WhatsApp", new end card, Premium-Plate music),
+  Tayb-W8-Thu-night-2.mp4 (new Sudhir Hindi VO, same fixes, Snack-Table music), carousel Tayb-W8-Thu-eve-v2-1..5.jpg (slides
+  2-4 new: plans + VAT, "Register free", "Order together. Eat together." instead of "Cancel any time"), captions
+  Downloads\Tayb-W8-Thu-captions-NEW.txt - waiting for OK. Old -1 files = old prices, never use. Voiceovers now say
+  "Tayyib Meals". ElevenLabs MCP returns word timings - use them to place pills/captions.
+  NOTE: the Wed 16 8 PM reel I rebuilt used Spice-Rush-1 music, which the owner disliked on 15 Dec (he still approved the
+  reel); never use Spice-Rush/Homely again - Western instrumentals only. Homepage Offer JSON-LD fixed to 178.50/304.50/409.50.
 - 16 Dec 2026 PRICE SWITCH (owner): all 6 Wed 16 FB/IG posts (12:30 reel, 5:30 photo, 8 PM reel) moved to Drafts and
   both Wed YouTube Shorts set to Private because captions, voiceovers and end cards said 199/359/459. Wed stories have no
   prices (left scheduled). Rebuilt: Tayb-W8-Wed-lunch-2.mp4 (new Sid VO, "About AED 5 a meal" pill over "Monthly plans",
