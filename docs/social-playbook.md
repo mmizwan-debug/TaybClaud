@@ -408,6 +408,16 @@ Trend list (facts only, with sources):
 - Heads-up for the week after (24 Dec): King (Hindi), Athimanoharam (Malayalam), Thagappan (Tamil) release in UAE — tbreak 29 Nov 2026 / The National 2 Dec 2026: https://tbreak.com/uae-cinema-releases-december-2026/ . "Movie night + dinner" idea only — no titles on images, no posters, no actor names/photos.
 Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1 / Homely-Hook-2 (tabla-flute) or new tracks.
 
+## Decisions for the studio (from the daily audit)
+Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if not working, research and improve every
+day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
+(including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
+decisions to tomorrow's posts (within STRICT RULES).
+- (first audit runs 17 Dec 2026)
+
+## Daily audit
+(newest first, last 14 days; filled by the daily audit task)
+
 ## Learnings (Claude updates this from Insights — newest first)
 - 16 Dec 2026 REGISTRATION PAUSED (owner): all 10 scheduled FB/IG captions (Wed 5:30 PM to Thu 8 PM) now say "New registration
   opens soon: https://taybmeals.com/register-new" + "WhatsApp us now and we'll tell you first: https://wa.me/971582871967".
