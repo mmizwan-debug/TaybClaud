@@ -364,6 +364,13 @@ Trend list (facts only, with sources):
 Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1 / Homely-Hook-2 (tabla-flute) or new tracks.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 16 Dec 2026 PRICE SWITCH (owner): all 6 Wed 16 FB/IG posts (12:30 reel, 5:30 photo, 8 PM reel) moved to Drafts and
+  both Wed YouTube Shorts set to Private because captions, voiceovers and end cards said 199/359/459. Wed stories have no
+  prices (left scheduled). Rebuilt: Tayb-W8-Wed-lunch-2.mp4 (new Sid VO, "About AED 5 a meal" pill over "Monthly plans",
+  new end card) and Tayb-W8-Wed-night-2.mp4 (new Ajay VO, new end card); captions in Downloads\Tayb-W8-Wed-captions-NEW.txt;
+  new end card Downloads\Tayb-Endcard-NewPrices.png (reuse it). Live Short "Winter break" description updated to new prices
+  (its video end card still shows old prices). All older reels/end cards/VOs/Highlights ("Plans") show old prices — never
+  reuse them. ElevenLabs history keeps every old script — check VO text before reusing any audio.
 - 16 Dec 2026 (building Thu 17 Dec, waiting for OK): Used 1214 (9), (10), (11), (12) (Tamil lunch reel), 1214 (16)
   (5:30 carousel cover), 1214 (13), (14), (15) (Hindi family reel). Music: Premium-Plate (lunch), Snack-Table (night).
   ElevenLabs MCP voiceovers work (Suri Tamil dYonefphxHWdJCPapWN0, Sudhir Hindi XNJDyPyJ8r4J7de0WJwB, ~100 credits
