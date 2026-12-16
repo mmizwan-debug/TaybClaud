@@ -68,6 +68,19 @@ replaces every older price/payment/refund/group rule below and in the rest of th
 - NEVER create, reuse, repost or update any creative, reel, story, voiceover, end card or post with the old prices or old
   terms (owner, 16 Dec 2026). Leave old live posts as they are unless the owner asks. Quality bar: the owner liked the
   16 Dec reels Tayb-W8-Wed-lunch-2.mp4 / -night-2.mp4 ("amazing") — keep that style and make each new reel even better.
+- PUSH BULK ORDERS TO EAT TOGETHER — EVERY POST (owner, 16 Dec 2026): new segment = CORPORATE / OFFICE TEAMS (companies
+  ordering for their teams; SEO + blogs started for corporate orders). Same price for everyone, delivery included to any
+  area in Dubai, NO discounts — our prices already are bulk prices (95% of clients are groups; 3 times plan ≈ AED 5 a meal
+  with delivery). Every post must push ordering together as a group, through the eat-together motion only (never a
+  discount): roommates → "call your friends / flatmates and order together"; colleagues → "order together, eat together";
+  companies/managers → "order for your whole team"; families → "the whole family at the table". Each caption ends with a
+  group/eat-together call (e.g. "Get your roommates to order together." / "Order with your team. Eat together."). Weekly mix:
+  at least 1 corporate/team post a day (office lunch, team lunch, "order for your team", site/warehouse teams).
+- VOICEOVER PRONUNCIATION (owner, 16 Dec 2026): "Tayb Meals" must sound right in every voiceover. Tayb = Arabic طيب
+  ("good"), said "TAI-yib" (like "tie-yib"), not "tayb"/"tape". In ElevenLabs scripts write it phonetically ("Tayyib Meals";
+  website as "tayyib meals dot com"), listen to the generation before using it, and regenerate if it sounds wrong.
+  Malayalam/Tamil/Hindi scripts: write the name in that script phonetically (e.g. ത്വയ്യിബ് മീൽസ്) and listen-check.
+  Waiting for the owner to confirm the exact sound — use his version once he says it.
 - These rules are also written into the scheduled tasks: Tayb social daily studio, Tayb social engagement, Tayb weekly
   social media, Daily forum replies (updated 16 Dec 2026).
 Contact: WhatsApp +971 58 287 1967 (WhatsApp only) can still be given for questions; email hello@taybmeals.com;
