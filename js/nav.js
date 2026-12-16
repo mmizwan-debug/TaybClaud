@@ -82,7 +82,7 @@ document.addEventListener('click', function (e) {
   }
   if (!stored) { stored = { t: Date.now(), src: 'direct', landing: location.pathname }; save(stored); }
   function decorate() {
-    var links = document.querySelectorAll('a[href*="taybmeals.paperform.co"]');
+    var links = document.querySelectorAll('a[href*="taybmeals.paperform.co"], a[href*="/register-new"]');
     for (var i = 0; i < links.length; i++) {
       try {
         var u = new URL(links[i].href);
