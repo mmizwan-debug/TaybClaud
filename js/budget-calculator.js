@@ -1,9 +1,9 @@
 /* Tayb Meals — Dubai monthly budget calculator. Runs fully in the browser; nothing is sent anywhere. */
 (function () {
   'use strict';
-  var TAYB = { 1: 208.95, 2: 359, 3: 459 };       // monthly, Mon–Sat (1 meal: AED 199 + 5% VAT)
-  var TAYB_GROUP = { 2: 340, 3: 440 };            // 5+ people at one address
-  var SUNDAY = { 1: 30, 2: 50, 3: 50 };           // Sunday add-on: lunch AED 30, lunch + dinner AED 50
+  var TAYB = { 1: 178.50, 2: 304.50, 3: 409.50 }; // monthly, Mon–Sat: AED 170 / 290 / 390 + 5% VAT
+  var TAYB_GROUP = { 1: 178.50, 2: 304.50, 3: 409.50 }; // no group prices: same price for everyone
+  var SUNDAY = { 1: 31.50, 2: 52.50, 3: 52.50 }; // + 5% VAT           // Sunday add-on: lunch AED 30, lunch + dinner AED 50
   var PAGE = 'https://taybmeals.com/dubai-budget-calculator.html';
 
   function $(id) { return document.getElementById(id); }
@@ -41,7 +41,7 @@
     $('foodOutPer').textContent = f.count + ' meals';
     $('foodTayb').textContent = aed(f.tayb);
     $('foodTaybPer').textContent = 'about ' + aed2(f.tayb / f.taybMeals) + ' a meal, delivery included';
-    var note = 'Tayb: ' + (f.group ? 'group price (5+ at one address), ' : '') + 'Monday to Saturday plan' + (f.sundays ? ' + Sunday add-on' : '') + '.';
+    var note = 'Tayb: ' + 'Monday to Saturday plan' + (f.sundays ? ' + Sunday add-on' : '') + '.';
     if (f.meals === 3 && f.sundays) note += ' The Sunday add-on covers lunch and dinner; Sunday breakfast is not included.';
     note += ' Cooking does not include your time (about 1–2 hours a day) or gas.';
     $('foodNote').textContent = note;
