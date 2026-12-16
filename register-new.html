@@ -453,6 +453,7 @@ var REG_OPEN = false;
   fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'view',sid:sid,src:src,paused:!REG_OPEN}),keepalive:true}).catch(function(){}); }catch(e){} })();
 function regPaused(){ try{ if(/[?&]preview=1/.test(location.search)) { sessionStorage.setItem('tayb_preview','1'); return false; } if(sessionStorage.getItem('tayb_preview')==='1') return false; }catch(e){} return !REG_OPEN; }
 if (regPaused()) { var _rp=document.getElementById('regPause'); if(_rp){ _rp.style.display='block'; document.body.style.overflow='hidden'; } try{ track('reg_paused_view',{}); }catch(e){} }
+(function(){ var a=document.getElementById('regPauseWa'); if(!a) return; a.addEventListener('click',function(){ try{ track('reg_notify_tap',{}); }catch(e){} try{ fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'view',tap:'notify',sid:sessionStorage.getItem('tayb_vsid')||''}),keepalive:true}).catch(function(){}); }catch(e){} }); })();
 function render(){
   var st=s.step;
   $('prog').style.width = Math.round(st/(STEPS.length-1)*100)+'%';
