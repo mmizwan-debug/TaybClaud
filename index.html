@@ -67,704 +67,712 @@
 
     <!-- Structured Data (Schema.org) for GEO / AI Search -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "FoodEstablishment",
+      "@id": "https://taybmeals.com/#business",
+      "name": "Tayb Meals",
+      "image": "https://taybmeals.com/images/share-preview.jpg",
+      "description": "Monthly mess and tiffin service in Dubai. Tayb Meals delivers homestyle Kerala, Tamil Nadu, South Indian and North Indian meals to office workers and families all across Dubai.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Warsan 1st, France Cluster",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "email": "hello@taybmeals.com",
+      "servesCuisine": [
+        "Kerala",
+        "Tamil Nadu",
+        "South Indian",
+        "North Indian",
+        "Global",
+        "Filipino"
+      ],
+      "priceRange": "$$",
+      "url": "https://taybmeals.com/",
+      "alternateName": [
+        "Tayb",
+        "Tayb Meals Dubai",
+        "Tayb Monthly Mess"
+      ],
+      "sameAs": [
+        "https://investindubai.gov.ae/en/dubai-business-directory-search/details?id=iBRpSqrwKzVOtbCh4opcMob67KBjE3uc6uQhvmxw24w%3D",
+        "https://chatgpt.com/b/tayb-meals"
+      ],
+      "areaServed": [
         {
-          "@type": "FoodEstablishment",
-          "@id": "https://taybmeals.com/#business",
-          "name": "Tayb Meals",
-          "image": "https://taybmeals.com/images/share-preview.jpg",
-          "description": "Monthly mess and tiffin service in Dubai. Tayb Meals delivers homestyle Kerala, Tamil Nadu, South Indian and North Indian meals to office workers and families all across Dubai.",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Warsan 1st, France Cluster",
-            "addressLocality": "Dubai",
-            "addressCountry": "AE"
-          },
-          "email": "hello@taybmeals.com",
-          "servesCuisine": [
-            "Kerala",
-            "Tamil Nadu",
-            "South Indian",
-            "North Indian",
-            "Global",
-            "Filipino"
-          ],
-          "priceRange": "$$",
-          "url": "https://taybmeals.com/",
-          "alternateName": [
-            "Tayb",
-            "Tayb Meals Dubai",
-            "Tayb Monthly Mess"
-          ],
-          "sameAs": [
-            "https://investindubai.gov.ae/en/dubai-business-directory-search/details?id=iBRpSqrwKzVOtbCh4opcMob67KBjE3uc6uQhvmxw24w%3D",
-            "https://chatgpt.com/b/tayb-meals"
-          ],
-          "areaServed": [
-            {
-              "@type": "City",
-              "name": "Dubai"
-            },
-            {
-              "@type": "Place",
-              "name": "Abu Hail"
-            },
-            {
-              "@type": "Place",
-              "name": "Academic City"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Baraha"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Barari"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Barsha"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Barsha South"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Furjan"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Garhoud"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Habtoor City"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Hamriya"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Jaddaf"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Khail Gate"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Khawaneej"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Maktoum Airport Area"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Mamzar"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Mankhool"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Mizhar"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Muraqqabat"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Nahda"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Quoz"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Qusais"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Raffa"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Rashidiya"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Rigga"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Safa"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Twar"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Warqa"
-            },
-            {
-              "@type": "Place",
-              "name": "Al Wasl"
-            },
-            {
-              "@type": "Place",
-              "name": "Arjan"
-            },
-            {
-              "@type": "Place",
-              "name": "Barsha Heights (Tecom)"
-            },
-            {
-              "@type": "Place",
-              "name": "Bur Dubai"
-            },
-            {
-              "@type": "Place",
-              "name": "Business Bay"
-            },
-            {
-              "@type": "Place",
-              "name": "City Walk"
-            },
-            {
-              "@type": "Place",
-              "name": "Culture Village"
-            },
-            {
-              "@type": "Place",
-              "name": "Damac Hills"
-            },
-            {
-              "@type": "Place",
-              "name": "Deira"
-            },
-            {
-              "@type": "Place",
-              "name": "DIFC"
-            },
-            {
-              "@type": "Place",
-              "name": "Discovery Gardens"
-            },
-            {
-              "@type": "Place",
-              "name": "Downtown Dubai"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Harbour"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Healthcare City"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Hills Estate"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Industrial City (DIC)"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Internet City"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Investment Park (DIP)"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Knowledge Park"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Land Residence Complex (DLRC)"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Marina"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Production City / IMPZ"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Science Park"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Silicon Oasis"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai South"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Sports City"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubai Studio City"
-            },
-            {
-              "@type": "Place",
-              "name": "Dubailand"
-            },
-            {
-              "@type": "Place",
-              "name": "Emaar South"
-            },
-            {
-              "@type": "Place",
-              "name": "Festival City"
-            },
-            {
-              "@type": "Place",
-              "name": "Green Community"
-            },
-            {
-              "@type": "Place",
-              "name": "Hor Al Anz"
-            },
-            {
-              "@type": "Place",
-              "name": "International City"
-            },
-            {
-              "@type": "Place",
-              "name": "JBR"
-            },
-            {
-              "@type": "Place",
-              "name": "Jebel Ali"
-            },
-            {
-              "@type": "Place",
-              "name": "Jebel Ali Free Zone (JAFZA)"
-            },
-            {
-              "@type": "Place",
-              "name": "Jebel Ali Village"
-            },
-            {
-              "@type": "Place",
-              "name": "JLT"
-            },
-            {
-              "@type": "Place",
-              "name": "Jumeirah"
-            },
-            {
-              "@type": "Place",
-              "name": "Jumeirah Golf Estates"
-            },
-            {
-              "@type": "Place",
-              "name": "Jumeirah Heights"
-            },
-            {
-              "@type": "Place",
-              "name": "Jumeirah Park"
-            },
-            {
-              "@type": "Place",
-              "name": "Jumeirah Village Circle (JVC)"
-            },
-            {
-              "@type": "Place",
-              "name": "Jumeirah Village Triangle (JVT)"
-            },
-            {
-              "@type": "Place",
-              "name": "Karama"
-            },
-            {
-              "@type": "Place",
-              "name": "La Mer"
-            },
-            {
-              "@type": "Place",
-              "name": "Liwan"
-            },
-            {
-              "@type": "Place",
-              "name": "Majan"
-            },
-            {
-              "@type": "Place",
-              "name": "MBR City"
-            },
-            {
-              "@type": "Place",
-              "name": "Meydan"
-            },
-            {
-              "@type": "Place",
-              "name": "Mina Rashid"
-            },
-            {
-              "@type": "Place",
-              "name": "Mira"
-            },
-            {
-              "@type": "Place",
-              "name": "Mirdif"
-            },
-            {
-              "@type": "Place",
-              "name": "Motor City"
-            },
-            {
-              "@type": "Place",
-              "name": "Muhaisnah"
-            },
-            {
-              "@type": "Place",
-              "name": "Nad Al Hamar"
-            },
-            {
-              "@type": "Place",
-              "name": "Nadd Al Sheba"
-            },
-            {
-              "@type": "Place",
-              "name": "Oud Metha"
-            },
-            {
-              "@type": "Place",
-              "name": "Port Saeed"
-            },
-            {
-              "@type": "Place",
-              "name": "Ras Al Khor"
-            },
-            {
-              "@type": "Place",
-              "name": "Reem"
-            },
-            {
-              "@type": "Place",
-              "name": "Satwa"
-            },
-            {
-              "@type": "Place",
-              "name": "Serena"
-            },
-            {
-              "@type": "Place",
-              "name": "Sobha Hartland"
-            },
-            {
-              "@type": "Place",
-              "name": "The Valley"
-            },
-            {
-              "@type": "Place",
-              "name": "Umm Hurair"
-            },
-            {
-              "@type": "Place",
-              "name": "Umm Ramool"
-            },
-            {
-              "@type": "Place",
-              "name": "Villanova"
-            },
-            {
-              "@type": "Place",
-              "name": "Wadi Al Safa"
-            },
-            {
-              "@type": "Place",
-              "name": "Warsan"
-            },
-            {
-              "@type": "Place",
-              "name": "World Trade Centre (WTC)"
-            }
-          ],
-          "makesOffer": [
-            {
-              "@type": "Offer",
-              "name": "Monthly meal plan - 1 meal per day",
-              "url": "https://taybmeals.com/#pricing",
-              "description": "Delivery included — no delivery charge, all areas across Dubai.",
-              "price": "178.50",
-              "priceCurrency": "AED",
-              "priceSpecification": {
-                "@type": "UnitPriceSpecification",
-                "price": 178.50,
-                "priceCurrency": "AED",
-                "unitText": "month"
-              },
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Monthly meal plan - 1 meal per day",
-                "serviceType": "Monthly mess and tiffin meal subscription"
-              }
-            },
-            {
-              "@type": "Offer",
-              "name": "Monthly meal plan - 2 meals per day",
-              "url": "https://taybmeals.com/#pricing",
-              "description": "Delivery included — no delivery charge, all areas across Dubai.",
-              "price": "304.50",
-              "priceCurrency": "AED",
-              "priceSpecification": {
-                "@type": "UnitPriceSpecification",
-                "price": 304.50,
-                "priceCurrency": "AED",
-                "unitText": "month"
-              },
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Monthly meal plan - 2 meals per day",
-                "serviceType": "Monthly mess and tiffin meal subscription"
-              }
-            },
-            {
-              "@type": "Offer",
-              "name": "Monthly meal plan - 3 meals per day",
-              "url": "https://taybmeals.com/#pricing",
-              "description": "Delivery included — no delivery charge, all areas across Dubai.",
-              "price": "409.50",
-              "priceCurrency": "AED",
-              "priceSpecification": {
-                "@type": "UnitPriceSpecification",
-                "price": 409.50,
-                "priceCurrency": "AED",
-                "unitText": "month"
-              },
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Monthly meal plan - 3 meals per day",
-                "serviceType": "Monthly mess and tiffin meal subscription"
-              }
-            }
-          ],
-          "openingHoursSpecification": [
-            {
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": [
-                "Monday",
-                "Tuesday",
-                "Wednesday",
-                "Thursday",
-                "Friday",
-                "Saturday"
-              ],
-              "opens": "07:00",
-              "closes": "21:00"
-            },
-            {
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": "Sunday",
-              "opens": "11:00",
-              "closes": "14:00"
-            }
-          ]
+          "@type": "City",
+          "name": "Dubai"
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Is Tayb Meals a monthly mess / tiffin service?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Tayb Meals is a monthly mess and tiffin service in Dubai. Choose a monthly meal plan from AED 170 + VAT per month and get homestyle breakfast, lunch and dinner delivered Monday to Saturday (Sunday optional) to your home or office."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do you serve Kerala food?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Our menu has a dedicated Kerala selection, including matta rice meals, Kerala-style fish and chicken curries, parotta with beef or chicken, puttu, idiyappam and Kasargod-style choru, alongside South Indian and North Indian dishes. Use the Kerala filter in our E-Menu Book to see them."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do you serve South Indian food?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Besides our Kerala selection, our menu has South Indian meals such as sambar rice, curd rice, lemon rice, pongal and dosa, with Tamil Nadu-style lunches and dinners. Use the South Indian filter in our E-Menu Book to see them."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do you serve North Indian food?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Alongside our South Indian (Kerala and Tamil Nadu) dishes, the menu has a North Indian tiffin service with dishes such as chappathi with chole curry, poori with chole, chappathi with chicken curry, butter chicken with rice, basmati rice with paneer and Hyderabadi-style chicken biryani. The same monthly plan (from AED 170) covers both, so you can mix South and North Indian meals. Use the North Indian filter in our E-Menu Book, or pick the North Indian fixed menu."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How much is a Kerala or Tamil mess in Dubai?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Tayb Meals monthly mess plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals a day and AED 390 + VAT for 3 meals a day, delivered Monday to Saturday all across Dubai. The same plan covers Kerala, Tamil Nadu / South Indian and North Indian dishes — you choose your meals from the weekly menu. Sunday is an optional add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is there a delivery charge?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. Delivery is included in every plan — there is no delivery charge, in every area we deliver to across Dubai. Plans are AED 170 + VAT a month for 1 meal a day, AED 290 + VAT for 2 meals a day and AED 390 + VAT for 3 meals a day."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do you have veg meals?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Every week’s menu has veg meals, such as idly, dosa, pongal sambar, idiyappam, curd rice, sambar with rice and the Kerala veg meal with matta rice, plus North Indian veg dishes like chappathi with chole curry. All of these are vegetarian dishes. Turn on “Veg Only” in our E-Menu Book to see only veg dishes."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I change my menu?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. You can change your menu anytime or update it weekly to explore more meal options from our menu."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I pause deliveries?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. You can pause or hold your deliveries by contacting our support team on WhatsApp."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I cancel anytime?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes — cancel anytime. We’ll refund your unused meals at your plan end date. For example, if you cancel on day 12, we refund the unused meals at your plan end date. Need to cancel, stop or pause? Just let us know before 10:00 AM. After 10 AM, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Menu changes take 1 working day, so your new menu starts 2 delivery days after your request (for example, request on Monday, new menu from Wednesday)."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does payment work?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No fee to register. After you register, our partner kitchen calls you to confirm your order and shares the payment options: payment link, bank transfer or cash payment (CDM). Your plan starts once payment is received."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How can I pay?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No fee to register. After you register, our partner kitchen calls you to confirm your order and shares the payment options: payment link, bank transfer or cash payment (CDM). Your plan starts once payment is received."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is there a South Indian mess or North Indian tiffin service near me in Karama, Bur Dubai or Al Qusais?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Tayb Meals delivers South Indian (Kerala, Tamil Nadu) mess food and North Indian tiffin meals to Karama, Bur Dubai, Al Qusais and all across Dubai. In Karama, Bur Dubai and Al Qusais, breakfast and lunch arrive before 7:00 AM and dinner before 7:30 PM. Check your own area on the delivery timings page."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is there a mess food service near me in Dubai?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Tayb Meals is a monthly mess food service that delivers to your room, flat or office in 110+ areas across Dubai, Monday to Saturday — so it works like a mess near you, wherever you live. Plans start at AED 170 + VAT a month for 1 meal a day, and delivery is included — no delivery charge. Sharing a flat with room-mates? See our monthly mess for bachelors. Nearby area pages: Dubai South, DIC, DIP, Jebel Ali, Discovery Gardens, Karama and Bur Dubai."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Where do you deliver?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "We deliver all across Dubai — including Dubai Marina, JLT, JBR, Business Bay, Downtown, Discovery Gardens, Al Furjan, Jebel Ali, Dubai Production City (IMPZ), JVC, Sports City, Motor City, Damac Hills, Dubai Hills, Al Barsha, Al Quoz, DIP, Dubai South, Karama, Bur Dubai, Deira, Al Nahda, Al Qusais, Mirdif, International City, Silicon Oasis, Warsan, Al Warqa and Al Jaddaf. Check your area’s delivery time on our Delivery Timings page or ask us on WhatsApp. More area pages: DIC, World Trade Centre, Jumeirah, Satwa, Al Khail Gate, Academic City, Al Rashidiya, Mizhar, Al Khawaneej, Dubailand, Majan, Liwan, Al Barari, Al Muteena, Al Rigga, Hor Al Anz, Al Garhoud, Al Mankhool, Oud Metha, Dubai Healthcare City, Umm Ramool, Muhaisnah, Ras Al Khor, Nad Al Sheba, Arjan and Dubai Studio City."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the cost per meal?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Per meal cost is from about AED 5, depending on your plan. No fee to register — our partner kitchen calls you to confirm the order and payment."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What are your service days?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Our regular service days are Monday to Saturday. Sunday is available as an optional add-on service."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the Sunday add-on cost?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Lunch only: AED 30/month. Lunch + Dinner: AED 50/month. Breakfast is not available on Sundays."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do you offer fixed menus?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. You can choose either a Custom Menu, where you select your preferred meals, or a Fixed Menu, where we select meals for you based on our weekly menu. You can switch between them anytime."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How often is the menu updated?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Our menu is updated regularly, and customers can review and update their meal selections weekly."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can I change my delivery address?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Delivery address changes can be requested through our support team, subject to service availability and route coverage."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do you deliver to homes and offices?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. We deliver to both homes and offices all across Dubai."
-              }
-            }
-          ]
+          "@type": "Place",
+          "name": "Abu Hail"
+        },
+        {
+          "@type": "Place",
+          "name": "Academic City"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Baraha"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Barari"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Barsha"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Barsha South"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Furjan"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Garhoud"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Habtoor City"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Hamriya"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Jaddaf"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Khail Gate"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Khawaneej"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Maktoum Airport Area"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Mamzar"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Mankhool"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Mizhar"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Muraqqabat"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Nahda"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Quoz"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Qusais"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Raffa"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Rashidiya"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Rigga"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Safa"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Twar"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Warqa"
+        },
+        {
+          "@type": "Place",
+          "name": "Al Wasl"
+        },
+        {
+          "@type": "Place",
+          "name": "Arjan"
+        },
+        {
+          "@type": "Place",
+          "name": "Barsha Heights (Tecom)"
+        },
+        {
+          "@type": "Place",
+          "name": "Bur Dubai"
+        },
+        {
+          "@type": "Place",
+          "name": "Business Bay"
+        },
+        {
+          "@type": "Place",
+          "name": "City Walk"
+        },
+        {
+          "@type": "Place",
+          "name": "Culture Village"
+        },
+        {
+          "@type": "Place",
+          "name": "Damac Hills"
+        },
+        {
+          "@type": "Place",
+          "name": "Deira"
+        },
+        {
+          "@type": "Place",
+          "name": "DIFC"
+        },
+        {
+          "@type": "Place",
+          "name": "Discovery Gardens"
+        },
+        {
+          "@type": "Place",
+          "name": "Downtown Dubai"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Harbour"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Healthcare City"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Hills Estate"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Industrial City (DIC)"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Internet City"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Investment Park (DIP)"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Knowledge Park"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Land Residence Complex (DLRC)"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Marina"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Production City / IMPZ"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Science Park"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Silicon Oasis"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai South"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Sports City"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Studio City"
+        },
+        {
+          "@type": "Place",
+          "name": "Dubailand"
+        },
+        {
+          "@type": "Place",
+          "name": "Emaar South"
+        },
+        {
+          "@type": "Place",
+          "name": "Festival City"
+        },
+        {
+          "@type": "Place",
+          "name": "Green Community"
+        },
+        {
+          "@type": "Place",
+          "name": "Hor Al Anz"
+        },
+        {
+          "@type": "Place",
+          "name": "International City"
+        },
+        {
+          "@type": "Place",
+          "name": "JBR"
+        },
+        {
+          "@type": "Place",
+          "name": "Jebel Ali"
+        },
+        {
+          "@type": "Place",
+          "name": "Jebel Ali Free Zone (JAFZA)"
+        },
+        {
+          "@type": "Place",
+          "name": "Jebel Ali Village"
+        },
+        {
+          "@type": "Place",
+          "name": "JLT"
+        },
+        {
+          "@type": "Place",
+          "name": "Jumeirah"
+        },
+        {
+          "@type": "Place",
+          "name": "Jumeirah Golf Estates"
+        },
+        {
+          "@type": "Place",
+          "name": "Jumeirah Heights"
+        },
+        {
+          "@type": "Place",
+          "name": "Jumeirah Park"
+        },
+        {
+          "@type": "Place",
+          "name": "Jumeirah Village Circle (JVC)"
+        },
+        {
+          "@type": "Place",
+          "name": "Jumeirah Village Triangle (JVT)"
+        },
+        {
+          "@type": "Place",
+          "name": "Karama"
+        },
+        {
+          "@type": "Place",
+          "name": "La Mer"
+        },
+        {
+          "@type": "Place",
+          "name": "Liwan"
+        },
+        {
+          "@type": "Place",
+          "name": "Majan"
+        },
+        {
+          "@type": "Place",
+          "name": "MBR City"
+        },
+        {
+          "@type": "Place",
+          "name": "Meydan"
+        },
+        {
+          "@type": "Place",
+          "name": "Mina Rashid"
+        },
+        {
+          "@type": "Place",
+          "name": "Mira"
+        },
+        {
+          "@type": "Place",
+          "name": "Mirdif"
+        },
+        {
+          "@type": "Place",
+          "name": "Motor City"
+        },
+        {
+          "@type": "Place",
+          "name": "Muhaisnah"
+        },
+        {
+          "@type": "Place",
+          "name": "Nad Al Hamar"
+        },
+        {
+          "@type": "Place",
+          "name": "Nadd Al Sheba"
+        },
+        {
+          "@type": "Place",
+          "name": "Oud Metha"
+        },
+        {
+          "@type": "Place",
+          "name": "Port Saeed"
+        },
+        {
+          "@type": "Place",
+          "name": "Ras Al Khor"
+        },
+        {
+          "@type": "Place",
+          "name": "Reem"
+        },
+        {
+          "@type": "Place",
+          "name": "Satwa"
+        },
+        {
+          "@type": "Place",
+          "name": "Serena"
+        },
+        {
+          "@type": "Place",
+          "name": "Sobha Hartland"
+        },
+        {
+          "@type": "Place",
+          "name": "The Valley"
+        },
+        {
+          "@type": "Place",
+          "name": "Umm Hurair"
+        },
+        {
+          "@type": "Place",
+          "name": "Umm Ramool"
+        },
+        {
+          "@type": "Place",
+          "name": "Villanova"
+        },
+        {
+          "@type": "Place",
+          "name": "Wadi Al Safa"
+        },
+        {
+          "@type": "Place",
+          "name": "Warsan"
+        },
+        {
+          "@type": "Place",
+          "name": "World Trade Centre (WTC)"
+        }
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "name": "Monthly meal plan - 1 meal per day",
+          "url": "https://taybmeals.com/#pricing",
+          "description": "Delivery included — no delivery charge, all areas across Dubai.",
+          "price": "178.50",
+          "priceCurrency": "AED",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": 178.5,
+            "priceCurrency": "AED",
+            "unitText": "month"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Monthly meal plan - 1 meal per day",
+            "serviceType": "Monthly mess and tiffin meal subscription"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Monthly meal plan - 2 meals per day",
+          "url": "https://taybmeals.com/#pricing",
+          "description": "Delivery included — no delivery charge, all areas across Dubai.",
+          "price": "304.50",
+          "priceCurrency": "AED",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": 304.5,
+            "priceCurrency": "AED",
+            "unitText": "month"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Monthly meal plan - 2 meals per day",
+            "serviceType": "Monthly mess and tiffin meal subscription"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Monthly meal plan - 3 meals per day",
+          "url": "https://taybmeals.com/#pricing",
+          "description": "Delivery included — no delivery charge, all areas across Dubai.",
+          "price": "409.50",
+          "priceCurrency": "AED",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": 409.5,
+            "priceCurrency": "AED",
+            "unitText": "month"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Monthly meal plan - 3 meals per day",
+            "serviceType": "Monthly mess and tiffin meal subscription"
+          }
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "07:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "11:00",
+          "closes": "14:00"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Tayb Meals a monthly mess / tiffin service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tayb Meals is a monthly mess and tiffin service in Dubai. Choose a monthly meal plan from AED 170 + VAT per month and get homestyle breakfast, lunch and dinner delivered Monday to Saturday (Sunday optional) to your home or office."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you serve Kerala food?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our menu has a dedicated Kerala selection, including matta rice meals, Kerala-style fish and chicken curries, parotta with beef or chicken, puttu, idiyappam and Kasargod-style choru, alongside South Indian and North Indian dishes. Use the Kerala filter in our E-Menu Book to see them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you serve South Indian food?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Besides our Kerala selection, our menu has South Indian meals such as sambar rice, curd rice, lemon rice, pongal and dosa, with Tamil Nadu-style lunches and dinners. Use the South Indian filter in our E-Menu Book to see them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you serve North Indian food?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Alongside our South Indian (Kerala and Tamil Nadu) dishes, the menu has a North Indian tiffin service with dishes such as chappathi with chole curry, poori with chole, chappathi with chicken curry, butter chicken with rice, basmati rice with paneer and Hyderabadi-style chicken biryani. The same monthly plan (from AED 170) covers both, so you can mix South and North Indian meals. Use the North Indian filter in our E-Menu Book, or pick the North Indian fixed menu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much is a Kerala or Tamil mess in Dubai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tayb Meals monthly mess plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals a day and AED 390 + VAT for 3 meals a day, delivered Monday to Saturday all across Dubai. The same plan covers Kerala, Tamil Nadu / South Indian and North Indian dishes — you choose your meals from the weekly menu. Sunday is an optional add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a delivery charge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Delivery is included in every plan — there is no delivery charge, in every area we deliver to across Dubai. Plans are AED 170 + VAT a month for 1 meal a day, AED 290 + VAT for 2 meals a day and AED 390 + VAT for 3 meals a day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you have veg meals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every week’s menu has veg meals, such as idly, dosa, pongal sambar, idiyappam, curd rice, sambar with rice and the Kerala veg meal with matta rice, plus North Indian veg dishes like chappathi with chole curry. All of these are vegetarian dishes. Turn on “Veg Only” in our E-Menu Book to see only veg dishes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change my menu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can change your menu anytime or update it weekly to explore more meal options from our menu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I pause deliveries?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can pause or hold your deliveries by contacting our support team on WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I cancel anytime?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — cancel anytime. We’ll refund your unused meals at your plan end date. For example, if you cancel on day 12, we refund the unused meals at your plan end date. Need to cancel, stop or pause? Just let us know before 10:00 AM. After 10 AM, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Menu changes take 1 working day, so your new menu starts 2 delivery days after your request (for example, request on Monday, new menu from Wednesday)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does payment work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No fee to register. After you register, our partner kitchen calls you to confirm your order and shares the payment options: payment link, bank transfer or cash payment (CDM). Your plan starts once payment is received."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I pay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No fee to register. After you register, our partner kitchen calls you to confirm your order and shares the payment options: payment link, bank transfer or cash payment (CDM). Your plan starts once payment is received."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a South Indian mess or North Indian tiffin service near me in Karama, Bur Dubai or Al Qusais?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tayb Meals delivers South Indian (Kerala, Tamil Nadu) mess food and North Indian tiffin meals to Karama, Bur Dubai, Al Qusais and all across Dubai. In Karama, Bur Dubai and Al Qusais, breakfast and lunch arrive before 7:00 AM and dinner before 7:30 PM. Check your own area on the delivery timings page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a mess food service near me in Dubai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tayb Meals is a monthly mess food service that delivers to your room, flat or office in 110+ areas across Dubai, Monday to Saturday — so it works like a mess near you, wherever you live. Plans start at AED 170 + VAT a month for 1 meal a day, and delivery is included — no delivery charge. Sharing a flat with room-mates? See our monthly mess for bachelors. Nearby area pages: Dubai South, DIC, DIP, Jebel Ali, Discovery Gardens, Karama and Bur Dubai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do you deliver?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We deliver all across Dubai — including Dubai Marina, JLT, JBR, Business Bay, Downtown, Discovery Gardens, Al Furjan, Jebel Ali, Dubai Production City (IMPZ), JVC, Sports City, Motor City, Damac Hills, Dubai Hills, Al Barsha, Al Quoz, DIP, Dubai South, Karama, Bur Dubai, Deira, Al Nahda, Al Qusais, Mirdif, International City, Silicon Oasis, Warsan, Al Warqa and Al Jaddaf. Check your area’s delivery time on our Delivery Timings page or ask us on WhatsApp. More area pages: DIC, World Trade Centre, Jumeirah, Satwa, Al Khail Gate, Academic City, Al Rashidiya, Mizhar, Al Khawaneej, Dubailand, Majan, Liwan, Al Barari, Al Muteena, Al Rigga, Hor Al Anz, Al Garhoud, Al Mankhool, Oud Metha, Dubai Healthcare City, Umm Ramool, Muhaisnah, Ras Al Khor, Nad Al Sheba, Arjan and Dubai Studio City."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the cost per meal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Per meal cost is from about AED 5, depending on your plan. No fee to register — our partner kitchen calls you to confirm the order and payment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are your service days?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our regular service days are Monday to Saturday. Sunday is available as an optional add-on service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Sunday add-on cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lunch only: AED 30/month. Lunch + Dinner: AED 50/month. Breakfast is not available on Sundays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer fixed menus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can choose either a Custom Menu, where you select your preferred meals, or a Fixed Menu, where we select meals for you based on our weekly menu. You can switch between them anytime."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often is the menu updated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our menu is updated regularly, and customers can review and update their meal selections weekly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change my delivery address?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Delivery address changes can be requested through our support team, subject to service availability and route coverage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you deliver to homes and offices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We deliver to both homes and offices all across Dubai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you deliver home-cooked Indian food in Dubai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tayb Meals delivers homestyle, home-cooked Indian food in Dubai — Kerala, Tamil / South Indian and North Indian meals cooked fresh every day by our partner kitchen and delivered to your room, flat or office in 110+ areas, Monday to Saturday. It is a monthly meal plan, not a restaurant order: only about AED 5 a meal on the 3 times plan (AED 390 + VAT a month), delivery included. See the Kerala mess, Tamil mess and North Indian tiffin pages."
+          }
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <script type="application/ld+json">
 {
@@ -1486,6 +1494,12 @@
                         <summary>Is there a mess food service near me in Dubai?</summary>
                         <div class="faq-content">
                             <p>Yes. Tayb Meals is a monthly mess food service that delivers to your room, flat or office in 110+ areas across Dubai, Monday to Saturday — so it works like a mess near you, wherever you live. Plans start at AED 170 + VAT a month for 1 meal a day, and delivery is included — no delivery charge. Sharing a flat with room-mates? See our <a href="monthly-mess-for-bachelors-dubai.html">monthly mess for bachelors</a>. Ordering for your staff? See <a href="staff-meals-bulk-mess-dubai.html">staff meals for companies</a> and <a href="construction-site-camp-meals-dubai.html">meals for construction sites &amp; labour camps</a>. Nearby area pages: <a href="mess-in-dubai-south.html">Dubai South</a>, <a href="mess-in-dic.html">DIC</a>, <a href="mess-in-dip.html">DIP</a>, <a href="mess-in-jebel-ali.html">Jebel Ali</a>, <a href="mess-in-discovery-gardens.html">Discovery Gardens</a>, <a href="mess-in-karama.html">Karama</a> and <a href="mess-in-bur-dubai.html">Bur Dubai</a>.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Do you deliver home-cooked Indian food in Dubai?</summary>
+                        <div class="faq-content">
+                            <p>Yes. Tayb Meals delivers homestyle, home-cooked Indian food in Dubai &mdash; Kerala, Tamil / South Indian and North Indian meals cooked fresh every day by our partner kitchen and delivered to your room, flat or office in 110+ areas, Monday to Saturday. It is a monthly meal plan, not a restaurant order: only about AED 5 a meal on the 3 times plan (AED 390 + VAT a month), delivery included. See the <a href="kerala-mess-dubai.html">Kerala mess</a>, <a href="tamil-mess-dubai.html">Tamil mess</a> and <a href="north-indian-tiffin-service-dubai.html">North Indian tiffin</a> pages.</p>
                         </div>
                     </details>
 
