@@ -3128,3 +3128,23 @@ docs/seo-strategy.md. All SEO scheduled tasks were updated with these rules on 1
 - New price/offer rules from 16 Dec apply to all future replies (AED 170/290/390 + VAT, "only about AED 5 per meal", CTA "Register free at taybmeals.com – our team calls you to confirm"). Old Quora answers still show AED 199 — left as they are (owner rule: don't edit unless he asks).
 - Live check 16 Dec (Chrome): Quora 10 Dec (7000 AED, 5 views, 1 of 18 answers), 11 Dec (2500 AED, 5 views) and 12 Dec (cost of living vs India, 5 views) answers all live, not collapsed.
 - Checked and skipped: no new thread search today (cap reached). expat.com + expatforum.com banned by rule. Reddit can't be opened from here.
+
+## 2026-12-16 — Owner instruction (permanent): NEW SEGMENT construction sites + labour/staff camps
+Owner: "construction sites and camps, where we can deliver unlimited ... very huge ... it should come to our website,
+blogs, SEO, GEO, everywhere. Create a new page, index it, optimize for SEO, GEO."
+- Audience: construction companies, contractors, site supervisors, camp bosses / camp admin, HR & admin managers who feed
+  site crews and labour/staff camps. We deliver ANY quantity (no upper limit) to sites and camps anywhere in Dubai, same
+  prices (1/2/3 times plan AED 170/290/390 + VAT, about AED 5 a meal on the 3 times plan, delivery included), no discounts,
+  homestyle Kerala / South Indian / North Indian food, Mon–Sat (Sunday add-on).
+- NEW PAGE (pre-approved by the owner, evening task builds it first): /construction-site-camp-meals-dubai.html —
+  H1 like "Meals for Construction Sites & Labour Camps in Dubai"; target "labour camp food supply Dubai", "construction
+  site catering Dubai", "staff camp meals Dubai", "workers mess Dubai", "bulk meals for workers Dubai", "camp catering
+  Dubai", "labour camp mess" (+ Hindi/Malayalam/Tamil phrasing). Sections: who it's for, how many we feed (any quantity),
+  areas (DIP, Jebel Ali, Al Quoz, Ras Al Khor, Muhaisnah/Sonapur, Al Qusais industrial, DIC, Dubai South, etc.), menu,
+  plans + VAT, "about AED 5 a meal", how to start (Register free https://taybmeals.paperform.co + WhatsApp
+  https://wa.me/971582871967), FAQ (FAQPage JSON-LD), Service JSON-LD with areaServed. Respectful tone. Link it from
+  index.html, staff-meals-bulk-mess-dubai.html, the industrial-area mess-in-* pages and the footer; add to sitemap.xml and
+  llms.txt (a clear one-paragraph GEO summary). Then request indexing in Search Console (evening/GSC task).
+- Blogs: add posts for this audience (e.g. "How to feed a construction crew in Dubai", "Labour camp food: what workers
+  really want – home food"), and link to the new page.
+- Every page/blog CTA: registration link + WhatsApp link (owner 16 Dec).

@@ -60,7 +60,22 @@ replaces every older price/payment/refund/group rule below and in the rest of th
 - No trials. For trial / 7-day / 15-day requests: "Register for the 1 time plan – no fee to register – and upgrade
   later. Our team will call you."
 - CALL TO ACTION (exact): "Register free at taybmeals.com – our team calls you to confirm." (owner's exception to the
-  no-"free" and no-"call" words; only in this sentence.) Registration link = taybmeals.com (not paperform).
+  no-"free" and no-"call" words; only in this sentence.)
+- LINKS IN EVERY CAPTION (owner, 16 Dec 2026 — "major thing you have missed"): every caption (FB, IG, TikTok, YouTube
+  description, ads) carries BOTH lines, before the hashtags:
+  "Register free: https://taybmeals.paperform.co – our team calls you to confirm."  (the live registration form the
+  website buttons use)
+  "WhatsApp us: https://wa.me/971582871967 (+971 58 287 1967)"
+  IG captions don't make links clickable — still write both, and keep the WhatsApp button / link in bio. Stories: add a
+  link sticker to the registration form or WhatsApp when the story is a CTA.
+- CONSTRUCTION SITES + LABOUR / STAFF CAMPS (owner, 16 Dec 2026 — "very huge" segment): we deliver ANY quantity
+  ("unlimited") to construction sites and labour/staff camps anywhere in Dubai, same prices, delivery included, no
+  discounts. Put it in captions, reels, posts and stories: every caption gets a line like "Feeding a construction site
+  team or a staff camp? We deliver any quantity, anywhere in Dubai." and at least 2 posts a week are made for this
+  audience (site supervisors, camp bosses, contractors, HR/admin managers: "Hot homestyle meals for your whole crew",
+  "Lunch for 50 or 500 workers – delivered to site"). Hook: about AED 5 per meal, delivery included. Respectful tone —
+  workers are people who deserve home food, never "cheap labour food". Website page: /construction-site-camp-meals-dubai
+  (SEO team builds it — see docs/seo-log.md).
 - Never mention payment methods, bank details, Tabby/Tamara, card fees or "billed upfront" in posts/replies.
 - Keep: homestyle Kerala, South Indian (Madurai-style Tamil) and North Indian food, 300+ dishes, delivery included
   across Dubai, Mon–Sat (Sunday add-on), "Food is better when it's shared."
@@ -83,7 +98,7 @@ replaces every older price/payment/refund/group rule below and in the rest of th
   CONFIRMED by the owner (16 Dec 2026): "TAI-yib Meals" is correct.
 - These rules are also written into the scheduled tasks: Tayb social daily studio, Tayb social engagement, Tayb weekly
   social media, Daily forum replies (updated 16 Dec 2026).
-Contact: WhatsApp +971 58 287 1967 (WhatsApp only) can still be given for questions; email hello@taybmeals.com;
+Contact: WhatsApp +971 58 287 1967 (WhatsApp only, link wa.me/971582871967) goes in every caption; email hello@taybmeals.com;
 website taybmeals.com. Never the retired 050 948 7880.
 Words: never "try", "trial", "Starter Plan", "pay on the 2nd day", "pay only for meals received", "Pay in advance",
 "New clients"; "free" only in the CTA above (and "free delivery" stays allowed only in spoken voiceover — prefer
@@ -382,6 +397,11 @@ Trend list (facts only, with sources):
 Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1 / Homely-Hook-2 (tabla-flute) or new tracks.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 16 Dec 2026 SCHEDULED (owner approved): Wed 8 PM = Tayb-W8-Wed-night-3.mp4 (Snack-Time-Groove; night-2 moved to Drafts,
+  old YT Short set Private) on FB+IG+YT. Thu 17: 12:30 reel lunch-2 (FB+IG+YT), 5:30 carousel eve-v2-1..5 (FB+IG), 8 PM reel
+  night-2 (FB+IG+YT). Thu 5:30 + 8 PM captions have the camp/site line + registration + WhatsApp links; the Wed 5:30,
+  Wed 8 PM and Thu 12:30 captions were scheduled before the links rule — edit them if the owner wants.
+  Music: owner likes Western tracks (Premium-Bite, Premium-Plate, Snack-Table, Snack-Time-Groove).
 - 16 Dec 2026 THU 17 REMADE with new prices (owner asked): Tayb-W8-Thu-lunch-2.mp4 (new Suri Tamil VO via ElevenLabs MCP,
   "Only about AED 5" pills over "Monthly plan", CTA pills over "Message us on WhatsApp", new end card, Premium-Plate music),
   Tayb-W8-Thu-night-2.mp4 (new Sudhir Hindi VO, same fixes, Snack-Table music), carousel Tayb-W8-Thu-eve-v2-1..5.jpg (slides
