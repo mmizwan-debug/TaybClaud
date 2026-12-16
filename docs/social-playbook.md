@@ -353,6 +353,12 @@ Trend list (facts only, with sources):
 Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1 / Homely-Hook-2 (tabla-flute) or new tracks.
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 16 Dec 2026 (building Thu 17 Dec, waiting for OK): Used 1214 (9), (10), (11), (12) (Tamil lunch reel), 1214 (16)
+  (5:30 carousel cover), 1214 (13), (14), (15) (Hindi family reel). Music: Premium-Plate (lunch), Snack-Table (night).
+  ElevenLabs MCP voiceovers work (Suri Tamil dYonefphxHWdJCPapWN0, Sudhir Hindi XNJDyPyJ8r4J7de0WJwB, ~100 credits
+  each), but the sandbox can't download elevenlabsusercontent.com — open the download_url in his Chrome (saves to
+  Downloads), then stage it. No Tamil/Devanagari font in the sandbox: write Tamil/Hindi words in English letters on screen.
+  Builder: scratchpad w8t/lib.py + reel.py (stills → zoompan scenes, pill overlays, sidechain-ducked music, red end card).
 - 15 Dec 2026: ElevenLabs MCP CONNECTED (owner added it in claude.ai; tools mcp__Elevenlabs_MCP__*, 50% fewer credits until
   31 Dec). Use it first instead of the web app: voiceovers = creative_generate_speech (Ajay Malayalam voice_id
   yK5OyHRDkLof80lsqkUP; look up Sid/Suri/Sudhir with creative_list_voices), music = flow node type "music" (model
