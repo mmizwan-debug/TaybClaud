@@ -467,6 +467,12 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 17 Dec 2026 (owner asked): Facebook captions fixed too - 33 FB posts (25 Sep - 15 Dec): old prices -> 170/290/390 + VAT,
+  old number -> +971 58 287 1967, Starter Plan / 2nd-day payment lines replaced. Pictures/videos left unchanged (owner:
+  "don't change the contents"). Business Suite list scan (FB+IG, back to 19 Sep) now shows 0 old prices/numbers in captions.
+  How: Business Suite composer URL ...&business_content_id=<id>&ref=biz_tools_published_fb_posts_tab_edit_composer, paste-
+  replace text nodes, blur the editor (hashtag pop-up can swallow a click), real click Publish, wait ~12 s before leaving.
+  Instagram-crossposted FB posts: edit on facebook.com post > ... > Edit post > Save.
 - 17 Dec 2026 SCHEDULED (owner OK): Fri 18 reels 12:30 / 5:30 / 8 PM on FB+IG+YouTube Shorts + 3 stories FB+IG, all checked
   in Scheduled lists and YouTube Studio. YOUTUBE TIPS: never paste text into the title with JS — if focus is wrong the whole
   description lands in the title and the form stays stuck in error ("New lines aren't allowed", can't close); fix = leave
