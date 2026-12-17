@@ -413,10 +413,56 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
-- (first audit runs 17 Dec 2026)
+Decisions from audit 17 Dec 2026 (apply to Fri 18 Dec posts and after, until replaced):
+1. NO MORE STATIC PHOTOS at 5:30 PM. Photos got ~29 views (IG+FB) vs ~169 for reels, 0 shares ever. Make the 5:30
+   share-bait a 7-10 s text-on-video reel (relatable POV / meme style, big text, 2-3 quick cuts, music from Tayb-Music).
+   Fri 18 5:30 = DSF reel "Drone show at 8 or 10? Dinner's already home." as a reel, not a photo.
+2. FIX THE FIRST SECOND + SHORTER REELS. Avg watch is 3-4 s on 17-21 s reels (~20%); YouTube "stayed to watch" 21-27%
+   (goal >50%). So: reels 10-12 s max; frame 1 = person/hands + motion + ONE line that names the viewer and the deal
+   (e.g. "Tamil in Dubai? Only about AED 5 a meal."); food payoff by second 2; no slow push-in or title card first;
+   cut every 1-1.5 s; end card max 1.5 s. Caption line 1 stays "Only about AED 5 per meal." (STRICT RULES).
+3. NATIVE LANGUAGE = SHARES. The Tamil reel (14 Dec) got the ONLY shares we have ever had (8 shares + 1 save on IG,
+   6 s avg watch); the Hindi reel did best on FB (137 views). Every language reel: full own-language voice + 1 line in
+   that language on screen + "Send this to your <Tamil/Malayali/North Indian> roommate." Fri 12:30 North Indian reel:
+   Hindi VO, Hindi line first.
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
+
+### 17 Dec 2026 (posts 13-16 Dec; numbers read 9:30 AM Dubai)
+Views = IG views + FB views (Business Suite Content table). Watched % = avg play time / reel length (YouTube lengths).
+IG reach shown; FB reach retired (FB viewers instead). Likes/comments/saves 0 unless written.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch | Shares | Saves | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| Wed 16 Malayali sambar | 8 PM | reel 20 s | 137+211=348 | 120 / 196 | 4s / 3s (~18%) | 0 | 0 | OK - best reach, weak hold |
+| Wed 16 Office cricket commentator | 5:30 | photo | 10+5=15 | 7 / 3 | - | 0 | 0 | FLOP - static photo, no motion |
+| Wed 16 Match at 12:30 lunch | 12:30 | reel 17 s | 99+44=143 | 85 / 44 | 3s / 2s (~15%) | 0 | 0 | OK - timely, weak first second |
+| Tue 15 Winter break (old-price end card) | 8 PM | reel 21 s | 120+203=323 | 108 / 196 | 4s / 2s | 0 | 0 | WIN on YouTube (456 views) |
+| Tue 15 Dubai winter mode | 5:30 | photo | 25+7=32 | 13 / 6 | - | 0 | 0 | FLOP - static |
+| Tue 15 Lunch at the office again? | 12:30 | reel | 120+47=167 | 105 / 46 | 3s / 2s | 0 | 0 | OK |
+| Mon 14 New week, lunch circle (study fact) | 8 PM | reel | 20+2=22 | 18 / 2 | 2s | 0 | 0 | FLOP - research fact hook, no "you" |
+| Mon 14 Tamil reel | 12:30 | reel | 160+11=171 | 131 / 8 | 6s / 11s | 8 (IG) | 1 | WIN - only shares ever; own language |
+| Mon 14 Hindi reel | 12:30 | reel | 45+137=182 | 32 / 131 | 3s / 3s | 0 | 0 | OK - strong on FB |
+| Mon 14 Malayalam fish reel | 12:30 | reel | 48+12=60 | 37 / 5 | 5s / 10s | 0 | 0 | OK-low |
+| Sun 13 Match day = roommate day | 8 PM | photo | 24+2=26 | 17 / 1 | - | 0 | 0 | FLOP |
+| Sun 13 Roommate rule no. 1 | 5:30 | photo | 39+5=44 | 23 / 3 | - | 0 | 0 | FLOP |
+YouTube Shorts: Winter break 456 views, 21% stayed / 79% swiped, 8 likes, 94% from Shorts feed (its end card shows OLD
+prices); Wed 16 Malayali sambar 30 views, 26.7% stayed, 1 like; Wed 16 Match lunch 27 views, 26.1% stayed. Subscribers 0 new.
+Stories (IG): 26-52 views each, steady; FB stories show 0 (FB story insights are off). Comments 0, link clicks 0 everywhere.
+Account (FB, 30 days to 15 Dec): views 1.3K (+99.4% vs previous 30 days), viewers 544 (+99.3%), interactions 9, link clicks 0,
+follows 2; daily FB views 13-15 Dec = 62, 158, 250 (rising since 3 slots + language reels). IG account totals: not read today.
+Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; photos ~29. YouTube Short ~30 (one outlier 456).
+- Working: reels (5-10x photos); own-language reels (Tamil = 8 shares, Hindi = top FB); YouTube Shorts feed can push a
+  Short to 450+ views; FB views doubling.
+- Not working: static photos (every one under 50 views); first 3 s (avg 3-4 s watched, ~75-80% swipe on YouTube);
+  zero comments / link clicks; study/fact hooks ("Cornell…") = 22 views.
+- Research found: drop-off in the first 3 s = rewrite only the opening, lead with outcome/tension, text on screen early,
+  name the viewer in line 1, end where the value ends (Async, 4 Mar 2026: https://async.com/blog/reel-retention-tips/).
+  Hook formulas that hold 3 s: contrarian, mistake, numbered list, time-based, question (Opus, updated 10 Dec 2026:
+  https://www.opus.pro/blog/instagram-reels-hook-formulas). Out-of-industry: Dubai Indian creator Anil Lobo's plain
+  "everyday commute, many nationalities" reel passed 13.5M views - simple, true, multicultural UAE life (Siasat, 28 Apr 2025:
+  https://www.siasat.com/living-the-uae-dream-indian-creators-viral-take-on-everyday-cultures-3213498). Idea for us: "One
+  office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
 - 17 Dec 2026 (owner asked): fixed old prices / old number / "Starter Plan" in 29 Instagram captions (28 Oct - 15 Dec) on
