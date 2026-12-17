@@ -85,7 +85,9 @@ replaces every older price/payment/refund/group rule below and in the rest of th
   across Dubai, Mon–Sat (Sunday add-on), "Food is better when it's shared."
 - EVERY creative goes to the owner for approval before posting (daily batch approval stays).
 - NEVER create, reuse, repost or update any creative, reel, story, voiceover, end card or post with the old prices or old
-  terms (owner, 16 Dec 2026). Leave old live posts as they are unless the owner asks. Quality bar: the owner liked the
+  terms (owner, 16 Dec 2026). Leave old live posts as they are unless the owner asks. EXCEPTION (owner OK, 17 Dec 2026):
+  the daily audit hides any live post/reel/Short/story whose VIDEO, image, end card or voiceover shows old prices without
+  asking (YouTube = Private; FB/IG = hide/archive, never delete) and logs it in Learnings. Quality bar: the owner liked the
   16 Dec reels Tayb-W8-Wed-lunch-2.mp4 / -night-2.mp4 ("amazing") — keep that style and make each new reel even better.
 - PUSH BULK ORDERS TO EAT TOGETHER — EVERY POST (owner, 16 Dec 2026): new segment = CORPORATE / OFFICE TEAMS (companies
   ordering for their teams; SEO + blogs started for corporate orders). Same price for everyone, delivery included to any
