@@ -3298,3 +3298,13 @@ From Search Console 28 days (≥12 impr, we rank >9 or 0 clicks) + Google UAE au
 - **Problem found:** result #3 for "tabby meals" is https://wa.me/taybmeals — the WhatsApp username "taybmeals" still sits on the OLD number +971 50 948 7880, with very old text ("Indian Restaurant", "20 fresh lunches per month, Keto, Protein, Vegan", "Monday–Friday", "From AED 199", open until 6 PM). People who tap it reach the retired number.
 ### Owner to-do
 - WhatsApp: on the old number's WhatsApp Business app, remove the username "taybmeals" (or update its profile to say "We moved – message +971 58 287 1967"), then set the username "taybmeals" on the new number +971 58 287 1967 so wa.me/taybmeals opens the right chat.
+
+## 2026-12-17 — Evening
+- Evening — changed (pushed to main, 15c86af): staff-meals-bulk-mess-dubai.html — new Service JSON-LD (#service) with 3 Offers (170 / 290 / 390 AED per person per month + VAT = 178.50 / 304.50 / 409.50, "only about AED 5 per meal", delivery included) matching the visible price table; page had no Offer markup (AI answers were quoting old 199/340/440 for staff queries). Sitemap lastmod → 2026-12-17. JSON-LD parses.
+- Leftover scan (whole repo): clean — only false positives (#trial anchor = Payment section id, "about AED 800", register-new payment map = owner's code).
+- Area pages built/fixed: none (all live). Blog post: none (last 2026-12-16; next on or after Wed 23 Dec). Affordability post: none (last 2026-12-12; next on or after Sat 19 Dec).
+- Proposed (PR): https://github.com/mmizwan-debug/TaybClaud/pull/10 — "Bulk food order in Dubai — monthly plans for your staff" section on the staff page (gap: "bulk food order dubai"; monthly only, no quote needed, same price, AED 5 a meal, WhatsApp CTA because registration is paused).
+- Live check (Chrome): staff page loads, title right, new Service JSON-LD live, 3 Register + 3 WhatsApp big buttons present.
+- Indexing requested: none (no new page tonight; GSC task handles the queue).
+- CTA note: task prompt says "Register free at taybmeals.com", but owner's 16 Dec rule (registration paused) says use the WhatsApp "new form opens soon" line — followed the 16 Dec rule. Owner to say when register-new is open.
+- Next idea: affordability post Sat 19 Dec; office-lunch area guides (DIP / Business Bay / JLT) as PR; recheck AI Overview prices for staff queries after recrawl.
