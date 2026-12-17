@@ -2570,6 +2570,7 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Every 2nd post: no website link, only the WhatsApp line. Advice = at least 2/3 of the reply; Tayb = one sentence.
 - Each run: re-open the last 3 posted replies and check they are still live. If one was removed, hidden, collapsed or flagged, tell the owner, add it here, and stop posting on that site.
 - Live check 12 Dec: Quora 10, 11 and 12 Dec answers live (12 Dec checked right after posting).
+- Owner 17 Dec: we also deliver on Sundays (Sunday add-on). Never write only "Monday to Saturday" — always add the Sunday add-on (e.g. "Monday to Saturday, and Sundays too with the Sunday add-on").
 
 ## 2026-12-12 — Evening
 
