@@ -419,6 +419,10 @@ decisions to tomorrow's posts (within STRICT RULES).
 (newest first, last 14 days; filled by the daily audit task)
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 17 Dec 2026 (owner asked): fixed old prices / old number / "Starter Plan" in 29 Instagram captions (28 Oct - 15 Dec) on
+  instagram.com (Business Suite cannot edit published IG reels). Older posts (Sept and before) had none. Baked-in old prices
+  in some videos/images (e.g. 15 Dec "Winter break" end card 199/359/459) are still visible - captions only were changed.
+  How: post page > More options > Edit > paste-replace the text node (JS ClipboardEvent) > REAL click on Done (JS click does not save).
 - 16 Dec 2026 REGISTRATION PAUSED (owner): all 10 scheduled FB/IG captions (Wed 5:30 PM to Thu 8 PM) now say "New registration
   opens soon: https://taybmeals.com/register-new" + "WhatsApp us now and we'll tell you first: https://wa.me/971582871967".
   Baked-in end cards / carousel slide 3 of those posts still say "Register free at taybmeals.com" - new creatives must not.
