@@ -465,6 +465,16 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 17 Dec 2026 (building Fri 18 Dec, waiting for OK): Used 1130 (10), (7), (9), (4) (Hindi lunch reel), 1214 (1) + 0917 (1)
+  (5:30 DSF reel), 1214 (17), (18), (19), (20) (Malayalam night reel). All 3 slots are reels (audit decision 1). Music:
+  Premium-Plate, Premium-Bite, Snack-Time-Groove. NEW END CARD while registration is paused:
+  Downloads\Tayb-Endcard-NewPrices-WhatsApp.png (prices + green WhatsApp button "WhatsApp us to get notified first" +
+  "New registration opens soon") — use it, not Tayb-Endcard-NewPrices.png ("Register free"). ElevenLabs MCP audio
+  downloads work in the sandbox from the fallback_download_url (storage.googleapis.com) — no Chrome needed. VO run at
+  atempo 1.12 to keep reels ~14 s. Pomelli 4:5 photos are only 928x1152: put them as a 1080x1350 band on a blurred copy
+  (not a 9:16 crop). 1126 (3) shows red fried pieces that look like Chicken 65 — avoid. Fri 18 has a NCM forecast of a
+  cooler, windy day with chance of rain (Gulf News 14 Dec). No new pomelli/tayb_video 1217 files today; library left for
+  next week: 1214 (8), (21)-(24), 1130 (6), 1126 (5)/(6), 0912 set, 0916 set, 0917/(2).
 - 17 Dec 2026 (owner asked): fixed old prices / old number / "Starter Plan" in 29 Instagram captions (28 Oct - 15 Dec) on
   instagram.com (Business Suite cannot edit published IG reels). Older posts (Sept and before) had none. Baked-in old prices
   in some videos/images (e.g. 15 Dec "Winter break" end card 199/359/459) are still visible - captions only were changed.
