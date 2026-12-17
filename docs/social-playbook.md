@@ -465,6 +465,8 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 17 Dec 2026 (owner OK "proceed"): YouTube Short "Winter break. Who's cooking 3 times a day?" (qoZH72HhgS0, 456 views)
+  set to PRIVATE because its end card shows old prices. Remake the same idea with new prices (it was our best Short).
 - 17 Dec 2026 (building Fri 18 Dec, waiting for OK): Used 1130 (10), (7), (9), (4) (Hindi lunch reel), 1214 (1) + 0917 (1)
   (5:30 DSF reel), 1214 (17), (18), (19), (20) (Malayalam night reel). All 3 slots are reels (audit decision 1). Music:
   Premium-Plate, Premium-Bite, Snack-Time-Groove. NEW END CARD while registration is paused:
