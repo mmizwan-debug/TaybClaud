@@ -465,6 +465,8 @@ function render(){
   if(st===0){
     h += '<div class="step">'+media(0)+'<div class="eyebrow">Tayb Meals</div><h2>Your monthly meal plan in a few taps</h2>'+
       '<p class="lead">Choose your meals, days and dishes. Your answers are saved as you go, so you can come back any time and continue.</p>'+
+      '<div class="card"><h3>Your contact</h3><div class="hint">So we can save your progress and help you if you get stuck.</div>'+
+      '<div class="row2"><div>'+input('contact','Mobile number (WhatsApp)','tel',true,'05X XXX XXXX')+errBox('contact')+'</div><div>'+input('email','Email','email',true,'you@example.com')+errBox('email')+'</div></div></div>'+
       '<div class="card"><h3>Monthly plans</h3><div class="sum">'+
       '<div class="r"><span>1 time plan</span><span>AED 170 + VAT (total 178.50)</span></div><div class="r"><span>2 times plan</span><span>AED 290 + VAT (total 304.50)</span></div><div class="r"><span>3 times plan</span><span>AED 390 + VAT (total 409.50)</span></div>'+
       '<div class="r"><span>Sunday 1 meal</span><span>+AED 30 + VAT</span></div><div class="r"><span>Sunday 2 meals</span><span>+AED 50 + VAT</span></div></div>'+
@@ -655,6 +657,7 @@ function uploadReceipt(file){
 /* ================= VALIDATION ================= */
 function validate(st){
   errors={};
+  if(st===0){ if(phoneNorm(s.contact).length<10) errors.contact='Please enter a valid mobile number.'; if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(s.email||'').trim())) errors.email='Please enter a valid email.'; }
   if(st===1 && !mealCount()) errors.meals='Please choose at least one of Breakfast, Lunch or Dinner.';
   if(st===2){ var c=startCheck(); if(c) errors.start=c; if(!s.menuType) errors.menuType='Please choose Custom Menu or Fixed Menu.'; if(s.menuType==='Fixed Menu'&&!s.fixedStyle) errors.fixedStyle='Please choose your menu style.';
     if(s.days.length<4) errors.days='Please keep at least 4 delivery days.'; }
@@ -669,7 +672,7 @@ function validate(st){
 }
 
 /* ================= NAV ================= */
-function go(n){ s.step=n; if(n>s.maxStep) s.maxStep=n; sync(true); render(); window.scrollTo({top:0,behavior:'smooth'}); track('form_step',{step:n,name:STEPS[n]}); if(n===4 && !s.leadSent){ s.leadSent=true; persist(); try{ fbq('track','Lead',{currency:'AED',value:fee(),content_name:planName()},{eventID:'lead-'+s.id}); }catch(e){} track('form_contact_added',{value:fee(),currency:'AED'}); } if(n===6){ try{ fbq('track','InitiateCheckout',{currency:'AED',value:fee()}); }catch(e){} track('begin_checkout',{currency:'AED',value:fee()}); } }
+function go(n){ s.step=n; if(n>s.maxStep) s.maxStep=n; sync(true); render(); window.scrollTo({top:0,behavior:'smooth'}); track('form_step',{step:n,name:STEPS[n]}); if(n>=1 && !s.leadSent && phoneNorm(s.contact).length>=10){ s.leadSent=true; persist(); try{ fbq('track','Lead',{currency:'AED',value:fee(),content_name:planName()},{eventID:'lead-'+s.id}); }catch(e){} track('form_contact_added',{value:fee(),currency:'AED'}); } if(n===6){ try{ fbq('track','InitiateCheckout',{currency:'AED',value:fee()}); }catch(e){} track('begin_checkout',{currency:'AED',value:fee()}); } }
 $('back').addEventListener('click',function(){ if(s.step>0) go(s.step-1); });
 $('next').addEventListener('click',function(){
   if(!validate(s.step)){ render(); var e=document.querySelector('.err'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); track('form_error',{step:s.step,fields:Object.keys(errors).join(',')}); return; }
@@ -683,7 +686,7 @@ function busy(on,txt){ inflight=!!on; var b=$('next'); b.disabled=!!on; if(txt) 
 /* fetch with a time limit, so a slow network never leaves the button stuck */
 function fetchT(url,opt,ms){ var c=window.AbortController?new AbortController():null; var tm=setTimeout(function(){ if(c) c.abort(); },ms||25000); opt=opt||{}; if(c) opt.signal=c.signal; return fetch(url,opt).finally(function(){ clearTimeout(tm); }); }
 function submit(){
-  for(var i=1;i<=5;i++){ if(!validate(i)){ go(i); return; } }
+  for(var i=0;i<=5;i++){ if(!validate(i)){ go(i); return; } }
   var err=$('submitErr'); err.textContent='';
   busy(true,'Submitting…');
   var data=payload();
