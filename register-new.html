@@ -466,7 +466,7 @@ function render(){
     h += '<div class="step">'+media(0)+'<div class="eyebrow">Tayb Meals</div><h2>Your monthly meal plan in a few taps</h2>'+
       '<p class="lead">Choose your meals, days and dishes. Your answers are saved as you go, so you can come back any time and continue.</p>'+
       '<div class="card"><h3>Your contact</h3><div class="hint">So we can save your progress and help you if you get stuck.</div>'+
-      '<div class="row2"><div>'+input('contact','Mobile number (WhatsApp)','tel',true,'05X XXX XXXX')+errBox('contact')+'</div><div>'+input('email','Email','email',true,'you@example.com')+errBox('email')+'</div></div></div>'+
+      '<div class="row2"><div>'+input('contact','Mobile number (WhatsApp)','tel',true,'05X XXX XXXX','We use this number for WhatsApp and calls.')+errBox('contact')+'</div><div>'+input('email','Email','email',true,'you@example.com')+errBox('email')+'</div></div></div>'+
       '<div class="card"><h3>Monthly plans</h3><div class="sum">'+
       '<div class="r"><span>1 time plan</span><span>AED 170 + VAT (total 178.50)</span></div><div class="r"><span>2 times plan</span><span>AED 290 + VAT (total 304.50)</span></div><div class="r"><span>3 times plan</span><span>AED 390 + VAT (total 409.50)</span></div>'+
       '<div class="r"><span>Sunday 1 meal</span><span>+AED 30 + VAT</span></div><div class="r"><span>Sunday 2 meals</span><span>+AED 50 + VAT</span></div></div>'+
@@ -494,8 +494,7 @@ function render(){
   if(st===3){
     h += '<div class="step">'+media(3)+'<div class="eyebrow">Step 3 of 6</div><h2>Your details</h2><p class="lead">We send your order confirmation and updates on WhatsApp.</p><div class="card">'+
       input('name','Name','text',true,'Your full name')+errBox('name')+
-      input('email','Email','email',true,'you@example.com','For order confirmations and receipts.')+errBox('email')+
-      '<div class="row2"><div>'+input('contact','Contact Number','tel',true,'05X XXX XXXX','Your mobile number for all future communication.')+errBox('contact')+'</div><div>'+input('whatsapp','WhatsApp Number','tel',false,'If different','If different from contact number.')+'</div></div></div>'+
+      '<div class="copyrow" style="margin-top:6px"><span>Mobile &amp; email<br><b>'+esc(s.contact)+' · '+esc(s.email)+'</b></span><button type="button" class="copy" id="editContact">Change</button></div>'+errBox('contact')+errBox('email')+'</div>'+
       '<div class="card"><h3>Registering for a group?</h3><div class="hint">Registering for colleagues, roommates or family too? Tell us how many people, so our team calls you once for everyone. Please fill one form per person.</div>'+chipGroup('group',['Just me','2-4 people','5-9 people','10-19 people','20+ people'],s.group||'Just me',false)+'</div></div>';
   }
   if(st===4){
@@ -621,6 +620,7 @@ function bind(){
   var vo=$('vegOnly'); if(vo) vo.addEventListener('click',function(){ s.veg=!s.veg; persist(); render(); });
   app.querySelectorAll('[data-map]').forEach(function(b){ b.addEventListener('click',function(){ mapAct(b.getAttribute('data-map'),b.getAttribute('data-mact')); }); });
   var ny=$('nYes'); if(ny) ny.addEventListener('click',enablePush);
+  var ec=$('editContact'); if(ec) ec.addEventListener('click',function(){ go(0); setTimeout(function(){ var f=document.querySelector('[data-k="contact"]'); if(f){ f.scrollIntoView({block:'center'}); f.focus(); } },350); });
   var nn=$('nNo'); if(nn) nn.addEventListener('click',function(){ s.notifAsked=true; persist(); render(); track('notif_later',{}); });
   app.querySelectorAll('.dish').forEach(function(el){
     var act=function(){ var k=el.getAttribute('data-f'); s.picks[k]=window.TAYB_DISHES[k][+el.getAttribute('data-i')]; delete errors[k]; sync(); render();
@@ -661,7 +661,7 @@ function validate(st){
   if(st===1 && !mealCount()) errors.meals='Please choose at least one of Breakfast, Lunch or Dinner.';
   if(st===2){ var c=startCheck(); if(c) errors.start=c; if(!s.menuType) errors.menuType='Please choose Custom Menu or Fixed Menu.'; if(s.menuType==='Fixed Menu'&&!s.fixedStyle) errors.fixedStyle='Please choose your menu style.';
     if(s.days.length<4) errors.days='Please keep at least 4 delivery days.'; }
-  if(st===3){ if(s.name.trim().length<2) errors.name='Please enter your full name.'; if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s.email.trim())) errors.email='Please enter a valid email.'; if(phoneNorm(s.contact).length<10) errors.contact='Please enter a valid mobile number.'; }
+  if(st===3){ if(s.name.trim().length<2) errors.name='Please enter your full name.'; }
   if(st===4){ ['flat','building','area'].forEach(function(k){ if(!String(s[k]).trim()) errors[k]='This question is required.'; }); if(!s.drop) errors.drop='Please choose where to drop your food.'; if(!s.heard) errors.heard='Please tell us how you heard about us.'; }
   if(st===5){
     if(s.menuType==='Custom Menu'){ var miss=dishFields().filter(function(f){return !s.picks[f.key];}); miss.forEach(function(f){ errors[f.key]='Please choose a dish.'; }); if(miss.length){ s.mealTab=(miss[0].day==='Sunday'?'Sunday':miss[0].meal); s.dayTab=miss[0].key; } if(needsAck()&&!s.ack) errors.ack='Please confirm you will refrigerate it.'; }
