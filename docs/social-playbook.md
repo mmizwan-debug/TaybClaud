@@ -124,8 +124,11 @@ replaces every older price/payment/refund/group rule below and in the rest of th
   Sunday add-on: +AED 30 (1 meal) or +AED 50 (2 meals) + VAT. Always write "+ VAT" with a price.
 - DELETE every old price (199, 208.95, 359, 459, group 340/440) and the names Tayb Starter / Special / Pro. Never reuse a
   photo, video, end card or story that shows an old price (check baked-in text and voiceovers before reusing anything).
-- MAIN HOOK: "Only about AED 5 per meal" (3 times plan, delivery included). Use it in headlines, ads, thumbnails and
-  the first line of captions. (Replaces the old "no per-meal prices" rule — only this exact claim.)
+- "ABOUT AED 5 PER MEAL" — USE SPARINGLY (owner, 18 Dec 2026, replaces the 16 Dec "main hook" rule): the claim is still
+  allowed (3 times plan, delivery included) but do NOT push it aggressively: never in bios, not in every post, not as the
+  default first line. Max about 2 posts a week may use it (in the body or on screen, not always the hook). Reason: Tayb's
+  own kitchen starts soon and prices will be slightly higher - we don't want current clients to clash with new plans.
+  Lead with taste, variety ("new menu every week"), togetherness and "Comment MENU" instead.
 - No group or bulk discounts; same price for everyone. If asked: "These are already bulk prices – 95% of our clients
   are groups." (Group / roommate posts still fine, just no special group price.)
 - Never highlight refund or cancellation terms in posts. Never mention "refunded within 48 hours". If asked: unused
@@ -143,6 +146,7 @@ replaces every older price/payment/refund/group rule below and in the rest of th
   "Register free at taybmeals.com" in new captions, end cards or replies while paused; end cards say "WhatsApp us to get
   notified" + the WhatsApp button. IG captions don't make links clickable — keep the WhatsApp link in bio.
   Typing tip: Business Suite editors eat characters after a typed URL; paste text (JS ClipboardEvent 'paste') instead.
+- FACEBOOK PAGE BUTTON = "Learn more" -> https://taybmeals.com/menu.html (owner 18 Dec; was Sign up).
 - MENU FIRST (owner, 18 Dec 2026 - overrides the link order below): people want to see the menu before they register.
   * Main CTA everywhere (captions, reels end card + last seconds, stories, ads, replies): "Comment MENU and we'll DM you
     this week's menu" -> the Business Suite "Comment to message" automation sends it automatically (FB + IG; keyword
@@ -405,7 +409,7 @@ Business Suite can't schedule a reel once music is added in its composer, so mus
 - Use **Trial Reels** (shown to non-followers first) to test 2 hooks on the same video before posting widely.
 
 ## Hook bank (write fresh each week; these are patterns)
-Price shock (MAIN HOOK from 16 Dec): "Only about AED 5 per meal." / "3 meals a day. About AED 5 a meal. Delivery included." / "Homestyle food in Dubai for about AED 5 a meal."
+Price shock (use sparingly, max ~2 posts/week - owner 18 Dec): "Only about AED 5 per meal." / "3 meals a day. About AED 5 a meal. Delivery included." / "Homestyle food in Dubai for about AED 5 a meal."
 Relatable bachelor life: "POV: it's day 4 of your roommate's dal." / "Bachelor fridge at 9 PM:" / "Salary day vs the 25th."
 Identity (Malayali / Tamil / North Indian): "If you're a Malayali in Dubai, you know this smell." / "Tamil in Dubai? This one's for you." / "Ghar ka khana, Dubai address."
 Contrarian: "Cooking is cheaper. Here's when it isn't." / "Stop eating lunch at your desk."
