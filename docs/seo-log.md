@@ -3425,3 +3425,23 @@ Ideas for the morning run:
 - Not joined yet: Dubai Malayalees (https://www.facebook.com/groups/676840113352382/). Other mess group checked: monthly mess & tiffin service in dubai uae (https://www.facebook.com/groups/5395741490488673/, 5.7K).
 - Owner 18 Dec: sending people to the paused registration page is OK — it has a WhatsApp button to join the wait list.
 - Next run: check if the pending post was approved.
+
+## 2026-12-18 — GBP daily
+(First daily audit, ~13:20 Dubai time — this is the baseline.)
+- **Status:** Verified ✅ (business.google.com/locations). Not suspended.
+- **KPIs (GBP Performance, Jul–Dec 2026):** views 11 · interactions 1 (calls 0, chat clicks 0, bookings 0, website clicks 1, menu 0) · searches "<50" · top search terms: not visible (Google needs more searches). Last time: no numbers logged.
+- **Reviews:** 0. Review asks still on HOLD.
+- **Photos:** 44 + cover + logo. No "pending" or "Not approved" label seen on any photo (the panel only shows "today", so public live count = not visible).
+- **Posts:** none yet.
+- **Edit profile:** name, category (Meal Delivery), phone 052 598 0829, website, menu link and hours OK. New description (170/290/390 + VAT) shows with no pending label.
+- **Issues:**
+  - ❌ **WhatsApp chat https://wa.me/971582871967 = NOT APPROVED** ("deceptive content and behaviour" policy message). The old wa.me/971509487880 was also refused, so it is not only the old number. Reason not given by Google.
+  - ⏳ **Service area (20 areas): "taking a little longer to review, may take up to seven days"** (was "up to 10 minutes" when saved). Live now: Dubai only.
+  - ❌ Payments (debit/credit cards, Visa, Mastercard, Amex, no cheques, not cash-only) = NOT APPROVED, same message. Not in earlier notes; date of that edit unknown.
+  - Known: "Has no-contact delivery" NOT APPROVED — leave it.
+  - Social profiles: empty.
+- **Public visibility (owner's Chrome, logged in, location Dubai International City, so rough):** website is #1 for "Tayb Meals" and "tayb meals dubai" on google.ae, but our knowledge panel does NOT show. For "Tayb Meals" the side panel shows another business, "Monthly Mess Dubai" (Al Quoz, 4.6, 5 reviews). Our panel opens only from "See your profile" in the manager.
+- **Map box:** "mess near me" — not in the top 3 (Deli Bite Catering, Divine, Erode Amman Mess). "tiffin service near me" — not in the top 3 (Deli Bite, Divine, Lajawab rasoi). "tiffin service dubai" — no map box seen in the part checked; side panel is TIFFIN WALA DUBAI (4.1, 120 reviews).
+- **Changed:** no change. Why: many edits were made today, Google refused the chat link under its deceptive-content policy and the service-area edit is on a long review — more edits now add suspension risk. Owner also said no change to phone / hours / chat until 24 Dec.
+- **Next run:** recheck chat + service area. Do not resend the same chat link again and again. First Google post and social profile links only when the service-area review is finished.
+- **Owner to decide (24 Dec review):** try the WhatsApp chat link again, or leave chat off and use the website button only.
