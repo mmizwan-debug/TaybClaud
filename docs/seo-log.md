@@ -3418,3 +3418,10 @@ Ideas for the morning run:
 - Quora not before 19 Dec; expat.com + expatforum.com banned by rule. Reddit can't be opened from here.
 - CTA answered by owner 18 Dec: "Register now at taybmeals.com" (see ANTI-SPAM rules section).
 - Next: 19 Dec Quora backup (unchanged): https://www.quora.com/unanswered/What-makes-people-in-Dubai-especially-from-the-middle-and-lower-classes-choose-to-stay-despite-the-high-cost-of-living-and-crowded-living-conditions
+
+### 2026-12-18 — Forum reply list: Facebook groups (owner live, approved)
+- Facebook group "Monthly Mess & Tiffin in dubai" (15K members) — https://www.facebook.com/groups/476831276841370/ — joined as Tayb meals page; new post POSTED (owner OK), status: PENDING ADMIN APPROVAL. Text starts "Tired of thinking about food after work?"; plans 170/290/390 + VAT, Sunday add-on, WhatsApp, "Register now at taybmeals.com".
+- **FACEBOOK WARNING 18 Dec**: joining a 2nd group (Dubai Tamil Community, https://www.facebook.com/groups/418173229759839/) was blocked: "Open Facebook on your mobile device to confirm your identity. Certain actions have been restricted due to unusual activity." NOT joined. Stopped at once. No group joins or group posts until the owner confirms on his phone; then max 1 group join or post per day, different text each time.
+- Not joined yet: Dubai Malayalees (https://www.facebook.com/groups/676840113352382/). Other mess group checked: monthly mess & tiffin service in dubai uae (https://www.facebook.com/groups/5395741490488673/, 5.7K).
+- Owner 18 Dec: sending people to the paused registration page is OK — it has a WhatsApp button to join the wait list.
+- Next run: check if the pending post was approved.
