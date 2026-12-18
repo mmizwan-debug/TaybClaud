@@ -3445,3 +3445,10 @@ Ideas for the morning run:
 - **Changed:** no change. Why: many edits were made today, Google refused the chat link under its deceptive-content policy and the service-area edit is on a long review — more edits now add suspension risk. Owner also said no change to phone / hours / chat until 24 Dec.
 - **Next run:** recheck chat + service area. Do not resend the same chat link again and again. First Google post and social profile links only when the service-area review is finished.
 - **Owner to decide (24 Dec review):** try the WhatsApp chat link again, or leave chat off and use the website button only.
+
+## 2026-12-18 Homepage title / description / H1 (owner approved)
+- Based on GSC 28d (homepage only): non-brand 5,640 impr / 333 clicks; themes: "mess" 3,483 impr pos 5.3, "near me" 2,249 pos 5.8, "monthly" 1,448 pos 4.4, "tiffin" 1,149 pos 6.7, "mess food" ~330. Cuisine/price queries small on homepage. GA4: homepage = 2,599 sessions (33%), 1m27s engagement.
+- Title: "Monthly Mess & Tiffin Service in Dubai – About AED 5 a Meal | Tayb Meals" (was "from AED 5 a Meal").
+- Meta/OG/Twitter description: "Monthly mess food delivered near you, at home or office across Dubai. Homestyle Kerala, Tamil Nadu & North Indian meals. From AED 170 + VAT a month, delivery included."
+- H1 now starts "Monthly Mess & Tiffin Service in Dubai, designed for everyday eating." (was only "Designed for everyday eating.").
+- Next: request indexing for / in GSC; recheck CTR for "near me" queries in 4 weeks.
