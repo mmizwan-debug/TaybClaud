@@ -115,7 +115,8 @@ Expire now (owner OK 18 Dec; this can't be undone, insights stay). Instagram ree
 for the owner, at most one reminder a week. Never Delete. Log each one in Learnings.
 
 ### Audience ideas (from comments and DMs; engagement task fills this, studio uses it)
-- (none yet)
+- 18 Dec 2026: "Three time meals rate and menu pls" (DM) - people ask for price and menu together, in one line.
+- 18 Dec 2026: "Please share the menu" / "Menu" (several DMs) - the menu is the first thing people want to see.
 
 ## STRICT RULES (from the owner — never break)
 PRICE + OFFER UPDATE (owner, 16 Dec 2026 — applies from 16 Dec in ALL posts, reels, stories, captions, ads, replies;
