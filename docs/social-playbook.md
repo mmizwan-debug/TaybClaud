@@ -415,21 +415,53 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
-Decisions from audit 17 Dec 2026 (apply to Fri 18 Dec posts and after, until replaced):
-1. NO MORE STATIC PHOTOS at 5:30 PM. Photos got ~29 views (IG+FB) vs ~169 for reels, 0 shares ever. Make the 5:30
-   share-bait a 7-10 s text-on-video reel (relatable POV / meme style, big text, 2-3 quick cuts, music from Tayb-Music).
-   Fri 18 5:30 = DSF reel "Drone show at 8 or 10? Dinner's already home." as a reel, not a photo.
-2. FIX THE FIRST SECOND + SHORTER REELS. Avg watch is 3-4 s on 17-21 s reels (~20%); YouTube "stayed to watch" 21-27%
-   (goal >50%). So: reels 10-12 s max; frame 1 = person/hands + motion + ONE line that names the viewer and the deal
-   (e.g. "Tamil in Dubai? Only about AED 5 a meal."); food payoff by second 2; no slow push-in or title card first;
-   cut every 1-1.5 s; end card max 1.5 s. Caption line 1 stays "Only about AED 5 per meal." (STRICT RULES).
-3. NATIVE LANGUAGE = SHARES. The Tamil reel (14 Dec) got the ONLY shares we have ever had (8 shares + 1 save on IG,
-   6 s avg watch); the Hindi reel did best on FB (137 views). Every language reel: full own-language voice + 1 line in
-   that language on screen + "Send this to your <Tamil/Malayali/North Indian> roommate." Fri 12:30 North Indian reel:
-   Hindi VO, Hindi line first.
+Decisions from audit 18 Dec 2026 (apply to Sat 19 Dec posts and after, until replaced):
+1. FOOD FIRST + OWN LANGUAGE (copy the Rasam reel). Best Short ever: real meal on a banana leaf in frame 1, Tamil voice from
+   second 0. Sat 12:30 match-day reel: open on a full, real-food Kerala or Tamil meal (top view, no people in the first 3 s),
+   own-language voice, hook "Series decider? Lunch is sorted." Sat 8 PM price reel opens with a person/hands = the B side
+   of the test. Compare "stayed to watch" on YouTube on Sunday (one winner is not proof yet).
+2. 5:30 PM = OUT-OF-INDUSTRY CHAT SKIT, 7-9 s reel (no photo, no carousel: still 20-37 views). Sat: "Flat group chat, 8:47 PM"
+   - generic chat bubbles pop in one by one ("Who's cooking?" / "Not me" / "Not me" / "Puttu or appam?" / "It's already at the
+   door") over a food or balcony clip. Our own bubble design (no WhatsApp/iMessage look), no real names, clearly a joke.
+   End line: "Send this to your flat group."
+3. LENGTH 10-13 s, end card max 1.5 s, cut every 1-1.5 s. The 22-23 s family reel (Thu 8 PM) flopped everywhere. Keep "Send
+   this to your <Tamil/Malayali/North Indian> roommate" on language reels. New end card only (WhatsApp, no "Register free").
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
+
+### 18 Dec 2026 (posts 14-17 Dec; numbers read 9:25-9:45 AM Dubai)
+Likes/comments/shares/saves on FB+IG = 0 for every post below unless written. Thu posts are only 13-21 h old.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | YouTube Short | Verdict |
+|---|---|---|---|---|---|---|---|
+| Thu 17 School's out, family dinner | 8 PM | reel 22 s | 37+43=80 | 40 / 38 | 4s / 3s (~16%) | 1 view | FLOP so far - long, generic family table, no "you" |
+| Thu 17 Kids home, 3 steps | 5:30 | carousel | 18+2=20 | 8 / 1 | - | - | FLOP - static, again |
+| Thu 17 Rasam weather (Tamil) | 12:30 | reel 18 s | 49+214=263 | 49 / 200 | 3s / 3s (~17%) | 812 views, 45% stayed, 11 s avg (61%), 5 likes, 1 share, +1 sub | WIN - food first, own language, weather moment |
+| Wed 16 Malayali sambar | 8 PM | reel 20 s | 164+217=381 | 142 / 201 | 4s / 3s | 37 views, 28.1% stayed, 1 like | WIN on reach (2.2x reel baseline), weak hold |
+| Wed 16 Office cricket commentator | 5:30 | photo | 19+18=37 | 14 / 11 | - | - | FLOP - static |
+| Wed 16 Match at 12:30 | 12:30 | reel 17 s | 130+45=175 | 113 / 45 | 3s / 2s | 30 views, 33.3% stayed | OK |
+| Tue 15 Winter break | 8 PM | reel 20 s | 122+205=327 | 111 / 197 | 4s / 2s | private (456 before) | OK - reach good, hold weak |
+| Tue 15 Dubai winter mode | 5:30 | photo | 28+8=36 | 16 / 7 | - | - | FLOP - static |
+| Tue 15 Lunch at the office again? | 12:30 | reel 20 s | 122+48=170 | 107 / 47 | 3s / 2s | - | OK |
+Mon 14 (IG now): Tamil 161 (2 likes, 8 shares), Hindi 45, Malayalam 48, lunch circle 20.
+Stories 16 Dec: IG viewers show "--", FB 0 (FB story insights off); exits not visible. Link clicks "--" / not visible.
+Account, last 7 days (10-16 Dec) vs 3-9 Dec, summed from the daily graphs: FB views 965 vs 156 (about 6x); IG views 2,187 vs 1,566
+(+40%). Last 30 days vs the 30 before: FB views 1.6K (DOWN 99.3%), IG views 6.9K (DOWN 95.2%), IG reach 1.6K (DOWN 98.3%).
+Reason for the much bigger Oct-Nov numbers is not visible here (check whether ads ran then). CORRECTION: the 17 Dec audit wrote FB
+"+99.4%"; today Meta shows a red down arrow for nearly the same period, so that was most likely a misread drop.
+Followers: FB 115, IG 418 (421 on 14 Dec; 30 days: 17 follows, 22 unfollows). YouTube 8 subscribers, 1,143 views in 48 h.
+Baseline (median, 13-17 Dec, IG+FB): all posts ~80; reels ~174; photos/carousels ~36. YouTube Short ~37 (outliers 456, 812).
+- Working: real food in frame 1 + own-language voice (Rasam Short = our best ever); weather moments (Rasam, sambar); FB reach rising.
+- Not working: every static photo/carousel; 20 s+ reels (3-4 s watched); zero comments; IG hold still ~15-20%.
+- Research found: fake-text-chat skit over a 7 s clip and "Money can't buy happiness but..." 7 s text reels are easy, faceless
+  formats (Later, 11 Dec 2026: https://later.com/blog/instagram-reels-trends/). TikTok hooks this week: cliffhanger 35.1%, POV
+  34.5%, relatable 32.1% reach high virality, question only 27.7% (Virlo, 13 Dec 2026:
+  https://virlo.ai/trending-on-tiktok-this-week/2026-12-07). 13 s and 60 s Shorts do best, first 3 s matter most (vidIQ, 9 Oct 2026:
+  https://vidiq.com/blog/post/youtube-shorts-algorithm/). Top Shorts usually hold 70-90% "stayed", under 60% rarely does well - rough
+  guide, 2023 study (Shortimize, 24 Nov 2026: https://www.shortimize.com/blog/youtube-shorts-retention-rate). Dubai example outside food:
+  a Dubai-based Malayali's funny wrong Hindi-Malayalam translation audio was used by Vidya Balan (Gulf News, 22 Aug 2026:
+  https://gulfnews.com/amp/story/entertainment/bollywood/meet-the-dubai-based-indian-expat-behind-bollywood-star-vidya-balans-viral-instagram-reel-1.500647928).
+  Idea: our own "Malayali roommate teaches Hindi food words" language-mix-up skit (own script and voice, never mocking anyone).
 
 ### 17 Dec 2026 (posts 13-16 Dec; numbers read 9:30 AM Dubai)
 Views = IG views + FB views (Business Suite Content table). Watched % = avg play time / reel length (YouTube lengths).
@@ -467,6 +499,17 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 18 Dec 2026 OLD-PRICE CHECK (owner OK to hide, 17 Dec). ARCHIVED on Instagram (4 photo posts, "AED 199" in the image; can be
+  restored from the Instagram archive; dates/views not recorded): "Breakfast, lunch or dinner? Plans from AED 199 + VAT"; "...delivered
+  to your door / Plans from AED 199/month"; "...Indian. Real value. Plans starting at just AED 199"; "Real South Indian Meals. Delivered...
+  from AED 199". How: instagram.com/your_activity/photos_and_videos/posts > Select > Archive.
+  STILL LIVE, checked, end card shows 199/359/459 - Instagram web only offers Delete for reels, so the owner must archive them in
+  the phone app: reels Dg-aNJVoAMH (Tue 15 Winter break, 122 views), Dg9mqUNmZj1 (Tue 15 office lunch, 122), Dg7B5C5ij2G (Mon 14
+  Tamil, 161), Dg7B5uAAEXj (Mon 14 Hindi, 45), Dg7BzLYDHLa (Mon 14 Malayalam, 48). Instagram highlight "Plans" also shows them.
+  Facebook copies of these 5 reels are live too (Winter break 1175271448379367, office lunch 40685544971090912): no Archive option
+  for reels, only Delete or Business Suite "Expire now". NOT used: we couldn't confirm an expired reel can be restored - ask owner.
+  NOT CHECKED YET: inside slides of old carousels, reels before 14 Dec, Facebook photo posts.
+  Instagram bio still says "DFA certified kitchen" (not true - owner must change it in the app).
 - 17 Dec 2026 (owner asked): Facebook captions fixed too - 33 FB posts (25 Sep - 15 Dec): old prices -> 170/290/390 + VAT,
   old number -> +971 58 287 1967, Starter Plan / 2nd-day payment lines replaced. Pictures/videos left unchanged (owner:
   "don't change the contents"). Business Suite list scan (FB+IG, back to 19 Sep) now shows 0 old prices/numbers in captions.
