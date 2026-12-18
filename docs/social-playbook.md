@@ -71,6 +71,39 @@ FOLLOWER PLAYBOOK (suggestions to test one at a time; compare with the baseline)
    with the new prices.
 5. At least 2 of the 5:30 PM reels a week outside food: flat life, salary day, metro, calls home, cricket. Food only in the last seconds.
 6. Replies to comments bring people back: ask one easy question per post ("Puttu or appam?").
+FOLLOW HOOKS - "DON'T MISS US" (owner idea, 18 Dec 2026: people already in another mess can join us next month or when their mess ends,
+so follow us now and don't miss it. "Fear of missing out ... make them follow the pages.")
+Rule: give a REAL reason to follow, true today. Never fake urgency: no "only 10 seats", "last day", "price going up", countdowns or waiting-
+list numbers unless the owner confirms them. Never name or insult another mess. No "try", no "free", no group discount.
+A. Already in another mess (MAIN SERIES, at least 2 reels a week):
+   - "Already paid for another mess this month? Finish it. Follow us for the next one."
+   - "Your mess ends on the 31st? Follow now. Thank yourself on the 1st."
+   - "Don't switch today. Just follow. Switch when your month ends."
+   - "When does your mess month finish? Comment the date." (easy comment; reply with the normal paused-registration line)
+   - "Same curry again? Follow us before your mess month ends."
+   - Native openers: Malayalam "Ippo vere messil aano?" / Tamil "Ippo vera mess-la irukeengala?" / Hindi "Abhi kisi aur mess mein ho?"
+     (owner checks the wording in the batch).
+B. Registration opening soon (only while it is paused; stop when the form opens):
+   - "New registration opens soon. Followers see it here first." (so ALWAYS post it on our pages the moment it opens)
+   - "Not open yet. Follow so you don't find out from your roommate."
+   - "Follow now, WhatsApp us, and we'll message you first."
+C. Menu: "The menu changes every week. Follow to see the next one." / "You missed this week's menu. Don't miss the next."
+D. Moments: "New year, new mess? Follow us before January." / "Salary day is coming. Follow now, plan your food once." /
+   "New to Dubai? Follow. You'll need this after week one."
+E. Series and friends: "Part 2 tomorrow. Follow or your roommate tells you the ending." (post part 2 the next day) / "One person in every
+   flat should follow us. Is it you?" / "Follow, then send this to the one who picks the mess."
+WHERE: one follow line per reel. On screen for the last 1.5-2 s AND in the caption right after the hook; for series A it is also the opening
+   hook. Keep the WhatsApp lines. Say WHY to follow, never only "Follow for more".
+TEST: rotate A, B, C for 7 days. Log follows per reel ("follows" column on FB; IG follows per post if shown, else the daily account total).
+   Keep the two best, drop the rest. Pin the best "already in a mess" reel (owner pins it in the app).
+PROFILE: the bio must say who we feed + why to follow. Suggested (owner pastes): "Homestyle Kerala, Tamil & North Indian meals in Dubai.
+   Only about AED 5 a meal (3 times plan). New menu every week. Follow: registration opens soon. WhatsApp +971 58 287 1967"
+SOURCES: clear reason in the bio, pin 3 best posts, test openings with trial reels (Sendible, 21 Oct 2026:
+   https://www.sendible.com/insights/how-to-get-more-followers-on-instagram); a follow line tied to the next reel/series beats "Follow for
+   more", 0.5-1.2% vs about 0.1% (iMark, 10 Sep 2026, gives no source - treat as a hint only:
+   https://www.imarkinfotech.com/why-your-reels-are-getting-views-but-zero-followers-fix-this-now/); series people binge (Social Media Examiner,
+   11 Dec 2025: https://www.socialmediaexaminer.com/whats-working-with-instagram-marketing-right-now/).
+
 OLD-PRICE POSTS - hide without asking, always open the post and SEE the old price first: YouTube = Private. Instagram photos/carousels =
 instagram.com/your_activity/photos_and_videos/posts > Select > Archive. Facebook reels/posts = Business Suite > ... > Manage post >
 Expire now (owner OK 18 Dec; this can't be undone, insights stay). Instagram reels can only be archived in the phone app: list them
@@ -468,6 +501,9 @@ Decisions from audit 18 Dec 2026 (apply to Sat 19 Dec posts and after, until rep
    End line: "Send this to your flat group."
 3. LENGTH 10-13 s, end card max 1.5 s, cut every 1-1.5 s. The 22-23 s family reel (Thu 8 PM) flopped everywhere. Keep "Send
    this to your <Tamil/Malayali/North Indian> roommate" on language reels. New end card only (WhatsApp, no "Register free").
+4. FOLLOW LINE IN EVERY REEL (owner, 18 Dec) - pick from "FOLLOW HOOKS" in the Standing orders. Sat 12:30 = C (menu), 5:30 = E (send to the
+   one who picks the mess), 8 PM price reel = open with A: "Already in another mess? Finish it. Follow us for the next one."
+   Proof: more follows than now (IG had 17 follows and 22 unfollows in 30 days).
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
