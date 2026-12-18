@@ -3452,3 +3452,7 @@ Ideas for the morning run:
 - Meta/OG/Twitter description: "Monthly mess food delivered near you, at home or office across Dubai. Homestyle Kerala, Tamil Nadu & North Indian meals. From AED 170 + VAT a month, delivery included."
 - H1 now starts "Monthly Mess & Tiffin Service in Dubai, designed for everyday eating." (was only "Designed for everyday eating.").
 - Next: request indexing for / in GSC; recheck CTR for "near me" queries in 4 weeks.
+
+## 2026-12-18 — Bing submission + Salarysouq check (owner asked, live)
+- Bing Webmaster Tools: submitted staff-meals-bulk-mess-dubai.html + construction-site-camp-meals-dubai.html (both show in the submitted list, today 17:22). Morning owner to-do for Bing = done.
+- salarysouq.com: UAE salary-guide site run by one person (Mehr Farooq, Karachi; SEO background). ~200 posts. Facebook page 1 follower, 0 reviews; no reader comments seen on the tiffin article. Traffic not stated / not found. Value = its article ranks on Google page 1 for a bachelor mess query, not its audience. The article has no link to taybmeals.com. Corrections: contact@salarysouq.com or the contact form (wants page URL, the wrong figure, a source). Not contacted yet — owner to send or approve.
