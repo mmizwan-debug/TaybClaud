@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat with Tayb Meals on WhatsApp</title>
+    <meta name="description" content="Chat with Tayb Meals on WhatsApp: this week's menu, plans and delivery across Dubai.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="canonical" href="https://taybmeals.com/whatsapp">
+    <style>
+      body{margin:0;font-family:Poppins,Inter,Arial,sans-serif;background:#fff7f8;color:#2D2D2D;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
+      .card{max-width:380px}
+      h1{font-size:22px;margin:0 0 8px}
+      p{font-size:15px;margin:0 0 20px;color:#555}
+      a.btn{display:inline-block;background:#25D366;color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px;font-size:17px}
+      a.menu{display:block;margin-top:16px;color:#E11936;font-weight:600}
+    </style>
+
+    <!-- Google tag -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TC0PL992N7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-TC0PL992N7');
+      gtag('config', 'AW-18529136473');
+    </script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '2105430750001737');
+      fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=2105430750001737&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+</head>
+<body>
+  <div class="card">
+    <h1>Opening WhatsApp…</h1>
+    <p>Chat with Tayb Meals for this week's menu, plans and delivery across Dubai.</p>
+    <a class="btn" id="wa" href="https://wa.me/971582871967">Chat on WhatsApp</a>
+    <a class="menu" href="menu.html">See this week's menu</a>
+  </div>
+  <script>
+    (function(){
+      // Source from ?src=instagram / facebook / ad (default: website)
+      var q = new URLSearchParams(location.search);
+      var src = (q.get('src') || q.get('utm_source') || '').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,20);
+      var from = {instagram:'Instagram', ig:'Instagram', facebook:'Facebook', fb:'Facebook', youtube:'YouTube', google:'Google', ad:'an ad', ads:'an ad'}[src];
+      var msg = 'Hi Tayb Meals' + (from ? ', I found you on ' + from : '') + '. Please send me this week\'s menu.';
+      var url = 'https://wa.me/971582871967?text=' + encodeURIComponent(msg);
+      document.getElementById('wa').href = url;
+      try { gtag('event', 'whatsapp_click', { link_url: url, page_path: location.pathname, source: src || 'direct' }); } catch(e) {}
+      try { fbq('track', 'Contact', { content_name: 'WhatsApp', source: src || 'direct' }); } catch(e) {}
+      setTimeout(function(){ location.replace(url); }, 900);
+    })();
+  </script>
+</body>
+</html>
