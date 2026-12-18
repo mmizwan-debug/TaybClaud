@@ -170,7 +170,9 @@ replaces every older price/payment/refund/group rule below and in the rest of th
      fails). Ask him once until done: Website/links = taybmeals.com/register-new + WhatsApp; bio text below; add each
      link-sticker story to a pinned "Register" highlight (first highlight).
      Bio text (no green tick): "🍛 Homestyle Kerala, South & North Indian food / Halal · 300+ dishes · All over Dubai /
-     🔄 New menu every week / 👇 Menu, WhatsApp & register below"; links in this order: menu.html, WhatsApp, register-new.
+     🔄 New menu every week / 👇 Menu, WhatsApp & register below"; links in this order: menu.html, taybmeals.com/whatsapp?src=instagram ("WhatsApp us" - tracked redirect to
+     wa.me/971582871967 with a prefilled "found you on Instagram" message; Instagram won't link the WhatsApp API number
+     directly), register-new.
   5. "Comment REGISTER" auto-DM (Business Suite Inbox > Automations > "Comment to message", ON for FB + IG): keywords
      price, location, menu, yes, register, join, link, interested, order, how -> private message with prices +
      register-new + wa.me link. Every caption/reel ends with "Comment REGISTER and we'll send you the link" (on-screen in
