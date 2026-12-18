@@ -15,5 +15,6 @@ Rules
 Templates (replace {{NAME}} with First name)
 - review-email-1.html  subject: "A quick favour, {{NAME}}?"
 - review-email-2-reminder.html  subject: "Re: A quick favour, {{NAME}}?"
-Inline images, in this order: att0 = review-logo.png (image/png), att1 = review-banner.jpg (image/jpeg), both inline:true.
+Inline images, in this order (all inline:true): att0 = review-logo.png (image/png, the site logo images/logo.png), att1 = review-banner.jpg (image/jpeg), att2 = review-google-badge.png (image/png, Google G + stars badge).
+Design v2 from 18 Dec (owner asked for the real site logo + a clear Google review badge and visible link). The first 30 emails on 18 Dec used v1.
 Review link: https://g.page/r/CUAOwy4aEPlqEAE/review
