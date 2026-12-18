@@ -541,8 +541,8 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   STILL LIVE, checked, end card shows 199/359/459 - Instagram web only offers Delete for reels, so the owner must archive them in
   the phone app: reels Dg-aNJVoAMH (Tue 15 Winter break, 122 views), Dg9mqUNmZj1 (Tue 15 office lunch, 122), Dg7B5C5ij2G (Mon 14
   Tamil, 161), Dg7B5uAAEXj (Mon 14 Hindi, 45), Dg7BzLYDHLa (Mon 14 Malayalam, 48). Instagram highlight "Plans" also shows them.
-  Facebook copies of these 5 reels are live too (Winter break 1175271448379367, office lunch 40685544971090912): no Archive option
-  for reels, only Delete or Business Suite "Expire now". NOT used: we couldn't confirm an expired reel can be restored - ask owner.
+  Facebook copies of these 5 reels: EXPIRED 18 Dec ~10:10 AM (owner OK, permanent; end cards checked first; insights stay). Last
+  FB views: Winter break 207, office lunch 51, Hindi 139, Tamil 15, Malayalam 17. Remake them with the new prices.
   NOT CHECKED YET: inside slides of old carousels, reels before 14 Dec, Facebook photo posts.
   Instagram bio still says "DFA certified kitchen" (not true - owner must change it in the app).
 - 17 Dec 2026 (owner asked): Facebook captions fixed too - 33 FB posts (25 Sep - 15 Dec): old prices -> 170/290/390 + VAT,
