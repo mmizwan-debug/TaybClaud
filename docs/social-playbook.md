@@ -139,6 +139,13 @@ replaces every older price/payment/refund/group rule below and in the rest of th
   CONFIRMED by the owner (16 Dec 2026): "TAI-yib Meals" is correct.
 - These rules are also written into the scheduled tasks: Tayb social daily studio, Tayb social engagement, Tayb weekly
   social media, Daily forum replies (updated 16 Dec 2026).
+- FOOD + PACKAGING LOOK (owner, 18 Dec 2026 — every new picture, reel and story): show our REAL packaging only: transparent
+  rectangular containers + small round transparent cups, lids open beside them, food moved onto simple white plates, so it feels
+  like the parcel just arrived. NO banana leaf, steel bowls or clay pots. Always mix in non-veg (chicken curry, biryani, fish
+  curry in gravy), never an all-veg table. People must look at the food and serve themselves; food at normal size in the middle
+  of the table, never huge in front of the camera. Never show someone pouring food onto another person's plate (looks fake).
+- WHATSAPP ICON (owner, 18 Dec 2026): use the real WhatsApp logo (npm simple-icons "whatsapp"), never the old telephone icon.
+  End card to use: Downloads\Tayb-Endcard-NewPrices-WhatsApp-2.png (not Tayb-Endcard-NewPrices-WhatsApp.png).
 Contact: WhatsApp +971 58 287 1967 (WhatsApp only, link wa.me/971582871967) goes in every caption; email hello@taybmeals.com;
 website taybmeals.com. Never the retired 050 948 7880.
 Words: never "try", "trial", "Starter Plan", "pay on the 2nd day", "pay only for meals received", "Pay in advance",
@@ -534,6 +541,16 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 18 Dec 2026 SCHEDULED (owner OK): Sat 19 = Tayb-W8-Sat-lunch-3 / -eve-3 / -night-3.mp4 on FB + IG + YouTube Shorts (12:30, 5:30,
+  8 PM) + 3 stories FB + IG. Today's 5:30 + 8 PM reels re-scheduled with the real WhatsApp logo (Tayb-W8-Fri-eve-2 / -night-2.mp4);
+  old ones moved to Drafts (they show "Failed to publish" - ignore). Used 19 Dec: pomelli 1218 sets (plate + containers lunch, four
+  roommates, empty wallet), kling_20261218 (roommates dinner; only 0-1.4 s and 4.3-5 s are clean), 0912 (3), (5), 0929 (18), (28),
+  0927 (3), (5). Do NOT use the first 1218 sets (banana leaf / big food in front). Music: Premium-Plate, Snack-Time-Groove, Premium-Bite.
+  TOOLS: Pomelli has a daily video limit (4 clips worked today); pictures were fine. Kling: 206 credits left until 12 Jan. ElevenLabs
+  video costs about 1,060 credits for 5 s, but photo upload on its site shows a usage-policy notice the owner must accept first.
+  Real packaging in Pomelli: Add Images > upload a real 0912/0929 photo and ask for "the same packaging".
+  BUSINESS SUITE: window height changes (730/674 px) move the buttons - take a screenshot before every Schedule click. To find an
+  old duplicate, open the post and check the last second of the video. Stories can't go to Drafts, only Delete (ask the owner).
 - 18 Dec 2026 OLD-PRICE CHECK (owner OK to hide, 17 Dec). ARCHIVED on Instagram (4 photo posts, "AED 199" in the image; can be
   restored from the Instagram archive; dates/views not recorded): "Breakfast, lunch or dinner? Plans from AED 199 + VAT"; "...delivered
   to your door / Plans from AED 199/month"; "...Indian. Real value. Plans starting at just AED 199"; "Real South Indian Meals. Delivered...
