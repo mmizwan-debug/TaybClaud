@@ -75,6 +75,11 @@ FOLLOW HOOKS - "DON'T MISS US" (owner idea, 18 Dec 2026: people already in anoth
 so follow us now and don't miss it. "Fear of missing out ... make them follow the pages.")
 Rule: give a REAL reason to follow, true today. Never fake urgency: no "only 10 seats", "last day", "price going up", countdowns or waiting-
 list numbers unless the owner confirms them. Never name or insult another mess. No "try", no "free", no group discount.
+MAIN FOLLOW LINE (owner, 18 Dec 2026: "very important") - use it in EVERY reel, story and caption:
+   "Follow us now, so you don't miss us next month."
+   Reel: on screen in the last 1.5-2 s and said in the voiceover (in the reel's own language). Caption: right after the hook. Story: above
+   the WhatsApp button. Best with: "In another mess now? Finish your month. Follow us now, so you don't miss us next month."
+   The A-E lines below are extra openers and tests; they never replace this line.
 A. Already in another mess (MAIN SERIES, at least 2 reels a week):
    - "Already paid for another mess this month? Finish it. Follow us for the next one."
    - "Your mess ends on the 31st? Follow now. Thank yourself on the 1st."
@@ -92,10 +97,10 @@ D. Moments: "New year, new mess? Follow us before January." / "Salary day is com
    "New to Dubai? Follow. You'll need this after week one."
 E. Series and friends: "Part 2 tomorrow. Follow or your roommate tells you the ending." (post part 2 the next day) / "One person in every
    flat should follow us. Is it you?" / "Follow, then send this to the one who picks the mess."
-WHERE: one follow line per reel. On screen for the last 1.5-2 s AND in the caption right after the hook; for series A it is also the opening
+WHERE: the main follow line closes every reel (an A-E line may open it). On screen for the last 1.5-2 s AND in the caption right after the hook; for series A it is also the opening
    hook. Keep the WhatsApp lines. Say WHY to follow, never only "Follow for more".
 TEST: rotate A, B, C for 7 days. Log follows per reel ("follows" column on FB; IG follows per post if shown, else the daily account total).
-   Keep the two best, drop the rest. Pin the best "already in a mess" reel (owner pins it in the app).
+   Keep the two best openers, drop the rest; the main line always stays. Pin the best "already in a mess" reel (owner pins it in the app).
 PROFILE: the bio must say who we feed + why to follow. Suggested (owner pastes): "Homestyle Kerala, Tamil & North Indian meals in Dubai.
    Only about AED 5 a meal (3 times plan). New menu every week. Follow: registration opens soon. WhatsApp +971 58 287 1967"
 SOURCES: clear reason in the bio, pin 3 best posts, test openings with trial reels (Sendible, 21 Oct 2026:
@@ -528,7 +533,7 @@ Decisions from audit 18 Dec 2026 (apply to Sat 19 Dec posts and after, until rep
    End line: "Send this to your flat group."
 3. LENGTH 10-13 s, end card max 1.5 s, cut every 1-1.5 s. The 22-23 s family reel (Thu 8 PM) flopped everywhere. Keep "Send
    this to your <Tamil/Malayali/North Indian> roommate" on language reels. New end card only (WhatsApp, no "Register free").
-4. FOLLOW LINE IN EVERY REEL (owner, 18 Dec) - pick from "FOLLOW HOOKS" in the Standing orders. Sat 12:30 = C (menu), 5:30 = E (send to the
+4. FOLLOW LINE IN EVERY REEL (owner, 18 Dec) - end with "Follow us now, so you don't miss us next month." Openers: pick from "FOLLOW HOOKS" in the Standing orders. Sat 12:30 = C (menu), 5:30 = E (send to the
    one who picks the mess), 8 PM price reel = open with A: "Already in another mess? Finish it. Follow us for the next one."
    Proof: more follows than now (IG had 17 follows and 22 unfollows in 30 days).
 
