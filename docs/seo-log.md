@@ -2570,6 +2570,7 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Every 2nd post: no website link, only the WhatsApp line. Advice = at least 2/3 of the reply; Tayb = one sentence.
 - Each run: re-open the last 3 posted replies and check they are still live. If one was removed, hidden, collapsed or flagged, tell the owner, add it here, and stop posting on that site.
 - Live check 12 Dec: Quora 10, 11 and 12 Dec answers live (12 Dec checked right after posting).
+- Owner 18 Dec (forums + Facebook groups, overrides the 16 Dec "registration paused" wording and the task prompt CTA for these replies): never say the form is closed or opens soon. End with "Register now at taybmeals.com – our team calls you to confirm." Facebook communities and groups are OK to use (owner logs in and does the 2FA himself); he still approves each reply.
 - Owner 17 Dec: we also deliver on Sundays (Sunday add-on). Never write only "Monday to Saturday" — always add the Sunday add-on (e.g. "Monday to Saturday, and Sundays too with the Sunday add-on").
 
 ## 2026-12-12 — Evening
@@ -3415,5 +3416,5 @@ Ideas for the morning run:
 - Checked and skipped: Angloinfo Dubai (https://www.angloinfo.com/dubai/discussions — latest list, General, Food & Drink, Financial & Legal, SmartExpat Support: mostly business ads, no salary / food cost / mess question). Web search: only blogs and old threads.
 - Not checked: dubaiforums.com, dayofdubai.com/forum, expatwoman.com/dubai/forum, fodors.com (UAE tag), TripAdvisor — page fetch needed an approval that was not answered. Facebook groups not searched today.
 - Quora not before 19 Dec; expat.com + expatforum.com banned by rule. Reddit can't be opened from here.
-- STILL OPEN for owner: which CTA for the next reply — "Register free at taybmeals.com…" (task prompt) or "Our new registration form opens soon – WhatsApp us…" (registration paused, 16 Dec)?
+- CTA answered by owner 18 Dec: "Register now at taybmeals.com" (see ANTI-SPAM rules section).
 - Next: 19 Dec Quora backup (unchanged): https://www.quora.com/unanswered/What-makes-people-in-Dubai-especially-from-the-middle-and-lower-classes-choose-to-stay-despite-the-high-cost-of-living-and-crowded-living-conditions
