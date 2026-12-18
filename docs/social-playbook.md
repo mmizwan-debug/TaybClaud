@@ -44,6 +44,41 @@ Status 12 Dec 2026 (both paid by the owner, logged in on hello@taybmeals.com in 
   20 Flash clips a month — keep ~5 credits a day for the daily studio, more for hero reels. Image-to-video from
   our food/group photos works well (steam, spoon lift, slow push-in). Download only clips used in posts.
 
+## Standing orders for every social task (owner, 18 Dec 2026)
+Owner's words: "it should auto run every time. Don't want to ask me. You audit it, find the gap for improvements and do it ... advise
+them how you can improve, give suggestions, tell them to research ... We have to increase the followers, views."
+NORTH STAR: more followers and more views. Write both in every audit and weekly review: FB, IG, YouTube followers + 7-day views vs before.
+RUN BY YOURSELF, DON'T ASK: audits, research, choosing ideas/hooks/formats/slots/lengths, tests, playbook updates, making drafts,
+hiding old-price posts (below). Pick the best option, do it, write it down.
+STILL NEEDS HIS OK (he confirmed this on 18 Dec when asked): publishing or scheduling any NEW post - the daily batch approval stays.
+Also boosting/paying, profile/bio or account settings, deleting, and every reply the Engagement rules send to him.
+WHO DOES WHAT
+- Daily audit (9:23 AM): numbers -> biggest gap -> research the fix -> max 3 clear orders in "Decisions for the studio", each with the
+  reason and the number that will prove it worked. Next day: check each order (done? did the number move?) and keep, change or drop it.
+- Daily studio (10:13 AM): obey the Decisions. Before building, do its own 10-minute research: 3 real public examples from the last 7 days
+  (at least 1 outside food) - note link, hook, first second, length - and copy the FORMAT only, never the content. The batch message
+  says in one line what is new today and why it should bring more views or followers.
+- Engagement (5x a day): reply fast within the Engagement rules. At the 9 PM run add to "Audience ideas" below (commit + push) up to 3 real
+  questions/jokes/topics people wrote, no names or personal data. These become hooks.
+- Weekly review (Monday): followers and views vs last week, best 3 and worst 3 posts, one format to double, one to stop, one new series
+  to test, and 5 researched ideas with links for the studio.
+FOLLOWER PLAYBOOK (suggestions to test one at a time; compare with the baseline)
+1. A series people follow for: "Flat group chat" (roommate skits) and "Dubai-il oru divasam" (one true small moment of expat life), same
+   look each time, numbered Part 1, 2, 3; last line "Follow for part 2".
+2. One reason to follow in each reel (end line or caption): "Follow for this week's menu" / "Follow for more Dubai flat life".
+3. Own-language reels (Tamil, Malayalam, Hindi) - the strongest sign so far. Rotate so every language gets 2 a week.
+4. Remake winners in 3-5 days: same idea, new first second, new dish, other language. First: Rasam (Malayalam version), then Winter break
+   with the new prices.
+5. At least 2 of the 5:30 PM reels a week outside food: flat life, salary day, metro, calls home, cricket. Food only in the last seconds.
+6. Replies to comments bring people back: ask one easy question per post ("Puttu or appam?").
+OLD-PRICE POSTS - hide without asking, always open the post and SEE the old price first: YouTube = Private. Instagram photos/carousels =
+instagram.com/your_activity/photos_and_videos/posts > Select > Archive. Facebook reels/posts = Business Suite > ... > Manage post >
+Expire now (owner OK 18 Dec; this can't be undone, insights stay). Instagram reels can only be archived in the phone app: list them
+for the owner, at most one reminder a week. Never Delete. Log each one in Learnings.
+
+### Audience ideas (from comments and DMs; engagement task fills this, studio uses it)
+- (none yet)
+
 ## STRICT RULES (from the owner — never break)
 PRICE + OFFER UPDATE (owner, 16 Dec 2026 — applies from 16 Dec in ALL posts, reels, stories, captions, ads, replies;
 replaces every older price/payment/refund/group rule below and in the rest of this file):
