@@ -143,6 +143,20 @@ replaces every older price/payment/refund/group rule below and in the rest of th
   "Register free at taybmeals.com" in new captions, end cards or replies while paused; end cards say "WhatsApp us to get
   notified" + the WhatsApp button. IG captions don't make links clickable — keep the WhatsApp link in bio.
   Typing tip: Business Suite editors eat characters after a typed URL; paste text (JS ClipboardEvent 'paste') instead.
+- MENU FIRST (owner, 18 Dec 2026 - overrides the link order below): people want to see the menu before they register.
+  * Main CTA everywhere (captions, reels end card + last seconds, stories, ads, replies): "Comment MENU and we'll DM you
+    this week's menu" -> the Business Suite "Comment to message" automation sends it automatically (FB + IG; keyword
+    "menu" plus price, location, yes, register, join, link, interested, order, how). The DM leads with the E-Menu link
+    https://taybmeals.com/menu.html (has Meta Pixel + Google tracking -> retargeting + WhatsApp follow-up), then plans,
+    WhatsApp, register-new, and "Follow us to see the new menu every week". Public comment reply: "Sent you this week's
+    menu in DM! Follow us for the new menu every week."
+  * Link order in every caption/bio/story/pinned comment: 1) E-Menu https://taybmeals.com/menu.html  2) WhatsApp
+    https://wa.me/971582871967  3) registration https://taybmeals.com/register-new. Story link stickers = MENU link.
+  * Weekly theme (every week, at least 2 posts): "New menu every week - you won't get bored with the same food. So many
+    meals to explore every week." Show the week's new dishes from menu.html.
+  * Ads (owner runs them): use "Comment MENU" in the ad text; the same automation answers ad comments - check the first
+    ad's comments get the DM.
+  * Instagram bio does NOT accept the green tick emoji - don't use it in bios.
 - FREE "TAP TO REGISTER" WAYS — USE ALL OF THEM, EVERY DAY (owner, 18 Dec 2026: "use all the free ways, don't miss
   anything"). Organic posts cannot open the Instant Form that ads use, so:
   1. FB WhatsApp button: every NEW Facebook photo/carousel/text post made in Create post -> turn on "Get WhatsApp messages"
@@ -155,8 +169,8 @@ replaces every older price/payment/refund/group rule below and in the rest of th
   4. Instagram bio + "Register" highlight: owner must do these in the Instagram APP (web cannot change links; web bio save
      fails). Ask him once until done: Website/links = taybmeals.com/register-new + WhatsApp; bio text below; add each
      link-sticker story to a pinned "Register" highlight (first highlight).
-     Bio text: "🍛 Homestyle Kerala, South & North Indian food / ✅ Halal · 300+ dishes · All over Dubai / 💰 Only about
-     AED 5 a meal / 👇 Register & WhatsApp below"
+     Bio text (no green tick): "🍛 Homestyle Kerala, South & North Indian food / Halal · 300+ dishes · All over Dubai /
+     🔄 New menu every week / 👇 Menu, WhatsApp & register below"; links in this order: menu.html, WhatsApp, register-new.
   5. "Comment REGISTER" auto-DM (Business Suite Inbox > Automations > "Comment to message", ON for FB + IG): keywords
      price, location, menu, yes, register, join, link, interested, order, how -> private message with prices +
      register-new + wa.me link. Every caption/reel ends with "Comment REGISTER and we'll send you the link" (on-screen in
