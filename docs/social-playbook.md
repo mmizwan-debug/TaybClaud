@@ -138,6 +138,33 @@ replaces every older price/payment/refund/group rule below and in the rest of th
   "Register free at taybmeals.com" in new captions, end cards or replies while paused; end cards say "WhatsApp us to get
   notified" + the WhatsApp button. IG captions don't make links clickable — keep the WhatsApp link in bio.
   Typing tip: Business Suite editors eat characters after a typed URL; paste text (JS ClipboardEvent 'paste') instead.
+- FREE "TAP TO REGISTER" WAYS — USE ALL OF THEM, EVERY DAY (owner, 18 Dec 2026: "use all the free ways, don't miss
+  anything"). Organic posts cannot open the Instant Form that ads use, so:
+  1. FB WhatsApp button: every NEW Facebook photo/carousel/text post made in Create post -> turn on "Get WhatsApp messages"
+     (+971 58 287 1967). It is greyed out for reels and when editing scheduled/published posts - then rely on 2-6.
+  2. FB Page action button = "Sign up" -> https://taybmeals.com/register-new (set 18 Dec). Facebook captions: links are
+     clickable - always paste the 2 link lines (register-new + wa.me).
+  3. STORIES WITH LINKS: every reel and post also goes out as a Story (12:30, 5:30, 8 PM) via Business Suite Create story:
+     Facebook -> "Add link" (swipe-up) = https://taybmeals.com/register-new; Instagram -> Edit > Stickers > Link sticker
+     "Register" = https://taybmeals.com/register-new (or https://wa.me/971582871967 while registration is paused).
+  4. Instagram bio + "Register" highlight: owner must do these in the Instagram APP (web cannot change links; web bio save
+     fails). Ask him once until done: Website/links = taybmeals.com/register-new + WhatsApp; bio text below; add each
+     link-sticker story to a pinned "Register" highlight (first highlight).
+     Bio text: "🍛 Homestyle Kerala, South & North Indian food / ✅ Halal · 300+ dishes · All over Dubai / 💰 Only about
+     AED 5 a meal / 👇 Register & WhatsApp below"
+  5. "Comment REGISTER" auto-DM (Business Suite Inbox > Automations > "Comment to message", ON for FB + IG): keywords
+     price, location, menu, yes, register, join, link, interested, order, how -> private message with prices +
+     register-new + wa.me link. Every caption/reel ends with "Comment REGISTER and we'll send you the link" (on-screen in
+     the last seconds of reels too). Keep the auto-DM text in line with STRICT RULES (check it weekly).
+  6. Away message automation (FB + IG, always on) sends register-new + wa.me to every new DM (updated 18 Dec).
+  7. Pinned comment on every new reel/post: "👉 Register: taybmeals.com/register-new · WhatsApp +971 58 287 1967"
+     (FB comments make links tappable).
+- PAID LINK OPTIONS — TELL THE OWNER WHEN IT IS TIME (owner: "tell me to take the paid subscription, we will take it"):
+  push him a short recommendation when ANY is true: a reel gets 2x the 14-day baseline views or 1,000+ views; new
+  registration form is open; 2 weeks in a row of growing reach. Options: (a) Instagram paid subscription that adds a
+  tappable link to reels/posts (Meta One Advanced 8 links/month per Meta's help page, or Meta Verified Plus - check the
+  price in the Instagram app for UAE); (b) Boost winning reels with goal "More leads" (Instant Form) or "More WhatsApp
+  messages", small daily budget. Never buy or boost yourself - the owner pays.
 - CALL TO ACTION once the new form is open (owner will say): "Register free at taybmeals.com – our team calls you to
   confirm." (owner's exception to the no-"free" and no-"call" words; only in this sentence.)
 - CONSTRUCTION SITES + LABOUR / STAFF CAMPS (owner, 16 Dec 2026 — "very huge" segment): we deliver ANY quantity
