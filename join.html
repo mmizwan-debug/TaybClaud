@@ -42,45 +42,7 @@
     /></noscript>
     <!-- End Meta Pixel Code -->
 
-    <style>
-      .jhead{position:sticky;top:0;z-index:600;background:var(--color-red,#E11936);padding:12px 0}
-      .jhead .container{display:flex;align-items:center;justify-content:space-between}
-      .jhead img{height:34px;background:#fff;border-radius:10px;padding:4px 10px}
-      .jhead a.jwa{color:#fff;font:600 .9rem var(--font-heading);text-decoration:none;opacity:.95}
-      .jhero{padding:2.2rem 0 2.6rem}
-      .jhero-grid{display:grid;gap:1.6rem;align-items:center}
-      @media(min-width:900px){.jhero-grid{grid-template-columns:1.05fr 1fr;gap:3rem}.jhero{padding:4rem 0}}
-      .jhero h1{font-size:clamp(1.9rem,5.6vw,3.1rem);line-height:1.12;margin:0 0 .8rem}
-      .jhero p.lead{font-size:1.08rem;margin:0 0 1.4rem;color:var(--color-gray,#555)}
-      .jhero video{width:100%;border-radius:20px;display:block;box-shadow:0 18px 50px rgba(0,0,0,.14);aspect-ratio:16/9.5;object-fit:cover;background:#eee}
-      .jcta{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--color-red,#E11936);color:#fff;font:700 1.08rem var(--font-heading);padding:1.05rem 2.2rem;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px rgba(225,25,54,.35)}
-      .jsub{display:block;margin-top:.8rem;font-size:.92rem;opacity:.8}
-      .jsub a{color:inherit}
-      .jtrust{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:1.4rem;font-size:.9rem;font-weight:600}
-      .jtrust span::before{content:"✓ ";color:var(--color-red,#E11936)}
-      .jtiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-      @media(min-width:900px){.jtiles{grid-template-columns:repeat(4,1fr);gap:18px}}
-      .jt{position:relative;border-radius:18px;overflow:hidden;display:block;aspect-ratio:4/3.2;text-decoration:none}
-      .jt img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-      .jt:hover img{transform:scale(1.05)}
-      .jt span{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .9rem .8rem;color:#fff;font:700 1rem var(--font-heading);background:linear-gradient(transparent,rgba(0,0,0,.65))}
-      .jfinal{text-align:center;padding:3.2rem 0}
-      .jbar{position:fixed;left:0;right:0;bottom:0;display:flex;z-index:500;box-shadow:0 -6px 24px rgba(0,0,0,.15)}
-      .jbar a{flex:1;text-align:center;padding:1rem .5rem;font:700 .95rem var(--font-heading);text-decoration:none;color:#fff}
-      .jbar .r{background:var(--color-red,#E11936);flex:1.4} .jbar .w{background:#25D366}
-      body{padding-bottom:58px}
-      @media(min-width:900px){.jbar{display:none}body{padding-bottom:0}}
-      .jcall{padding:0;margin-top:-1.2rem;position:relative;z-index:2}
-      .jcall-in{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;background:var(--color-white,#fff);border:1px solid rgba(225,25,54,.18);border-radius:18px;padding:1rem 1.2rem;box-shadow:0 10px 30px rgba(0,0,0,.06)}
-      .jcall-ic{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(225,25,54,.1);color:var(--color-red,#E11936)}
-      .jcall-ic svg{width:20px;height:20px}
-      .jcall p{flex:1;min-width:200px;margin:0;font-size:1.05rem;line-height:1.4;color:var(--color-dark,#222)}
-      .jcall p strong{color:var(--color-red,#E11936)}
-      .jcall a{font:700 .95rem var(--font-heading);color:var(--color-red,#E11936);text-decoration:none;white-space:nowrap}
-      .jhead .header-cta{display:flex;align-items:center;gap:.6rem}
-      .jhead .tt-mobile{display:none!important}
-      .jhead .header-cta .theme-toggle{display:inline-flex!important}
-    </style>
+    <link rel="stylesheet" href="css/join.css">
 </head>
 <body>
     <header class="jhead"><div class="container"><a href="/"><img src="images/logo.png" alt="Tayb Meals"></a><div class="header-cta"><a class="jwa" href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20start%20a%20meal%20plan." target="_blank" rel="noopener noreferrer">WhatsApp us</a></div></div></header>
@@ -110,218 +72,13 @@
             <div class="jtiles"><a class="jt" href="menu.html"><img src="images/menu-mixed.jpg" alt="All meals from Tayb Meals: North and South Indian dishes" loading="lazy"><span>All meals</span></a><a class="jt" href="menu.html?style=kerala"><img src="images/food/kerala-fish-meal-spread.jpg" alt="Kerala meals with fish curry and rice" loading="lazy"><span>Kerala</span></a><a class="jt" href="menu.html?style=south"><img src="images/food/south-indian-dosa-idly-spread.jpg" alt="South Indian dosa, idly and sambar" loading="lazy"><span>South Indian</span></a><a class="jt" href="menu.html?style=north"><img src="images/food/chappathi-chana-masala.jpg" alt="North Indian chappathi with chana masala" loading="lazy"><span>North Indian</span></a></div>
         </div></section>
 
-        <section id="pricing" class="bg-offwhite"><div class="container">
-            <div class="text-center mb-4"><h2><span class="text-accent">Monthly</span> plans</h2><p>Delivered to your door, Monday to Saturday.</p></div>
-            <div class="pricing-grid">
-                    <!-- 1 Meal / Day -->
-                    <div class="pricing-card">
-                        <h3 style="color: #666; margin-bottom: 1rem;">1 Time Plan</h3>
-                        <div style="font-size: 2.5rem; font-family: var(--font-heading); font-weight: 800; color: var(--color-dark);">
-                            AED 170 <span style="font-size: .7rem; color: #888; font-weight: 500; vertical-align: middle;">+ VAT</span>
-                        </div>
-                        <a href="https://taybmeals.com/register-new?plan=1&src=join_pricing" class="btn btn-primary" style="margin-top:1.1rem;width:100%">Register free</a>
-                    </div>
-                    
-                    <!-- 2 Meals / Day -->
-                    <div class="pricing-card-wrapper highlighted-wrapper">
-                        <div class="popular-badge">Most Popular</div>
-                        <div class="pricing-card highlighted">
-                            <h3 style="color: var(--color-pink); margin-bottom: 1rem;">2 Times Plan</h3>
-                            <div style="font-size: 2.5rem; font-family: var(--font-heading); font-weight: 800;">
-                                AED 290 <span style="font-size: .7rem; color: #ccc; font-weight: 500; vertical-align: middle;">+ VAT</span>
-                            </div>
-                        <a href="https://taybmeals.com/register-new?plan=2&src=join_pricing" class="btn btn-outline-white" style="margin-top:1.1rem;width:100%">Register free</a>
-                        </div>
-                    </div>
-                    
-                    <!-- 3 Meals / Day -->
-                    <div class="pricing-card">
-                        <h3 style="color: #666; margin-bottom: 1rem;">3 Times Plan</h3>
-                        <div style="font-size: 2.5rem; font-family: var(--font-heading); font-weight: 800; color: var(--color-dark);">
-                            AED 390 <span style="font-size: .7rem; color: #888; font-weight: 500; vertical-align: middle;">+ VAT</span>
-                        </div>
-                        <a href="https://taybmeals.com/register-new?plan=3&src=join_pricing" class="btn btn-primary" style="margin-top:1.1rem;width:100%">Register free</a>
-                    </div>
-                </div>
+        <div data-join="pricing"></div>
 
-                
-        </div></section>
+        <div data-join="how"></div>
 
-        <section id="how-it-works" class="bg-offwhite">
-            <div class="container">
-                <div class="text-center mb-4">
-                    <h2>How It <span class="text-accent">Works</span></h2>
-                    <p>Freshly cooked and delivered to your desk — in four simple steps.</p>
-                </div>
-                
-                <div class="timeline">
-                    
-                    <div class="timeline-step">
-                        <div class="step-num">1</div>
-                        <div>
-                            <h3 style="margin-top: 0.5rem;">Choose Your Plan</h3>
-                            <p style="margin-bottom: 0;">Select the meal frequency that fits your schedule.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="timeline-connector"></div>
-                    
-                    <div class="timeline-step">
-                        <div class="step-num">2</div>
-                        <div>
-                            <h3 style="margin-top: 0.5rem;">Complete Registration</h3>
-                            <p style="margin-bottom: 0;">Fill out your details securely online.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="timeline-connector"></div>
+        <div data-join="reviews"></div>
 
-                    <div class="timeline-step">
-                        <div class="step-num">3</div>
-                        <div>
-                            <h3 style="margin-top: 0.5rem;">Our Agent Will Call You</h3>
-                            <p style="margin-bottom: 0;">One of our agents will call you to confirm your order and delivery details.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="timeline-connector"></div>
-
-                    <div class="timeline-step">
-                        <div class="step-num" style="background: var(--color-red); color: var(--color-white);">4</div>
-                        <div>
-                            <h3 style="margin-top: 0.5rem;">Fresh Meals Delivered</h3>
-                            <p style="margin-bottom: 0;">Enjoy tasty meals delivered across Dubai.</p>
-                        </div>
-                    </div>
-
-                </div>
-            
-                <div class="text-center reg-cta-inline" style="margin-top:2.25rem">
-                    <a href="https://taybmeals.com/register-new?src=join_how" class="btn btn-primary" style="font-size:1.05rem;padding:.95rem 2.2rem">Register free</a>
-                    <p style="margin:.7rem 0 0;font-size:.9rem;opacity:.75">No fee to register. One of our agents will call you back.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="testimonials" class="bg-white">
-            <div class="container">
-                <div class="text-center mb-4">
-                    <h2>Loved by <span class="text-accent">Dubai's everyday eaters.</span></h2>
-                    <p>Real feedback from people who order from us every week.</p>
-                    <p><strong>Our promise:</strong> cancel anytime — we’ll refund your unused meals at your plan end date.</p>
-                </div>
-
-                <div class="testimonial-grid">
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">★★★★★</div>
-                        <p class="testimonial-quote">"We're all roommates and honestly, Tayb Meals has saved our flat from constant 'whose turn to cook' arguments. Everyone just picks their own meals — sorted."</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">AR</div>
-                            <div>
-                                <h4>Arjun &amp; Roommates</h4>
-                                <span>Shared Apartment, JLT</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">★★★★★</div>
-                        <p class="testimonial-quote">"What I love most is being able to change my menu whenever I want. It never feels repetitive — there's always something new to enjoy each week."</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">PN</div>
-                            <div>
-                                <h4>Priya Nair</h4>
-                                <span>Marketing Executive, Business Bay</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">★★★★★</div>
-                        <p class="testimonial-quote">"Ended up subscribing the same week, and the food genuinely tastes homemade."</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">RM</div>
-                            <div>
-                                <h4>Rahul Menon</h4>
-                                <span>Software Engineer, Al Barsha</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">★★★★★</div>
-                        <p class="testimonial-quote">"200+ dishes and they still keep adding new ones every week. I've genuinely not repeated a single meal in over a month."</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">SP</div>
-                            <div>
-                                <h4>Sneha Pillai</h4>
-                                <span>HR Manager, Deira</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">★★★★★</div>
-                        <p class="testimonial-quote">"Reliable delivery, tasty homestyle food, and even my kids ask for it. Exactly what our busy family needed on weekdays."</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">AK</div>
-                            <div>
-                                <h4>Anand Krishnan</h4>
-                                <span>Family Customer, Al Nahda</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">★★★★★</div>
-                        <p class="testimonial-quote">"Big on variety, light on the pocket — exactly as advertised. Great value for daily office lunches, and delivery is always on time."</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">FR</div>
-                            <div>
-                                <h4>Fathima Rasheed</h4>
-                                <span>Office Professional, Karama</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            
-                <div class="text-center reg-cta-inline" style="margin-top:2.25rem">
-                    <a href="https://taybmeals.com/register-new?src=join_reviews" class="btn btn-primary" style="font-size:1.05rem;padding:.95rem 2.2rem">Register free</a>
-                    <p style="margin:.7rem 0 0;font-size:.9rem;opacity:.75">No fee to register. One of our agents will call you back.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="bg-offwhite"><div class="container">
-<div class="zone-select-wrap" id="deliveryZonesWidget">
-                <div class="text-center mb-4">
-                    <h3>Find Your Delivery Time</h3>
-                    <p>Delivery times vary slightly by area — pick yours to see exactly when your meals arrive.</p>
-                </div>
-
-                <select class="area-select" aria-label="Select your area"></select>
-
-                <div class="zone-result" style="display:none;">
-                    <div class="zone-time-row">
-                        <div class="zone-time-card">
-                            <span class="zone-time-label">Breakfast &amp; Lunch</span>
-                            <span class="zone-approx-tag">Approx.</span>
-                            <span class="zone-time-value zone-bf-time"></span>
-                        </div>
-                        <div class="zone-time-card">
-                            <span class="zone-time-label">Dinner</span>
-                            <span class="zone-approx-tag">Approx.</span>
-                            <span class="zone-time-value zone-dinner-time"></span>
-                        </div>
-                    </div>
-                    <a href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20ask%20if%20delivery%20could%20be%20earlier%20than%20the%20usual%20slot.%20Kindly%20advise." target="_blank" rel="noopener noreferrer" class="btn btn-outline zone-earlier-btn">Want it earlier? Ask on WhatsApp</a>
-                    <p class="zone-disclaimer"><strong>⏱️ Approximate timings</strong> — delivery may vary slightly depending on traffic and location.</p>
-                    <div class="zone-share-row">
-                        <button type="button" class="zone-share-btn zone-copy-link">Copy link</button>
-                    </div>
-                </div>
-            
-        </div></section>
+        <div data-join="delivery"></div>
 
         <section id="faq" class="bg-white">
             <div class="container">
@@ -521,6 +278,7 @@
         </div></section>
     </main>
     <div class="jbar"><a class="r" href="https://taybmeals.com/register-new?src=join_bar">Register free</a><a class="w" href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20start%20a%20meal%20plan." target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+<script src="js/join.js"></script>
 <script src="js/delivery-zones.js"></script>
 <script src="js/carousel.js"></script>
 <script src="js/nav.js"></script>
