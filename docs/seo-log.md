@@ -3645,3 +3645,64 @@ Ideas for the morning run:
 - 2a3e34d: theme button cycles System / Light / Dark (default follows the device; choice remembered; small "Theme: ..." note on tap).
 - Unchanged on all pages: titles, metas, H1, H2s, FAQ, JSON-LD, canonical, robots, E-Menu Book + WhatsApp sticky (Register free only on menu.html), 20-second pop-up. Scripted check on all 83 changed pages + live check of 15 pages: tags (GA4, Ads, Meta) present, WhatsApp clicks fire conversion + whatsapp_click + Meta Contact.
 - Watch: GSC + GA weekly; undo = revert the commits above.
+
+## 2026-12-19 — GSC + GA daily
+
+Data: Search Console 12–18 Dec vs 5–11 Dec (custom dates; 18 Dec may still fill in) + Google Analytics 4, same dates (each week read on its own).
+
+### Search Console KPIs
+- Clicks **773** (prev 846, **−9%**). Impressions **13.2k** (prev 11.7k, +13%). CTR **5.9%** (prev 7.2%). Avg position **5.6** (prev 5.9).
+- Non-brand clicks (query table, without "tayb"): **141** (prev 141, flat). Brand 129 (prev 135).
+- Google "Generative AI features", last 28 days: **749 clicks, 11k impressions, CTR 6.8%** (18 Dec: 719 / 10.2k). Top: / 385 · Kerala 52 · Tamil 41 · discovery-gardens 40 · dip 29 · deira 24 · menu 22 · north-indian 21 · karama 20.
+
+### Indexing (report still dated 14 Dec — no change)
+- Indexed **53**, not indexed **35**: Discovered 27, Alternative canonical 5, Crawled – not indexed 3.
+
+### Top 10 queries (clicks | impr | pos; prev clicks, prev pos)
+tayb meals 107 | 160 | 1.0 (117) · mess near me 13 | 180 | 4.6 (9, pos 6.1) · monthly mess near me 8 | 121 | 4.5 (11, 4.1) · tiffin service dubai 8 | 63 | 5.9 (14, 6.0) · tayb meals review 7 | 39 | 1.1 (7) · tayb 7 | 24 | 5.2 (5) · taybmeals 6 | 8 | 1.0 (1) · monthly mess dubai 5 | 24 | 1.8 (4, 2.5) · mess food near me 4 | 102 | 4.9 (1, 7.1) · tiffin service near me 4 | 98 | 6.8 (2, 7.4).
+
+### Top pages (clicks | impr | pos; prev clicks)
+/ 435 | 5,034 | 5.4 (443) · discovery-gardens 31 | 374 | 3.8 (34) · deira 24 | 681 | 6.6 (26) · menu 23 | 612 | 4.6 (19) · dip 23 | 236 | 3.8 (38) · **kerala 22 | 871 | 10.9 (52)** · bur-dubai 19 | 329 | 7.2 (23) · al-barsha 19 | 175 | 5.0 (21) · north-indian 18 | 612 | 9.6 (25) · **tamil 14 | 530 | 10.5 (37)** · international-city 14 | 210 | 6.0 (16) · food-cost blog 13 | 1,659 | 5.6 (4) · al-qusais 13 | 256 | 7.5 (17) · karama 12 | 344 | 5.8 (23) · jebel-ali 12 | 176 | 7.1 (14). Newer: silicon-oasis 10, al-nahda 6, al-quoz 5, jvc 5, price page 4 (245 impr, pos 4.0), staff page 3 (88 impr, pos 6.1), construction 0 (34 impr, pos 12.1, was 16.2 yesterday).
+
+### Flagged
+- Low CTR: mess 0 | 193 | 8.0 · dubai mess menu 0 | 62 | 8.8 (was 10.1; menu.html) · meals near me 0 | 52 | 6.9 · blog-is-3000-aed 2 | 1,092 | 3.7 · dubai-budget-calculator 3 | 538 | 5.0 · bachelor page **0 | 256 | 8.5** (prev 3 | 124 | 4.3).
+- Push 4–15: food mess near me 1 | 35 | 4.8 (was 7.3) · food cost in dubai per month for single person 0 | 33 | 6.2 · tiffin service in dubai 0 | 24 | 5.9 · tiffin services near me 0 | 17 | 7.9.
+- Kerala / Tamil pages still about 10.5–11 on average. Titles, H1 and metas not touched (wait until 22 Dec).
+
+### Google Analytics (12–18 Dec vs 5–11 Dec)
+- Active users **1,369** (prev week's active users: not visible; total users 1,414 vs 1,538, **−8%**); new users 1,187. Sessions **2,014** (2,244, **−10%**). Engaged 1,304 (1,502). Engagement rate 64.8% (66.9%).
+- Channels (sessions | engagement; prev): Organic Search **1,089** | 72.5% (1,198, −9%) · Direct 545 | 45.7% (673, −19%) · AI Assistant **244** | 76.2% (279, −13%) · Referral 49 (43) · Organic Social 40 (29, +38%, small) · Unassigned 30 (9) · Paid Social 17 (10).
+- Sources: google 1,055 · direct 545 · chatgpt.com 243 · l.wl.co 48 · bing 33 · claude_test 22 (our testing) · facebook 17 · ig 14 · m.facebook 13. No perplexity / gemini / copilot in the top 10.
+- Events: whatsapp_click **483** | 383 users (443 | 374, **+9%**) · click 785 (791) · scroll 983 (989) · reg_paused_view 155 (91 users) · contact_whatsapp 65 · form_step 97 (5 users — tests) · app_register not in top 10 (29 prev). Key events 1. begin_checkout / purchase: not in the top 10.
+- Landing pages (sessions | avg engagement): / 692 | 1m 32s · menu 498 | 56s · app 91 | 1m 06s · (not set) 71 · deira 37 | 1m 29s · discovery-gardens 36 | 2m 08s · north-indian 33 | 1m 06s · kerala 30 | 55s · al-barsha 30 | 1m 10s · register-new 30 | 1m 07s.
+- UAE 1,057 (77%), India 126 (9%), **China 103 users with 0% engagement (bots; they pull the Direct engagement down)**. Mobile 72%, desktop 28%.
+
+### Market gaps (today: office lunch / tiffin, home-cooked, areas, camp cost)
+1. **DIFC** — autocomplete "tiffin service in difc (dubai)", related searches "best / cheap / Indian tiffin service in difc dubai, price", Facebook posts asking for it. We had only a mention on the WTC page, which Google says is not indexed ("URL is unknown to Google"). google.ae: our homepage is the 3rd web result; the AI Overview names us but says "confirm exact DIFC tower slot". → new page.
+2. **Camp food cost** — google.ae "labour camp food supply dubai": construction page is the 2nd web result (tiffinservice.ae first). The AI Overview does not name us; it lists Procat, LIMS, "Bulk Office staff Meal & Camp Labour Food" (from AED 199), Deli Bite, Expanda, and says prices go by headcount. → worked cost for 10 / 50 / 100 workers.
+3. **Abu Hail** — autocomplete "mess in abu hail", "monthly mess in abu hail". google.ae: homepage is the 1st web result, Deira page lower; AI Overview names Chechis Mess. → FAQ on the Deira page.
+4. **Lunch box / home-cooked** — autocomplete "lunch box service in dubai", "lunch box in dubai price"; GSC 90 days "home cooked indian food delivery (in) dubai" 112 impr pos 17, "indian lunch delivery near me" 36 pos 21, "home cooked food tiffin service dubai" 14 pos 7.6, all 0 clicks. google.ae "home cooked indian food delivery dubai": homepage 3rd web result, named first in the AI Overview. → FAQ.
+5. Not used: "tiffin service downtown dubai" (covered on the DIFC page; own page later if demand shows), "monthly mess in al khail gate" (page exists), "business lunch dubai …" (restaurants, not us), "bulk food dubai" (groceries).
+
+### AI answers
+- **Google AI Overview (owner's Chrome, personalised):** names Tayb with the NEW prices for "tiffin service in difc dubai" and "home cooked indian food delivery dubai" (first in the list). Not named for "labour camp food supply dubai" or "monthly mess in abu hail".
+- **ChatGPT (web search, 2 questions): Tayb named in both, still OLD prices.** Staff/camp: 199 / 340 / 440 and "AED 5.64–6.54 a meal" (others: Al Attar 6.99, Deli Bite 10, Pinoy Tambayan 14, rest quote only). Office lunch DIFC + Business Bay: Tayb listed **first**, "AED 199", from old copies of the WTC and Business Bay pages (others: Gujarati Thal 350–390, Ghar Ki Thali 449, tiffinservice.ae 70–100 a week).
+- ChatGPT Business Hub: agent Live, prices / monthly-only bulk / registration line all still right — no change. Insights still to 14 Dec (1,432 mentions, 196 website clicks).
+
+### Gaps used (pushed to main, 5335b63)
+- **NEW PAGE** https://taybmeals.com/mess-in-difc.html — "Tiffin Service in DIFC, Dubai". DIFC (Zone H) and Downtown Dubai (Zone B) times, metro Financial Centre + Emirates Towers (Red Line), 6 FAQs + FAQPage / LocalBusiness / Breadcrumb JSON-LD. Linked from delivery-timings, WTC, Business Bay, Satwa, Jumeirah, North Indian FAQ; sitemap + llms.txt.
+- construction-site-camp-meals-dubai.html: FAQ "How much does labour camp food cost a month for 10, 50 or 100 workers in Dubai?" (3 meals: 4,095 / 20,475 / 40,950; 2 meals: 3,045 / 15,225 / 30,450, with VAT).
+- north-indian-tiffin-service-dubai.html: FAQ "Do you have a home-cooked lunch box or lunch tiffin service in Dubai?" mess-in-deira.html: FAQ "Is there a monthly mess in Abu Hail, Dubai?" (additive only).
+- WTC + Business Bay pages: "AED 170 a month" → "AED 170 + VAT a month". llms.txt / llms-full.txt: same fix, Sunday add-on + VAT, 4 new Q&As.
+- Checks: tags balanced, JSON-LD + sitemap parse, visible FAQs match JSON-LD, old price / old number scan clean (only the intentional "out of date" lines). New page opened live in Chrome: loads, buttons present, no broken pictures.
+
+Indexing requested (10, all ✅): mess-in-difc (new), blog-staff-meals-cost-small-company-dubai (new), mess-in-world-trade-centre (was "unknown to Google"), construction-site-camp-meals-dubai, mess-in-business-bay, staff-meals-bulk-mess-dubai, north-indian-tiffin-service-dubai, dubai-budget-calculator, save-money-in-dubai, mess-in-al-nahda.
+Already indexed: the last 7 in that list were already on Google (requested because they changed or old prices are still quoted).
+Left for tomorrow: mess-in-deira, monthly-mess-price-dubai, tamil-mess-dubai, menu.html, delivery-timings, homepage, blog-roommates-split-costs-dubai, mess-in-satwa, mess-in-jumeirah, mess-in-jlt, mess-in-silicon-oasis, then "Discovered – currently not indexed" area pages (27).
+
+Owner to-do: Bing Webmaster Tools — submit mess-in-world-trade-centre.html, mess-in-business-bay.html and mess-in-difc.html (ChatGPT still reads old copies with AED 199).
+
+Ideas for the morning run:
+1. "+ VAT" is still missing in a few places: "AED 170 a month" on mess-in-jlt and mess-in-silicon-oasis, and the Sunday add-on row ("AED 30/month … AED 50/month") on the area pages. Small text fix.
+2. Bachelor page: 256 impr, 0 clicks, position 4.3 → 8.5. See which queries it shows for and add links / a better description (no H1 change).
+3. blog-is-3000-aed: 1,092 impr at position 3.7 but 2 clicks — try a clearer title.
