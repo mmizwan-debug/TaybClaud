@@ -126,6 +126,13 @@ for the owner, at most one reminder a week. Never Delete. Log each one in Learni
 - 18 Dec 2026: "Please share the menu" / "Menu" (several DMs) - the menu is the first thing people want to see.
 
 ## STRICT RULES (from the owner — never break)
+- **WEBSITE LINK = https://taybmeals.com/join (owner, 19 Dec 2026, permanent: "you can use this link everywhere").** In every new
+  caption, comment, DM reply, story link, pinned comment, YouTube description, X and Threads post, use /join wherever this file
+  or a task prompt says taybmeals.com or taybmeals.com/register-new. It overrides all older link lines below. The E-Menu link
+  (menu.html) and the WhatsApp link stay as they are. /join is noindex: don't use it for SEO links, the sitemap or directory
+  listings. Don't change the Google profile (on hold). Old posts stay as they are.
+- REFUND POLICY (owner confirmed 19 Dec 2026): clients can cancel anytime; unused meals are refunded at the plan end date. The line on
+  /join is correct, leave it. Still don't put it in posts; use it only to answer someone who asks.
 PRICE + OFFER UPDATE (owner, 16 Dec 2026 — applies from 16 Dec in ALL posts, reels, stories, captions, ads, replies;
 replaces every older price/payment/refund/group rule below and in the rest of this file):
 - Plans (all + 5% VAT): 1 time plan AED 170 + VAT · 2 times plan AED 290 + VAT · 3 times plan AED 390 + VAT.
