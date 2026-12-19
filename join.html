@@ -14,6 +14,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <script>try{var t=localStorage.getItem("tayb-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-TC0PL992N7"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -69,16 +70,26 @@
       .jbar .r{background:var(--color-red,#E11936);flex:1.4} .jbar .w{background:#25D366}
       body{padding-bottom:58px}
       @media(min-width:900px){.jbar{display:none}body{padding-bottom:0}}
+      .jcall{padding:0;margin-top:-1.2rem;position:relative;z-index:2}
+      .jcall-in{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;background:var(--color-white,#fff);border:1px solid rgba(225,25,54,.18);border-radius:18px;padding:1rem 1.2rem;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+      .jcall-ic{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(225,25,54,.1);color:var(--color-red,#E11936)}
+      .jcall-ic svg{width:20px;height:20px}
+      .jcall p{flex:1;min-width:200px;margin:0;font-size:1.05rem;line-height:1.4;color:var(--color-dark,#222)}
+      .jcall p strong{color:var(--color-red,#E11936)}
+      .jcall a{font:700 .95rem var(--font-heading);color:var(--color-red,#E11936);text-decoration:none;white-space:nowrap}
+      .jhead .header-cta{display:flex;align-items:center;gap:.6rem}
+      .jhead .tt-mobile{display:none!important}
+      .jhead .header-cta .theme-toggle{display:inline-flex!important}
     </style>
 </head>
 <body>
-    <div class="jhead"><div class="container"><a href="/"><img src="images/logo.png" alt="Tayb Meals"></a><a class="jwa" href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20start%20a%20meal%20plan." target="_blank" rel="noopener noreferrer">WhatsApp us</a></div></div>
+    <header class="jhead"><div class="container"><a href="/"><img src="images/logo.png" alt="Tayb Meals"></a><div class="header-cta"><a class="jwa" href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20start%20a%20meal%20plan." target="_blank" rel="noopener noreferrer">WhatsApp us</a></div></div></header>
     <main>
         <section class="jhero bg-offwhite"><div class="container jhero-grid">
             <div>
                 <p class="hero-greeting"><span lang="ta">வணக்கம்</span> · <span lang="ml">നമസ്കാരം</span> · <span lang="hi">नमस्कार</span> · Welcome</p>
                 <h1>Homestyle meals, <span class="text-accent">delivered daily in Dubai.</span></h1>
-                <p class="lead">Register now for free. One of our agents will connect with you on a call.</p>
+                <p class="lead">Kerala, South Indian and North Indian homestyle meals on a simple monthly plan, delivered all across Dubai.</p>
                 <a class="jcta" href="https://taybmeals.com/register-new?src=join_hero">Register free</a>
                 <span class="jsub">or <a href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20start%20a%20meal%20plan." target="_blank" rel="noopener noreferrer">chat with us on WhatsApp</a></span>
                 <div class="jtrust"><span>All across Dubai</span><span>Halal &amp; tayyib</span><span>Menu changes weekly</span><span>Cancel anytime</span></div>
@@ -86,6 +97,14 @@
             <video src="images/register/plan-hot.mp4" poster="images/register/plan-hot.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Hot idly, chicken biryani and chicken curry from Tayb Meals"></video>
         </div></section>
 
+
+        <section class="jcall"><div class="container">
+            <div class="jcall-in">
+                <span class="jcall-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+                <p><strong>Register now for free.</strong> One of our agents will connect with you on a call.</p>
+                <a href="https://taybmeals.com/register-new?src=join_callstrip">Register free →</a>
+            </div>
+        </div></section>
         <section class="bg-white"><div class="container">
             <div class="text-center mb-4"><h2>Choose <span class="text-accent">your food</span></h2><p>Tap to see this week's menu.</p></div>
             <div class="jtiles"><a class="jt" href="menu.html"><img src="images/menu-mixed.jpg" alt="All meals from Tayb Meals: North and South Indian dishes" loading="lazy"><span>All meals</span></a><a class="jt" href="menu.html?style=kerala"><img src="images/food/kerala-fish-meal-spread.jpg" alt="Kerala meals with fish curry and rice" loading="lazy"><span>Kerala</span></a><a class="jt" href="menu.html?style=south"><img src="images/food/south-indian-dosa-idly-spread.jpg" alt="South Indian dosa, idly and sambar" loading="lazy"><span>South Indian</span></a><a class="jt" href="menu.html?style=north"><img src="images/food/chappathi-chana-masala.jpg" alt="North Indian chappathi with chana masala" loading="lazy"><span>North Indian</span></a></div>
