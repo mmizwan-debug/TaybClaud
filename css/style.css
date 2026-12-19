@@ -1614,6 +1614,7 @@ nav a{position:relative}
 .cta-big-btn svg{width:26px;height:26px;flex:0 0 auto}
 .cta-big-price{display:inline-block;margin-top:.9rem;padding:.45rem 1rem;border-radius:999px;background:#fff3c4;color:#5a3b00;font-weight:700;font-size:.95rem}
 .cta-big-price strong{color:#b3001b;font-size:1.05rem}
+:root[data-theme="dark"] .key-facts{background:var(--color-white)!important}
 :root[data-theme="dark"] .cta-big-price{background:#3a2f0a;color:#ffe9a8}
 :root[data-theme="dark"] .cta-big-price strong{color:#ff8a9a}
 .cta-big-section{padding:2.5rem 0}

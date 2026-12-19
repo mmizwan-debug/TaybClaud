@@ -3618,3 +3618,16 @@ Ideas for the morning run:
 - **Changed:** no change (hold).
 - **Review-finished reminder:** not sent (service area pending, profile not public).
 - **Next run:** recheck service area, chat, knowledge panel, and if the new review has a reply.
+
+## 2026-12-19 — Evening
+- Evening — changed (pushed to main, d506fb2 + CSS fix):
+  - **Affordability post: https://taybmeals.com/blog-staff-meals-cost-small-company-dubai.html (2026-12-19)** — "What staff meals really cost a small company in Dubai" (about 960 words). Four options compared: staff buy their own, cash allowance, own cook, monthly plan; cost for 5 / 10 / 25 people with VAT; break-even sum; when a plan does NOT make sense; VAT on ordinary staff meals usually can't be claimed back (FTA Decision No. 17 of 2026); 4 FAQs = FAQPage JSON-LD. Sources opened today: Time Out Dubai (Mar + Nov 2026), Gulf News (5 + 8 Nov 2026), FTA decision landing page (the PDF itself was not read; the VAT wording comes from Gulf News), u.ae. Khaleej Times showed a bot check, so not used. Added to blog.html (card + JSON-LD), save-money-in-dubai.html "More guides", staff-meals price table, sitemap, llms.txt (+ 2 Q&As), llms-full.txt.
+  - **Dark mode bug fixed (11 pages):** the white "Key facts" box had light text on white when the phone is in dark mode (the theme follows the phone since today). One line in css/style.css; light mode not changed.
+  - Homepage: link to the bachelor page now reads "monthly mess for bachelors in Dubai" (morning idea).
+  - **Near-me polish:** delivery-timings.html — "Looking for a tiffin service near you?" before the North Indian tiffin link.
+- Checks: tags balanced, JSON-LD + sitemap parse, links OK, tag-stripped leftover scan clean (only the intentional llms.txt "out of date" and "not delivered to" lines).
+- CTA: registration is still paused (/register-new says "Registrations open soon"), so the post uses the standard WhatsApp + Register buttons and not the "Register free" sentence.
+- Area pages built/fixed: none (all live). Blog post: none (last 2026-12-16; next on or after Wed 23 Dec). Proposed (PR): none.
+- Live check (Chrome): new post, home, blog, staff page, save-money, delivery-timings, sitemap, llms.txt and register-new all load (200), changes visible, buttons present.
+- Indexing requested: none — new post got "Quota exceeded". GSC task / tomorrow: request blog-staff-meals-cost-small-company-dubai.html first.
+- Next idea: "helping a lonely friend" post Wed 23 Dec (check support lines that day); next affordability post on or after Sat 26 Dec ("Cheap and healthy eating in Dubai", or a Malayalam / Tamil / Hindi version of the AED 3,000 post).
