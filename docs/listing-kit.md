@@ -22,7 +22,7 @@ Homestyle monthly mess food and tiffin service in Dubai. Kerala, Tamil Nadu / So
 துபாயில் வீட்டுச் சுவையுடன் தமிழ் மெஸ் உணவு — மாதத் திட்டம் AED 170 + VAT முதல், திங்கள் முதல் சனி வரை டெலிவரி, டெலிவரி கட்டணம் இல்லை. taybmeals.com
 
 **Long description (≤750 chars):**
-Tayb Meals is a Dubai monthly meal subscription (mess food / tiffin service) delivering homestyle Kerala, Tamil Nadu / South Indian, North Indian and global meals to homes and offices in 110+ areas across Dubai. Choose 1, 2 or 3 meals a day — AED 170, AED 290 or AED 390 per month + 5% VAT. Delivery is included — no delivery charge. Deliveries run Monday to Saturday, with an optional Sunday add-on. Our menu has 300+ dishes and changes every week. Your plan is billed upfront, so your first meal arrives without any hassle. Change your mind? Cancel anytime and we’ll refund your unused meals within 48 hours. Register at taybmeals.paperform.co or message us on WhatsApp +971 58 287 1967.
+Tayb Meals is a Dubai monthly meal subscription (mess food / tiffin service) delivering homestyle Kerala, Tamil Nadu / South Indian, North Indian and global meals to homes and offices in 110+ areas across Dubai. Choose 1, 2 or 3 meals a day — AED 170, AED 290 or AED 390 per month + 5% VAT. Delivery is included — no delivery charge. Deliveries run Monday to Saturday, with an optional Sunday add-on. Our menu has 300+ dishes and changes every week. Your plan is billed upfront, so your first meal arrives without any hassle. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Register at taybmeals.paperform.co or message us on WhatsApp +971 58 287 1967.
 
 **Products/Services (Google "Products"):**
 - 1 Meal a Day — AED 170 + VAT (AED 178.50)/month, delivery included
