@@ -42,13 +42,32 @@
   });
 })();
 
+// Where on the page a button sits (hero, pricing, bar ...): from ?src= on Register links, else a data-src or the nearest section id
+function ctaSrc(a) {
+  try { var u = new URL(a.href, location.href); var v = u.searchParams.get('src'); if (v && /_/.test(v)) return v; } catch (e) {}
+  var host = a.closest('[data-src]'); if (host) return host.getAttribute('data-src');
+  if (a.closest('.freg')) return 'floating';
+  if (a.closest('.sticky-cta-bar,.jbar')) return 'bar';
+  if (a.closest('header')) return 'header';
+  var sec = a.closest('section[id]'); return sec ? sec.id : 'page';
+}
+
+// Register button tracking (Phase 1, 19 Dec 2026): GA4 register_click {src, plan, page} + Meta Pixel Lead
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="/register-new"]');
+  if (!a) return;
+  var plan = ''; try { plan = new URL(a.href, location.href).searchParams.get('plan') || ''; } catch (x) {}
+  if (typeof gtag === 'function') gtag('event', 'register_click', { src: a.getAttribute('data-src') || ctaSrc(a), plan: plan, page: location.pathname, transport_type: 'beacon' });
+  if (typeof fbq === 'function') fbq('track', 'Lead', { content_name: 'Register click', content_category: location.pathname });
+}, true);
+
 // WhatsApp click tracking (Google Ads "WhatsApp click" + GA4 event + Meta Pixel "Contact")
 document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
   if (!a) return;
   if (typeof gtag === 'function') {
     gtag('event', 'conversion', { send_to: 'AW-18529136473/GkhACMrgz6cdENnesINF', value: 1.0, currency: 'AED' });
-    gtag('event', 'whatsapp_click', { link_url: a.href, page_path: location.pathname });
+    gtag('event', 'whatsapp_click', { link_url: a.href, page_path: location.pathname, page: location.pathname, src: a.getAttribute('data-src') || ctaSrc(a) });
   }
   // Meta Pixel standard "Contact" event
   if (typeof fbq === 'function') fbq('track', 'Contact', { content_name: 'WhatsApp click', content_category: location.pathname });
@@ -86,9 +105,11 @@ document.addEventListener('click', function (e) {
     for (var i = 0; i < links.length; i++) {
       try {
         var u = new URL(links[i].href);
+        var own = u.searchParams.get('src');
         ['src', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'gclid', 'fbclid', 'landing'].forEach(function (k) {
           if (stored[k]) u.searchParams.set(k, String(stored[k]).slice(0, 150));
         });
+        if (own && /_/.test(own)) { u.searchParams.set('ch', u.searchParams.get('src') || ''); u.searchParams.set('src', own); }
         links[i].href = u.toString();
       } catch (e) {}
     }
