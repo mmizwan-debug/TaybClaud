@@ -26,6 +26,13 @@ Claude uses the tools in his Chrome. Claude never pays, signs up or types passwo
 PLATFORMS (owner, 11 Dec 2026): Instagram @taybmeals + Facebook Page "Tayb meals" (main) and YouTube Shorts (new
 channel). Every approved reel also goes to YouTube Shorts (same day, same slot). TIKTOK IS ON HOLD (owner, 12 Dec
 2026) — don't post, check or remind about TikTok until he says so.
+X + THREADS (owner, 19 Dec 2026: "schedule every day to be active"): X @Taybmeals (https://x.com/Taybmeals) and Threads @taybmeals
+(https://www.threads.com/@taybmeals), both logged in in his Chrome. Own scheduled task, 11:39 AM: 1 short post a day on each, text
+written for each site (not the same text), after his daily OK. Bio on both: "Homestyle Kerala, Tamil & North Indian meals across
+Dubai. New menu every week. WhatsApp +971 58 287 1967" (no AED 5 line). Set up 19 Dec: X interests, photo, banner, website; follows:
+X = Gulf News, Khaleej Times, What's On Dubai, Time Out Dubai, Visit Dubai; Threads = Khaleej Times, Time Out Dubai, Visit Dubai.
+Go slowly: max 2 new follows a day per site, no mass follow/unfollow, no copy-paste replies, no DMs to strangers. Any warning,
+CAPTCHA or identity check = stop on that site and tell him (Facebook flagged the page for "unusual activity" on 18 Dec).
 TOOLS (owner, 12 Dec 2026): he is signing up himself for ElevenLabs (voiceovers in Malayalam/Tamil/Hindi/English)
 and Kling or Google AI Plus (AI video), logged in in his Chrome. Use whichever he is logged in to.
 POMELLI (owner, 15 Dec 2026): Pomelli (Google Labs, the tool behind our pomelli_photoshoot_* photos) is logged in
