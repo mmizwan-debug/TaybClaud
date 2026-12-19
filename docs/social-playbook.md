@@ -686,6 +686,21 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 19 Dec 2026 FACEBOOK LINK LIMIT (important): Business Suite refuses new Facebook posts/reels/comments with a web link: "You've used all 8 of
+  your Facebook links this month. Your limit resets January 1." It offers Meta One (paid) - never buy it, the owner decides. wa.me links are NOT
+  counted and still work. Until 1 Jan: Facebook captions = no taybmeals.com links; keep "Comment MENU" + the wa.me link + "New registration opens
+  soon." and no menu link in the pinned Facebook comment (comments count too). Facebook story "Add link" to menu.html was accepted on 19 Dec.
+  Instagram and YouTube captions keep all 3 links. From January plan the 8 links: best reels only.
+- 19 Dec 2026 SCHEDULED (owner OK, 6:25 PM): Sun 20 = Tayb-W8-Sun-lunch-1 / -eve-1 / -night-1.mp4 on FB + IG + YouTube Shorts (12:30, 5:30,
+  8 PM) + 3 stories FB + IG with the menu link / "See this week's menu" sticker. New captions (hook, follow line, Comment MENU) also put on the
+  Sat 8 PM reel (FB, IG, YouTube) and the Sat 5:30 Short; Sat 5:30 on FB + IG was already live, left as it was.
+  Used 20 Dec: pomelli 1219 sets in Downloads (zip = parotta + salna, (1) = Kerala plate + Amma video call, (2) = 3 roommates on a call, (3) =
+  biryani plate) and pomelli_photoshoot_video_9_16_1219.mp4 + (1).mp4. Left over: 1219 (2) #1, #3, #4. Avoid 1219 (1) #4 (dark specks in rice).
+  Music: Premium-Plate, Snack-Table, Premium-Bite. New Malayalam female voice for Amma: "Lekha - Warm and Lively" YO7RSTmvmPctKSfHh1nh.
+  New end card without the AED 5 line: "Comment MENU" on top, 3 plans, WhatsApp, follow line.
+  TOOLS: Create reel has "Customize post for Facebook and Instagram" = separate captions in one go. On its last step the button says "Share" until
+  you pick Schedule - pick Schedule first. Story link sticker: scroll the preview with JS, then drag the sticker into the clear space.
+  ElevenLabs transcription of its own speech only returns the script, so it does not prove the pronunciation - ask the owner to listen.
 - 19 Dec 2026 (owner asked): followed 10 relevant accounts on each platform (no competitors). Instagram: dubaimalayaliassociation,
   indians_in_dubai, dubai.indians, tamilbuzzdubai, miss.dubai_tamil, whatshalliorder, wheremyfoodat, dishtales.ae,
   expats.in.dubai, uae._malayalies. Facebook (as the Tayb meals Page): Dubai Malayali, Tamil Buzz Dubai, Dubai food,
