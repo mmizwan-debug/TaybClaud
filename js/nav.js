@@ -241,7 +241,7 @@ document.addEventListener('click', function (e) {
     ".freg{position:fixed;right:16px;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:1400;display:flex;align-items:center;gap:6px;opacity:0;transform:translateY(24px) scale(.92);pointer-events:none;transition:opacity .55s cubic-bezier(.2,.8,.2,1),transform .55s cubic-bezier(.2,.8,.2,1)}" +
     ".freg.on{opacity:1;transform:none;pointer-events:auto}.freg.hide{opacity:0;transform:translateY(16px) scale(.96);pointer-events:none}" +
     ".freg a{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:8px;background:var(--color-red,#E11936);color:#fff;font:700 .92rem var(--font-heading,Poppins,sans-serif);padding:13px 18px 13px 16px;border-radius:999px;text-decoration:none;box-shadow:0 10px 28px rgba(225,25,54,.38),0 2px 6px rgba(0,0,0,.18)}" +
-    ".freg a svg{width:18px;height:18px;flex:none}" +
+    ".freg a svg{width:18px;height:18px;flex:none}.freg a{white-space:nowrap}@media(max-width:360px){.freg a{font-size:.85rem;padding:12px 14px}}" +
     ".freg a::after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%);transform:translateX(-120%)}" +
     ".freg.on a::after{animation:fregShine 6s ease-in-out 1.2s infinite}" +
     ".freg a::before{content:'';position:absolute;inset:-2px;border-radius:inherit;box-shadow:0 0 0 0 rgba(225,25,54,.5)}" +
@@ -254,7 +254,7 @@ document.addEventListener('click', function (e) {
     "body.nav-locked .freg{display:none}";
   document.head.appendChild(css);
   var w = document.createElement("div"); w.className = "freg"; w.setAttribute("role", "complementary");
-  w.innerHTML = '<button type="button" aria-label="Hide">&#10005;</button><a href="https://taybmeals.com/register-new" data-freg="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>Register free</a>';
+  w.innerHTML = '<button type="button" aria-label="Hide">&#10005;</button><a href="https://taybmeals.com/register-new" data-freg="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>Register free \u2013 we\u2019ll call you</a>';
   var shown = false, inView = 0;
   function show() {
     if (shown) return; shown = true; document.body.appendChild(w);
