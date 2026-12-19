@@ -15,6 +15,10 @@
     {
       "source": "/menu",
       "destination": "/menu.html"
+    },
+    {
+      "source": "/join",
+      "destination": "/join.html"
     }
   ]
 }

@@ -216,7 +216,7 @@ document.addEventListener('click', function (e) {
 /* Floating "Register free" button: appears near the right thumb after the visitor has spent a while on the page (19 Dec 2026) */
 (function () {
   var WAIT_MS = 20000, SCROLL_SHOW = 0.4, KEY = "tayb-freg-closed";
-  if (/register|checkout|app\.html|whatsapp\.html/.test(location.pathname)) return;
+  if (/register|checkout|app\.html|whatsapp\.html|join/.test(location.pathname)) return;
   try { var c = +localStorage.getItem(KEY); if (c && Date.now() - c < 24 * 3600e3) return; } catch (e) {}
   var css = document.createElement("style");
   css.textContent =
