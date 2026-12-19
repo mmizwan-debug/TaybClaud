@@ -188,6 +188,24 @@
       src="https://www.facebook.com/tr?id=2105430750001737&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
+    <style>
+      /* /join conversion blocks (trust chips, call strip, food tiles) */
+      .jtrust{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:1.1rem;font-size:.9rem;font-weight:600}
+      .jtrust span::before{content:"✓ ";color:var(--color-red,#E11936)}
+      .jcall{padding:1.2rem 0 0}
+      .jcall-in{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;background:var(--color-white,#fff);border:1px solid rgba(225,25,54,.18);border-radius:18px;padding:1rem 1.2rem;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+      .jcall-ic{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(225,25,54,.1);color:var(--color-red,#E11936)}
+      .jcall-ic svg{width:20px;height:20px}
+      .jcall p{flex:1;min-width:200px;margin:0;font-size:1.05rem;line-height:1.4;color:var(--color-dark,#222)}
+      .jcall p strong{color:var(--color-red,#E11936)}
+      .jcall a{font:700 .95rem var(--font-heading);color:var(--color-red,#E11936);text-decoration:none;white-space:nowrap}
+      .jtiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:1.2rem 0 2rem}
+      @media(min-width:900px){.jtiles{grid-template-columns:repeat(4,1fr);gap:18px}}
+      .jt{position:relative;border-radius:18px;overflow:hidden;display:block;aspect-ratio:4/3.2;text-decoration:none}
+      .jt img{width:100%;height:100%;object-fit:cover;transition:transform .5s;margin:0}
+      .jt:hover img{transform:scale(1.05)}
+      .jt span{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .9rem .8rem;color:#fff;font:700 1rem var(--font-heading);background:linear-gradient(transparent,rgba(0,0,0,.65))}
+    </style>
 </head>
 <body>
 
@@ -243,6 +261,7 @@
                     </div>
                     <span class="cta-big-price">Only about <strong>AED 5 a meal</strong> on the 3 times plan &middot; delivery included</span>
                 </div>
+                <div class="jtrust"><span>All across Dubai</span><span>Halal &amp; tayyib</span><span>Cancel anytime</span></div>
                 <figure class="photo-wide"><img src="images/food/kerala-fish-meal-spread.jpg" alt="Kerala meal spread with fish fry, rice, parotta and curries" loading="lazy" decoding="async"><figcaption>Kerala meal style (illustration)</figcaption></figure>
                 <p class="menu-instruction">💡 You can custom-choose your own meals for every day, Monday to Sunday, right at registration — pick a different dish for breakfast, lunch, and dinner each day if you like.</p>
                 <div class="menu-hero-cta-row">
@@ -254,6 +273,15 @@
     <div class="food-carousel-track"><img src="images/gallery/food-01.jpg" alt="Chicken fry with lemon rice" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-02.jpg" alt="Chicken fry and green masala rice" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-03.jpg" alt="Enjoying a Tayb Meals lunch" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-04.jpg" alt="Poori with potato masala" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-05.jpg" alt="Kerala matta rice meals with fish fry and curries — Tayb Meals, Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-06.jpg" alt="Prawn masala side" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-07.jpg" alt="Enjoying prawn masala at the desk" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-08.jpg" alt="Idly, vada, sambar and upma — South Indian breakfast from Tayb Meals, Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-09.jpg" alt="Fried chicken side" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-10.jpg" alt="Protein box with boiled egg" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-11.jpg" alt="Chappathi with chicken curry" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-12.jpg" alt="Chicken biriyani" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-13.jpg" alt="Matta rice with fish fry and curries" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-14.jpg" alt="Egg masala wrap" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-15.jpg" alt="Kothu parotta with onion raita — Tamil-style mess food in Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-16.jpg" alt="Chicken biriyani with ghee rice" width="280" height="350" loading="lazy" decoding="async"></div>
 </div>
         </section>
+
+        <section class="jcall"><div class="container">
+            <div class="jcall-in">
+                <span class="jcall-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+                <p><strong>Register now for free.</strong> One of our agents will connect with you on a call.</p>
+                <a href="https://taybmeals.com/register-new?src=menu_callstrip">Register free →</a>
+            </div>
+        </div></section>
+
 
         <section id="menu-browser" class="bg-white">
             <div class="container">
