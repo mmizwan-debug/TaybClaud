@@ -1624,3 +1624,10 @@ nav a{position:relative}
 .photo-wide img{display:block;margin:0 auto;width:auto;max-width:100%;height:auto;max-height:640px;object-fit:contain;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.1)}
 .photo-wide figcaption{font-size:.85rem;color:var(--color-soft);margin-top:.4rem;text-align:center}
 @media(max-width:600px){.cta-big-btn{flex-basis:100%;font-size:1.05rem;min-height:56px}.photo-strip{gap:.4rem}.photo-strip img{border-radius:10px}}
+
+/* Theme toggle: System / Light / Dark (icon shows the current choice) */
+.theme-toggle .i-auto{display:none}
+:root[data-theme-mode] .theme-toggle .i-moon,:root[data-theme-mode] .theme-toggle .i-sun{display:none}
+:root[data-theme-mode="system"] .theme-toggle .i-auto,:root[data-theme-mode="light"] .theme-toggle .i-sun,:root[data-theme-mode="dark"] .theme-toggle .i-moon{display:block}
+.theme-toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-8px);background:rgba(20,20,20,.88);color:#fff;font:600 .85rem var(--font-heading,Poppins,sans-serif);padding:.5rem .9rem;border-radius:999px;z-index:2000;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.theme-toast.on{opacity:1;transform:translate(-50%,0)}
