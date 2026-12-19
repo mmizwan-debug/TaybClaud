@@ -2571,6 +2571,7 @@ Search tool is a US web index, not Google UAE — rough signal only. taybmeals.c
 - Each run: re-open the last 3 posted replies and check they are still live. If one was removed, hidden, collapsed or flagged, tell the owner, add it here, and stop posting on that site.
 - Live check 12 Dec: Quora 10, 11 and 12 Dec answers live (12 Dec checked right after posting).
 - Owner 18 Dec (forums + Facebook groups, overrides the 16 Dec "registration paused" wording and the task prompt CTA for these replies): never say the form is closed or opens soon. End with "Register now at taybmeals.com – our team calls you to confirm." Facebook communities and groups are OK to use (owner logs in and does the 2FA himself); he still approves each reply.
+- **Owner 19 Dec (permanent): share https://taybmeals.com/join as the website link in forum replies and Facebook group posts (our high-converting landing page).** New last line: "Register now at taybmeals.com/join – our team calls you to confirm." This replaces the 18 Dec CTA link. The link rules above stay (every 2nd post: plain text, not a clickable link). Old posts stay as they are.
 - Owner 17 Dec: we also deliver on Sundays (Sunday add-on). Never write only "Monday to Saturday" — always add the Sunday add-on (e.g. "Monday to Saturday, and Sundays too with the Sunday add-on").
 
 ## 2026-12-12 — Evening
