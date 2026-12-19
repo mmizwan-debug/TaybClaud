@@ -679,6 +679,10 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 19 Dec 2026 (owner asked): followed 10 relevant accounts on each platform (no competitors). Instagram: dubaimalayaliassociation,
+  indians_in_dubai, dubai.indians, tamilbuzzdubai, miss.dubai_tamil, whatshalliorder, wheremyfoodat, dishtales.ae,
+  expats.in.dubai, uae._malayalies. Facebook (as the Tayb meals Page): Dubai Malayali, Tamil Buzz Dubai, Dubai food,
+  Khaleej Times, Gulf News, Time Out Dubai, Asianet Middle East, 89.4 Tamil FM, Hit 96.7 FM, Consulate General of India Dubai.
 - 19 Dec 2026: Rasam Short passed 1,000 views (1,041) -> "paid link" trigger reached; owner told by push. Advice: wait with paid links/boosting until
   the registration form is open. First no-cost step: the YouTube one-off verification (owner, in YouTube Studio) so links in descriptions are clickable.
   Old-price posts: none newly found, nothing hidden today; the 5 Instagram reels of 14-15 Dec listed below still wait for the owner's phone-app archive.
