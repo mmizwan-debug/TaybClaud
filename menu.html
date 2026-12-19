@@ -711,13 +711,14 @@ const TAGGED_MENU = {"Monday":{"Breakfast":[{"code":"B01-M","name":"Idly Set","d
         </svg>
         <span>WhatsApp</span>
     </a>
-    <a href="menu.html" class="sticky-cta-btn sticky-cta-menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 6h16M4 12h16M4 18h10"></path>
+    <a href="https://taybmeals.com/register-new?src=menu_bar" class="sticky-cta-btn sticky-cta-menu" id="stickyRegister" data-freg="1">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 5v14M5 12h14"></path>
         </svg>
-        <span>E-Menu Book</span>
+        <span>Register free</span>
     </a>
 </div>
+<script>document.getElementById("stickyRegister").addEventListener("click",function(){if(typeof gtag==="function")gtag("event","sticky_register_click",{page:location.pathname});if(typeof fbq==="function")fbq("trackCustom","StickyRegisterClick");});</script>
 <script src="js/delivery-zones.js"></script>
 <script src="js/carousel.js"></script>
 <script src="js/nav.js"></script>
