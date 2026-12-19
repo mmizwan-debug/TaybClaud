@@ -3581,6 +3581,10 @@ Ideas for the morning run:
   - X: "Living away from home in Dubai: 1. "Did you eat?" - Amma. 2. "Yes." - you, holding a packet of chips. 😅 #Dubai"
   - Threads: "Flatmates in Dubai: who cooks tonight? / Everyone suddenly has a meeting. 😅 / Who does the cooking in your flat?"
 - 11:39 run: check only, no second set written (see above). Both logged in, no warnings. Nothing live on either site yet; today's drafts still NOT APPROVED as far as this log shows. X: 0 followers, 0 posts, no notifications. Threads: 1 follower, 0 views. New follows: 0.
+- 11:39 run, owner OK in this chat ("yes") with the same texts as above: POSTED both, exact text, opened and confirmed live.
+  - X: https://x.com/Taybmeals/status/2134294070185128071 - POSTED
+  - Threads: https://www.threads.com/@taybmeals/post/DhIihlFjYQo - POSTED
+  - Before posting: X 0 followers, Threads 1 follower, 0 views. New follows today: 0 in this run.
 
 ## 2026-12-19 — Forum reply list
 - POSTED 1 (owner OK in chat, 19 Dec). No more posts today; next Quora post not before 26 Dec.
