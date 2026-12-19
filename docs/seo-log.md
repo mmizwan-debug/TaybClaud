@@ -3592,3 +3592,24 @@ Ideas for the morning run:
 - Facebook "Monthly Mess & Tiffin in dubai": our 18 Dec post is still PENDING ADMIN APPROVAL.
 - Checked and skipped: ExpatWoman (rules ban company advertising and promo links — **do not post there**), dubaiforums.com (front page and latest list: mostly service ads, no food / salary question seen), expatexchange.com thread 3380519 (12 years old), Quora 17,000 / 26,500 AED questions (high salary / family). expat.com + expatforum.com banned by rule. Reddit can't be opened from here.
 - 2026-12-19 12:15 Dubai: homepage https://taybmeals.com/ ✅ "Indexing requested" in GSC (new title/description/H1, commit 9c5b749).
+
+## 2026-12-19 — GBP daily
+(Audit ~13:20 Dubai time. Look only: profile is ON HOLD, owner 19 Dec.)
+- **Status:** Verified ✅. Not suspended. Not public yet (see below). Review still pending.
+- **KPIs (GBP Performance, Jul–Dec 2026) vs 18 Dec:** views 15 (was 11) · interactions 1 (same: website clicks 1, calls 0, chat clicks 0, bookings 0, menu 0) · searches "<50" (same) · top search terms: not visible.
+- **Reviews: 3, rating 5.0 (was 0).** (Performance still counts 2.)
+  - Sujithlal P R, 5★, no text, ~09:20 today — **no reply yet**. Draft for the owner (NOT posted): "Thank you, Sujithlal, for the 5 stars! We are happy to have your support. – Team Tayb Meals"
+  - Senthil kumar, 5★, 18 Dec: "Excellent quality of fresh food and delivery on time" — already replied.
+  - Arshiya Samsun, 5★, 18 Dec: "Keep it up!" — already replied.
+- **Photos:** 43 + cover + logo in the manager (18 Dec log said 44; reason for the difference not visible). No "pending" or "Not approved" label on any. Public live count: not visible.
+- **Edit profile:** name, category (Meal Delivery), description (170/290/390 + VAT), phone 052 598 0829, website, menu link, hours OK.
+- **Issues:**
+  - ⏳ Service area (20 areas): still "taking a little longer to review, may take up to seven days". Live now: Dubai only.
+  - ❌ WhatsApp chat: message changed. Now "Your messaging options were updated by Google"; wa.me/971582871967 is shown under PREVIOUS and no current chat link is listed, so Google seems to have removed it. The "OK" button was not clicked.
+  - ❌ Still NOT APPROVED: payments list, "Has no-contact delivery". "Offers delivery" now shows under both CURRENT (live) and NOT APPROVED.
+  - Social profiles: empty.
+- **Public visibility (google.ae, owner's Chrome, logged in, Dubai International City, so rough):** website #1 for "Tayb Meals" and "tayb meals dubai". Our knowledge panel does NOT show: no side panel for "Tayb Meals", and "tayb meals dubai" shows another business, "Monthly Mess Dubai" (Al Quoz, 4.6, 5 reviews).
+- **Map box:** "mess near me" — not in top 3 (Deli Bite, Divine, Erode Amman Mess). "tiffin service near me" — not in top 3 (Deli Bite, Divine, Lajawab rasoi). "monthly mess near me" — no map box seen in the part checked; the AI Overview names Tayb Meals with the correct prices 170/290/390 + VAT.
+- **Changed:** no change (hold).
+- **Review-finished reminder:** not sent (service area pending, profile not public).
+- **Next run:** recheck service area, chat, knowledge panel, and if the new review has a reply.
