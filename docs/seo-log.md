@@ -3571,3 +3571,4 @@ Ideas for the morning run:
 - While anything is pending or in review, or the profile is not public yet: look and log only. No edits, hours, WhatsApp link, photos or posts, and no re-submitting "Not approved" items.
 - When the review is finished: still change nothing. Push the owner once: review finished, what is "Not approved" or needs fixing, and ask if daily improvements can start again. Log that you asked; don't ask every day.
 - Start edits again only after a note here or in docs/listing-status.md says the owner lifted the hold. Later, if a new review is pending, stop and wait again.
+- Owner (19 Dec): the task "Tayb Google reviews: check and reply (daily)" is PAUSED. The daily GBP audit (look only) must remind him once to resume it when the profile is fully approved (nothing pending + public). See "Reminder to send" in docs/listing-status.md and write the date there after sending.

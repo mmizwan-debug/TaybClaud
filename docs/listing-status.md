@@ -17,5 +17,9 @@ Note (2026-11-25): owner screenshot shows taybmeals.com ranking first on Google 
 ## Google profile: ON HOLD (owner, 2026-12-19)
 Do NOT change anything in the Google Business Profile for now, including hours and the WhatsApp link. It is verified but not public yet, and earlier edits are waiting for review. Looking is fine; editing is not, until the owner says so. Do not ask the owner about hours or the WhatsApp link during the hold.
 
+## Reminder to send when the Google review is finished
+The owner paused the scheduled task "Tayb Google reviews: check and reply (daily)" on 2026-12-19. When nothing is pending and the Google profile shows publicly, push the owner once: "Google profile is fully approved. Do you want to resume the Google reviews task and the daily improvements?" Write the date here after sending. Do not resume anything without his OK.
+- Reminder sent: not yet
+
 ## Questions waiting for the owner
 - None now. Later: change the Bing phone to +971 58 287 1967 after Bing goes live (not before). Google and Apple stay on 052 598 0829 (owner decision, matches the licence).
