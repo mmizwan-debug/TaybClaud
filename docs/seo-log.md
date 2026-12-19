@@ -3565,3 +3565,9 @@ Ideas for the morning run:
 
 ## 2026-12-19 — Owner instruction: Google Business Profile ON HOLD
 - Owner (19 Dec): the profile is verified but not public yet and is waiting for review. Do NOT change anything in it for now, including hours and the WhatsApp link. Daily GBP audit = read only (no edits, photos or posts) until the owner lifts the hold. This overrides the "improve / replace a rejected item" step.
+
+## 2026-12-19 — Owner instruction (permanent): Google Business Profile — wait for Google's review
+- Owner (19 Dec): if any review is pending, wait. Don't change anything automatically. This overrides step 3 ("IMPROVE") of the daily GBP task.
+- While anything is pending or in review, or the profile is not public yet: look and log only. No edits, hours, WhatsApp link, photos or posts, and no re-submitting "Not approved" items.
+- When the review is finished: still change nothing. Push the owner once: review finished, what is "Not approved" or needs fixing, and ask if daily improvements can start again. Log that you asked; don't ask every day.
+- Start edits again only after a note here or in docs/listing-status.md says the owner lifted the hold. Later, if a new review is pending, stop and wait again.
