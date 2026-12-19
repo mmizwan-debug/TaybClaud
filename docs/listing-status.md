@@ -14,8 +14,9 @@ Reminder cycle: tracking since 2026-10-22; gentle reminder sent 2026-10-29; 2026
 
 Note (2026-11-25): owner screenshot shows taybmeals.com ranking first on Google for "tayb meals", with sitelinks (Tamil Mess, Kerala Mess, Al Furjan...). The website is indexed. That is ordinary search, not a Google Business Profile / Maps listing. The check's search tool did not return taybmeals.com and Google is blocked from the cloud sandbox, so "not found" means "not seen by the check", not proof it is absent.
 
+## Google profile: ON HOLD (owner, 2026-12-19)
+Do NOT change anything in the Google Business Profile for now, including hours and the WhatsApp link. It is verified but not public yet, and earlier edits are waiting for review. Looking is fine; editing is not, until the owner says so. Do not ask the owner about hours or the WhatsApp link during the hold.
+
 ## Questions waiting for the owner
-- Google hours: the profile says Mon–Sat 06:30–21:00, Sun 09:00–14:00; the website footer says Mon–Sat 7–9, Sun 11–2. Which is right?
-- Google WhatsApp chat: wa.me/971582871967 was "Not approved" in the 18 Dec audit. Please check it in the profile and submit it again if it is still refused.
 - Phone number: the site uses only +971 58 287 1967. Please make sure Apple uses it, and change Bing to it after Bing goes live (not before). Google stays on 052 598 0829 (owner OK, matches the licence).
-- Listing kit: docs/listing-kit.md still has the old prices (199/359/459). The current prices are AED 170/290/390 + VAT. OK to update the kit? Until then, do not copy prices from it.
+- Listing kit: the long description still says refunds are "within 48 hours", but the website says unused meals are refunded at the plan end date. OK to change the kit to match?
