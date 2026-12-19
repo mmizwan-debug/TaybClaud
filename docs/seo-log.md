@@ -3706,3 +3706,10 @@ Ideas for the morning run:
 1. "+ VAT" is still missing in a few places: "AED 170 a month" on mess-in-jlt and mess-in-silicon-oasis, and the Sunday add-on row ("AED 30/month … AED 50/month") on the area pages. Small text fix.
 2. Bachelor page: 256 impr, 0 clicks, position 4.3 → 8.5. See which queries it shows for and add links / a better description (no H1 change).
 3. blog-is-3000-aed: 1,092 impr at position 3.7 but 2 clicks — try a clearer title.
+
+## 2026-12-19 — Fixes after the GSC + GA run (owner live: "You can fix all the problems")
+- **"+ VAT" was missing** on the Sunday add-on (about 60 pages + home, join, app, llms files) and on "AED 170 a month" (JLT, Silicon Oasis, DIC, International City, bachelor page JSON-LD). Now "AED 30 + VAT / AED 50 + VAT" and "AED 170 + VAT". register-new.html not touched (owner's form code; it still says "+AED 30 / +AED 50" without VAT).
+- Bachelor page: meta / og / twitter description rewritten (food to your room, about AED 5 a meal on the 3 times plan, delivery included; "no bulk discounts" and "Cancel anytime" removed from metas). Why position fell 4.3 → 8.5: it now also shows for broad words ("mess near me" pos 10, "monthly mess near me" 9.4) where the homepage ranks higher; not a technical problem. H1 and title unchanged.
+- AED 3,000 post: title → "Is AED 3,000 a Good Salary in Dubai? Real 2026 Monthly Budget"; description now gives the real numbers; new FAQ "Is AED 3,500 a good salary in Dubai?" (visible + JSON-LD; GSC 12 impr pos 5.9); broken sentence fixed. H1 unchanged.
+- Bing: Webmaster Tools is signed out in Chrome, so no manual submit. IndexNow (tells Bing) ran successfully for the push with DIFC, WTC and Business Bay.
+- Indexing: the 10 requests for today are used. Tomorrow first: monthly-mess-for-bachelors-dubai, blog-is-3000-aed-salary-enough-dubai, mess-in-deira, mess-in-jlt, mess-in-silicon-oasis. Morning ideas 1–3 above are done.
