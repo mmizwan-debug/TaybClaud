@@ -26,6 +26,7 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-TC0PL992N7');
+      gtag('config', 'AW-18529136473');
     </script>
 
     <!-- Meta Pixel Code -->
@@ -384,6 +385,7 @@ details[open] summary::after{content:"\2212"}
     var ev=e.target.closest("[data-ev]");
     if(ev&&window.fbq){try{fbq("trackCustom","App_"+ev.dataset.ev)}catch(x){}}
     if(ev&&window.gtag){try{gtag("event","app_"+ev.dataset.ev.toLowerCase())}catch(x){}}
+    if(ev&&ev.dataset.ev==="Sales"&&window.gtag){try{gtag("event","conversion",{send_to:"AW-18529136473/GkhACMrgz6cdENnesINF",value:1.0,currency:"AED"});gtag("event","whatsapp_click",{link_url:ev.href,page_path:location.pathname})}catch(x){}}
   });
   document.getElementById("back").addEventListener("click",function(){
     if(history.length>1&&history.state&&history.state.v){history.back()}else{show("home",false)}
