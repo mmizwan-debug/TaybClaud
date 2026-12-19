@@ -3591,3 +3591,4 @@ Ideas for the morning run:
 - Live check 19 Dec (Chrome): Quora 10, 11 and 12 Dec answers all live.
 - Facebook "Monthly Mess & Tiffin in dubai": our 18 Dec post is still PENDING ADMIN APPROVAL.
 - Checked and skipped: ExpatWoman (rules ban company advertising and promo links — **do not post there**), dubaiforums.com (front page and latest list: mostly service ads, no food / salary question seen), expatexchange.com thread 3380519 (12 years old), Quora 17,000 / 26,500 AED questions (high salary / family). expat.com + expatforum.com banned by rule. Reddit can't be opened from here.
+- 2026-12-19 12:15 Dubai: homepage https://taybmeals.com/ ✅ "Indexing requested" in GSC (new title/description/H1, commit 9c5b749).
