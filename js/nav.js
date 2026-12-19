@@ -212,3 +212,46 @@ document.addEventListener('click', function (e) {
   window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); dp = e; setTimeout(function () { show("Add Tayb Meals to your home screen for quick ordering.", true); }, 8000); });
   if (ios) setTimeout(function () { show("Add Tayb Meals to your home screen: tap Share, then &ldquo;Add to Home Screen&rdquo;.", false); }, 10000);
 })();
+
+/* Floating "Register free" button: appears near the right thumb after the visitor has spent a while on the page (19 Dec 2026) */
+(function () {
+  var WAIT_MS = 20000, SCROLL_SHOW = 0.4, KEY = "tayb-freg-closed";
+  if (/register|checkout|app\.html|whatsapp\.html/.test(location.pathname)) return;
+  try { var c = +localStorage.getItem(KEY); if (c && Date.now() - c < 24 * 3600e3) return; } catch (e) {}
+  var css = document.createElement("style");
+  css.textContent =
+    ".freg{position:fixed;right:16px;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:1400;display:flex;align-items:center;gap:6px;opacity:0;transform:translateY(24px) scale(.92);pointer-events:none;transition:opacity .55s cubic-bezier(.2,.8,.2,1),transform .55s cubic-bezier(.2,.8,.2,1)}" +
+    ".freg.on{opacity:1;transform:none;pointer-events:auto}.freg.hide{opacity:0;transform:translateY(16px) scale(.96);pointer-events:none}" +
+    ".freg a{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:8px;background:var(--color-red,#E11936);color:#fff;font:700 .92rem var(--font-heading,Poppins,sans-serif);padding:13px 18px 13px 16px;border-radius:999px;text-decoration:none;box-shadow:0 10px 28px rgba(225,25,54,.38),0 2px 6px rgba(0,0,0,.18)}" +
+    ".freg a svg{width:18px;height:18px;flex:none}" +
+    ".freg a::after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%);transform:translateX(-120%)}" +
+    ".freg.on a::after{animation:fregShine 6s ease-in-out 1.2s infinite}" +
+    ".freg a::before{content:'';position:absolute;inset:-2px;border-radius:inherit;box-shadow:0 0 0 0 rgba(225,25,54,.5)}" +
+    ".freg.on a::before{animation:fregRing 2.2s ease-out .6s 2}" +
+    ".freg button{width:26px;height:26px;border-radius:50%;border:0;background:rgba(20,20,20,.72);color:#fff;font-size:13px;line-height:26px;cursor:pointer;padding:0;backdrop-filter:blur(6px)}" +
+    "@keyframes fregShine{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}" +
+    "@keyframes fregRing{0%{box-shadow:0 0 0 0 rgba(225,25,54,.45)}100%{box-shadow:0 0 0 16px rgba(225,25,54,0)}}" +
+    "@media (min-width:769px){.freg{right:24px;bottom:84px}}" +
+    "@media (prefers-reduced-motion:reduce){.freg,.freg.on a::after,.freg.on a::before{transition:none;animation:none}}" +
+    "body.nav-locked .freg{display:none}";
+  document.head.appendChild(css);
+  var w = document.createElement("div"); w.className = "freg"; w.setAttribute("role", "complementary");
+  w.innerHTML = '<button type="button" aria-label="Hide">&#10005;</button><a href="https://taybmeals.com/register-new" data-freg="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>Register free</a>';
+  var shown = false, inView = 0;
+  function show() {
+    if (shown) return; shown = true; document.body.appendChild(w);
+    requestAnimationFrame(function () { requestAnimationFrame(function () { w.classList.add("on"); upd(); }); });
+    if (typeof gtag === "function") gtag("event", "floating_register_shown", { page: location.pathname });
+  }
+  function upd() { w.classList.toggle("hide", inView > 0); }
+  setTimeout(show, WAIT_MS);
+  window.addEventListener("scroll", function () {
+    var h = document.documentElement; if (!shown && (h.scrollTop + innerHeight) / h.scrollHeight > SCROLL_SHOW && h.scrollTop > 600) show();
+  }, { passive: true });
+  if ("IntersectionObserver" in window) {   // step aside while another Register button is on screen
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { inView += e.isIntersecting ? 1 : (e.target._seen ? -1 : 0); e.target._seen = e.isIntersecting; }); inView = Math.max(0, inView); if (shown) upd(); });
+    document.querySelectorAll('a[href*="/register-new"]:not([data-freg])').forEach(function (a) { io.observe(a); });
+  }
+  w.querySelector("button").onclick = function () { w.classList.remove("on"); try { localStorage.setItem(KEY, Date.now()); } catch (e) {} if (typeof gtag === "function") gtag("event", "floating_register_closed"); setTimeout(function () { w.remove(); }, 600); };
+  w.querySelector("a").addEventListener("click", function () { if (typeof gtag === "function") gtag("event", "floating_register_click", { page: location.pathname }); if (typeof fbq === "function") fbq("trackCustom", "FloatingRegisterClick"); });
+})();
