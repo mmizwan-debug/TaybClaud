@@ -345,7 +345,7 @@ function track(ev,params){
   if(!ai && /chatgpt|openai|perplexity|claude|gemini|copilot|grok|deepseek/.test(us)) ai=us.replace(/\.com.*/,'');
   if(!s.attr){
     var a={landing:location.pathname+location.search, at:new Date().toISOString(), ref:host||''};
-    ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid','fbclid','ttclid','msclkid'].forEach(function(k){ var v=q.get(k); if(v) a[k]=v.slice(0,200); });
+    ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid','fbclid','ttclid','msclkid','ch','plan','landing'].forEach(function(k){ var v=q.get(k); if(v) a[k]=v.slice(0,200); });
     if(ai){ a.ai=ai; if(!srcParam) s.src='ai:'+ai; }
     s.attr=a;
   }
