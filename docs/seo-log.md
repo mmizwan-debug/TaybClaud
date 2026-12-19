@@ -3637,3 +3637,11 @@ Ideas for the morning run:
 - E-Menu page ONLY: sticky "E-Menu Book" button → "Register free" (owner request); WhatsApp sticky kept. New events sticky_register_click (GA4) + StickyRegisterClick (Meta). Every other page keeps the E-Menu Book sticky button.
 - Not changed: titles, metas, H1, H2s, text, FAQ, JSON-LD, canonical, 20-second Register pop-up. Live check: GA4 + Ads + Meta fire; WhatsApp clicks send Ads conversion + whatsapp_click + Meta Contact.
 - Watch 14 days (to 2 Jan): GSC clicks/position for menu, Deira, Bur Dubai; GA whatsapp_click per page. Baseline 28d to 17 Dec: menu 54 clicks/2,021 impr/pos 6.1, 650 WhatsApp clicks; Deira 108/1,607/6.2, 38 WA; Bur Dubai 67/957/5.9. If clicks hold, roll out to other area pages. Undo = revert 08f5768 and 83eb03f.
+
+## 2026-12-19 — /join blocks on every page + theme button (owner: "update every pages")
+- 159ddf1: trust chips + call strip + food tiles on all 51 other area pages; chips + call strip on North Indian, Delivery timings, Bachelors, Price, Staff. app.html: Google Ads tag (AW-18529136473) + Ads conversion/whatsapp_click on the Sales WhatsApp buttons only (support clicks not counted).
+- 655a2fd: chips + call strip on Kerala, Tamil, construction; call strip near the end only on blogs, blog.html, save-money x4, calculator, about, eat-together. Owner: Kerala/Tamil dip is the normal monthly pattern (new subs weeks 1-2, slower from week 3, picks up last week).
+- 3c17665: E-Menu page Register buttons say "Register free" + "One of our agents will call you" (owner).
+- 2a3e34d: theme button cycles System / Light / Dark (default follows the device; choice remembered; small "Theme: ..." note on tap).
+- Unchanged on all pages: titles, metas, H1, H2s, FAQ, JSON-LD, canonical, robots, E-Menu Book + WhatsApp sticky (Register free only on menu.html), 20-second pop-up. Scripted check on all 83 changed pages + live check of 15 pages: tags (GA4, Ads, Meta) present, WhatsApp clicks fire conversion + whatsapp_click + Meta Contact.
+- Watch: GSC + GA weekly; undo = revert the commits above.
