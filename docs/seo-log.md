@@ -3631,3 +3631,9 @@ Ideas for the morning run:
 - Live check (Chrome): new post, home, blog, staff page, save-money, delivery-timings, sitemap, llms.txt and register-new all load (200), changes visible, buttons present.
 - Indexing requested: none — new post got "Quota exceeded". GSC task / tomorrow: request blog-staff-meals-cost-small-company-dubai.html first.
 - Next idea: "helping a lonely friend" post Wed 23 Dec (check support lines that day); next affordability post on or after Sat 26 Dec ("Cheap and healthy eating in Dubai", or a Malayalam / Tamil / Hindi version of the AED 3,000 post).
+
+## 2026-12-19 — /join blocks on E-Menu, Deira, Bur Dubai (owner said "update it right now")
+- Live in 83eb03f + 08f5768. Added only: trust chips under the top buttons, "Register free, our agent will call you" strip after the hero (menu, Deira, Bur Dubai); "Choose your food" tiles (no new heading) under the food list on Deira + Bur Dubai.
+- E-Menu page ONLY: sticky "E-Menu Book" button → "Register free" (owner request); WhatsApp sticky kept. New events sticky_register_click (GA4) + StickyRegisterClick (Meta). Every other page keeps the E-Menu Book sticky button.
+- Not changed: titles, metas, H1, H2s, text, FAQ, JSON-LD, canonical, 20-second Register pop-up. Live check: GA4 + Ads + Meta fire; WhatsApp clicks send Ads conversion + whatsapp_click + Meta Contact.
+- Watch 14 days (to 2 Jan): GSC clicks/position for menu, Deira, Bur Dubai; GA whatsapp_click per page. Baseline 28d to 17 Dec: menu 54 clicks/2,021 impr/pos 6.1, 650 WhatsApp clicks; Deira 108/1,607/6.2, 38 WA; Bur Dubai 67/957/5.9. If clicks hold, roll out to other area pages. Undo = revert 08f5768 and 83eb03f.
