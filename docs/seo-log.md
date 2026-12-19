@@ -3572,3 +3572,10 @@ Ideas for the morning run:
 - When the review is finished: still change nothing. Push the owner once: review finished, what is "Not approved" or needs fixing, and ask if daily improvements can start again. Log that you asked; don't ask every day.
 - Start edits again only after a note here or in docs/listing-status.md says the owner lifted the hold. Later, if a new review is pending, stop and wait again.
 - Owner (19 Dec): the task "Tayb Google reviews: check and reply (daily)" is PAUSED. The daily GBP audit (look only) must remind him once to resume it when the profile is fully approved (nothing pending + public). See "Reminder to send" in docs/listing-status.md and write the date there after sending.
+
+## 2026-12-19 - X + Threads
+- Set up (owner asked): X @Taybmeals - logo, food banner, bio, location, website; topics pinned: Food & Drink, Cricket, Travel, Career, Personal Finance, Movies & TV. Threads @taybmeals - bio. Bio has NO "AED 5" line (owner rule 18 Dec).
+- Follows: X 5 (Visit Dubai, Time Out Dubai, What's On Dubai, Khaleej Times, Gulf News); Threads 3 (Khaleej Times, Time Out Dubai, Visit Dubai). No warnings. No more follows today.
+- First drafts given to the owner in the forum chat, waiting for his OK (status: NOT APPROVED yet). The 19 Dec 11:39 run must NOT write or post a second set for today.
+  - X: "Living away from home in Dubai: 1. "Did you eat?" - Amma. 2. "Yes." - you, holding a packet of chips. 😅 #Dubai"
+  - Threads: "Flatmates in Dubai: who cooks tonight? / Everyone suddenly has a meeting. 😅 / Who does the cooking in your flat?"
