@@ -3805,3 +3805,7 @@ Ideas for the morning run:
 - **21 Dec morning run (7:33 AM): request indexing for https://taybmeals.com/tiffin-service-dubai.html FIRST, before any other URL** (counts in the max 3). If quota is still exceeded, the 7:47 PM Search Console task does it first. Log "Indexing requested", then stop asking.
 - Chrome note: the earlier sign-in page was an incognito window. The owner's normal Chrome is signed in.
 - Facebook block follow-up 20 Dec (afternoon): owner chatted with Meta support (Meta Pro Team, agent Celine; case ref 1556904839953835; email subject "Disabled or restricted asset | Case: 1556904839953835"). Owner sent screenshots by email from hello@taybmeals.com. Celine's answer: the selfie must be clear and match the earlier verification; at ~11:01 UTC she said the system sees too many submissions and should "cool down" for a while, then try again. Owner tried again: same loop. Not cleared. **Do not retry the selfie for some hours; no Facebook posts/comments/joins until cleared.** Reply no. 1 (above) stays approved, ready to post when the owner says the block is gone.
+
+## 2026-12-20 - X light activity
+- Not done: this run had no Claude in Chrome tools (cloud run, no access to the owner's computer). 0 likes, 0 comments, 0 follows, notifications not checked. No X warning seen (X was not opened).
+- Fix for next runs: open the task in the Claude desktop app on the computer with Chrome and turn on "Require this computer".
