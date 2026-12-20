@@ -3750,3 +3750,4 @@ Ideas for the morning run:
   - X: "Sunday in Dubai: / 10 AM: "Today I'll cook for the whole week." / 4 PM: Laundry done. Cooking? No. / 9 PM: "Okay, next Sunday." 😅 / #Dubai"
   - Threads: "Sunday call home: "Just 5 minutes." / One hour later, you know the news of the whole street. 😄 / Who do you call first on your day off?"
   - Reply to the Threads comment (who folds first and opens the delivery app?): "Haha, so true. Usually the hungriest one folds first 😄"
+- **aiwa.ae (20 Dec, owner finished the last step):** free listing SUBMITTED (FreeListingId 711179), email verified by the owner, status "in the approval process". Category Catering Services, keywords meal + tiffin service, website https://taybmeals.com. Next runs: check that the listing is live on aiwa.ae and shows the website link; if not after ~5 days, write to support@aiwa.ae.
