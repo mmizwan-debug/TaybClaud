@@ -552,7 +552,31 @@ Trend list (facts only, with sources):
 - Heads-up for the week after (24 Dec): King (Hindi), Athimanoharam (Malayalam), Thagappan (Tamil) release in UAE — tbreak 29 Nov 2026 / The National 2 Dec 2026: https://tbreak.com/uae-cinema-releases-december-2026/ . "Movie night + dinner" idea only — no titles on images, no posters, no actor names/photos.
 Music this week: NOT Spice-Rush-1/2 (owner disliked, 15 Dec). Use Homely-Tadka-1 / Homely-Hook-2 (tabla-flute) or new tracks.
 
+## Dubai audience first (owner, 20 Dec 2026: "83% of viewers are from India. That's not our target audience ... fix it")
+WHAT WE KNOW: the problem is seen on YouTube only. Rasam Short: India 82.9%, UAE 3.0%. Followers: Instagram 92.4% UAE (Dubai 82.1%),
+Facebook 94% UAE (Dubai 80.2%). That is followers; the country of Instagram/Facebook reel VIEWERS is not checked. Other Shorts: no country data yet.
+WHY: YouTube says channel location settings are not used for recommendations; it goes by what people watch
+(https://support.google.com/youtube/answer/141805?hl=en). No organic "show only in UAE" setting was found. Likely reason (our reading, not proven):
+Tamil/Malayalam food and weather topics please many more people in India than in Dubai. Never use a VPN, bought views or country blocking tricks.
+RULES FOR EVERY STUDIO RUN
+1. Instagram + Facebook come first (Dubai followers). YouTube is an extra copy: never make a reel just for YouTube, never call a post a WIN on
+   YouTube views alone.
+2. Topic test before building: "Would someone in Chennai or Kochi care as much as someone in Deira?" If yes, change the topic. Use Dubai-only life:
+   metro, Deira / Karama / Al Quoz / Al Nahda / JLT (only areas we deliver to), bed space, salary day, rent, DSF, Friday off, calls home from Dubai.
+   Own language stays, the SITUATION must be Dubai.
+3. First 2 seconds: say and show "Dubai" or an area name. Name one area in the title, e.g. "Deira roommates, who's cooking tonight?"
+   Rotate areas; same area not twice in a week.
+4. Instagram: add the location (area or Dubai) if the composer offers it, name the area in the caption, max 5 specific hashtags (Instagram's limit,
+   reported by https://webleveling.com/blog/instagram-hashtags-for-local-business/, 2 Sep 2026). Location and area names are advice, no proven numbers.
+5. YouTube upload > Show more: set Video location = Dubai and Video language = the voice language (both were empty on the 20 Dec Short that was checked).
+   This helps people who search or browse by place (https://support.google.com/youtube/answer/7638112); it is not proven to change recommendations.
+6. Collab posts with Dubai community pages (Malayali / Tamil / Indians in Dubai): suggest 1 page a week to the owner; he approves before any message.
+AUDIT: every day write the UAE % of each Short that has country data, and UAE views = views x UAE %. Goal: UAE share 10% within 2 weeks (our own target).
+If still under 10% on 3 Jan 2027, tell the owner and keep YouTube as a plain copy with no extra work. Certain Dubai-only reach = paid ads with
+location set to Dubai (owner decides and pays).
+
 ## Decisions for the studio (from the daily audit)
+ALSO APPLY "Dubai audience first" (the section above) to every post.
 Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if not working, research and improve every
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
@@ -603,8 +627,8 @@ Stories: 3 FB + 3 IG live from 19 Dec. IG viewers show "--", FB 0 (FB story insi
 NORTH STAR: followers FB 116 (+1), IG 419 (+1), YouTube 10 (+1). Views 12-18 Dec vs 5-11 Dec, summed from Meta's daily graphs: FB 1,280 vs 227
 (5.6x), IG 2,399 vs 1,465 (+64%). IG recovered from 194 (17 Dec) to 392 (18 Dec). YouTube 1,547 views in 48 h. Meta's 30-day view still shows
 FB -99% and IG -94.5%, the same Oct-Nov gap as before (reason not known), not a new drop. IG 30 days: 15 follows, 22 unfollows.
-WHO WATCHES (Rasam Short): India 82.9%, Sri Lanka 3.2%, UAE 3.0%; 94% on phones; 99% new viewers. Other Shorts and IG/FB audience
-  country not read: Chrome stopped responding about 9:40 AM. Read them tomorrow (YouTube Studio > video > Audience; Business Suite > Insights > Audience).
+WHO WATCHES (Rasam Short): India 82.9%, Sri Lanka 3.2%, UAE 3.0%; 94% on phones; 99% new viewers. Checked later on 20 Dec: followers IG 92.4% UAE,
+  FB 94% UAE; other Shorts have no country data yet. See "Dubai audience first".
 Baseline (median, 13-19 Dec, IG+FB): all posts 163; reels 180; photos/carousels 41. YouTube Short 37 (outliers 1,064, 792, 456, 313).
 - Working: all 3 Sat reels reached 132-136 people on IG (Fri: 35-110); a dated or relatable moment in the first line; 10-12 s length; the group chat
   lifted the 5:30 slot from 59 or less to 163.
