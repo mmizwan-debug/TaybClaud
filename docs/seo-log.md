@@ -3742,7 +3742,11 @@ Ideas for the morning run:
 
 ## 2026-12-20 - X + Threads
 - Check: both logged in, 19 Dec posts still live, no warnings. X: 0 followers, 3 views, 0 replies. Threads: 2 followers (was 1), 26 views, 1 reply. New follows: 0.
-- Drafts sent to the owner, status: NOT APPROVED yet (nothing posted). Text only.
+- Owner OK in chat ("ok do all"): all 3 POSTED, exact text, text only.
+  - X link: https://x.com/Taybmeals/status/2134555339853107214
+  - Threads link: https://www.threads.com/@taybmeals/post/DhKZQJSjYme
+  - Comment replied to: https://www.threads.com/@emil23x/post/DhKJfwXDTyB
+  - X notice right after posting ("Unlock more on X"): new account, X wants to be sure a human is behind it; until then posts may not show in search/trends and DMs to non-followers are filtered. Not a block. Nothing clicked, X stopped for today. Owner told: use X himself a little (scroll, like, reply).
   - X: "Sunday in Dubai: / 10 AM: "Today I'll cook for the whole week." / 4 PM: Laundry done. Cooking? No. / 9 PM: "Okay, next Sunday." 😅 / #Dubai"
   - Threads: "Sunday call home: "Just 5 minutes." / One hour later, you know the news of the whole street. 😄 / Who do you call first on your day off?"
   - Reply to the Threads comment (who folds first and opens the delivery app?): "Haha, so true. Usually the hungriest one folds first 😄"
