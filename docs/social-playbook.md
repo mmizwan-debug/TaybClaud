@@ -572,8 +572,8 @@ RULES FOR EVERY STUDIO RUN
    This helps people who search or browse by place (https://support.google.com/youtube/answer/7638112); it is not proven to change recommendations.
 6. Collab posts with Dubai community pages (Malayali / Tamil / Indians in Dubai): suggest 1 page a week to the owner; he approves before any message.
 AUDIT: every day write the UAE % of each Short that has country data, and UAE views = views x UAE %. Goal: UAE share 10% within 2 weeks (our own target).
-If still under 10% on 3 Jan 2027, tell the owner and keep YouTube as a plain copy with no extra work. Certain Dubai-only reach = paid ads with
-location set to Dubai (owner decides and pays).
+If still under 10% on 3 Jan 2027, tell the owner and keep YouTube as a plain copy with no extra work. NO PAID THINGS (owner, 20 Dec 2026:
+"don't do any paid things"): no ads, boosting or paid links, and don't suggest them, until he asks. This also pauses "PAID LINK OPTIONS" below.
 
 ## Decisions for the studio (from the daily audit)
 ALSO APPLY "Dubai audience first" (the section above) to every post.
@@ -752,6 +752,9 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 20 Dec 2026 YOUTUBE LOCATION + LANGUAGE (owner OK): all 16 public and scheduled Shorts (16-21 Dec) now have Video location = Dubai and their Video
+  language: Malayalam 5, Tamil 3, Hindi 3, English 5. Private Shorts not changed. Every new upload must set both (Show more > Language / Location).
+  How: open video > Show more, type "Dubai" with the keyboard, pick plain "Dubai" from the list, choose the language, Save. Compare UAE % before/after.
 - 20 Dec 2026 SOUND BUG (owner found it: "voice is going silent in between"): Tayb-W8-Sat-eve-1/-2/-3.mp4 (flat group chat part 1, live on FB, IG and
   YouTube p9oqwJScSds) had only 4.8 s of real sound in a 9.5 s video: the ffmpeg adelay/sidechain filter chain left a hole from 3.0 to 7.8 s, so the voice
   played at the wrong time. ffprobe duration and volume checks did NOT show it. Today's Sun reels are clean. Many older reels have tiny 0.1 s skips.
