@@ -16,6 +16,7 @@ Templates (replace {{NAME}} with First name)
 - review-email-1.html  subject: "A quick favour, {{NAME}}?"
 - review-email-2-reminder.html  subject: "Re: A quick favour, {{NAME}}?"
 Design v3 from 20 Dec 2026 (owner approved): short, plain, no images, so send with NO attachments.
+Button note: Gmail removes the shorthand "background" style. Use background-color (done in v3) and keep the plain link line under the button.
 v1 = first 30 emails (18 Dec), v2 = 60 emails (19 and 20 Dec), v3 = from row 92 on, and all reminders.
 Email proof records for taybmeals.com (DNS is on Vercel): SPF, DMARC (p=none) and DKIM (google._domainkey) all added 20 Dec 2026; DKIM turned on in Google Admin the same day. If DKIM ever goes missing, do not send.
 Review link: https://g.page/r/CUAOwy4aEPlqEAE/review
