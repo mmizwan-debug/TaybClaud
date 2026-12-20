@@ -3739,3 +3739,10 @@ Ideas for the morning run:
   - salarysouq.com: price correction EMAILED to contact@salarysouq.com from hello@taybmeals.com (new prices, 7-day total AED 357 with VAT, no Starter Plan, no Arabian Ranches, asked for a link to the price page). Closed; next runs: check if the article is updated.
   - aiwa.ae: the no-cost form is https://aiwa.ae/freelisting ("List my business" at the top goes to paid plans, AED 600+ a year: don't use). Form filled up to step 2; it needs the trade licence file and the owner's own final registration. NOT submitted yet.
   - Registration opening date: not fixed yet (owner). Don't ask daily.
+
+## 2026-12-20 - X + Threads
+- Check: both logged in, 19 Dec posts still live, no warnings. X: 0 followers, 3 views, 0 replies. Threads: 2 followers (was 1), 26 views, 1 reply. New follows: 0.
+- Drafts sent to the owner, status: NOT APPROVED yet (nothing posted). Text only.
+  - X: "Sunday in Dubai: / 10 AM: "Today I'll cook for the whole week." / 4 PM: Laundry done. Cooking? No. / 9 PM: "Okay, next Sunday." 😅 / #Dubai"
+  - Threads: "Sunday call home: "Just 5 minutes." / One hour later, you know the news of the whole street. 😄 / Who do you call first on your day off?"
+  - Reply to the Threads comment (who folds first and opens the delivery app?): "Haha, so true. Usually the hungriest one folds first 😄"
