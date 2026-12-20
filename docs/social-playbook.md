@@ -752,6 +752,22 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 20 Dec 2026 SOUND BUG (owner found it: "voice is going silent in between"): Tayb-W8-Sat-eve-1/-2/-3.mp4 (flat group chat part 1, live on FB, IG and
+  YouTube p9oqwJScSds) had only 4.8 s of real sound in a 9.5 s video: the ffmpeg adelay/sidechain filter chain left a hole from 3.0 to 7.8 s, so the voice
+  played at the wrong time. ffprobe duration and volume checks did NOT show it. Today's Sun reels are clean. Many older reels have tiny 0.1 s skips.
+  RULE for every reel: (1) mix voice + music as plain sample arrays (numpy) or WAV, never in one long ffmpeg filter chain; (2) before sending,
+  decode the sound and compare its real length with the video (max 0.1 s difference) AND check the audio packet times for gaps over 0.06 s.
+  Fixed version with a voice through the whole video: Downloads\Tayb-W8-Sat-eve-4.mp4 - waiting for the owner's decision (live posts can't swap the video).
+- 20 Dec 2026 SCHEDULED (owner: "great creatives for monday, approved"): Mon 21 = Tayb-W8-Mon-lunch-2 / -eve-2 / -night-2.mp4 (same as the approved -1
+  files, 0.1 s sound skips removed) on FB + IG + YouTube Shorts (12:30, 5:30, 8 PM) + 3 stories FB + IG with the menu link and sticker. All checked.
+  Used 21 Dec (new AI pictures, made from our real packaging photos on taybmeals.com): chapati + chicken curry box on a desk, office team, neychoru
+  beef plate, 3 flatmates, chicken pulao plate. All 3 dishes are on Monday's menu. Music: Snack-Time-Groove, Snack-Table, Premium-Plate.
+  Owner liked: full-screen food opening, flat "2026, wrapped" chat cards, calendar for "finish your month".
+  WHEN CHROME IS DOWN: ElevenLabs connector bytedance-seedream-5.5 makes very good 9:16 pictures for about 106 credits (50% off until 31 Dec):
+  creative_attach_reference_file with a public taybmeals.com/images URL, then creative_generate_image with connect_from. Download from fallback_download_url.
+  STORY STICKER: scroll the editor preview with JS (scrollTop 130), drag 295 -> 459, then 436 -> 461; it lands between "Tap for this week's menu" and
+  the follow line. Set story dates only after the preview has finished loading (the page jumps). Pinned Facebook comments for Sat were not added
+  (no menu link allowed on Facebook until 1 Jan).
 - 19 Dec 2026 FACEBOOK LINK LIMIT (important): Business Suite refuses new Facebook posts/reels/comments with a web link: "You've used all 8 of
   your Facebook links this month. Your limit resets January 1." It offers Meta One (paid) - never buy it, the owner decides. wa.me links are NOT
   counted and still work. Until 1 Jan: Facebook captions = no taybmeals.com links; keep "Comment MENU" + the wa.me link + "New registration opens
