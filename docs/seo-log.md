@@ -3809,3 +3809,16 @@ Ideas for the morning run:
 ## 2026-12-20 - X light activity
 - Not done: this run had no Claude in Chrome tools (cloud run, no access to the owner's computer). 0 likes, 0 comments, 0 follows, notifications not checked. No X warning seen (X was not opened).
 - Fix for next runs: open the task in the Claude desktop app on the computer with Chrome and turn on "Require this computer".
+
+## 2026-12-20 — Evening
+- Evening — changed (pushed to main, c20d7f5):
+  - **Near-me polish:** tiffin-service-dubai.html: 2 new FAQs (visible + JSON-LD + llms.txt): "Is there an Indian tiffin service near me in Bur Dubai, Business Bay or Discovery Gardens?" and "Is the tiffin home-style food, and does it come hot?" (answer: microwave-safe boxes, lunch comes in the morning, heat it when you eat).
+  - **Links to the new tiffin page from 18 pages** (before: footer links only): Karama, Business Bay, Discovery Gardens, Al Furjan, JLT, DIP, DIC, Dubai South, Jebel Ali, International City, Al Nahda, Al Quoz, JVC, Silicon Oasis, Dubai Marina, bachelor page, staff meals, North Indian page. Deira, Bur Dubai and menu left alone (14-day test to 2 Jan).
+  - Staff meals page: meta / og / twitter description shortened (about 230 → 170 characters). Title and H1 unchanged.
+  - llms-full.txt: tiffin page added. Sitemap lastmod updated for the changed pages.
+- Why (Search Console, 28 days to 18 Dec, queries with "tiffin"): 109 clicks, 1.8k impressions, CTR 6%, position 7. "tiffin service dubai" 32 clicks / 235 impr / pos 6.8 · "tiffin service near me" 11 / 362 / 7.4 · "dubai tiffin service" 9 / 73 / 6.4 · "monthly tiffin service in dubai" 7 / 91 / 2.7 · "tiffin service in dubai" 1 / 85 / 6.8 · "tiffin service(s) bur dubai" 1 / 34 / about 8.4 · "hot tiffin dubai" 0 / 20 / 7.0 · "home cooked food tiffin service dubai" 0 / 15 / 7.9. Use this as the baseline for the new tiffin page.
+- Checks: tags, JSON-LD, FAQ match and sitemap OK. Leftover scan clean (only the intentional llms.txt lines; "12 PM" in register-new.html is the owner's form code for the start date, not touched).
+- Area pages built/fixed: none new (all live). Blog post: none (last 2026-12-16; next on or after Wed 23 Dec). Affordability post: none (last 2026-12-19; next on or after Sat 26 Dec). Proposed (PR): none.
+- Live check (Chrome): tiffin page, 3 area pages, bachelor, North Indian, staff, home, llms files, sitemap load (200) and show the changes. Register button opens /register-new, which still says "Registrations open soon".
+- Indexing requested: none tonight (no new page; quota was used up this afternoon). Tiffin page stays FIRST for the next GSC run.
+- Next idea: "helping a lonely friend" post Wed 23 Dec (check support lines that day); after 2 Jan, a tiffin FAQ on the Bur Dubai page ("tiffin service bur dubai", pos about 8).
