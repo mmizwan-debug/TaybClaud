@@ -3795,3 +3795,7 @@ Ideas for the morning run:
 - **For the 7:47 PM Search Console task — Request indexing:** first check if https://taybmeals.com/tiffin-service-dubai.html is live (file on main). If yes, request indexing for it FIRST, before all other URLs, and log it. If "Quota exceeded", put it first in "Left for tomorrow". If it is not live yet, skip it and check again the next evening. Once "Indexing requested" is logged, don't ask again unless the page changes; check that it shows as indexed after about a week.
 - Watch after it goes live: if the homepage or the North Indian page drops more than 2 places for "tiffin service near me" or "tiffin service dubai", flag it to the owner (pages may compete).
 - Correction: asking customers for Google reviews is NOT on hold any more. The owner-approved email campaign has been running since 18 Dec (task "Tayb Google review email campaign (daily)").
+
+### 2026-12-20 — Tiffin page published (owner OK)
+- LIVE: https://taybmeals.com/tiffin-service-dubai.html (checked in Chrome: title, canonical, Register + WhatsApp buttons, sitemap OK). This replaces the "DRAFT, waiting for OK" note above.
+- Request indexing: NOT done yet. Chrome was signed out of Google when tried. Search Console task: request this URL first at 7:47 PM. If Chrome is still signed out, tell the owner to sign in as hello@taybmeals.com.
