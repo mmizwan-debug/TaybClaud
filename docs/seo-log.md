@@ -3799,3 +3799,8 @@ Ideas for the morning run:
 ### 2026-12-20 — Tiffin page published (owner OK)
 - LIVE: https://taybmeals.com/tiffin-service-dubai.html (checked in Chrome: title, canonical, Register + WhatsApp buttons, sitemap OK). This replaces the "DRAFT, waiting for OK" note above.
 - Request indexing: NOT done yet. Chrome was signed out of Google when tried. Search Console task: request this URL first at 7:47 PM. If Chrome is still signed out, tell the owner to sign in as hello@taybmeals.com.
+
+### 2026-12-20 — Owner instruction (permanent): index the tiffin page FIRST
+- Tried again this afternoon, signed in to Search Console: "URL is unknown to Google", then **"Quota exceeded"** (daily limit). Not requested yet.
+- **21 Dec morning run (7:33 AM): request indexing for https://taybmeals.com/tiffin-service-dubai.html FIRST, before any other URL** (counts in the max 3). If quota is still exceeded, the 7:47 PM Search Console task does it first. Log "Indexing requested", then stop asking.
+- Chrome note: the earlier sign-in page was an incognito window. The owner's normal Chrome is signed in.
