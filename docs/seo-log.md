@@ -3787,3 +3787,11 @@ Ideas for the morning run:
 - **Changed:** no change (hold).
 - **Review-finished reminder:** not sent (service area still pending).
 - **Next run:** recheck service area, whether the panel still shows, the missing review and the Sujithlal reply.
+
+## 2026-12-20 — Owner instruction (permanent): "near me" rank push + new tiffin page
+- Owner (20 Dec): wants to be number 1 for "mess near me" and "tiffin service near me"; add the ideas to the daily Google profile task; build the tiffin page; the Search Console task must index it.
+- Done: scheduled task "Tayb Google Business Profile daily audit + polish" now also does a daily rank check, one small area-page improvement a day, review count goals (10 / 30 / 100) and a weekly free-listing idea. The Google profile itself stays ON HOLD until Google's review is finished and the owner says go.
+- New page tiffin-service-dubai.html: DRAFT on branch seo/tiffin-service-dubai, waiting for the owner's OK. Nobody publishes it without his OK. It covers all tiffin types (office lunch, lunch + dinner, full day, veg); north-indian-tiffin-service-dubai.html stays the North Indian page.
+- **For the 7:47 PM Search Console task — Request indexing:** first check if https://taybmeals.com/tiffin-service-dubai.html is live (file on main). If yes, request indexing for it FIRST, before all other URLs, and log it. If "Quota exceeded", put it first in "Left for tomorrow". If it is not live yet, skip it and check again the next evening. Once "Indexing requested" is logged, don't ask again unless the page changes; check that it shows as indexed after about a week.
+- Watch after it goes live: if the homepage or the North Indian page drops more than 2 places for "tiffin service near me" or "tiffin service dubai", flag it to the owner (pages may compete).
+- Correction: asking customers for Google reviews is NOT on hold any more. The owner-approved email campaign has been running since 18 Dec (task "Tayb Google review email campaign (daily)").
