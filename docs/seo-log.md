@@ -3734,3 +3734,8 @@ Ideas for the morning run:
   - Indexing: construction-site-camp-meals-dubai ✅ "Indexing requested". monthly-mess-price-dubai → "Quota exceeded" (stopped).
 - **Plan for tonight:** GSC task: request monthly-mess-for-bachelors-dubai, blog-is-3000-aed-salary-enough-dubai, monthly-mess-price-dubai, blog-food-cost…, mess-in-deira first, then the 19 Dec list. If the quota is still used up, leave for tomorrow. Evening: no post due (next blog Wed 23 Dec, next affordability post from 26 Dec). Kerala/Tamil titles: wait until 22 Dec.
 - **Owner to-do:** add Tayb Meals on aiwa.ae (Free Listing) · Bing Webmaster Tools: sign in and submit mess-in-world-trade-centre, mess-in-business-bay, mess-in-difc · salarysouq.com price correction (text in the 18 Dec entry) if not sent yet · say when registration opens.
+- **Update 20 Dec (owner live):**
+  - Bing Webmaster Tools (owner signed in): mess-in-difc, mess-in-world-trade-centre, mess-in-business-bay submitted 11:15 ("3 URLs submitted").
+  - salarysouq.com: price correction EMAILED to contact@salarysouq.com from hello@taybmeals.com (new prices, 7-day total AED 357 with VAT, no Starter Plan, no Arabian Ranches, asked for a link to the price page). Closed; next runs: check if the article is updated.
+  - aiwa.ae: the no-cost form is https://aiwa.ae/freelisting ("List my business" at the top goes to paid plans, AED 600+ a year: don't use). Form filled up to step 2; it needs the trade licence file and the owner's own final registration. NOT submitted yet.
+  - Registration opening date: not fixed yet (owner). Don't ask daily.
