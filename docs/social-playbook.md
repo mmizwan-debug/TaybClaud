@@ -557,31 +557,73 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
-Decisions from audit 19 Dec 2026 (apply to Sun 20 Dec posts and after, until replaced):
-1. FULL-SCREEN FOOD IN FRAME 1. The winner (Rasam) opens on ONE full 9:16 top-down food shot, dish names easy to see. All 3 Fri reels and the Thu
-   family reel open on a wide group of people; the Fri ones sit in a 4:5 band on a blurred background, and swipe-away was 81-100%. So: no
-   blurred band and no wide group in the first 2 s; make or crop pictures to true 9:16 (people may come after 2 s). Use our real packaging
-   look (clear containers + white plates, include non-veg), NOT Rasam's banana leaf. Proof: YouTube "stayed to watch" above 36%
-   (channel average is 35.9%). This is a pattern from few posts, so keep testing it.
-   Sun 12:30 = reel, not the planned carousel: Tamil "Rasam weather" part 2 - same voice (Suri), same opening style, other dishes,
-   10-13 s, ending "Follow us now, so you don't miss us next month."
-2. 5:30 PM = OUT OF INDUSTRY: "Where did all your salary go?" 8-10 s. Question full screen, then one own-design card per beat: taxi, karak,
-   mall "just looking", late-night delivery... last card = a full plate: "Next month, sort the food first." Own beep sound made by us (don't use
-   the trend's audio), no real brand/bank names, no invented amounts. End: "Send this to the roommate who's broke by the 20th."
-   (Replaces "Sunday in a bachelor room".) Compare with Sat's group-chat skit; the better one becomes the weekly 5:30 series.
-   8 PM = feeling, in Malayalam: the one question every amma asks on the phone - "Kazhicho?" (Did you eat?). Frame 1 = full-screen plate with a
-   phone video call beside it, voice says "Kazhicho?" in the first second. AI people labelled, nobody presented as a customer. 10-13 s.
-   Malayalam at 8 PM is our steadiest slot (384 and 253 views). Owner checks the wording in the batch.
-3. FIX THE CAPTIONS (they break the owner's 18 Dec rules). All Fri posts and all 3 Sat scheduled posts still START with "Only about AED 5 per
-   meal", and the Sat captions have no "Comment MENU", no menu.html link and no main follow line. From now on: line 1 = the hook;
-   then "Follow us now, so you don't miss us next month."; then "Comment MENU and we'll DM you this week's menu"; links in the order menu,
-   WhatsApp, register. AED 5 line in max 2 posts a week: already used up this week, so leave it out on Sunday (title, caption, screen, voice).
-   In today's batch also show the owner corrected captions for Sat 5:30 and 8 PM (FB, IG, YouTube) and change them only after his OK.
-CHECK OF 18 DEC ORDERS: food-first + own language = scheduled today, result tomorrow. Chat skit = scheduled today 5:30. 10-13 s = done (12/10/13 s).
-Follow line = NOT in the Sat captions (5:30 has only "Follow for part 2"); video end lines not checked.
+Decisions from audit 20 Dec 2026 (apply to Mon 21 Dec posts and after, until replaced):
+1. DUBAI VIEWERS FIRST. Our best Short (Rasam, 1,064 views) was watched 82.9% in India and only 3.0% in the UAE (about 32 views), so big YouTube
+   numbers are not customers yet. Use YouTube to test openings; judge business value on FB + IG and on UAE share. Every reel: a Dubai-only
+   moment (area, metro, desk, flat, 1 January long weekend) said AND shown in the first 2 s, "Dubai" in the title, and the Dubai location on the
+   Instagram reel if the composer offers it. Proof: UAE share of a new Short above 3%, and IG+FB above 180 (reel median). This is a test.
+   8 PM Mon = series A (not run yet, and followers are our biggest gap): Malayalam "Ippo vere messil aano?" (In another mess now?), 10-13 s.
+   Frame 1 = full-screen plate + that question. Then "Finish your month. New year is almost here. Follow us now, so you don't miss us next month."
+   Never name or insult another mess. Owner checks the wording. Proof: at least 1 new follow from the reel (column "Follows"). It replaces the
+   planned "AED 5 a meal each" roommates reel.
+2. 5:30 PM = FLAT GROUP CHAT PART 2 (we promised it on Saturday; part 1 was our best 5:30 post so far and brought +1 YouTube subscriber).
+   New twist outside food: "Our flat's 2026, wrapped." 10-12 s, one funny card per beat in our OWN design (never Spotify's look or name):
+   "Who's cooking?" asked: every night / Volunteers: 0 / "I'll wash it tomorrow": still in the sink / Most used excuse: "bro, I'm tired" / last card =
+   a full plate: "2027: dinner sorted." Clearly a joke, no invented Tayb numbers. FIX THE OPENING: part 1 opened on people at a table and 83.3%
+   swiped away. Open on a full-screen moving chat bubble / card from frame 1. End: "Send this to your flat group" + the main follow line.
+   Ask one easy question: "Who never cooks in your flat?" Proof: above 16.7% stayed, IG+FB above 163, at least 1 share or comment.
+   Compare with tonight's salary reel; the better one becomes the weekly 5:30 series.
+3. 12:30 PM = OPENING TEST WITHOUT A PRICE BANNER. Saturday's lunch reel had full-screen food but a big "Only about AED 5 per meal" banner on it:
+   27.3% stayed, against 45.0% for Rasam. Mon: office desk lunch, open meal box full screen in frame 1, max 5 words on screen, no price in the first
+   5 s ("Monday. 1 PM. Dubai."), Hindi + English voice (a fair retest: Friday's Hindi reel opened on a wide family table), 10-12 s, "Order with
+   your team. Eat together." Our real packaging, include non-veg. Proof: stayed above 27.3%, then above 36%.
+   CAPTIONS: follow the 19 Dec order (hook, follow line, Comment MENU). Use https://taybmeals.com/join instead of register-new on Instagram and
+   YouTube (owner, 19 Dec). On Facebook no taybmeals.com links until 1 Jan (link limit), only wa.me. No AED 5 line on Monday.
+CHECK OF 19 DEC ORDERS: all built and scheduled for today (Salna 12:30, salary 5:30, Kazhicho 8 PM, FB + IG + YouTube). Sunday captions start with the
+hook, have the follow line and Comment MENU, and no AED 5 line. Results tomorrow.
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
+
+### 20 Dec 2026 (posts 17-19 Dec; numbers read 9:25-9:35 AM Dubai)
+Comments/shares/saves/follows on FB+IG = 0 for every post; link clicks not visible. Sat posts are only 13-21 h old. Watched % = avg watch time / length.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | YouTube Short | Verdict |
+|---|---|---|---|---|---|---|---|
+| Sat 19 "19 December. Salary finished?" (Tamil) | 8 PM | reel 12 s | 156+47=203 | 136 / 47 | 3s / 2s (25% / 17%) | 1 view | OK - dated, relatable hook, IG reach good; face first with price banner, weak hold |
+| Sat 19 Flat group chat part 1 | 5:30 | reel 10 s | 151+12=163 | 132 / 12 | 4s / 2s (40% / 20%) | 313 views, 16.7% stayed, 5 likes, +1 sub | OK - best 5:30 post so far (others 32-59); people at a table in frame 1 = 83.3% swiped |
+| Sat 19 Series decider? Lunch is sorted | 12:30 | reel 12 s | 166+91=257 (1 like) | 134 / 88 | 4s / 2s (33% / 17%) | 792 views, 27.3% stayed, 9 s avg, 4 likes | WIN on reach (1.4x) - match-day moment + full-screen food; price banner on top, hold weak |
+| Fri 18 Malayali, onnichirunnu kazhikkaam | 8 PM | reel 14 s | 114+145=259 | 110 / 132 | 2s / 3s | 145 views, 19.0% stayed, 1 like | WIN on reach, weak hold |
+| Fri 18 Drone show at 8 or 10 | 5:30 | reel 9 s | 47+12=59 | 35 / 11 | 3s / 2s | 33 views | FLOP - event info, no joke |
+| Fri 18 Ghar ka khana (Hindi) | 12:30 | reel 14 s | 47+12=59 | 40 / 12 | 3s / 1s | 5 views | FLOP - wide family table |
+| Thu 17 School's out, family dinner | 8 PM | reel 22 s | 59+44=103 (1 like) | 57 / 39 | 5s / 3s | 4 views | FLOP - long, generic |
+| Thu 17 Kids home, 3 steps | 5:30 | carousel | 38+3=41 | 16 / 2 | - | - | FLOP - static |
+| Thu 17 Rasam weather (Tamil) | 12:30 | reel 18 s | 58+215=273 | 56 / 201 | 3s / 3s | 1,064 views, 45.0% stayed, 11 s avg (63%), 6 likes, 1 share, +2 subs | WIN - still the best Short |
+YouTube average watch for the group chat shows 35 s on a 10 s video - looks wrong or early, not used.
+Stories: 3 FB + 3 IG live from 19 Dec. IG viewers show "--", FB 0 (FB story insights are off), exits not visible.
+NORTH STAR: followers FB 116 (+1), IG 419 (+1), YouTube 10 (+1). Views 12-18 Dec vs 5-11 Dec, summed from Meta's daily graphs: FB 1,280 vs 227
+(5.6x), IG 2,399 vs 1,465 (+64%). IG recovered from 194 (17 Dec) to 392 (18 Dec). YouTube 1,547 views in 48 h. Meta's 30-day view still shows
+FB -99% and IG -94.5%, the same Oct-Nov gap as before (reason not known), not a new drop. IG 30 days: 15 follows, 22 unfollows.
+WHO WATCHES (Rasam Short): India 82.9%, Sri Lanka 3.2%, UAE 3.0%; 94% on phones; 99% new viewers. Other Shorts and IG/FB audience
+  country not read: Chrome stopped responding about 9:40 AM. Read them tomorrow (YouTube Studio > video > Audience; Business Suite > Insights > Audience).
+Baseline (median, 13-19 Dec, IG+FB): all posts 163; reels 180; photos/carousels 41. YouTube Short 37 (outliers 1,064, 792, 456, 313).
+- Working: all 3 Sat reels reached 132-136 people on IG (Fri: 35-110); a dated or relatable moment in the first line; 10-12 s length; the group chat
+  lifted the 5:30 slot from 59 or less to 163.
+- Not working: people at a table, or a price banner, in the first second (73-83% swiped); Facebook hardly shows the 5:30 posts (12 views twice);
+  views do not become follows (+1 per platform); zero comments and shares; YouTube views are mostly not in Dubai.
+- Research found: "2026 Wrapped" stat cards are a listed December format, faceless and no special audio needed (New Engen, 18 Dec 2026:
+  https://newengen.com/insights/instagram-trends/); one number per slide, best time early December or 29-31 Dec (LoopStook, 24 Nov 2026:
+  https://loopstook.com/blog/year-end-recap-video-ideas) -> flat group chat part 2. "December really said..." chaos clips, 1.8M reels, suggested for delivery
+  businesses (SocialPilot, 14 Dec 2026: https://www.socialpilot.co/blog/instagram-reels-trends) -> next idea with our own sound: "December really said:
+  rent, flight tickets, secret Santa". "The brr basket": one item per beat going into a basket, 582.9K views on one example (Chatfuel, 8 Dec 2026:
+  https://chatfuel.com/blog/instagram-reels-trends-2026-12-01) -> idea: "New flatmate starter box". Count subscribers per 1,000 views, not only views; no
+  dead air at the start (opinion, no data: Lilach Bullock, 29 Nov 2026: https://www.lilachbullock.com/more-views-youtube-shorts-small-channel/). Real public
+  viral reels from the last 7 days in the UAE: none found in search today.
+- Dates to use: India won the ODI series 2-1; 1st T20I Tue 22 Dec 7 PM IST = 5:30 PM Dubai (CricTracker, 19 Dec 2026:
+  https://www.crictracker.com/cricket-news/ind-vs-sl-2026-india-vs-sri-lanka-highlights-review-3rd-odi/). New Year's Day, Fri 1 Jan, is a paid holiday for public and
+  private sectors = long weekend (The National, 13 Dec 2026:
+  https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/).
+- Old prices: no newly found post, nothing hidden today. Seen again: the Instagram highlight "Plans" still shows 199/359/459 - waiting for the owner, as are the
+  5 Instagram reels of 14-15 Dec listed in Learnings.
 
 ### 19 Dec 2026 (posts 16-18 Dec; numbers read 9:25-9:35 AM Dubai)
 Comments/shares/saves on FB+IG = 0 for every post. Fri posts are only 13-21 h old. Watched % = average watch time / length.
