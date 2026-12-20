@@ -3764,3 +3764,26 @@ Ideas for the morning run:
 - Checked and skipped: same group — Pakistani / Bangladeshi / Sri Lankan food requests (Business Bay 29 Oct, Hor Al Anz 29 Sep, Al Nahda 2 five days ago, Al Satwa, DIFC): not our food. dubaiforums.com front page: no food / salary question. TripAdvisor Dubai forum: opened, thread list did not load as text, not reviewed. Quora not before 26 Dec; expat.com + expatforum.com banned by rule; Reddit can't be opened from here.
 - Tip for next runs: search inside this Facebook group ("need tiffin service recommendation", "looking for mess") — real people ask there.
 - Facebook block follow-up 20 Dec: owner did the phone selfie check twice, it loops on the same screen. With his OK, sent a message to Facebook support (Help Center chat, as Tayb meals page). Reply: no active restrictions on account or page; the selfie check is a separate identity check, not a feature limit; support cannot confirm it from the chat. Their steps: complete the video selfie in the Facebook app (not the browser) in good light, no glasses/hats; if it loops, force-close, update the app, reopen and retry; review takes up to 48 hours and an email comes when done; if still looping after 48 hours, try another phone/network or clear the app cache. **No Facebook posts, comments or group joins until the block is gone.** Suggestion 1 text (above) still approved and waiting.
+
+## 2026-12-20 — GBP daily
+(Audit ~13:25 Dubai time. Look only: profile is ON HOLD, owner 19 Dec.)
+- **Status:** Verified ✅. Not suspended. Service-area review still pending.
+- **NEW: the Tayb Meals panel now shows in normal Google search** for "Tayb Meals" (google.com) and "tayb meals dubai" (google.ae), and the profile opens in Google Maps search (5.0, 3 reviews, Website / Call buttons). First time seen. Checked only in the owner's logged-in Chrome (he is the manager), so a logged-out check is still needed to be sure the public sees it.
+- **KPIs (GBP Performance, Jul–Dec 2026) vs 19 Dec:** views 16 (was 15) · interactions 1 (same; split by calls / chat / website not opened today) · searches "<50" (same) · top search terms: not visible.
+- **Reviews: 3 in the list, 5.0 (19 Dec: 3).** Performance counts 4.
+  - NEW: Farhan Khan, 5★, no text, 19 Dec evening — already replied.
+  - Sujithlal P R, 5★, no text, 19 Dec — **still no reply**. Draft (NOT posted): "Thank you, Sujithlal, for the 5 stars! We are happy to have your support. – Team Tayb Meals"
+  - Senthil kumar, 5★, 18 Dec — replied.
+  - **Arshiya Samsun, 5★ ("Keep it up!", 18 Dec) is no longer in the list.** Reason not visible (removed by Google or by the reviewer).
+- **Photos:** 43 + cover + logo (same). No "pending" or "Not approved" text. Public live count: not visible.
+- **Edit profile:** name, category (Meal Delivery), description (170/290/390 + VAT), phone 052 598 0829, website, menu link, hours OK.
+- **Issues:**
+  - ⏳ Service area (20 areas): still "taking a little longer to review, may take up to seven days". Live now: Dubai only. (The business list already shows "Deira and 18 other areas", but that is not approval.)
+  - ❌ WhatsApp chat: same as 19 Dec, "messaging options were updated by Google", link only under PREVIOUS.
+  - ❌ Still NOT APPROVED: payments list, "Has no-contact delivery" ("Offers delivery" is live).
+  - Social profiles: none added (Google still suggests adding them).
+  - Outside GBP: **the paused Google Ads campaign still has old text** ("Starter Plan: Pay on Day 2", "Pay only for meals received"). Not running. Fix the text before anyone resumes it.
+- **Map box (logged in, Dubai International City, so rough):** "mess near me" — not in top 3 (Deli Bite, Divine, Erode Amman Mess). "tiffin service near me" — not in top 3 (Deli Bite, Divine, Lajawab rasoi). "monthly mess near me" — no map box seen in the part checked; the AI Overview lists Tayb Meals and uses taybmeals.com as a source.
+- **Changed:** no change (hold).
+- **Review-finished reminder:** not sent (service area still pending).
+- **Next run:** recheck service area, whether the panel still shows, the missing review and the Sujithlal reply.
