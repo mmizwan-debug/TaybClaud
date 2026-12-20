@@ -15,6 +15,7 @@ Rules
 Templates (replace {{NAME}} with First name)
 - review-email-1.html  subject: "A quick favour, {{NAME}}?"
 - review-email-2-reminder.html  subject: "Re: A quick favour, {{NAME}}?"
-Inline images, in this order (all inline:true): att0 = review-logo.png (image/png, the site logo images/logo.png), att1 = review-banner.jpg (image/jpeg), att2 = review-google-badge.png (image/png, Google G + stars badge).
-Design v2 from 18 Dec (owner asked for the real site logo + a clear Google review badge and visible link). The first 30 emails on 18 Dec used v1.
+Design v3 from 20 Dec 2026 (owner approved): short, plain, no images, so send with NO attachments.
+v1 = first 30 emails (18 Dec), v2 = 60 emails (19 and 20 Dec), v3 = from row 92 on, and all reminders.
+Email proof records for taybmeals.com (DNS is on Vercel): SPF and DMARC added 20 Dec 2026. Do not send until DKIM (google._domainkey) is live too.
 Review link: https://g.page/r/CUAOwy4aEPlqEAE/review
