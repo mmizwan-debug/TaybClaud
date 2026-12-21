@@ -4019,3 +4019,17 @@ Data: Search Console last 7 days (13–19 Dec) vs previous 7, and last 28 days; 
   - About: "Tayb Meals is a monthly mess and tiffin service in Dubai. Halal, homestyle Kerala, Tamil and North Indian breakfast, lunch and dinner, delivered Monday to Saturday to 110+ areas. 300+ dishes and the menu changes every week. Only about AED 5 a meal on the 3 times plan, delivery included."
   - Prices: 1 meal a day AED 170 + VAT a month · 2 meals AED 290 + VAT · 3 meals AED 390 + VAT · Sunday add-on AED 30 + VAT (lunch) or AED 50 + VAT (lunch + dinner)
 - **Next run:** service-area review, map top 3, reviews. Website: next page is mess-in-karama.html.
+
+### 2026-12-21 — GBP daily: incognito works (owner, permanent) + first incognito baseline
+- Owner (21 Dec): use incognito for the daily GBP audit. Tested: it works. The Claude tab opens in whichever Chrome window is active; with the owner's incognito window active, Google shows "Sign in" (logged out). Add &hl=en (Google opened in Arabic first).
+- **Always check which window you got:** "Sign in" button = incognito (public checks only); profile picture = normal window (manager checks). If only incognito is reachable, do not sign in: do the public checks, write "manager panel not checked (incognito window active)" in the log and send one push so the owner can click his normal window. If only the normal window is reachable, use &pws=0.
+- **The Tayb Meals panel IS PUBLIC:** logged out, it shows for "Tayb Meals" and "tayb meals dubai" (5.0, 4 reviews, phone, hours, website). This closes the open "logged-out check". The service-area review is still pending, so the hold stays.
+- **Incognito baseline (google.ae, Dubai International City):**
+
+| Search | Web position | Map top 3 (reviews) |
+|---|---|---|
+| mess near me | #2 home (an Instagram page is #1) | Deli Bite (217), Divine (155), Amma's Restaurant (1.4K) |
+| tiffin service near me | #3 home, #7 North Indian page | Deli Bite (217), Divine (155), Lajawab rasoi (167) |
+| mess food near me | #1 home | Divine (155), Deli Bite (217), Food City (176) |
+
+  Tayb is not in any map top 3. Mealato runs a sponsored map listing (2.3K reviews) on these searches.
