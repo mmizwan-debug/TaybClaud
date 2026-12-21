@@ -3887,3 +3887,8 @@ Ideas for the morning run:
 ## 2026-12-21 GSC email "Excluded by 'noindex' tag" (20 Dec)
 - Affected URL: https://taybmeals.com/register-new?src=home_how (crawled 19 Dec). The registration form is noindex on purpose (form page, registration paused).
 - Cause of the alert: /register-new was listed in sitemap.xml while noindex. Fix: removed it from sitemap.xml (noindex stays). No "Validate fix": the page stays noindex on purpose, so this row is expected and can be ignored.
+
+## 2026-12-21 Fix "Discovered – currently not indexed" (22 area pages)
+- Cause: the 22 area pages were ~80% the same text as each other (main content), thinner and less linked than indexed areas, so Google did not crawl them.
+- Fix: each page got a unique "Delivering in <area>: what to know" section (local sub-communities, landmarks, metro, delivery slot, how to give the driver your location) and 2 area-specific FAQs (visible + FAQPage JSON-LD). Source text: docs/area-local-content.json. Trimmed the repeated long Kerala/Tamil FAQ answer and a duplicated payment paragraph. Main-content overlap e.g. Mirdif vs Jumeirah 0.80 → 0.74, Liwan vs Majan → 0.69 (indexed Deira vs Karama = 0.65). Sitemap lastmod updated.
+- Next: request indexing ~8 pages a day (scheduled), recheck the Pages report in 2–3 weeks; if still not crawled, merge the lowest-demand areas into zone pages.
