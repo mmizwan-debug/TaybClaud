@@ -3883,3 +3883,7 @@ Ideas for the morning run:
 1. From 22 Dec: look at the Kerala and Tamil titles again (clicks 48 → 18 and 31 → 12).
 2. Submit staff-meals-bulk-mess-dubai and tiffin-service-dubai in Bing Webmaster Tools (ChatGPT still quotes 340 / 440).
 3. Add a link with the words "home cooked Indian food delivery" from the homepage FAQ to the North Indian page (43 impr a week, pos 16).
+
+## 2026-12-21 GSC email "Excluded by 'noindex' tag" (20 Dec)
+- Affected URL: https://taybmeals.com/register-new?src=home_how (crawled 19 Dec). The registration form is noindex on purpose (form page, registration paused).
+- Cause of the alert: /register-new was listed in sitemap.xml while noindex. Fix: removed it from sitemap.xml (noindex stays). Marked "Validate fix" in GSC.
