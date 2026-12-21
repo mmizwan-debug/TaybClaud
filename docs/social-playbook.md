@@ -823,6 +823,23 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 21 Dec 2026 PEOPLE + LOGIC CHECK (owner, on the Tue 22 Dec batch: "the three people are same, keep different faces ... that image used in some other video ...
+  so many logic mistakes like phone is kept in the food"). RULE for every AI picture before sending: (1) people in one picture must look clearly different (age,
+  face, hair, beard, body, clothes: write each person separately in the prompt); (2) new people and a new scene in every video; (3) logic check: phone on its own
+  stand on bare table, never in or on food; one plate and one cup per person; the phone screen faces the person who is calling; day/night matches the clock on
+  screen (9:30 PM in Chennai = night in Amma's kitchen); same clothes on the same person in every scene; no steel plates, no brand logos (check laptop lids),
+  no bottles that look like alcohol on shelves.
+- 21 Dec 2026 SCHEDULED (owner OK, about 6 PM): Tue 22 = Tayb-W8-Tue-lunch-2 / -eve-2 / -night-2.mp4 on FB + IG + YouTube Shorts (12:30, 5:30, 8 PM) + 3 stories
+  FB + IG (lunch-story, eve-story-2, night-story-2) with the menu link and sticker. Checked in the Scheduled lists and YouTube Studio. The -1 files are the
+  rejected first versions, never post them. Reels are 13-14 s (audit asked 8-12 s; the spoken follow line needs about 2.5 s).
+  Used 22 Dec (new AI pictures): ghee rice + chicken curry box on an office desk, meeting room, 4 friends watching the match, sink full of plates, noodles at
+  11 PM, 3 men with an empty pot, idiyappam + chicken curry plate, white mutton biryani + Amma call, 3 flatmates eating. Music: Snack-Time-Groove, Snack-Table,
+  Premium-Plate. New voices: Hindi "Raunak M" oHxj8sUpVpscBK7Mmroq, Tamil Amma "Mangai" 1bCdXnQOUBJffF7ZnYfS (owner approved the reels).
+  OPEN: pinned Facebook comments for Sun 20 and Mon 21 were not added. Monday check of auto-replies: prices are right; "Comment to message" and "Away message"
+  still link to /register-new, and "Location" says "Our kitchen is situated in Al Qusais" - both asked, waiting for the owner's answer. Nothing changed there.
+  TOOLS: Create reel > location pin icon sets Dubai (done on Instagram for the 3 reels). Story sticker: a real mouse drag no longer moves it; scroll the hidden
+  container to 130, then send pointer/mouse events by JS from (1080,295) to (1080,455). YouTube upload: the element refs change between uploads, so run find
+  after "Show advanced settings" before clicking AI use and Video location.
 - 21 Dec 2026 — WEEKLY REVIEW #2 (13-19 Dec vs 6-12 Dec, Business Suite "Last 7 days"; posts Mon 14 - Sun 20 Dec).
   FOLLOWERS (14 Dec -> 21 Dec): Facebook 114 -> 117, Instagram 421 -> 420, YouTube 7 -> 10. Follows in the week: IG 3, FB 2, YouTube +3.
   VIEWS: Facebook 1,425 (+481.6%), viewers 1.2K. Instagram 2,940 (+108.1%), reach 1.4K (+347.9%). YouTube 2.9K (first Shorts week).
