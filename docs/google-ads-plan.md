@@ -1,7 +1,25 @@
 # Tayb Meals – Google Ads plan (area campaigns)
 
 Landing page per area: `https://taybmeals.com/join?area=<Area>` (name exactly as below). Add `&utm_source=google&utm_medium=cpc&utm_campaign=<area>`.
-Areas to start: Deira, Karama, Al Qusais, Business Bay, Bur Dubai (use `Downtown Dubai` for Downtown).
+Areas (owner list, 21 Dec): Deira, Karama, Al Qusais, Business Bay, Bur Dubai, Downtown Dubai, Dubai South, Jebel Ali, DIC, DIP, Discovery Gardens, JLT, Dubai Marina, Al Rashidiya, International City, Academic City.
+
+| Area | ?area= value (exact) | Extra keyword words |
+|---|---|---|
+| Dubai South | Dubai South | dubai south, expo road (do NOT write Expo City) |
+| Jebel Ali | Jebel Ali | jebel ali, jafza |
+| DIC | Dubai Industrial City (DIC) | dic, dubai industrial city |
+| DIP | Dubai Investment Park (DIP) | dip, dubai investment park |
+| Discovery Gardens | Discovery Gardens | discovery gardens |
+| JLT | JLT | jlt, jumeirah lakes towers |
+| Dubai Marina | Dubai Marina | marina, dubai marina |
+| Al Rashidiya | Al Rashidiya | rashidiya |
+| International City | International City | international city, china cluster |
+| Academic City | Academic City | academic city |
+| Al Qusais | Al Qusais | qusais |
+
+URL-encode spaces and brackets, e.g. `?area=Dubai%20Industrial%20City%20(DIC)`.
+
+We deliver ALL across Dubai except: Palm Jumeirah, Arabian Ranches, Expo City, Emirates Hills, Media City, Design District, Dubai Creek Harbour. Never target or name these.
 
 ## Keywords (phrase + exact match), repeat for each area X
 - mess in X / mess near X / mess food X
