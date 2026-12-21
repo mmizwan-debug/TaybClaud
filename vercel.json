@@ -23,33 +23,43 @@
   ],
   "redirects": [
     {
+      "source": "/mess-in-dubailand",
+      "destination": "/mess-in-dubailand.html",
+      "permanent": true
+    },
+    {
+      "source": "/mess-in-al-rashidiya",
+      "destination": "/mess-in-al-rashidiya.html",
+      "permanent": true
+    },
+    {
       "source": "/mess-in-majan.html",
-      "destination": "/mess-in-dubailand",
+      "destination": "/mess-in-dubailand.html",
       "permanent": true
     },
     {
       "source": "/mess-in-majan",
-      "destination": "/mess-in-dubailand",
+      "destination": "/mess-in-dubailand.html",
       "permanent": true
     },
     {
       "source": "/mess-in-liwan.html",
-      "destination": "/mess-in-dubailand",
+      "destination": "/mess-in-dubailand.html",
       "permanent": true
     },
     {
       "source": "/mess-in-liwan",
-      "destination": "/mess-in-dubailand",
+      "destination": "/mess-in-dubailand.html",
       "permanent": true
     },
     {
       "source": "/mess-in-umm-ramool.html",
-      "destination": "/mess-in-al-rashidiya",
+      "destination": "/mess-in-al-rashidiya.html",
       "permanent": true
     },
     {
       "source": "/mess-in-umm-ramool",
-      "destination": "/mess-in-al-rashidiya",
+      "destination": "/mess-in-al-rashidiya.html",
       "permanent": true
     }
   ]
