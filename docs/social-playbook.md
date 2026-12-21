@@ -124,6 +124,7 @@ for the owner, at most one reminder a week. Never Delete. Log each one in Learni
 ### Audience ideas (from comments and DMs; engagement task fills this, studio uses it)
 - 18 Dec 2026: "Three time meals rate and menu pls" (DM) - people ask for price and menu together, in one line.
 - 18 Dec 2026: "Please share the menu" / "Menu" (several DMs) - the menu is the first thing people want to see.
+- 21 Dec 2026: "Do u deliver in Barsha? Pls send menu and cost" (DM) - area comes first, then menu and price: hook "Do you deliver to Barsha? Yes." and name one area per reel.
 
 ## STRICT RULES (from the owner — never break)
 - **WEBSITE LINK = https://taybmeals.com/join (owner, 19 Dec 2026, permanent: "you can use this link everywhere").** In every new
