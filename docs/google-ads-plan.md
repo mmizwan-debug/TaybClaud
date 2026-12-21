@@ -91,3 +91,17 @@ Red line: Rashidiya, Emirates, Airport Terminal 3, Airport Terminal 1, GGICO, Ci
 Green line: Al Qusais, Dubai Airport Free Zone, Al Nahda, Stadium, Al Qiyadah, Abu Hail, Abu Baker Al Siddique, Salah Al Din, Baniyas Square, Palm Deira, Al Ras, Al Ghubaiba, Al Fahidi, Oud Metha, Dubai Healthcare City, Al Jadaf.
 NEVER use: Expo 2020 / Expo City, Dubai Media City, Creek Harbour (Creek station) or any Palm Jumeirah / Emirates Hills / Arabian Ranches / Design District names.
 Team: check each station/cluster name against real search volume before using it.
+
+## Campaign structure (owner decision 21 Dec 2026): ONE campaign, 9 ad groups by nearby areas
+Each ad group = 1 responsive search ad + keywords for its areas. Each keyword has its own final URL (`join?area=<Main>&sub=<Sub>`). Report cost per sign-up per ad group and per keyword. Each area name appears in ONE ad group only (no duplicates).
+
+1. Qusais & Nahda: Al Qusais (1-5), Al Qusais Industrial Area (1-4), Al Nahda (1, 2), Al Twar, Muhaisnah
+2. Mirdif side: Mirdif, Al Rashidiya, Umm Ramool, Al Garhoud, Mizhar, Al Warqa (1-4), Al Khawaneej, Nad Al Sheba
+3. International City side: International City (clusters), Warsan (1-4), Dubai Silicon Oasis, Academic City, Liwan, Majan, Al Barari
+4. Jebel Ali & South: Discovery Gardens, Jebel Ali (1-4), Jebel Ali Industrial Area (1-4), Jebel Ali Downtown, DIC, DIP, Dubai South, Al Furjan
+5. Dubailand central: Dubailand, Damac Hills, Arjan, JVC, Motor City, Dubai Sports City, Dubai Studio City, Dubai Production City (IMPZ)
+6. Deira: Deira, Al Muteena, Al Rigga, Hor Al Anz, Abu Hail, Al Baraha, Al Mamzar, Union (metro too)
+7. Bur Dubai: Bur Dubai, Karama, Al Mankhool, Satwa, Jumeirah, Oud Metha, Al Jaddaf, Dubai Healthcare City
+8. Business Bay side: Business Bay, Downtown Dubai, DIFC, World Trade Centre, Al Quoz (and Al Quoz Industrial), Al Khail Gate, Ras Al Khor (and Ras Al Khor Industrial Area 1-4)
+9. Marina & Barsha: Dubai Marina, JLT, JBR, Al Barsha (1-3, Barsha South), Barsha Heights (Tecom), Dubai Internet City
+Metro station keywords go in the ad group of the area the station is in.
