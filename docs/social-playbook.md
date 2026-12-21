@@ -835,8 +835,9 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   Used 22 Dec (new AI pictures): ghee rice + chicken curry box on an office desk, meeting room, 4 friends watching the match, sink full of plates, noodles at
   11 PM, 3 men with an empty pot, idiyappam + chicken curry plate, white mutton biryani + Amma call, 3 flatmates eating. Music: Snack-Time-Groove, Snack-Table,
   Premium-Plate. New voices: Hindi "Raunak M" oHxj8sUpVpscBK7Mmroq, Tamil Amma "Mangai" 1bCdXnQOUBJffF7ZnYfS (owner approved the reels).
-  OPEN: pinned Facebook comments for Sun 20 and Mon 21 were not added. Monday check of auto-replies: prices are right; "Comment to message" and "Away message"
-  still link to /register-new, and "Location" says "Our kitchen is situated in Al Qusais" - both asked, waiting for the owner's answer. Nothing changed there.
+  OPEN: pinned Facebook comments for Sun 20 and Mon 21 were not added. Monday check of auto-replies: prices are right. Owner's answers, 21 Dec: the "Location"
+  auto-reply ("Our kitchen is situated in Al Qusais") stays as it is, don't ask again; "Comment to message" and "Away message" now link to
+  https://taybmeals.com/join instead of /register-new.
   TOOLS: Create reel > location pin icon sets Dubai (done on Instagram for the 3 reels). Story sticker: a real mouse drag no longer moves it; scroll the hidden
   container to 130, then send pointer/mouse events by JS from (1080,295) to (1080,455). YouTube upload: the element refs change between uploads, so run find
   after "Show advanced settings" before clicking AI use and Video location.
