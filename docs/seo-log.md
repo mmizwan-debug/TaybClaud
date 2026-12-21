@@ -4051,3 +4051,63 @@ Data: Search Console last 7 days (13–19 Dec) vs previous 7, and last 28 days; 
 - **Later the same evening (owner closed incognito, asked for a retry; Search Console signed in):**
   - Indexing: mess-in-al-rashidiya (Discovered – currently not indexed) → **"Quota exceeded"**. 0 requests. It stays FIRST for 22 Dec, then the weekly review queue.
   - DIP / DIC / Dubai South, 13–19 Dec vs 6–12 Dec (clicks | impr | pos): DIP 21 (35) | 250 (215) | 5.1 (3.3) · DIC 1 (8) | 39 (50) | 5.4 (11.3) · Dubai South 2 (7) | 48 (47) | 10.5 (8.0). Impressions held for DIP and Dubai South, so "fewer searches" does not explain it: the click rate fell. Google hides most queries. The visible ones show new broad words at low positions (mess service in dubai 93, food mess in dubai 99, monthly mess in dubai 23), which pull the average down; own-area words are fine (monthly mess in dip 1: 1, dip mess: 1.7). DIC and Dubai South numbers are too small to judge. No title change; look again on 28 Dec.
+
+## 2026-12-21 — GSC + GA daily
+
+Data: Search Console 14–20 Dec vs 7–13 Dec (custom dates; 20 Dec may still fill in) + Google Analytics 4, same dates (each week read on its own).
+
+### Search Console KPIs
+- Clicks **762** (prev 776, **−2%**). Impressions **14.5k** (prev 11.3k, +28%). CTR **5.2%** (6.9%). Avg position **5.5** (5.8).
+- Non-brand clicks (query table, without "tayb"): **134** (prev 139). Brand 130 (130).
+- Google "Generative AI features" report: not opened today.
+
+### Indexing
+- Indexed **63**, not indexed **31**: Discovered 22, Alternative canonical 5, Crawled – not indexed 3, noindex 1 (register-new, on purpose). Same as the weekly review this morning; 20 Dec daily had 53 / 35.
+
+### Top 10 queries (clicks | impr | pos; prev clicks, prev pos)
+tayb meals 110 | 166 | 1.1 (110) · mess near me 13 | 184 | 4.4 (6, 5.9) · tiffin service dubai 9 | 76 | 5.6 (14, 6.1) · tayb meals review 8 | 36 | 1.1 (10) · monthly mess near me 6 | 110 | 4.1 (12, 4.5) · taybmeals 6 | 8 | 1.0 (2) · monthly mess dubai 5 | 22 | 1.6 (7, 1.7) · tayb 5 | 14 | 5.2 (5) · mess food near me 4 | 101 | 4.6 (1, 6.9) · tiffin service near me 3 | 96 | 6.8 (1, 7.5).
+
+### Top pages (clicks | impr | pos; prev clicks)
+/ 416 | 5,152 | 5.4 (424) · menu 24 | 664 | 5.6 (18) · discovery-gardens 23 | 339 | 4.5 (37) · deira 21 | 651 | 7.3 (20) · international-city 20 | 220 | 7.0 (10) · north-indian 19 | 717 | 9.9 (22) · al-barsha 19 | 175 | 6.7 (22) · **kerala 18 | 749 | 11.4 (40, pos 6.6)** · **dip 18 | 254 | 5.6 (35)** · **tamil 14 | 541 | 9.5 (24, pos 6.7)** · bur-dubai 14 | 268 | 8.5 (26) · silicon-oasis 14 | 110 | 4.7 (0) · food-cost blog 11 | 1,888 | 5.8 (6) · al-qusais 11 | 212 | 9.0 (15) · jebel-ali 11 | 157 | 7.8 (12). Also: **karama 9 | 294 | 6.8 (23)** · al-nahda 9 (0) · al-quoz 9 | 166 | 4.0 (0) · staff page 5 | 126 | 5.7 (0) · price page 5 | 425 | 3.9 (0) · construction 0 | 67 | 8.1 · dubai-south 1 | 45 | 12.6 (7) · studio-city 0 | 45 | 15.6 (3).
+
+### Flagged (clicks | impr | pos → ranking page)
+- Low CTR: mess 0 | 154 | 7.3 · pandhi 0 | 146 | 8.4 (not our buyers) · cost of living in dubai 0 | 115 | 1.0 → blog-is-3000-aed (position 1.0 with 0 clicks: probably shown inside an AI answer, not a normal result) · dubai mess menu 0 | 66 | 8.5 → menu.html (test to 2 Jan) · meals near me 0 | 65 | 8.0.
+- Push 4–15: food cost in dubai per month for single person 0 | 41 | 6.0 · kerala mess near me 3 | 39 | 4.7 · mess in dubai 1 | 38 | 4.0 (6 clicks before) · is 3000 aed a good salary in dubai 0 | 33 | 5.0 · tiffin service in dubai 0 | 24 | 5.8 · cheap monthly mess near me 2 | 21 | 5.0 · mess in karama 1 | 21 | 4.6 → mess-in-karama · indian meal plans dubai 1 | 15 | 13.3 (was 6.5).
+- Low positions: indian food delivery dubai 0 | 32 | 28.8 · home cooked indian food delivery (in) dubai 0 | 44 | 16 · malayali delivery (dubai) 0 | 43 | 26–42.
+- Office / bulk / camp / staff: only "staff food" 1 | 2 | 1.5 visible.
+
+### Google Analytics (14–20 Dec vs 7–13 Dec)
+- Total users **1,412** (1,512, −7%); active users 1,365; new users 1,181 (1,279). Sessions **1,968** (2,182, −10%). Engaged 1,360 (1,390). Engagement rate 69.1% (63.7%).
+- Channels (sessions | engagement; prev): Organic Search **1,045** | 74.5% (1,105, −5%) · **Direct 519 | 57.6% (705, −26%)** · AI Assistant **256** | 75.4% (270, −5%) · Organic Social 56 (30, up, small) · Referral 48 (43) · Unassigned 34 (9) · Paid Social 12 (15).
+- Sources: google 1,012 · direct 519 · chatgpt.com 253 · l.wl.co 46 · bing 33 · claude_test 22 (our testing) · m.facebook 20 · facebook 12 · ig 11 · facebook.com 10. No perplexity / gemini / copilot / claude.ai in the top 10.
+- Events: whatsapp_click **461** | 382 users (431 | 350, **+7%**) · click 752 (754) · scroll 958 (903) · floating_register_shown 458 · reg_paused_view 270 (156 users) · contact_whatsapp 109 (81 users). app_register / begin_checkout / purchase: not in this week's top 10 (app_register was 28 last week). Key events 1 (0).
+- Landing pages, top 10 (sessions | avg engagement): / 672 | 1m 33s · menu 483 | 51s · app 75 | 1m 16s · (not set) 71 | 5s · register-new 48 | 1m 00s · north-indian 40 | 58s · deira 35 | 1m 16s · discovery-gardens 32 | 2m 32s · dip 30 | 1m 46s · kerala 29 | 1m 12s.
+- UAE 1,077 (79%), India 133 (10%), US 32, China 17 (bots, down from 102 in yesterday's window). Mobile 75%, desktop 26%.
+
+### Market gaps (today: labour camp in Al Quoz, Karama price, Indian meal plans, South Indian monthly mess)
+1. **Labour camp food, Al Quoz** — autocomplete "dubai labour camp food", "al quoz labour camp food". The Al Quoz page had no camp question. → FAQ.
+2. **Karama price** — GSC 28 d "monthly mess in karama" 23 + "… price" 13 impr, 0 clicks; page clicks 23 → 9. Autocomplete "monthly mess in karama price"; related "North Indian mess in Karama". Rivals show clear totals (MGN 200–635, Thattukada 399). → total price with VAT + North Indian FAQ.
+3. **Indian meal plans** — GSC 28 d "indian meal plans dubai" 37 impr, 0 clicks; autocomplete "indian meal plan dubai". google.ae: menu page only 6th web result, under CurryFit, Meals on Me, tiffinservicedubai.com, myhealthymeals. → price FAQ.
+4. **South Indian monthly mess** — autocomplete "south indian monthly mess in dubai". google.ae: homepage **1st web result**, Tamil page also on page 1. Already strong, not changed.
+5. Not used: "home made food in bur dubai" (Bur Dubai page test ends 2 Jan) · "sri lankan mess in dubai", "pakistani home made food" (we don't sell these) · "business lunch" (restaurants) · no autocomplete for "punjabi mess dubai", "food supply for workers dubai".
+
+### AI answers
+- **Google AI Overview (owner's Chrome, personalised), all with the NEW prices:** labour camp food Al Quoz → Tayb **first**, Al Quoz page also the **1st web result**, camp page on page 1 (others: LIMS, tiffinservice.ae min 100 meals a day, Taza Biryani, Expanda: quote only) · Karama price → named 2nd after MGN, page is the 2nd web result · Indian meal plans → first in the table · South Indian monthly mess → 3rd after Mealato (320) and MealsKart (250 / 350 / 450).
+- **ChatGPT (web search, 2 questions):** labour camp monthly → Tayb is only in the price table, still OLD prices (AED 340 / 440), not in the company list (Southern Food, ProCat, National Catering, Al Mazroui, XL, Abela, LIMS, Public Kitchen from AED 7 a meal). Karama mess → Tayb **not named** (MGN, Star Chef, Al Zayzafoon, Arsh 250, BOXEATS; it seems to use map listings with reviews).
+- ChatGPT Business Hub: checked, agent Live, prices, camp and staff info right → no change needed. Mentions 1,223 (11–17 Dec; 16 Dec missing in the chart, so the total may be low).
+
+### Gaps used (pushed to main, 506ddf1)
+- mess-in-al-quoz: new FAQ "Do you supply labour camp food in Al Quoz?" (link to the camp page; monthly plans only).
+- mess-in-karama: new FAQ "Is there a North Indian mess in Karama?"; price answer now shows the total with VAT (178.50 / 304.50 / 409.50) and that delivery is included.
+- monthly-mess-price-dubai: new FAQ "How much does a monthly Indian meal plan cost in Dubai?" (link to the menu).
+- All: visible text = JSON-LD; 3 Q&As in llms.txt; sitemap lastmod. No new page. Titles, H1, metas, buttons not changed.
+- Checks: tags, JSON-LD, sitemap, old-price and old-number scan OK. Live: 3 pages + llms.txt show the changes; Al Quoz page opened in Chrome, buttons there.
+
+Indexing requested (8, all ✅; quota was open again about 8 PM): mess-in-al-rashidiya, mess-in-dubai-studio-city, staff-meals-bulk-mess-dubai, mess-in-al-garhoud, mess-in-al-jaddaf, mess-in-al-khail-gate ("unknown to Google"), mess-in-al-khawaneej, mess-in-al-mankhool. With Dubailand and Mirdif earlier today = 10 for the day, so stopped.
+Already indexed: mess-in-dubai-studio-city (asked again: Google showed an old price), staff-meals-bulk-mess-dubai (asked again: ChatGPT shows old prices). The other 6 were not on Google.
+Left for tomorrow: mess-in-al-muteena, mess-in-al-warqa, mess-in-arjan, mess-in-dubai-healthcare-city, then the other "Discovered – currently not indexed" area pages; after those (already on Google, changed): mess-in-al-quoz, mess-in-karama, monthly-mess-price-dubai, north-indian-tiffin-service-dubai, save-money-in-dubai.
+
+Ideas for the morning run:
+1. Bing Webmaster Tools: submit staff-meals-bulk-mess-dubai and construction-site-camp-meals-dubai (ChatGPT still shows 340 / 440).
+2. Karama fell 23 → 9 clicks and Bur Dubai 26 → 14: compare their queries week by week before changing any title.
+3. "cost of living in dubai" (115 impr, 0 clicks) lands on the AED 3,000 salary post: check on google.ae how it is shown.
