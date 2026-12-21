@@ -1,7 +1,7 @@
 # Tayb Meals – Google Ads plan (area campaigns)
 
 Landing page per area: `https://taybmeals.com/join?area=<Area>` (name exactly as below). Add `&utm_source=google&utm_medium=cpc&utm_campaign=<area>`.
-Areas (owner list, 21 Dec): Deira, Karama, Al Qusais, Business Bay, Bur Dubai, Downtown Dubai, Dubai South, Jebel Ali, DIC, DIP, Discovery Gardens, JLT, Dubai Marina, Al Rashidiya, International City, Academic City.
+Areas (owner list, 21 Dec): Deira, Karama, Al Qusais, Business Bay, Bur Dubai, Downtown Dubai, Dubai South, Jebel Ali, DIC, DIP, Discovery Gardens, JLT, Dubai Marina, Al Rashidiya, International City, Academic City, Al Quoz.
 
 | Area | ?area= value (exact) | Extra keyword words |
 |---|---|---|
@@ -15,6 +15,7 @@ Areas (owner list, 21 Dec): Deira, Karama, Al Qusais, Business Bay, Bur Dubai, D
 | Al Rashidiya | Al Rashidiya | rashidiya |
 | International City | International City | international city, china cluster |
 | Academic City | Academic City | academic city |
+| Al Quoz | Al Quoz | al quoz, quoz industrial |
 | Al Qusais | Al Qusais | qusais |
 
 URL-encode spaces and brackets, e.g. `?area=Dubai%20Industrial%20City%20(DIC)`.
