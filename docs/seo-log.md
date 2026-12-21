@@ -3931,3 +3931,59 @@ Ideas for the morning run:
   - Reply: "Hi, I'm part of the team at Tayb Meals, a meal subscription in Dubai. / In JBR and Marina towers, the handover matters as much as the food. Ask each service if they leave it at reception or bring it up, and look at a full week's menu so you don't end up with the same curry again and again. If you're home most evenings, you could take only lunch and cook dinner, which keeps the cost down. / We deliver to JBR and Marina, Monday to Saturday. It's homestyle Kerala, South Indian and North Indian food, and one meal a day is AED 170 + VAT a month, delivery included. / Register now at taybmeals.com/join – our team calls you to confirm."
 - Live check 21 Dec (Chrome): Quora 11 Dec (question page shows "You've written an answer"), 12 Dec (10 views) and 19 Dec (2 views) answers live. Facebook group post of 18 Dec still PENDING ADMIN APPROVAL.
 - Checked and skipped: TripAdvisor Dubai forum (first topics on page 1: tourist questions only), mumsnet "Dubai salary query" (bot-check page, not opened), dubaiforums.com catering section (page not found), Facebook: Pakistani food requests (Al Quoz, Academic City, Al Nahda 2), International City student (11 Aug), Al Furjan Kerala mess (21 Sep, 1 comment; possible backup, link not saved), "Looking for Monthly Tamil/Kerala Mess in Deira" (group BACHELOR MEALS - MONTHLY MESS - DUBAI, 7 comments; date and link not checked). Quora not before 26 Dec; expat.com + expatforum.com banned by rule; Reddit can't be opened from here.
+
+## Weekly review 2026-12-21
+
+Data: Search Console last 7 days (13–19 Dec) vs previous 7, and last 28 days; Google Analytics 14–20 vs 7–13 Dec; Google profile and google.ae in the owner's logged-in Chrome (personalised, International City, so rough).
+
+### KPIs
+- Clicks **788** (814, −3%). Impressions 13.9k (11.7k, +19%). CTR 5.7% (6.9%). Position 5.6 (5.9). 28 days: 2.94k clicks, 39k impressions.
+- **Non-brand clicks 147 (143, +3%).** Brand 132 (139).
+- Indexed **63** (53 on 14 Dec), not indexed 31 (22 discovered, 5 canonical, 3 crawled, 1 noindex). Report dated 18 Dec.
+- Near-me: mess near me 14 (9), pos 4.5 (5.9) · mess food near me 4 (1), pos 4.8 (7.0) · tiffin service near me 4 (1), pos 6.7 (7.5) · monthly mess near me 8 (10), pos 4.4 (4.1).
+- Best mover with real volume: "mess food near me" 7.0 → 4.8. Also "food mess near me" 7.0 → 4.5, "mess food" 4.9 → 2.5.
+- Down: Kerala page 48 → 18 clicks, Tamil 31 → 13, DIP 35 → 21, Discovery Gardens 35 → 26, DIC 8 → 1, Dubai South 7 → 2. Up: home 424 → 447; new pages Silicon Oasis 13, Al Nahda 8, JVC 8, Al Quoz 6, Satwa 6, price page 5 (all 0 before).
+- Kerala / Tamil: main local queries did not collapse (kerala mess near me pos 5.6 → 5.8). Biggest visible loss is "tayb meals" sitelink showings (167 → 73) and broad words. Google hides most queries, so this explains only part.
+- >50 impr and CTR <3% (28 d): mess 0 / 488 · tiffin service near me 11 / 368 · mess food near me 9 / 369 · kerala mess near me 5 / 191 · meals near me 1 / 144 · food mess near me 3 / 133 · tiffin 1 / 112 · dubai mess menu 0 / 103 · tiffin service in dubai 1 / 85 · home cooked indian food delivery (in) dubai 0 / 128 (pos 17) · malayali delivery (all forms) 0 / 210. Ignored: pandhi, tayyab / tayeb.
+- Company / staff / bachelor: almost no visible queries yet ("staff food" 1 click; "dubai labour camp food" 1 impr).
+- Analytics: sessions 1,968 (−10%; Direct −26%, China bots fell), Organic Search 1,045 (−5%), engaged sessions 1,360 (−2%), AI Assistant 256 (270). **whatsapp_click 461 (+7%), 382 users (+9%).** Key events 1 (0).
+- **Registration paused: 156 people reached the closed page this week, 81 of them tapped WhatsApp there.** The count started mid-week, so a full week is likely higher.
+
+### Google Business Profile review (read-only, nothing changed)
+- Jul–Dec total: 16 views (11 on 18 Dec), 1 interaction (website), searches "<50", search terms not visible. 7 / 28-day split: not visible.
+- Reviews **4, 5.0**. New today: "lion king" 5★, no text. **Unanswered: 2** (lion king, Sujithlal P R).
+- Service area (20 areas): still in review ("may take up to seven days"). WhatsApp chat: removed by Google. Photos: cover + logo show; a full pending / rejected count was not done.
+- Brand panel shows for "tayb meals" and "tayb meals dubai" (logged in). Logged-out check: not done.
+- Map box: **not in it** for mess near me, monthly mess near me, tiffin service near me, mess food near me (Deli Bite 217 reviews, Divine 155, Lajawab 167). tiffin service dubai: no map box seen.
+- AI Overview names Tayb with new prices for "monthly mess near me" and "tiffin service dubai"; not for the other three.
+- The week's work: good call to hold edits after Google refused the chat link. The gap to the map box is reviews and the pending service area, not more edits.
+
+### Changed today
+- save-money-in-dubai.html: title / og / twitter → "How to Save Money in Dubai on a Small Salary (2026 Guide)", new description (query "how to save money in dubai", 20 impr, pos 12.6). H1 unchanged.
+- north-indian-tiffin-service-dubai.html: title / og / twitter → "North Indian Tiffin Service & Mess Near You in Dubai – About AED 5 a Meal" (page is strongest for "north indian mess near me" pos 2.9; leaves general tiffin words to the new tiffin page). Watch 2 weeks: baseline 28 d 106 clicks, 2,678 impr, pos 8.5.
+- Sitemap lastmod, llms-full.txt title, strategy file (old per-meal maths and "suspended" profile note removed).
+- Old-price scan of public pages: clean (only the intentional llms.txt lines and the owner's form code).
+- **Google still shows AED 199 in the snippet of mess-in-dubai-studio-city.html** (our page is right; old copy).
+
+### Indexing
+- Requests made: **0**. Tried mess-in-al-rashidiya.html ("URL is unknown to Google") → "Quota exceeded". Stopped.
+- Queue, in this order: mess-in-al-rashidiya, **mess-in-dubai-studio-city (old price in Google)**, staff-meals-bulk-mess-dubai, north-indian-tiffin-service-dubai, save-money-in-dubai, then discovered area pages: al-garhoud, al-jaddaf, al-khail-gate, al-khawaneej, al-mankhool, al-muteena, al-warqa, arjan, dubai-healthcare-city, and the rest.
+- **Use the quota for pages NOT on Google.** On 20 Dec 9 of 10 requests went to pages already indexed.
+
+### Priorities this week
+1. **Index the remaining 22 area pages.** New pages bring clicks within days (Silicon Oasis 0 → 13). Spend the daily quota on unindexed URLs only; one exception: pages where Google still shows an old price.
+2. **Win tiffin.** Check that tiffin-service-dubai.html gets indexed; compare it with home and North Indian page for "tiffin service near me / dubai"; no more title changes on these three for 2 weeks.
+3. **Protect Kerala, Tamil, DIP, Discovery Gardens, DIC and Dubai South.** Kerala / Tamil: tomorrow's check should compare queries, not rewrite titles; next title decision on 28 Dec. Look at why DIP, DIC and Dubai South fell (queries first).
+
+### GBP priorities this week
+1. Read-only until Google finishes the service-area review. Report the day it ends; do not resend the chat link.
+2. Review count and unanswered reviews daily, with a ready reply for the owner. Do one logged-out check that the panel is public.
+
+### Owner to-do
+- Registration opening date (156 people met a closed page this week).
+- Reply to 2 Google reviews (lion king, Sujithlal). Keep the review emails going.
+- Bing Webmaster Tools: submit staff-meals-bulk-mess-dubai and tiffin-service-dubai.
+- dubaimoneymatters.com: ask for a "monthly mess" row with a link (contact page).
+- Old text in the paused Google Ad ("Starter Plan: Pay on Day 2") must be fixed before resuming.
+- Note: the aiwa.ae listing was already submitted on 20 Dec; it is waiting for their approval.
+- No new page to approve this week.

@@ -4,7 +4,20 @@ North-star metric: **paid registrations from organic search + AI assistants** (n
 Supporting metrics (weekly, from Google Search Console, property https://taybmeals.com/):
 clicks, impressions, CTR, average position, indexed pages, non-brand clicks.
 
-## Baseline — this week (14 Dec 2026, GSC data to ~12 Dec)
+## Baseline — this week (21 Dec 2026, GSC data to ~19 Dec)
+- Last 7 days vs previous 7: **788 clicks vs 814 (−3%)**, 13.9k vs 11.7k impressions (+19%), CTR 5.7% vs 6.9%, position 5.6 vs 5.9.
+- Non-brand clicks (query table, without "tayb"): **147 vs 143 (+3%)**; non-brand impressions in the table 3,993 vs 3,348. Brand 132 vs 139.
+- Last 28 days: **2.94k clicks**, 39k impressions, CTR 7.5%, position 5.8 (last week's line: 2.36k / 27k). Previous 28 days (213 clicks) is mostly empty: site data starts ~9 Nov.
+  28-day query table: non-brand 517 (last week 409), brand 527 (451).
+- Near-me, 7 vs 7 (clicks | impr | pos): mess near me 14 (9) | 182 | 4.5 (5.9) · monthly mess near me 8 (10) | 122 | 4.4 (4.1) · mess food near me 4 (1) | 110 | 4.8 (7.0) · tiffin service near me 4 (1) | 99 | 6.7 (7.5).
+- Indexing (report 18 Dec): **63 indexed (53 on 14 Dec, 44 on 11 Dec), 31 not**: 22 discovered, 5 canonical (fine), 3 crawled, 1 noindex (fine).
+- Google Analytics 14–20 vs 7–13 Dec: sessions 1,968 (−10%), of which Direct −26% (fewer China bots) and Organic 1,045 (−5%); engaged sessions 1,360 (−2%); AI Assistant 256 (−5%).
+  **whatsapp_click 461 (+7%), 382 users (+9%)**. reg_paused_view 270 / **156 people reached the closed registration page**; contact_whatsapp there 109 / 81 people.
+- Google Business Profile (Jul–Dec total): 16 views · 1 interaction (website) · 0 chat (link refused by Google) · searches <50 · **4 reviews, 5.0**, 2 unanswered · panel shows for the brand (owner's logged-in Chrome) · **map box: no** on all near-me searches.
+- Launch areas (28 d, pages): discovery-gardens 115 clicks · bur-dubai 72 · dip 71 · karama 63 · jebel-ali 30 · dubai-south 10 · dic 10.
+- Company / staff / bachelor queries: still almost none in the query table (1–2 impressions each). Staff page 4 clicks / 108 impr / pos 5.6; bachelor page 0 / 269 / 8.5; construction 0 / 51 / 9.5.
+
+## Baseline — last week (14 Dec 2026, GSC data to ~12 Dec)
 - Last 7 days vs previous 7: **814 clicks vs 798 (+2%)**, 11.7k vs 8.44k impressions (+39%), CTR 6.9% vs 9.5%, avg position 5.9 vs 6.1.
 - Non-brand clicks (query table, without "tayb"): **143 vs 134 (+7%)**. Brand in table: 139 vs 147.
 - Last 28 days: 2.36k clicks, 27k impressions, CTR 8.7%, position 5.8 (previous 28 days ≈ empty: 8 clicks — site data starts ~9 Nov).
@@ -23,10 +36,6 @@ clicks, impressions, CTR, average position, indexed pages, non-brand clicks.
 - Indexing report (GSC 11 Dec): **44 indexed, 42 not** (36 discovered, 5 alternate canonical, 1 crawled-not-indexed). Discovered = blog-team-lunch
   + 35 area pages (al-nahda, silicon-oasis, jvc, dubai-marina, jlt, mirdif, al-quoz, satwa …). All launch areas + bachelor page are on Google.
 
-## Baseline — last week (7 Dec 2026, GSC data to ~6 Dec)
-- 7 vs 7: 798 clicks vs 544 (+47%), 8.44k impr, CTR 9.5%, pos 6.1. Non-brand 134 vs 93. 28 days: 1,555 clicks, 15.4k impr.
-- Indexing report (4 Dec): 32 indexed, 50 not.
-
 ## Core value: affordability (owner, 5 Dec 2026)
 Making homestyle food affordable is Tayb's core value. Own the "live affordably / save money in Dubai on a small salary"
 topic (AED 1,500–5,000 earners, new arrivals, bachelors, Malayalis, Tamils, North Indians) and connect it to the meal plan.
@@ -35,12 +44,12 @@ topic (AED 1,500–5,000 earners, new arrivals, bachelors, Malayalis, Tamils, No
 - 4 launch posts (5 Dec): food cost cooking vs eating out vs mess; is AED 3,000 enough; first month budget checklist;
   room-mates split costs. Then 1 affordability post a week (in addition to the weekly eat-together post).
 - Only use prices from sources we link (RTA, Ministry of Economy price platform via Gulf News / Khaleej Times, operators).
-  Tayb per-meal maths: AED 8 (1 meal), 6.90 (2), 5.88 (3), 5.64–6.54 group. Be honest: cooking can be cheaper.
+  Tayb per-meal: say only "about AED 5 a meal" (3 times plan, delivery included). No group prices. Be honest: cooking can be cheaper.
 - Backlog ideas: salary-day plan; 10 hidden expenses; emergency fund on a small salary; cheap healthy eating; things to do
   on your day off without spending; sending money home smartly; Malayalam/Tamil/Hindi versions of the best posts.
 - Distribution: Malayali/Tamil/bachelor Facebook + WhatsApp groups, Reddit r/dubai, expat.com forum threads on saving
   money, pitch "real food cost on a small salary" data to Gulf News "Budget living" / Khaleej Times, social posts + reels
-  ("AED 6 a meal"), share link on the calculator.
+  ("about AED 5 a meal"), share link on the calculator.
 
 ## Audience priority
 1. Bachelors / room-mates / shared flats (owner priority, Dec 2026) — page: monthly-mess-for-bachelors-dubai.html
@@ -51,7 +60,7 @@ topic (AED 1,500–5,000 earners, new arrivals, bachelors, Malayalis, Tamils, No
 1. **Get indexed** — request indexing for ~8–10 URLs a day in GSC (launch areas → bachelor page → rest);
    keep sitemap lastmod honest; add new pages to sitemap + internal links the same day.
 2. **Win "near me" + local intent** — "near me" queries are ~40% of non-brand impressions and depend on
-   local signals: Google Business Profile (suspended — owner to re-appeal with a fresh approach),
+   local signals: Google Business Profile (verified 18 Dec, on hold for edits until Google finishes its review),
    Bing Places, Apple Business, HiDubai, magicpin, consistent NAP (+971 58 287 1967, Warsan 1st / France Cluster),
    area pages with real delivery times, "near <metro station>" FAQs.
 3. **CTR on page 1** — titles/descriptions that answer price + area + "delivered to your room/office";
@@ -65,6 +74,11 @@ topic (AED 1,500–5,000 earners, new arrivals, bachelors, Malayalis, Tamils, No
    area pages, price/FAQ answers that AI assistants quote; llms.txt + ChatGPT product feed kept current.
 
 ## Content backlog (propose to owner; area pages, the weekly blog and the weekly affordability post are pre-approved)
+- **21 Dec learnings:** (a) delivery-timings and about "low CTR" is not a title problem: the visible delivery-timings queries are ~97% brand sitelinks ("tayb meals" 527 of ~620) — stop rewriting them.
+  (b) Kerala page: real local queries hold ("kerala mess near me" 5.6 → 5.8); what fell is brand sitelinks ("tayb meals" 167 → 73 impr) and broad words ("malayali delivery" 5 → 45). Don't chase with new titles.
+  (c) Salary / food-cost posts take ~3,900 impressions a week for ~18 clicks: useful for AI answers, not a click source. One affordability post a week is enough.
+  (d) tiffin-service-dubai owns "tiffin service dubai / near me"; the North Indian page owns "north indian tiffin / mess". Keep titles apart.
+- Live: price page, staff meals page, tiffin page, DIFC page (older notes below that call them "waiting" are done).
 - Bachelor/room-mate pillar page (live 3 Dec) → link from every relevant blog post.
 - 14 Dec: affordability blog posts get big impressions but <1% CTR (3000-AED 878 impr, food-cost 729, Hindi hub 759) — titles/descriptions
   should answer the number in the snippet; food-cost post retitled 14 Dec ("Food Cost in Dubai Per Month (2026)…"). Next: delivery-timings
