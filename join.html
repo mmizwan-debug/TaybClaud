@@ -531,13 +531,14 @@
   var sel=document.querySelector(".area-select"); if(!sel||!sel.value) return;
   var area=sel.value, bf=document.querySelector(".zone-bf-time"), dn=document.querySelector(".zone-dinner-time");
   if(!bf||!dn||!bf.textContent) return;
-  var h1=document.querySelector(".jhero h1");
-  if(h1){h1.textContent="Monthly mess in "+area+", ";var sp=document.createElement("span");sp.className="text-accent";sp.textContent="delivered daily.";h1.appendChild(sp);}
+  var sub=""; try{sub=(new URLSearchParams(location.search).get("sub")||"").replace(/[^A-Za-z0-9 &\-\/()]/g,"").slice(0,40).trim();}catch(e){}
+  var label=sub?(sub.toLowerCase().indexOf(area.toLowerCase())===0?sub:sub+", "+area):area, h1=document.querySelector(".jhero h1");
+  if(h1){h1.textContent="Monthly mess in "+label+", ";var sp=document.createElement("span");sp.className="text-accent";sp.textContent="delivered daily.";h1.appendChild(sp);}
   var box=document.getElementById("jarea");
-  if(box){box.innerHTML="";var b=document.createElement("b");b.textContent="\u2713 Yes, we deliver to "+area;box.appendChild(b);
+  if(box){box.innerHTML="";var b=document.createElement("b");b.textContent="\u2713 Yes, we deliver to "+label;box.appendChild(b);
     box.appendChild(document.createTextNode("Breakfast & lunch: "+bf.textContent+"  \u00b7  Dinner: "+dn.textContent+" (approx.)"));box.style.display="block";}
-  var chip=document.querySelector(".jtrust span"); if(chip) chip.textContent="Delivering in "+area;
-  var q="&area="+encodeURIComponent(area);
+  var chip=document.querySelector(".jtrust span"); if(chip) chip.textContent="Delivering in "+(sub||area);
+  var q="&area="+encodeURIComponent(area)+(sub?"&sub="+encodeURIComponent(sub):"");
   document.querySelectorAll('a[href*="register-new"]').forEach(function(a){a.href+=q;});
   if(window.gtag) gtag("event","join_area_view",{area:area});
 }catch(e){}})();

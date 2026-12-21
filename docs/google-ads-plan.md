@@ -64,3 +64,30 @@ Pin headline 1 in position 1. Prices: 1 time AED 170, 2 times AED 290, 3 times A
 - Do not name Palm Jumeirah, Arabian Ranches, Expo City, Emirates Hills, Media City, Design District or Dubai Creek Harbour.
 - No competitor-name ads yet (owner decides later).
 - Registration is currently paused (visitors see an "opening soon" screen and WhatsApp us). Launch ads when it reopens, or count WhatsApp clicks as the goal.
+
+## Sub-areas, numbers, clusters (added 21 Dec 2026)
+Landing link with a sub-area: `https://taybmeals.com/join?area=<Parent>&sub=<Sub-area>` – the page then says e.g. "Monthly mess in France Cluster, International City" and shows the parent's delivery times. Parent must be spelled as in the delivery list (e.g. Al Nahda, Warsan, Al Warqa, Al Twar, Al Qusais Industrial Area, Ras Al Khor, Arjan, Al Furjan, Satwa, Al Barsha, DIFC, Dubai Internet City, Jebel Ali Downtown (Downtown Jebel Ali), Dubai Silicon Oasis, Academic City, Jebel Ali, International City). Use ONE ad group per parent area; sub-area keywords go inside it.
+
+| Parent (?area=) | Sub-area keywords (owner list) |
+|---|---|
+| Al Qusais | al qusais 1, 2, 3, 4 (5 if searched) |
+| Al Qusais Industrial Area | al qusais industrial area 1, 2, 3, 4 |
+| Al Nahda | al nahda 1, al nahda 2 |
+| Warsan | warsan 1, 2, 3, 4 |
+| Al Warqa | al warqa 1, 2, 3, 4 |
+| Jebel Ali | jebel ali 1, 2, 3, 4; jebel ali industrial area 1, 2, 3, 4 |
+| Jebel Ali Downtown (Downtown Jebel Ali) | jebel ali downtown |
+| Ras Al Khor | ras al khor 1, 2, 3, 4; ras al khor industrial area 1, 2, 3, 4 |
+| International City | clusters: France, Italy, England, Spain, Persia, Russia, Greece, Morocco, Dragon, China, Mediterranean (team checks exact cluster names with real searches) |
+| Dubai Silicon Oasis | silicon oasis, dso |
+| Academic City, Al Twar, Dubai South, Al Furjan, Arjan, Satwa, DIFC, Dubai Internet City | own ad groups |
+| Al Barsha | barsha 1, 2, 3, barsha south |
+| Barsha Heights (Tecom) | barsha heights, tecom |
+
+Keyword pattern: `mess in <sub-area>`, `mess near <sub-area>`, `tiffin <sub-area>`, `monthly mess <sub-area>`.
+
+### Metro stations (keyword idea: `mess near <station> metro`)
+Red line: Rashidiya, Emirates, Airport Terminal 3, Airport Terminal 1, GGICO, City Centre Deira, Al Rigga, Union, BurJuman, ADCB, Max, World Trade Centre, Emirates Towers, Financial Centre, Burj Khalifa/Dubai Mall, Business Bay, Onpassive, Equiti, Al Safa, Mall of the Emirates, Al Khail, Sharaf DG, DAMAC Properties, Dubai Internet City, Dubai Marina, JLT, Jabal Ali, Ibn Battuta, Energy, Danube, UAE Exchange, Centrepoint, Etisalat.
+Green line: Al Qusais, Dubai Airport Free Zone, Al Nahda, Stadium, Al Qiyadah, Abu Hail, Abu Baker Al Siddique, Salah Al Din, Baniyas Square, Palm Deira, Al Ras, Al Ghubaiba, Al Fahidi, Oud Metha, Dubai Healthcare City, Al Jadaf.
+NEVER use: Expo 2020 / Expo City, Dubai Media City, Creek Harbour (Creek station) or any Palm Jumeirah / Emirates Hills / Arabian Ranches / Design District names.
+Team: check each station/cluster name against real search volume before using it.
