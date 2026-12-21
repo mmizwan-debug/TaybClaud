@@ -4115,3 +4115,13 @@ Ideas for the morning run:
 ### 2026-12-21 — Bing Webmaster Tools (owner live: "kindly update in the bing webmaster")
 - URL Submission: 8 URLs submitted, "Success" (quota 100 a day): staff-meals-bulk-mess-dubai, construction-site-camp-meals-dubai (both were first sent 18 Dec; ChatGPT still shows old 340 / 440), tiffin-service-dubai, mess-in-al-quoz, mess-in-karama, monthly-mess-price-dubai, north-indian-tiffin-service-dubai, homepage.
 - Owner to-do "Bing: submit staff + tiffin pages" is done. Next Bing submit: after the next page changes.
+
+## 2026-12-21 - Threads light activity
+- Likes: 6 (asdfghjesc balcony post, globetrotting_dee cafe question, i_zaraimtiaz Dubai night, gaandriani cold weather, timeoutdubai Bluey pop-up, visit.dubai festive spots).
+- Comments (2):
+  - https://www.threads.com/@asdfghjesc/post/DhKHUbLl6YF — "Winter in Dubai hits different. A book and a hot chai out there sounds perfect ☕"
+  - https://www.threads.com/@gaandriani/post/DhM3HUBDSXc — "That first cool morning after the summer is the best feeling here. Time for jackets and windows open"
+- Follows: 0.
+- Followers: 2.
+- Activity: only emil23x flatmate comment (already replied earlier) and a follow; nothing new to answer.
+- Warnings/blocks: none.
