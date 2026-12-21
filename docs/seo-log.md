@@ -3886,4 +3886,4 @@ Ideas for the morning run:
 
 ## 2026-12-21 GSC email "Excluded by 'noindex' tag" (20 Dec)
 - Affected URL: https://taybmeals.com/register-new?src=home_how (crawled 19 Dec). The registration form is noindex on purpose (form page, registration paused).
-- Cause of the alert: /register-new was listed in sitemap.xml while noindex. Fix: removed it from sitemap.xml (noindex stays). Marked "Validate fix" in GSC.
+- Cause of the alert: /register-new was listed in sitemap.xml while noindex. Fix: removed it from sitemap.xml (noindex stays). No "Validate fix": the page stays noindex on purpose, so this row is expected and can be ignored.
