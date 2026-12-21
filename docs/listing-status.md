@@ -14,6 +14,15 @@ Reminder cycle: tracking since 2026-10-22; gentle reminder sent 2026-10-29; 2026
 
 Note (2026-11-25): owner screenshot shows taybmeals.com ranking first on Google for "tayb meals", with sitelinks (Tamil Mess, Kerala Mess, Al Furjan...). The website is indexed. That is ordinary search, not a Google Business Profile / Maps listing. The check's search tool did not return taybmeals.com and Google is blocked from the cloud sandbox, so "not found" means "not seen by the check", not proof it is absent.
 
+## /join link updates (checked 2026-12-21)
+- Instagram bio: DONE. Public profile shows taybmeals.com/join?src=ig (checked 21 Dec).
+- Apple Business Connect (?src=apple): waiting. Still under review; owner has not confirmed it is finished.
+- Google Business Profile (?src=gbp): waiting. Profile is ON HOLD; no edit until the owner says so.
+- Bing Places (?src=bing): open. Listing still "pending publish", not signed in, no answer from owner yet.
+- Email signature (?src=email): open. No sent mail found with ?src=email; owner to confirm.
+- MacroDroid missed-call WhatsApp on the 1967 phone: open. Owner to confirm.
+- Next re-check: scheduled task "Listings | Re-check Apple/Google link update", 23 Dec 10:00 Dubai.
+
 ## Google profile: ON HOLD (owner, 2026-12-19)
 Do NOT change anything in the Google Business Profile for now, including hours and the WhatsApp link. It is verified but not public yet, and earlier edits are waiting for review. Looking is fine; editing is not, until the owner says so. Do not ask the owner about hours or the WhatsApp link during the hold.
 
