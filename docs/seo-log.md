@@ -3918,7 +3918,10 @@ Ideas for the morning run:
 ## 2026-12-21 - X + Threads
 - Check: both logged in, 19 and 20 Dec posts still live, no warnings. X: 0 followers, no notifications, 20 Dec post 1 view (19 Dec post views not read today). Threads: 2 followers, 46 views in 30 days, 20 Dec post 6 views, 0 replies. New follows: 0.
 - Threads: emil23x answered our reply ("hunger always wins the negotiation in the end"). Friendly closing line, no reply sent.
-- Drafts sent to the owner, waiting for his OK (status: NOT APPROVED yet, nothing posted):
+- Owner OK in chat ("ok"): both POSTED about 5:48 PM, exact text, text only, opened and confirmed live.
+  - X link: https://x.com/Taybmeals/status/2135009540026638462
+  - Threads link: https://www.threads.com/@taybmeals/post/DhNn0TGjTeB
+  - X showed the same "Unlock more on X" notice after posting as on 20 Dec (not a block); nothing accepted, X stopped for today. X also shows a reply from our account to @Colorsofnature9 (peas post, about 5:40 PM), not made by this task.
   - X: "India v Sri Lanka T20 is tomorrow. / Dubai office today: / "Boss, I think I'll have a small fever tomorrow evening." / Boss: "Me too." 😄 / #Dubai" (match date 22 Dec: bcci.tv match page title and ANI headline; the X text is only true on 21 Dec)
   - Threads: "Dubai winter is here. 🥶 / One flatmate: jacket, socks, two blankets. / And still won't let anyone switch off the AC. 😅 / Who is this person in your flat?"
 
