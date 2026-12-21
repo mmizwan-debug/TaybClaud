@@ -20,5 +20,37 @@
       "source": "/join",
       "destination": "/join.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/mess-in-majan.html",
+      "destination": "/mess-in-dubailand",
+      "permanent": true
+    },
+    {
+      "source": "/mess-in-majan",
+      "destination": "/mess-in-dubailand",
+      "permanent": true
+    },
+    {
+      "source": "/mess-in-liwan.html",
+      "destination": "/mess-in-dubailand",
+      "permanent": true
+    },
+    {
+      "source": "/mess-in-liwan",
+      "destination": "/mess-in-dubailand",
+      "permanent": true
+    },
+    {
+      "source": "/mess-in-umm-ramool.html",
+      "destination": "/mess-in-al-rashidiya",
+      "permanent": true
+    },
+    {
+      "source": "/mess-in-umm-ramool",
+      "destination": "/mess-in-al-rashidiya",
+      "permanent": true
+    }
   ]
 }

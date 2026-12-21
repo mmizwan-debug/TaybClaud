@@ -3894,3 +3894,4 @@ Ideas for the morning run:
 - Also: WTC and DIFC ("Crawled – currently not indexed"; DIFC overlapped the WTC page) got distinct local sections + FAQs. The 5 "canonical" rows are menu filter URLs and index.html — correct, no fix. blog-staff-meals-cost-small-company-dubai: new, needs time.
 - Next: request indexing ~8 pages a day (scheduled), recheck the Pages report in 2–3 weeks; if still not crawled, merge the lowest-demand areas into zone pages.
 - 2026-12-21: join.html area list now links DIFC/Downtown, Barsha Heights, Dubai Internet City (all 54 area pages linked). /join kept noindex.
+- 2026-12-21: Merged weak area pages. Majan + Liwan -> mess-in-dubailand.html; Umm Ramool -> mess-in-al-rashidiya.html. Old URLs 301 redirect (vercel.json), removed from sitemap/llms.txt, links repointed, new section + 2 FAQs added on each target. Area pages now 51. Check GSC in ~3 weeks.
