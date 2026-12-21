@@ -3913,3 +3913,4 @@ Ideas for the morning run:
 - **Plan for tonight:** GSC task: request mess-in-al-rashidiya first, then the 20 Dec "Left for tomorrow" list; request tiffin-service-dubai again only if quota is left (new FAQ). Evening: no post due (next blog Wed 23 Dec, next affordability post from 26 Dec). Tomorrow morning: look at the Kerala and Tamil titles together.
 - **Owner to-do:** message dubaimoneymatters.com (contact page) · finish the aiwa.ae listing (needs the trade licence file) · Bing Webmaster Tools: submit staff-meals-bulk-mess-dubai and tiffin-service-dubai (ChatGPT still showed old prices).
 - 2026-12-21: /join?area=<Area> ad landing: shows area name in H1, 'Yes, we deliver to X' + times in first screen, adds &area= to Register links, GA4 event join_area_view. No ?area= = page unchanged. Still noindex.
+- 2026-12-21: index.html area list now links DIFC, Barsha Heights, Internet City too (all area pages linked).
