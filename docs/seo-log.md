@@ -4111,3 +4111,7 @@ Ideas for the morning run:
 1. Bing Webmaster Tools: submit staff-meals-bulk-mess-dubai and construction-site-camp-meals-dubai (ChatGPT still shows 340 / 440).
 2. Karama fell 23 → 9 clicks and Bur Dubai 26 → 14: compare their queries week by week before changing any title.
 3. "cost of living in dubai" (115 impr, 0 clicks) lands on the AED 3,000 salary post: check on google.ae how it is shown.
+
+### 2026-12-21 — Bing Webmaster Tools (owner live: "kindly update in the bing webmaster")
+- URL Submission: 8 URLs submitted, "Success" (quota 100 a day): staff-meals-bulk-mess-dubai, construction-site-camp-meals-dubai (both were first sent 18 Dec; ChatGPT still shows old 340 / 440), tiffin-service-dubai, mess-in-al-quoz, mess-in-karama, monthly-mess-price-dubai, north-indian-tiffin-service-dubai, homepage.
+- Owner to-do "Bing: submit staff + tiffin pages" is done. Next Bing submit: after the next page changes.
