@@ -3989,3 +3989,30 @@ Data: Search Console last 7 days (13–19 Dec) vs previous 7, and last 28 days; 
 - No new page to approve this week.
 
 - Indexing area pages 2026-12-21: https://taybmeals.com/mess-in-mirdif.html ✅ requested
+
+## 2026-12-21 — GBP daily
+(Audit ~13:25 Dubai time. Google profile: look only, ON HOLD.)
+- **Status:** Verified ✅. Not suspended. Service area (20 areas) still pending: "may take up to seven days" (sent 18 Dec, so up to about 25 Dec). Live now: Dubai only.
+- **Panel:** shows for "Tayb Meals" and "tayb meals dubai" on google.ae (owner's logged-in Chrome). Logged-out check: not done.
+- **KPIs (Jul–Dec 2026) vs 20 Dec:** views 17 (16) · interactions **3** (1; split by type not opened) · searches "<50" (same) · search terms: not visible ("more searches are needed").
+
+| Search (google.ae, logged in, International City) | Our web position | Map top 3 (reviews) | Change vs 20 Dec |
+|---|---|---|---|
+| mess near me | #1 home (Deira page #3) | Deli Bite (217), Divine (155), Erode Amman Mess (5.1K) | map same, we are not in it; web position not written on 20 Dec |
+| tiffin service near me | #3 home, #5 North Indian page (tiffinservice.ae #1, tiffinservicedubai.com #2) | Deli Bite (217), Divine (155), Lajawab rasoi (167) | map same, not in it; web position not written on 20 Dec |
+| mess food near me | #1 home | Divine (155), Deli Bite (217), Food City (176) | not in it; first position logged |
+
+  Personalised, so better than real life: Search Console average 13–19 Dec was 4.5 / 6.7 / 4.8. Use this table as the web baseline for tomorrow. tiffin-service-dubai.html not seen on page 1 yet.
+  Extra: "tiffin service in international city dubai" → our International City page #1.
+- **Reviews: 4, 5.0** (20 Dec: 3). New: lion king, 5★, no text. **All 4 have a reply now** (lion king and Sujithlal answered about 2 hours before this check; not by this task). No draft needed. Arshiya Samsun (18 Dec) still missing. Goal: 4 of 10.
+- **Photos:** cover, logo and food photos show; no "pending" or "Not approved" label seen while scrolling. Exact count: not counted today.
+- **Edit profile:** name, category (Meal Delivery), description, phone, website, menu link, hours OK.
+- **Issues (same as 20 Dec):** WhatsApp chat link removed by Google (only under PREVIOUS) · NOT APPROVED: payments list, "Has no-contact delivery" · social profiles empty. Paused Google Ad still shows for the owner; old text must be fixed before resuming.
+- **Changed on the profile:** nothing (hold). Review-finished reminder: not sent (review still pending).
+- **Changed on the website:** mess-in-international-city.html: new FAQ "How much does a monthly tiffin service cost in International City, Dubai?" (visible + JSON-LD; Google shows "tiffin service in international city dubai price" as a related search), with a link to the price page. Sitemap lastmod 2026-12-21. Title, H1, buttons not changed. Checks: tags, JSON-LD, visible FAQ = JSON-LD, sitemap OK.
+- **Request indexing:** https://taybmeals.com/mess-in-international-city.html (already on Google: only if quota is left after the unindexed pages in the weekly review queue).
+- **Weekly free listing (Monday): YallaMess** — mess directory, on page 1 for "mess near me" and "mess food near me". New: it now has a web form, https://yallamess.com/add-mess ("Continue with Google", then profile, menu, prices, delivery areas). Any fee: not visible before sign-in; stop if it asks for money. The owner signs up himself. Text to paste:
+  - Name: Tayb Meals · Cuisine: South Indian, North Indian · Website: https://taybmeals.com · WhatsApp: +971 58 287 1967
+  - About: "Tayb Meals is a monthly mess and tiffin service in Dubai. Halal, homestyle Kerala, Tamil and North Indian breakfast, lunch and dinner, delivered Monday to Saturday to 110+ areas. 300+ dishes and the menu changes every week. Only about AED 5 a meal on the 3 times plan, delivery included."
+  - Prices: 1 meal a day AED 170 + VAT a month · 2 meals AED 290 + VAT · 3 meals AED 390 + VAT · Sunday add-on AED 30 + VAT (lunch) or AED 50 + VAT (lunch + dinner)
+- **Next run:** service-area review, map top 3, reviews. Website: next page is mess-in-karama.html.
