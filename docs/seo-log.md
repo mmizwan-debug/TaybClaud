@@ -3987,3 +3987,5 @@ Data: Search Console last 7 days (13–19 Dec) vs previous 7, and last 28 days; 
 - Old text in the paused Google Ad ("Starter Plan: Pay on Day 2") must be fixed before resuming.
 - Note: the aiwa.ae listing was already submitted on 20 Dec; it is waiting for their approval.
 - No new page to approve this week.
+
+- Indexing area pages 2026-12-21: https://taybmeals.com/mess-in-mirdif.html ✅ requested
