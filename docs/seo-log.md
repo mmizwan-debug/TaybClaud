@@ -3891,4 +3891,5 @@ Ideas for the morning run:
 ## 2026-12-21 Fix "Discovered – currently not indexed" (22 area pages)
 - Cause: the 22 area pages were ~80% the same text as each other (main content), thinner and less linked than indexed areas, so Google did not crawl them.
 - Fix: each page got a unique "Delivering in <area>: what to know" section (local sub-communities, landmarks, metro, delivery slot, how to give the driver your location) and 2 area-specific FAQs (visible + FAQPage JSON-LD). Source text: docs/area-local-content.json. Trimmed the repeated long Kerala/Tamil FAQ answer and a duplicated payment paragraph. Main-content overlap e.g. Mirdif vs Jumeirah 0.80 → 0.74, Liwan vs Majan → 0.69 (indexed Deira vs Karama = 0.65). Sitemap lastmod updated.
+- Also: WTC and DIFC ("Crawled – currently not indexed"; DIFC overlapped the WTC page) got distinct local sections + FAQs. The 5 "canonical" rows are menu filter URLs and index.html — correct, no fix. blog-staff-meals-cost-small-company-dubai: new, needs time.
 - Next: request indexing ~8 pages a day (scheduled), recheck the Pages report in 2–3 weeks; if still not crawled, merge the lowest-demand areas into zone pages.

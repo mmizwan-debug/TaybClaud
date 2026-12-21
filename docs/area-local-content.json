@@ -1,112 +1,410 @@
 {
- "al-garhoud": {"name":"Al Garhoud",
-  "p":["We deliver across Al Garhoud — the villa streets, the apartment buildings near Deira City Centre and Garhoud Bridge, and the offices along Airport Road. Many of our Al Garhoud customers work at or near Dubai International Airport, so early breakfast-and-lunch delivery suits shift timings.",
-       "When you register, share your building or villa number and a Google Maps pin. A nearby landmark (the Aviation Club, Deira City Centre or a street name) helps our driver find you on the first day."],
-  "faq":[["Do you deliver to villas and apartments in Al Garhoud?","Yes. We deliver to both villas and apartment buildings in Al Garhoud, Monday to Saturday. Share your villa or building number and a map pin when you register."],
-         ["Is Tayb Meals good for airport staff living in Al Garhoud?","Yes. Breakfast and lunch arrive together before about 7:00 AM, so you can take your lunch box before an early shift, and dinner comes before about 7:30 PM."]]},
- "al-jaddaf": {"name":"Al Jaddaf",
-  "p":["We deliver to the residential towers and offices across Al Jaddaf — along the creek-side waterfront, near Al Jaddaf metro station and around Culture Village. Many towers here are new, so a clear tower name and flat number matter on the first delivery.",
-       "Al Jaddaf sits next to Dubai Healthcare City and Oud Metha, so customers who live here and work at a nearby hospital or office often take a lunch box with breakfast in the morning and dinner at home."],
-  "faq":[["Do you deliver near Al Jaddaf metro station?","Yes. We deliver to residential towers and offices across Al Jaddaf, including the buildings around Al Jaddaf metro station and the waterfront, Monday to Saturday."],
-         ["Can I get my lunch box at home in Al Jaddaf before work?","Yes. Breakfast and lunch are delivered together before about 7:00 AM, so the lunch box is ready to take with you."]]},
- "al-khail-gate": {"name":"Al Khail Gate",
-  "p":["Al Khail Gate has its own early delivery slot: breakfast and lunch before about 6:00 AM and dinner before about 7:00 PM. That suits people here who leave early for work in Al Quoz, Al Barsha or Business Bay.",
-       "The community has many similar-looking apartment buildings, so please share your building number, flat number and a Google Maps pin when you register. Each person sharing a flat can choose their own plan and their own Kerala, Tamil or North Indian menu."],
-  "faq":[["Why is Al Khail Gate delivery earlier than other areas?","Al Khail Gate is on an early route: breakfast and lunch arrive before about 6:00 AM and dinner before about 7:00 PM, so your lunch is ready even if you leave very early."],
-         ["Can flat-mates in Al Khail Gate choose different menus?","Yes. Each person has their own plan and can pick Kerala, Tamil or North Indian food, delivered to the same flat."]]},
- "al-khawaneej": {"name":"Al Khawaneej",
-  "p":["Al Khawaneej is a wide villa area with long distances between homes, near Mushrif Park and the Quranic Park. For families here, a monthly plan saves trips out for food and keeps one fixed monthly cost.",
-       "Because villas can be hard to find, share your villa number, street and a Google Maps pin when you register. Each family member, and house staff or drivers, can have their own plan with their own menu."],
-  "faq":[["Do you deliver to villas in Al Khawaneej?","Yes. We deliver to villas across Al Khawaneej, Monday to Saturday. Please share your villa number and a Google Maps pin when you register."],
-         ["Can I order meals for my house staff in Al Khawaneej?","Yes. House staff and drivers can have their own plan — 1, 2 or 3 meals a day — delivered with the family's order."]]},
- "al-mankhool": {"name":"Al Mankhool",
-  "p":["We deliver across Al Mankhool — the apartment buildings along Al Mankhool Road and Kuwait Street, around BurJuman and close to ADCB metro station. Many of our customers here are from Kerala and Tamil Nadu and want the food they grew up with.",
-       "Al Mankhool is one of the areas where we already serve many customers, so our drivers know the buildings well. Share your building name and flat number when you register."],
-  "faq":[["Do you deliver near BurJuman in Al Mankhool?","Yes. We deliver to apartment buildings around BurJuman, Al Mankhool Road and Kuwait Street, Monday to Saturday."],
-         ["Is Kerala food available for Al Mankhool families?","Yes. Kerala dishes like matta rice meals, puttu, appam, parotta and fish curry are on the weekly menu, along with Tamil and North Indian food."]]},
- "al-muteena": {"name":"Al Muteena",
-  "p":["We deliver across Al Muteena — the apartment buildings along Al Muteena Street, near Salah Al Din metro station and towards Al Rigga and Hor Al Anz. Many customers here are bachelors sharing rooms who want one fixed monthly food cost.",
-       "Older buildings in Deira can have similar names, so share your building name, flat or room number and a nearby shop or landmark when you register."],
-  "faq":[["Do you deliver to bachelor rooms in Al Muteena?","Yes. Each person in a shared room or flat can take their own plan — 1, 2 or 3 meals a day — delivered to the same address."],
-         ["Do you deliver near Salah Al Din metro in Al Muteena?","Yes. We deliver to the residential buildings around Salah Al Din metro station and Al Muteena Street, Monday to Saturday."]]},
- "al-rashidiya": {"name":"Al Rashidiya",
-  "p":["We deliver to villas and apartment buildings across Al Rashidiya, including the streets near Centrepoint metro station at the end of the Red Line. Many customers here commute by metro and take their lunch box with them in the morning.",
-       "Al Rashidiya is close to Mirdif, Nad Al Sheba and the airport, and the same delivery times apply: breakfast and lunch before about 7:00 AM and dinner before about 7:30 PM."],
-  "faq":[["Do you deliver near Centrepoint metro in Al Rashidiya?","Yes. We deliver to homes and apartment buildings around Centrepoint metro station and across Al Rashidiya, Monday to Saturday."],
-         ["Can families in Al Rashidiya villas order for each person?","Yes. Each family member can have their own plan and their own menu choices, delivered to the same villa."]]},
- "al-warqa": {"name":"Al Warqa",
-  "p":["Al Warqa has its own later delivery slot: breakfast and lunch before about 8:00 AM and dinner before about 9:30 PM. We deliver across Al Warqa 1, 2, 3 and 4 — family villas and low-rise apartment buildings close to Mirdif.",
-       "Because Al Warqa has many similar villa streets, please share your villa or building number and a Google Maps pin when you register."],
-  "faq":[["Which parts of Al Warqa do you deliver to?","We deliver across Al Warqa 1, 2, 3 and 4 — villas and apartment buildings — Monday to Saturday."],
-         ["What are the delivery times in Al Warqa?","Breakfast and lunch arrive together before about 8:00 AM and dinner before about 9:30 PM. Times are approximate."]]},
- "arjan": {"name":"Arjan",
-  "p":["We deliver to the mid-rise apartment buildings across Arjan (Al Barsha South), near Dubai Miracle Garden and the Butterfly Garden. Many customers here are working couples and flat-sharers who leave early for Al Barsha, Al Quoz or Dubai Marina.",
-       "Arjan is close to Al Barsha, JVC and Motor City. Share your building name and flat number when you register so the first delivery goes smoothly."],
-  "faq":[["Do you deliver near Dubai Miracle Garden in Arjan?","Yes. We deliver to the apartment buildings across Arjan, including those near Dubai Miracle Garden, Monday to Saturday."],
-         ["Is Arjan delivery the same time as Al Barsha?","Arjan breakfast and lunch arrive before about 7:00 AM and dinner before about 7:30 PM."]]},
- "dubai-healthcare-city": {"name":"Dubai Healthcare City",
-  "p":["We deliver lunch boxes to clinics, hospitals and offices in Dubai Healthcare City, and meals to the residential buildings nearby. Hospital and clinic staff on shifts get breakfast and lunch together before about 7:00 AM, so lunch is ready before the shift starts.",
-       "Healthcare City is close to Oud Metha, Al Jaddaf and Karama. When you register, share the building or clinic name and your floor, and tell us where the driver should leave the meal."],
-  "faq":[["Do you deliver lunch to clinics in Dubai Healthcare City?","Yes. We deliver lunch boxes to clinics, hospitals and offices in Dubai Healthcare City, Monday to Saturday."],
-         ["Is there a meal plan for hospital staff on shifts?","Yes. Breakfast and lunch come together before about 7:00 AM and dinner before about 7:30 PM; choose 1, 2 or 3 meals a day to match your shifts."]]},
- "dubailand": {"name":"Dubailand",
-  "p":["Dubailand is large, so we deliver community by community — villa and townhouse communities, and apartment buildings such as those in DLRC. Many families here are far from restaurants, so a monthly plan means one fixed cost and fresh home food every day.",
-       "Please share your community name, villa or building number and a Google Maps pin when you register, so the right driver route picks you up from day one."],
-  "faq":[["Do you deliver to all communities in Dubailand?","We deliver to the residential communities across Dubailand, including villa, townhouse and apartment communities. Share your community name and map pin when you register and we'll confirm your delivery time."],
-         ["Is there a family plan for Dubailand villas?","Yes. Each person chooses 1, 2 or 3 meals a day and their own menu, delivered together to your home."]]},
- "hor-al-anz": {"name":"Hor Al Anz",
-  "p":["We deliver across Hor Al Anz and Hor Al Anz East — the low-rise apartment buildings near Abu Hail metro station and towards Al Muteena and Al Qusais. Many customers here are bachelors sharing flats, along with families.",
-       "Hor Al Anz is one of the Deira areas where we already serve many customers. Share your building name, flat number and a nearby landmark when you register."],
-  "faq":[["Do you deliver near Abu Hail metro in Hor Al Anz?","Yes. We deliver to the apartment buildings around Abu Hail metro station and across Hor Al Anz, Monday to Saturday."],
-         ["Can bachelors in Hor Al Anz share one address?","Yes. Each person takes their own plan and menu, and all meals are delivered to the same flat."]]},
- "jumeirah": {"name":"Jumeirah",
-  "p":["We deliver across Jumeirah 1, 2 and 3 — villas and low-rise homes between Jumeirah Beach Road and Al Wasl Road. Many households here order for working family members, and house staff can have their own plan too.",
-       "Jumeirah villas can be hard to find from the street. Please share your villa number, street name and a Google Maps pin when you register."],
-  "faq":[["Do you deliver to Jumeirah 1, 2 and 3?","Yes. We deliver to villas and homes across Jumeirah 1, 2 and 3, Monday to Saturday."],
-         ["Can I order meals for house staff in Jumeirah?","Yes. House staff and drivers can have their own plan — 1, 2 or 3 meals a day — delivered with the household's order."]]},
- "liwan": {"name":"Liwan",
-  "p":["We deliver to the apartment buildings across Liwan, near Silicon Oasis and Academic City. Many customers here are bachelors, flat-sharers and working couples who take a lunch box for work.",
-       "Liwan is close to Majan and Dubailand. Share your building name and flat number when you register so your first delivery arrives on time."],
-  "faq":[["Do you deliver to apartment buildings in Liwan?","Yes. We deliver to residential buildings across Liwan, Monday to Saturday."],
-         ["Is Liwan close to your other delivery areas?","Yes. Liwan is on the same route as Silicon Oasis, Majan and Academic City, with breakfast and lunch before about 7:00 AM and dinner before about 7:30 PM."]]},
- "majan": {"name":"Majan",
-  "p":["We deliver to the newer apartment buildings across Majan in the Dubailand area. Working couples, small families and friends sharing a flat order here, often 2 meals a day.",
-       "Majan is close to Liwan, Silicon Oasis and Arjan. Because buildings here are new, share your building name, flat number and a Google Maps pin when you register."],
-  "faq":[["Do you deliver to new buildings in Majan?","Yes. We deliver to residential buildings across Majan, Monday to Saturday. Share your building name and map pin when you register."],
-         ["What is the most popular plan in Majan?","Many customers take 2 meals a day (AED 290 + VAT a month): a lunch box for work and dinner at home."]]},
- "mirdif": {"name":"Mirdif",
-  "p":["We deliver across Mirdif — the family villas, the apartment buildings around Uptown Mirdif and the streets near Mirdif City Centre and Mushrif Park. Families here often take 2 or 3 meals a day for each person.",
-       "Mirdif villas look alike from the road, so please share your villa number, street and a Google Maps pin when you register."],
-  "faq":[["Do you deliver to Uptown Mirdif and the Mirdif villas?","Yes. We deliver to Uptown Mirdif apartments and to villas across Mirdif, Monday to Saturday."],
-         ["Is there a meal plan for school-going families in Mirdif?","Yes. Breakfast and lunch arrive together before about 7:00 AM, in time to pack lunch boxes, and dinner arrives before about 7:30 PM."]]},
- "mizhar": {"name":"Al Mizhar",
-  "p":["We deliver to family villas across Al Mizhar 1, 2 and 3, near Mirdif, Al Khawaneej and Arabian Center. Households here usually take a plan per person so lunch boxes and dinner are sorted without daily cooking.",
-       "Villas in Mizhar are spread out, so please share your villa number, street and a Google Maps pin when you register."],
-  "faq":[["Do you deliver to Mizhar 1, 2 and 3?","Yes. We deliver to villas across Al Mizhar 1, 2 and 3, Monday to Saturday."],
-         ["Can each family member in Mizhar choose their own food?","Yes. Each person picks their own plan and Kerala, Tamil or North Indian menu."]]},
- "motor-city": {"name":"Motor City",
-  "p":["Motor City is on our early route: breakfast and lunch before about 6:00 AM and dinner before about 7:00 PM. We deliver across Uptown Motor City and the Green Community area, near the Dubai Autodrome and Dubai Sports City.",
-       "Share your building or townhouse number and a Google Maps pin when you register. Office staff in Motor City can also take a lunch box delivered to work."],
-  "faq":[["Do you deliver to Uptown Motor City?","Yes. We deliver to apartments and townhouses across Uptown Motor City and the Green Community area, Monday to Saturday."],
-         ["Why is Motor City delivery earlier?","Motor City is on an early route: breakfast and lunch arrive before about 6:00 AM and dinner before about 7:00 PM."]]},
- "nad-al-sheba": {"name":"Nad Al Sheba",
-  "p":["We deliver to villas across Nad Al Sheba 1, 2, 3 and 4, near Meydan. Families and working couples here take weekday home-style meals without cooking every day.",
-       "Nad Al Sheba villas are spread over a wide area, so share your villa number, street and a Google Maps pin when you register."],
-  "faq":[["Do you deliver to Nad Al Sheba 1, 2, 3 and 4?","Yes. We deliver to villas across Nad Al Sheba, Monday to Saturday."],
-         ["Can I add Sunday meals in Nad Al Sheba?","Yes. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner."]]},
- "oud-metha": {"name":"Oud Metha",
-  "p":["We deliver across Oud Metha and Umm Hurair — apartment buildings, schools and offices near Oud Metha metro station and Lamcy Plaza, between Karama and Dubai Healthcare City.",
-       "Office staff here often take a daily lunch box, and families order for home. Share your building name and flat number, or your office name and floor, when you register."],
-  "faq":[["Do you deliver near Oud Metha metro station?","Yes. We deliver to homes and offices around Oud Metha metro station and across Umm Hurair, Monday to Saturday."],
-         ["Can I get lunch delivered to my office in Oud Metha?","Yes. Lunch comes with breakfast before about 7:00 AM; share your office name and floor when you register."]]},
- "umm-ramool": {"name":"Umm Ramool",
-  "p":["Umm Ramool is mostly offices, showrooms, workshops and warehouses near the airport and Al Rashidiya. We deliver lunch boxes for site and office staff and meals for bachelor rooms here.",
-       "For workplaces, share the company name, the building or warehouse number and a Google Maps pin when you register. Companies ordering for 5 or more staff can see our staff meals page."],
-  "faq":[["Do you deliver lunch to workshops and warehouses in Umm Ramool?","Yes. We deliver lunch boxes to offices, showrooms, workshops and warehouses in Umm Ramool, Monday to Saturday."],
-         ["Can a company in Umm Ramool order meals for its staff?","Yes. See our staff meals page for monthly plans for teams, delivered to one address."]]},
- "warsan": {"name":"Warsan",
-  "p":["Warsan is our own neighbourhood — our registered address is in Warsan 1st, France Cluster. We deliver across Warsan 1, 2, 3 and 4 and the nearby International City clusters.",
-       "Many customers here are bachelors and families in shared flats. Share your building or cluster name and flat number when you register."],
-  "faq":[["Do you deliver to Warsan 1, 2, 3 and 4?","Yes. We deliver to residential buildings across Warsan, Monday to Saturday."],
-         ["Is Warsan close to International City?","Yes. Warsan is next to International City; we deliver to both on the same route."]]}
+ "al-garhoud": {
+  "name": "Al Garhoud",
+  "p": [
+   "We deliver across Al Garhoud — the villa streets, the apartment buildings near Deira City Centre and Garhoud Bridge, and the offices along Airport Road. Many of our Al Garhoud customers work at or near Dubai International Airport, so early breakfast-and-lunch delivery suits shift timings.",
+   "When you register, share your building or villa number and a Google Maps pin. A nearby landmark (the Aviation Club, Deira City Centre or a street name) helps our driver find you on the first day."
+  ],
+  "faq": [
+   [
+    "Do you deliver to villas and apartments in Al Garhoud?",
+    "Yes. We deliver to both villas and apartment buildings in Al Garhoud, Monday to Saturday. Share your villa or building number and a map pin when you register."
+   ],
+   [
+    "Is Tayb Meals good for airport staff living in Al Garhoud?",
+    "Yes. Breakfast and lunch arrive together before about 7:00 AM, so you can take your lunch box before an early shift, and dinner comes before about 7:30 PM."
+   ]
+  ]
+ },
+ "al-jaddaf": {
+  "name": "Al Jaddaf",
+  "p": [
+   "We deliver to the residential towers and offices across Al Jaddaf — along the creek-side waterfront, near Al Jaddaf metro station and around Culture Village. Many towers here are new, so a clear tower name and flat number matter on the first delivery.",
+   "Al Jaddaf sits next to Dubai Healthcare City and Oud Metha, so customers who live here and work at a nearby hospital or office often take a lunch box with breakfast in the morning and dinner at home."
+  ],
+  "faq": [
+   [
+    "Do you deliver near Al Jaddaf metro station?",
+    "Yes. We deliver to residential towers and offices across Al Jaddaf, including the buildings around Al Jaddaf metro station and the waterfront, Monday to Saturday."
+   ],
+   [
+    "Can I get my lunch box at home in Al Jaddaf before work?",
+    "Yes. Breakfast and lunch are delivered together before about 7:00 AM, so the lunch box is ready to take with you."
+   ]
+  ]
+ },
+ "al-khail-gate": {
+  "name": "Al Khail Gate",
+  "p": [
+   "Al Khail Gate has its own early delivery slot: breakfast and lunch before about 6:00 AM and dinner before about 7:00 PM. That suits people here who leave early for work in Al Quoz, Al Barsha or Business Bay.",
+   "The community has many similar-looking apartment buildings, so please share your building number, flat number and a Google Maps pin when you register. Each person sharing a flat can choose their own plan and their own Kerala, Tamil or North Indian menu."
+  ],
+  "faq": [
+   [
+    "Why is Al Khail Gate delivery earlier than other areas?",
+    "Al Khail Gate is on an early route: breakfast and lunch arrive before about 6:00 AM and dinner before about 7:00 PM, so your lunch is ready even if you leave very early."
+   ],
+   [
+    "Can flat-mates in Al Khail Gate choose different menus?",
+    "Yes. Each person has their own plan and can pick Kerala, Tamil or North Indian food, delivered to the same flat."
+   ]
+  ]
+ },
+ "al-khawaneej": {
+  "name": "Al Khawaneej",
+  "p": [
+   "Al Khawaneej is a wide villa area with long distances between homes, near Mushrif Park and the Quranic Park. For families here, a monthly plan saves trips out for food and keeps one fixed monthly cost.",
+   "Because villas can be hard to find, share your villa number, street and a Google Maps pin when you register. Each family member, and house staff or drivers, can have their own plan with their own menu."
+  ],
+  "faq": [
+   [
+    "Do you deliver to villas in Al Khawaneej?",
+    "Yes. We deliver to villas across Al Khawaneej, Monday to Saturday. Please share your villa number and a Google Maps pin when you register."
+   ],
+   [
+    "Can I order meals for my house staff in Al Khawaneej?",
+    "Yes. House staff and drivers can have their own plan — 1, 2 or 3 meals a day — delivered with the family's order."
+   ]
+  ]
+ },
+ "al-mankhool": {
+  "name": "Al Mankhool",
+  "p": [
+   "We deliver across Al Mankhool — the apartment buildings along Al Mankhool Road and Kuwait Street, around BurJuman and close to ADCB metro station. Many of our customers here are from Kerala and Tamil Nadu and want the food they grew up with.",
+   "Al Mankhool is one of the areas where we already serve many customers, so our drivers know the buildings well. Share your building name and flat number when you register."
+  ],
+  "faq": [
+   [
+    "Do you deliver near BurJuman in Al Mankhool?",
+    "Yes. We deliver to apartment buildings around BurJuman, Al Mankhool Road and Kuwait Street, Monday to Saturday."
+   ],
+   [
+    "Is Kerala food available for Al Mankhool families?",
+    "Yes. Kerala dishes like matta rice meals, puttu, appam, parotta and fish curry are on the weekly menu, along with Tamil and North Indian food."
+   ]
+  ]
+ },
+ "al-muteena": {
+  "name": "Al Muteena",
+  "p": [
+   "We deliver across Al Muteena — the apartment buildings along Al Muteena Street, near Salah Al Din metro station and towards Al Rigga and Hor Al Anz. Many customers here are bachelors sharing rooms who want one fixed monthly food cost.",
+   "Older buildings in Deira can have similar names, so share your building name, flat or room number and a nearby shop or landmark when you register."
+  ],
+  "faq": [
+   [
+    "Do you deliver to bachelor rooms in Al Muteena?",
+    "Yes. Each person in a shared room or flat can take their own plan — 1, 2 or 3 meals a day — delivered to the same address."
+   ],
+   [
+    "Do you deliver near Salah Al Din metro in Al Muteena?",
+    "Yes. We deliver to the residential buildings around Salah Al Din metro station and Al Muteena Street, Monday to Saturday."
+   ]
+  ]
+ },
+ "al-rashidiya": {
+  "name": "Al Rashidiya",
+  "p": [
+   "We deliver to villas and apartment buildings across Al Rashidiya, including the streets near Centrepoint metro station at the end of the Red Line. Many customers here commute by metro and take their lunch box with them in the morning.",
+   "Al Rashidiya is close to Mirdif, Nad Al Sheba and the airport, and the same delivery times apply: breakfast and lunch before about 7:00 AM and dinner before about 7:30 PM."
+  ],
+  "faq": [
+   [
+    "Do you deliver near Centrepoint metro in Al Rashidiya?",
+    "Yes. We deliver to homes and apartment buildings around Centrepoint metro station and across Al Rashidiya, Monday to Saturday."
+   ],
+   [
+    "Can families in Al Rashidiya villas order for each person?",
+    "Yes. Each family member can have their own plan and their own menu choices, delivered to the same villa."
+   ]
+  ]
+ },
+ "al-warqa": {
+  "name": "Al Warqa",
+  "p": [
+   "Al Warqa has its own later delivery slot: breakfast and lunch before about 8:00 AM and dinner before about 9:30 PM. We deliver across Al Warqa 1, 2, 3 and 4 — family villas and low-rise apartment buildings close to Mirdif.",
+   "Because Al Warqa has many similar villa streets, please share your villa or building number and a Google Maps pin when you register."
+  ],
+  "faq": [
+   [
+    "Which parts of Al Warqa do you deliver to?",
+    "We deliver across Al Warqa 1, 2, 3 and 4 — villas and apartment buildings — Monday to Saturday."
+   ],
+   [
+    "What are the delivery times in Al Warqa?",
+    "Breakfast and lunch arrive together before about 8:00 AM and dinner before about 9:30 PM. Times are approximate."
+   ]
+  ]
+ },
+ "arjan": {
+  "name": "Arjan",
+  "p": [
+   "We deliver to the mid-rise apartment buildings across Arjan (Al Barsha South), near Dubai Miracle Garden and the Butterfly Garden. Many customers here are working couples and flat-sharers who leave early for Al Barsha, Al Quoz or Dubai Marina.",
+   "Arjan is close to Al Barsha, JVC and Motor City. Share your building name and flat number when you register so the first delivery goes smoothly."
+  ],
+  "faq": [
+   [
+    "Do you deliver near Dubai Miracle Garden in Arjan?",
+    "Yes. We deliver to the apartment buildings across Arjan, including those near Dubai Miracle Garden, Monday to Saturday."
+   ],
+   [
+    "Is Arjan delivery the same time as Al Barsha?",
+    "Arjan breakfast and lunch arrive before about 7:00 AM and dinner before about 7:30 PM."
+   ]
+  ]
+ },
+ "dubai-healthcare-city": {
+  "name": "Dubai Healthcare City",
+  "p": [
+   "We deliver lunch boxes to clinics, hospitals and offices in Dubai Healthcare City, and meals to the residential buildings nearby. Hospital and clinic staff on shifts get breakfast and lunch together before about 7:00 AM, so lunch is ready before the shift starts.",
+   "Healthcare City is close to Oud Metha, Al Jaddaf and Karama. When you register, share the building or clinic name and your floor, and tell us where the driver should leave the meal."
+  ],
+  "faq": [
+   [
+    "Do you deliver lunch to clinics in Dubai Healthcare City?",
+    "Yes. We deliver lunch boxes to clinics, hospitals and offices in Dubai Healthcare City, Monday to Saturday."
+   ],
+   [
+    "Is there a meal plan for hospital staff on shifts?",
+    "Yes. Breakfast and lunch come together before about 7:00 AM and dinner before about 7:30 PM; choose 1, 2 or 3 meals a day to match your shifts."
+   ]
+  ]
+ },
+ "dubailand": {
+  "name": "Dubailand",
+  "p": [
+   "Dubailand is large, so we deliver community by community — villa and townhouse communities, and apartment buildings such as those in DLRC. Many families here are far from restaurants, so a monthly plan means one fixed cost and fresh home food every day.",
+   "Please share your community name, villa or building number and a Google Maps pin when you register, so the right driver route picks you up from day one."
+  ],
+  "faq": [
+   [
+    "Do you deliver to all communities in Dubailand?",
+    "We deliver to the residential communities across Dubailand, including villa, townhouse and apartment communities. Share your community name and map pin when you register and we'll confirm your delivery time."
+   ],
+   [
+    "Is there a family plan for Dubailand villas?",
+    "Yes. Each person chooses 1, 2 or 3 meals a day and their own menu, delivered together to your home."
+   ]
+  ]
+ },
+ "hor-al-anz": {
+  "name": "Hor Al Anz",
+  "p": [
+   "We deliver across Hor Al Anz and Hor Al Anz East — the low-rise apartment buildings near Abu Hail metro station and towards Al Muteena and Al Qusais. Many customers here are bachelors sharing flats, along with families.",
+   "Hor Al Anz is one of the Deira areas where we already serve many customers. Share your building name, flat number and a nearby landmark when you register."
+  ],
+  "faq": [
+   [
+    "Do you deliver near Abu Hail metro in Hor Al Anz?",
+    "Yes. We deliver to the apartment buildings around Abu Hail metro station and across Hor Al Anz, Monday to Saturday."
+   ],
+   [
+    "Can bachelors in Hor Al Anz share one address?",
+    "Yes. Each person takes their own plan and menu, and all meals are delivered to the same flat."
+   ]
+  ]
+ },
+ "jumeirah": {
+  "name": "Jumeirah",
+  "p": [
+   "We deliver across Jumeirah 1, 2 and 3 — villas and low-rise homes between Jumeirah Beach Road and Al Wasl Road. Many households here order for working family members, and house staff can have their own plan too.",
+   "Jumeirah villas can be hard to find from the street. Please share your villa number, street name and a Google Maps pin when you register."
+  ],
+  "faq": [
+   [
+    "Do you deliver to Jumeirah 1, 2 and 3?",
+    "Yes. We deliver to villas and homes across Jumeirah 1, 2 and 3, Monday to Saturday."
+   ],
+   [
+    "Can I order meals for house staff in Jumeirah?",
+    "Yes. House staff and drivers can have their own plan — 1, 2 or 3 meals a day — delivered with the household's order."
+   ]
+  ]
+ },
+ "liwan": {
+  "name": "Liwan",
+  "p": [
+   "We deliver to the apartment buildings across Liwan, near Silicon Oasis and Academic City. Many customers here are bachelors, flat-sharers and working couples who take a lunch box for work.",
+   "Liwan is close to Majan and Dubailand. Share your building name and flat number when you register so your first delivery arrives on time."
+  ],
+  "faq": [
+   [
+    "Do you deliver to apartment buildings in Liwan?",
+    "Yes. We deliver to residential buildings across Liwan, Monday to Saturday."
+   ],
+   [
+    "Is Liwan close to your other delivery areas?",
+    "Yes. Liwan is on the same route as Silicon Oasis, Majan and Academic City, with breakfast and lunch before about 7:00 AM and dinner before about 7:30 PM."
+   ]
+  ]
+ },
+ "majan": {
+  "name": "Majan",
+  "p": [
+   "We deliver to the newer apartment buildings across Majan in the Dubailand area. Working couples, small families and friends sharing a flat order here, often 2 meals a day.",
+   "Majan is close to Liwan, Silicon Oasis and Arjan. Because buildings here are new, share your building name, flat number and a Google Maps pin when you register."
+  ],
+  "faq": [
+   [
+    "Do you deliver to new buildings in Majan?",
+    "Yes. We deliver to residential buildings across Majan, Monday to Saturday. Share your building name and map pin when you register."
+   ],
+   [
+    "What is the most popular plan in Majan?",
+    "Many customers take 2 meals a day (AED 290 + VAT a month): a lunch box for work and dinner at home."
+   ]
+  ]
+ },
+ "mirdif": {
+  "name": "Mirdif",
+  "p": [
+   "We deliver across Mirdif — the family villas, the apartment buildings around Uptown Mirdif and the streets near Mirdif City Centre and Mushrif Park. Families here often take 2 or 3 meals a day for each person.",
+   "Mirdif villas look alike from the road, so please share your villa number, street and a Google Maps pin when you register."
+  ],
+  "faq": [
+   [
+    "Do you deliver to Uptown Mirdif and the Mirdif villas?",
+    "Yes. We deliver to Uptown Mirdif apartments and to villas across Mirdif, Monday to Saturday."
+   ],
+   [
+    "Is there a meal plan for school-going families in Mirdif?",
+    "Yes. Breakfast and lunch arrive together before about 7:00 AM, in time to pack lunch boxes, and dinner arrives before about 7:30 PM."
+   ]
+  ]
+ },
+ "mizhar": {
+  "name": "Al Mizhar",
+  "p": [
+   "We deliver to family villas across Al Mizhar 1, 2 and 3, near Mirdif, Al Khawaneej and Arabian Center. Households here usually take a plan per person so lunch boxes and dinner are sorted without daily cooking.",
+   "Villas in Mizhar are spread out, so please share your villa number, street and a Google Maps pin when you register."
+  ],
+  "faq": [
+   [
+    "Do you deliver to Mizhar 1, 2 and 3?",
+    "Yes. We deliver to villas across Al Mizhar 1, 2 and 3, Monday to Saturday."
+   ],
+   [
+    "Can each family member in Mizhar choose their own food?",
+    "Yes. Each person picks their own plan and Kerala, Tamil or North Indian menu."
+   ]
+  ]
+ },
+ "motor-city": {
+  "name": "Motor City",
+  "p": [
+   "Motor City is on our early route: breakfast and lunch before about 6:00 AM and dinner before about 7:00 PM. We deliver across Uptown Motor City and the Green Community area, near the Dubai Autodrome and Dubai Sports City.",
+   "Share your building or townhouse number and a Google Maps pin when you register. Office staff in Motor City can also take a lunch box delivered to work."
+  ],
+  "faq": [
+   [
+    "Do you deliver to Uptown Motor City?",
+    "Yes. We deliver to apartments and townhouses across Uptown Motor City and the Green Community area, Monday to Saturday."
+   ],
+   [
+    "Why is Motor City delivery earlier?",
+    "Motor City is on an early route: breakfast and lunch arrive before about 6:00 AM and dinner before about 7:00 PM."
+   ]
+  ]
+ },
+ "nad-al-sheba": {
+  "name": "Nad Al Sheba",
+  "p": [
+   "We deliver to villas across Nad Al Sheba 1, 2, 3 and 4, near Meydan. Families and working couples here take weekday home-style meals without cooking every day.",
+   "Nad Al Sheba villas are spread over a wide area, so share your villa number, street and a Google Maps pin when you register."
+  ],
+  "faq": [
+   [
+    "Do you deliver to Nad Al Sheba 1, 2, 3 and 4?",
+    "Yes. We deliver to villas across Nad Al Sheba, Monday to Saturday."
+   ],
+   [
+    "Can I add Sunday meals in Nad Al Sheba?",
+    "Yes. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner."
+   ]
+  ]
+ },
+ "oud-metha": {
+  "name": "Oud Metha",
+  "p": [
+   "We deliver across Oud Metha and Umm Hurair — apartment buildings, schools and offices near Oud Metha metro station and Lamcy Plaza, between Karama and Dubai Healthcare City.",
+   "Office staff here often take a daily lunch box, and families order for home. Share your building name and flat number, or your office name and floor, when you register."
+  ],
+  "faq": [
+   [
+    "Do you deliver near Oud Metha metro station?",
+    "Yes. We deliver to homes and offices around Oud Metha metro station and across Umm Hurair, Monday to Saturday."
+   ],
+   [
+    "Can I get lunch delivered to my office in Oud Metha?",
+    "Yes. Lunch comes with breakfast before about 7:00 AM; share your office name and floor when you register."
+   ]
+  ]
+ },
+ "umm-ramool": {
+  "name": "Umm Ramool",
+  "p": [
+   "Umm Ramool is mostly offices, showrooms, workshops and warehouses near the airport and Al Rashidiya. We deliver lunch boxes for site and office staff and meals for bachelor rooms here.",
+   "For workplaces, share the company name, the building or warehouse number and a Google Maps pin when you register. Companies ordering for 5 or more staff can see our staff meals page."
+  ],
+  "faq": [
+   [
+    "Do you deliver lunch to workshops and warehouses in Umm Ramool?",
+    "Yes. We deliver lunch boxes to offices, showrooms, workshops and warehouses in Umm Ramool, Monday to Saturday."
+   ],
+   [
+    "Can a company in Umm Ramool order meals for its staff?",
+    "Yes. See our staff meals page for monthly plans for teams, delivered to one address."
+   ]
+  ]
+ },
+ "warsan": {
+  "name": "Warsan",
+  "p": [
+   "Warsan is our own neighbourhood — our registered address is in Warsan 1st, France Cluster. We deliver across Warsan 1, 2, 3 and 4 and the nearby International City clusters.",
+   "Many customers here are bachelors and families in shared flats. Share your building or cluster name and flat number when you register."
+  ],
+  "faq": [
+   [
+    "Do you deliver to Warsan 1, 2, 3 and 4?",
+    "Yes. We deliver to residential buildings across Warsan, Monday to Saturday."
+   ],
+   [
+    "Is Warsan close to International City?",
+    "Yes. Warsan is next to International City; we deliver to both on the same route."
+   ]
+  ]
+ },
+ "world-trade-centre": {
+  "name": "World Trade Centre",
+  "p": [
+   "We deliver to the towers around the Dubai World Trade Centre — the Trade Centre office towers, the apartment buildings in Trade Centre 1 and 2, and the buildings near World Trade Centre and Emirates Towers metro stations on Sheikh Zayed Road.",
+   "If you work in an exhibition hall or office here, share the tower name, floor and company name when you register. Lunch comes with breakfast before about 7:00 AM, so pick it up at home or have it delivered to your office."
+  ],
+  "faq": [
+   [
+    "Do you deliver near World Trade Centre metro station?",
+    "Yes. We deliver to offices and residential buildings around World Trade Centre and Emirates Towers metro stations, Monday to Saturday."
+   ],
+   [
+    "Can I live in Trade Centre and get dinner too?",
+    "Yes. Take the 2 meals a day plan (AED 290 + VAT a month): lunch for work and dinner at home before about 7:30 PM."
+   ]
+  ]
+ },
+ "difc": {
+  "name": "DIFC",
+  "p": [
+   "We deliver office lunch boxes across DIFC — Gate Village, Gate Avenue, Index Tower, ICD Brookfield Place and the towers around Emirates Towers and Financial Centre metro stations. Many customers here are finance, legal and tech staff who want a homestyle lunch instead of expensive DIFC restaurants.",
+   "Office buildings in DIFC have reception and security desks, so share your tower, floor and company name when you register and we'll arrange where the driver leaves your lunch."
+  ],
+  "faq": [
+   [
+    "Do you deliver office lunch to Gate Village and Index Tower in DIFC?",
+    "Yes. We deliver lunch boxes to offices across DIFC, including Gate Village, Gate Avenue, Index Tower and ICD Brookfield Place, Monday to Saturday."
+   ],
+   [
+    "How much is a daily office lunch in DIFC with Tayb Meals?",
+    "Lunch only is AED 170 + VAT a month (1 meal a day, Monday to Saturday) — far less than buying lunch every day in DIFC."
+   ]
+  ]
+ }
 }
