@@ -4033,3 +4033,18 @@ Data: Search Console last 7 days (13–19 Dec) vs previous 7, and last 28 days; 
 | mess food near me | #1 home | Divine (155), Deli Bite (217), Food City (176) |
 
   Tayb is not in any map top 3. Mealato runs a sponsored map listing (2.3K reviews) on these searches.
+
+## 2026-12-21 — Evening
+- Evening — changed (pushed to main, 4d16e6f):
+  - **DIP, DIC, Dubai South (weekly review priority 3):** checked on google.ae logged out (incognito, International City). Our area page is the **#1 web result** for "monthly mess in dubai industrial city", "mess in dip dubai" and "mess in dubai south", and the AI Overview names Tayb first with the new prices on all three. So we did not lose the ranking for these words; the lower clicks may come from fewer searches or people reading the AI answer (Search Console queries not checked tonight).
+  - mess-in-dubai-south.html: new FAQ on The Pulse, Residential District, Emaar South, Logistics District, Business Park (Messify lists these names and Google's AI uses them). mess-in-dic.html: new FAQ "What is the monthly mess price in DIC?" (Google related search).
+  - **Near-me polish:** monthly-mess-price-dubai.html: new FAQ "Is there a cheap monthly mess near me in Dubai with home delivery?" (Google related searches "cheap monthly mess near me dubai", "monthly mess near me home delivery Dubai"). All 3 FAQs: visible + JSON-LD + llms.txt.
+  - **Links to weaker area pages (weekly review priority 1):** "Nearby areas" on 16 area pages now also links Al Khail Gate, Al Barari, Studio City, Production City, Al Khawaneej, Nad Al Sheba, Mizhar, Muhaisnah, Academic City, Al Mankhool, Healthcare City, Al Garhoud, Al Jaddaf, Al Warqa, Al Muteena. Deira and Bur Dubai left alone (test to 2 Jan).
+  - Homepage "Where do you deliver?" JSON-LD now has DIFC / Downtown, Barsha Heights, Internet City like the visible text. Bachelor FAQ JSON-LD = visible text on DIC, DIP, Dubai South, Jebel Ali, Karama, Discovery Gardens. blog-make-friends links the Christmas / Diwali / Eid post (Christmas is in 4 days).
+  - Sitemap lastmod, llms.txt. Titles, H1, metas, buttons, feeds not changed.
+- Logged-out Google, also seen: "monthly mess near me dubai" → home **#1** web result; "meals near me monthly dubai south indian" → home **#1**. AI Overview names us in both. Map top 3: not in it.
+- Checks: tags, JSON-LD, sitemap, links OK. Leftover scan clean (only the intentional llms.txt lines and the owner's form code).
+- Area pages built/fixed: none new (all live; links and FAQs above). Blog post: none (last 2026-12-16; next on or after Wed 23 Dec). Affordability post: none (last 2026-12-19; next on or after Sat 26 Dec). Proposed (PR): none.
+- Live check (Chrome): 7 changed pages, llms.txt, sitemap load (200) and show the changes; Register and WhatsApp buttons present; Register button opens /register-new.
+- Indexing requested: none (no new page; Chrome was in the owner's incognito window, so Search Console was signed out). For the GSC task: keep the weekly review queue; the Chrome window must be the normal one.
+- Next idea: "helping a lonely friend" post Wed 23 Dec (check support lines that day); look at Search Console queries for DIP / DIC / Dubai South.
