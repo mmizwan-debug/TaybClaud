@@ -67,11 +67,6 @@
       .jt:hover img{transform:scale(1.05)}
       .jt span{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .9rem .8rem;color:#fff;font:700 1rem var(--font-heading);background:linear-gradient(transparent,rgba(0,0,0,.65))}
       .jfinal{text-align:center;padding:3.2rem 0}
-      .jbar{position:fixed;left:0;right:0;bottom:0;display:flex;z-index:500;box-shadow:0 -6px 24px rgba(0,0,0,.15)}
-      .jbar a{flex:1;text-align:center;padding:1rem .5rem;font:700 .95rem var(--font-heading);text-decoration:none;color:#fff}
-      .jbar .r{background:var(--color-red,#E11936);flex:1.4} .jbar .w{background:#25D366}
-      body{padding-bottom:58px}
-      @media(min-width:900px){.jbar{display:none}body{padding-bottom:0}}
       .jcall{padding:0;margin-top:-1.2rem;position:relative;z-index:2}
       .jcall-in{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;background:var(--color-white,#fff);border:1px solid rgba(225,25,54,.18);border-radius:18px;padding:1rem 1.2rem;box-shadow:0 10px 30px rgba(0,0,0,.06)}
       .jcall-ic{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(225,25,54,.1);color:var(--color-red,#E11936)}
@@ -523,7 +518,20 @@
             <a class="jcta" href="https://taybmeals.com/register-new?src=join_final">Register free</a>
         </div></section>
     </main>
-    <div class="jbar"><a class="r" href="https://taybmeals.com/register-new?src=join_bar">Register free</a><a class="w" href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20start%20a%20meal%20plan." target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+<div class="sticky-cta-bar" id="stickyCtaBar">
+    <a href="https://wa.me/971582871967?text=I%27d%20like%20to%20start%20meal%20plan%2C%20kindly%20send%20details." target="_blank" rel="noopener noreferrer" class="sticky-cta-btn sticky-cta-whatsapp">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.011 0C5.385 0 0 5.383 0 12.011c0 2.12.553 4.185 1.602 6.002L.113 23.513l5.632-1.478A11.966 11.966 0 0012.011 24c6.626 0 12.011-5.385 12.011-12.011S18.637 0 12.011 0zM12.011 21.986c-1.802 0-3.565-.486-5.111-1.405l-.367-.217-3.799.996 1.018-3.702-.239-.379a9.957 9.957 0 01-1.53-5.304C1.983 6.495 6.474 2.014 12.011 2.014c5.495 0 9.986 4.49 9.986 9.997 0 5.496-4.491 9.975-9.986 9.975zm5.485-7.498c-.3-.151-1.782-.879-2.059-.979-.276-.1-.478-.151-.678.151-.202.302-.78 1.006-.957 1.206-.176.2-.352.226-.653.076-.301-.151-1.27-.468-2.422-1.493-.896-.798-1.503-1.782-1.679-2.084-.176-.302-.019-.465.132-.616.135-.135.301-.352.452-.528.151-.176.202-.302.301-.502.102-.202.051-.378-.024-.528-.076-.151-.678-1.634-.93-2.238-.244-.588-.492-.508-.678-.517-.176-.008-.378-.01-.578-.01s-.528.075-.805.377c-.276.302-1.054 1.03-1.054 2.512 0 1.482 1.08 2.914 1.23 3.115.151.202 2.127 3.245 5.148 4.545.719.309 1.28.494 1.716.632.721.23 1.378.197 1.895.12.578-.087 1.782-.729 2.033-1.433.251-.703.251-1.306.176-1.433-.075-.126-.276-.2-.578-.352z"></path>
+        </svg>
+        <span>WhatsApp</span>
+    </a>
+    <a href="menu.html" class="sticky-cta-btn sticky-cta-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6h16M4 12h16M4 18h10"></path>
+        </svg>
+        <span>E-Menu Book</span>
+    </a>
+</div>
 <script src="js/delivery-zones.js"></script>
 <script>
 /* Ad landing: /join?area=Karama shows that area's name and delivery times in the first screen. Without ?area= nothing changes. */
