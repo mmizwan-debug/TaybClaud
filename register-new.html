@@ -53,6 +53,10 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 120px}
 
 .media{border-radius:18px;overflow:hidden;margin:0 0 18px;background:#ddd;position:relative;aspect-ratio:16/8}
 .media img,.media video{width:100%;height:100%;object-fit:cover;display:block}
+.media .steam{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.media .steam i{position:absolute;bottom:38%;width:46px;height:120px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,255,255,.55),rgba(255,255,255,0) 70%);filter:blur(6px);opacity:0;animation:tsteam 4.2s ease-in infinite}
+.media .steam i:nth-child(1){left:18%;animation-delay:0s}.media .steam i:nth-child(2){left:30%;animation-delay:1.3s}.media .steam i:nth-child(3){left:46%;animation-delay:.6s}.media .steam i:nth-child(4){left:60%;animation-delay:2s}.media .steam i:nth-child(5){left:76%;animation-delay:2.8s}
+@keyframes tsteam{0%{transform:translateY(20px) scaleX(.7);opacity:0}25%{opacity:.85}100%{transform:translateY(-140px) scaleX(1.4) skewX(12deg);opacity:0}}
 .media .cap{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;color:#fff;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.6))}
 
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
@@ -198,6 +202,7 @@ textarea{min-height:84px;resize:vertical}
    Registration pause: REG_OPEN = false shows "open soon"; ?preview=1 shows the form (owner tests). */
 var REG_OPEN = false;
 var API = 'https://europe-west1-tayb-app.cloudfunctions.net/webreg';
+var HERO = 'images/register/hero-nonveg-2.jpg'; /* top photo on step 1: swap 1-4 */
 var KITCHEN = 'our partner kitchen'; /* kitchen brand names are never shown to clients */
 var COVERED = {'al-qusais':'Al Qusais','al-qusais-industrial':'Al Qusais Industrial Area','al-nahda':'Al Nahda 1 & 2','al-khail-gate':'Al Khail Gate','karama':'Karama','international-city':'International City','al-qiyadha':'Al Qiyadha','al-ittihad':'Union (Al Ittihad)','al-rigga':'Al Rigga','al-muteena':'Al Muteena','al-muraqqabat':'Al Muraqqabat','al-mankhool':'Al Mankhool','bur-dubai':'Bur Dubai','dafza':'DAFZA (Airport Freezone)','sheikh-colony':'Sheikh Colony','deira':'Deira','al-warqa':'Al Warqa 1 & 2','warsan':'Warsan','muhaisnah':'Muhaisnah','sonapur':'Sonapur','al-barsha':'Al Barsha','dip':'DIP (Dubai Investments Park)','jebel-ali':'Jebel Ali'};
 var OTHER = {'academic-city':'Academic City','al-barari':'Al Barari','al-furjan':'Al Furjan','al-garhoud':'Al Garhoud','al-jaddaf':'Al Jaddaf','al-khawaneej':'Al Khawaneej','al-quoz':'Al Quoz','al-rashidiya':'Al Rashidiya','arjan':'Arjan','barsha-heights':'Barsha Heights (TECOM)','business-bay':'Business Bay','dic':'Dubai Industrial City (DIC)','difc':'DIFC / Downtown','discovery-gardens':'Discovery Gardens','dubai-healthcare-city':'Dubai Healthcare City','dubai-internet-city':'Dubai Internet City','dubai-marina':'Dubai Marina','impz':'Dubai Production City (IMPZ)','dubai-south':'Dubai South','sports-city':'Dubai Sports City','studio-city':'Dubai Studio City','dubailand':'Dubailand','hor-al-anz':'Hor Al Anz','jlt':'JLT','jumeirah':'Jumeirah','jvc':'JVC','mirdif':'Mirdif','mizhar':'Mizhar','motor-city':'Motor City','nad-al-sheba':'Nad Al Sheba','oud-metha':'Oud Metha','ras-al-khor':'Ras Al Khor','satwa':'Satwa','silicon-oasis':'Silicon Oasis','world-trade-centre':'World Trade Centre','other':'Another area in Dubai'};
@@ -280,7 +285,8 @@ function render(){
   if(st===0){
     var list=Object.keys(COVERED).map(function(id){ return [id,COVERED[id],1]; }).concat(Object.keys(OTHER).map(function(id){ return [id,OTHER[id],0]; })).sort(function(a,b){ return a[0]==='other'?1:b[0]==='other'?-1:a[1].localeCompare(b[1]); });
     var f=qf.toLowerCase();
-    h='<div class="step"><div class="eyebrow">Step 1 of 5</div><h2>Where should we deliver?</h2><p class="lead">Pick your area. We\'ll show the plans for your building\'s area.</p>'+
+    h='<div class="media"><img src="'+HERO+'" alt="Hot homestyle meals with fish fry and chicken fry in delivery boxes" width="1376" height="768"><div class="steam"><i></i><i></i><i></i><i></i><i></i></div><div class="cap">Hot homestyle meals, fish fry and chicken fry days included</div></div>'+
+      '<div class="step"><div class="eyebrow">Step 1 of 5</div><h2>Where should we deliver?</h2><p class="lead">Pick your area. We\'ll show the plans for your building\'s area.</p>'+
       '<input type="text" id="qf" placeholder="Search your area" value="'+esc(qf)+'" style="margin-bottom:10px">'+
       '<div class="areas">'+list.filter(function(a){ return !f || a[1].toLowerCase().indexOf(f)>=0; }).map(function(a){ return '<button type="button" data-area="'+a[0]+'"><span>'+esc(a[1])+'</span>'+(s.area===a[0]?'<small>✓ selected</small>':'')+'</button>'; }).join('')+'</div>'+
       (errors.area?'<div class="err">'+esc(errors.area)+'</div>':'')+'</div>';
