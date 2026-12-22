@@ -191,7 +191,7 @@ textarea{min-height:84px;resize:vertical}
 <script>
 /* Tayb Meals registration, partner-kitchen model (22 Dec 2026).
    Area first: an area a partner kitchen serves goes on to the plan; any other area joins the wait list.
-   No payment here: the kitchen checks the building, Tayb approves, then the kitchen calls to confirm and take payment.
+   No payment here: the kitchen checks the building, Tayb approves, then the kitchen calls to confirm the plan and share the payment options.
    Registration pause: REG_OPEN = false shows the closed notice; ?preview=1 shows the form (owner tests). */
 var REG_OPEN = true;
 var API = 'https://europe-west1-tayb-app.cloudfunctions.net/webreg';
@@ -316,7 +316,7 @@ function render(){
       '<label class="f" for="note">Anything we should know?</label><textarea id="note" data-k="note" placeholder="Optional">'+esc(s.note)+'</textarea>'+
       '</div>'+
       '<div class="card"><h3>Registering for a group?</h3><div class="hint">Registering for colleagues, roommates or family too? Tell us how many people, so our team calls you once for everyone. Please fill one form per person.</div>'+chips('group',['Just me','2-4 people','5-9 people','10-19 people','20+ people','100+ people'],s.group)+(s.group==='100+ people'?'<div class="hint" style="margin-top:8px">For 100 people or more we have special pricing. One form is enough: put your company name in the note above, and our team will contact you with the price.</div>':'')+'</div>'+
-      '<div class="card"><h3>How will you pay the kitchen?</h3><div class="hint">You pay nothing here. The kitchen calls you to confirm and take full payment in advance, before 6 PM on the day before your start.</div>'+chips('pay',[['Bank transfer','Bank transfer'],['Cash','Cash'],['Card link','Card link (+3%)']],s.pay)+(errors.pay?'<div class="err">'+errors.pay+'</div>':'')+'</div></div>';
+      '<div class="card"><h3>How will you pay the kitchen?</h3><div class="hint">You pay nothing here. Our partner kitchen team will call you to confirm your plan and share the payment options. Full payment is due before 6 PM on the day before your start.</div>'+chips('pay',[['Bank transfer','Bank transfer'],['Cash','Cash'],['Card link','Card link (+3%)']],s.pay)+(errors.pay?'<div class="err">'+errors.pay+'</div>':'')+'</div></div>';
   }
   if(st===4){
     var rows=[['Area',areaLabel()],['Plan',s.cuisine+' · '+s.meals.join(' + ')],['Length',s.days+' days'],['Ordering for',s.group],['Food',s.food+(s.rice?' · '+s.rice+' rice':'')],['Start',niceDate(s.start)],['Name',s.name],['Mobile',s.phone],['Email',s.email],['Language',s.lang||'English'],['Address',s.building+', '+s.room+(s.landmark?', near '+s.landmark:'')],['Pay by',s.pay]];
@@ -325,7 +325,7 @@ function render(){
       '<div class="card"><h3>Plan terms</h3><ul class="terms" style="margin:6px 0 0 18px;padding:0;font-size:14px">'+
         '<li>Full payment in advance, before 6 PM on the day before your start.</li><li>Breakfast and lunch every day before 7:30 AM. Dinner Monday to Saturday before 8 PM. No dinner on Sundays.</li><li>Hold for at least 4 days at a time, for example when you travel.</li><li>Cancelling costs AED 50, and the days used are charged. The balance is refunded within 20 working days.</li><li>Card payments have a 3% charge.</li></ul>'+
       '<label style="display:flex;gap:10px;align-items:flex-start;margin-top:12px;cursor:pointer"><input type="checkbox" id="terms" '+(s.terms?'checked':'')+' style="width:20px;height:20px;margin-top:2px"><span>I agree to these terms.</span></label>'+(errors.terms?'<div class="err">'+errors.terms+'</div>':'')+'</div>'+
-      '<div class="info">After you submit, we check delivery to your building. Then our partner kitchen calls you to confirm and take payment.</div></div>';
+      '<div class="info">After you submit, we check delivery to your building. Then our partner kitchen team will call you to confirm your plan and share the payment options.</div></div>';
   }
   $('app').innerHTML=h;
   $('bar').style.width=((st+1)/STEPS.length*100)+'%';
@@ -370,7 +370,7 @@ function renderDone(){
     '<a class="btn wa" id="waSend" style="display:block;text-align:center;font-size:17px;padding:16px" href="'+waDone()+'" onclick="track(\'contact_whatsapp\',{step:\'thank-you\',link_text:\'Send on WhatsApp\'})">Send on WhatsApp</a>'+
     '<div class="hint" style="margin:8px 0 16px;text-align:center">WhatsApp opens with the message ready. Please tap Send there.</div>'+
     '<div class="card sum"><div class="r"><span>Plan</span><span>'+esc(s.cuisine+' · '+s.meals.join(' + '))+'</span></div><div class="r"><span>Length</span><span>'+esc(s.days)+' days</span></div><div class="r"><span>Start</span><span>'+esc(niceDate(s.start))+'</span></div><div class="r"><span>Fee</span><span>AED '+esc(s.done.fee)+'</span></div></div>'+
-    '<p class="hint">We check delivery to your building first. Then our partner kitchen calls you on '+esc(s.phone)+' to confirm and take payment.</p></div>';
+    '<p class="hint">We check delivery to your building first. Then our partner kitchen team will call you on '+esc(s.phone)+' to confirm your plan and share the payment options.</p></div>';
 }
 function bind(){
   document.querySelectorAll('[data-area]').forEach(function(b){ b.onclick=function(){ s.area=b.getAttribute('data-area'); delete errors.area; persist(); if(!check(0)){ render(); var e=document.querySelector('.err'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); return; } track('form_choice',{area:s.area,covered:covered()}); if(covered()){ s.wait=false; go(1); } else { s.wait=true; track('waitlist_view',{area:s.area}); render(); window.scrollTo(0,0); } }; });
