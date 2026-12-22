@@ -296,7 +296,7 @@ comment. Reply in the commenter's language when clear (English, Malayalam, Tamil
 lines), warm, never copy-paste the same reply twice in a row, max one emoji, sign nothing.
 Reply yourself (no approval) ONLY to:
 - Praise, tags of friends, emojis, "yummy" etc. → short thanks / playful line ("Lunch for two then? 😄").
-- Price → "Only about AED 5 per meal on the 3 times plan. Plans: 1 time AED 170 + VAT, 2 times AED 290 + VAT, 3 times AED 390 + VAT a month. Delivery included across Dubai." + the paused-registration line (WhatsApp https://wa.me/971582871967 to be notified first).
+- Price → (owner, 22 Dec 2026) "3 times plan: AED 450 for 30 days, VAT included. 3 meals a day, delivery included across Dubai." + the paused-registration line (WhatsApp https://wa.me/971582871967 to be notified first).
 - Area / "do you deliver to X?" → yes only if the area is in Dubai and not on the no-delivery list above;
   if unsure: "Please WhatsApp us your area at +971 58 287 1967 and we'll confirm."
 - Menu / cuisine → "300+ dishes: Kerala, Tamil Nadu (Madurai style), North Indian and more. The menu
@@ -862,6 +862,12 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 22 Dec 2026 SCHEDULED (owner OK ~1 PM): Wed 23 = Tayb-W9-Wed-lunch-2 / -eve-2 / -night-2.mp4 on FB + IG (Create reel, separate FB/IG captions) +
+  YouTube Shorts (12:30, 17:30, 20:00; language + location Dubai + AI yes) + 3 stories FB (Add link menu.html) + IG (link sticker "See this week's menu").
+  All 6 reels and 6 stories checked in Content > Scheduled. Comment to message auto-DM now says "3 times plan: AED 450 for 30 days, VAT included" (owner OK).
+  Away message + Contact information have no price (ok). Auto reply / FAQ / Custom keywords are OFF (Auto reply still has old "Starter Plan" text - leave off).
+  TOOLS: story composer layout shifts after the preview loads - zoom before typing times; YouTube window height 674 moves Schedule to y~591.
+  OPEN: pinned FB comments for Wed posts (add after they go live).
 - 22 Dec 2026 STUDIO (building Wed 23, WEEK 9 starts; waiting for the owner's OK): Tayb-W9-Wed-lunch-2 / -eve-2 / -night-2.mp4 + -story.jpg + captions-2 in Downloads (-1 files = old prices + bathroom hook, never post them). 12:30 hook changed to "Metro at 7:40. No time to cook."
   Used 23 Dec: pomelli 1221 (8) puttu balcony, (9), (10) fridge (10 cropped left: dark bottle at the right), tayb_video_1221_5 (cropped right of the used container).
   New pictures made with the ElevenLabs connector (bytedance-seedream-5.5, 106 credits each, 50% off, reference = taybmeals.com/images/gallery/food-12.jpg):
