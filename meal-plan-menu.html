@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cut">
+<title>Monthly Menu | Tayb Meals</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#E11936">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TC0PL992N7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TC0PL992N7');
+  gtag('config', 'AW-18529136473', {allow_enhanced_conversions: true});
+</script>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2105430750001737');
+fbq('track', 'PageView');
+</script>
+<style>
+:root{--red:#E11936;--pink2:#fde8ec;--dark:#2D2D2D;--off:#F4F4F2;--muted:#6b6b6b;--line:#e6e6e2}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--off);color:var(--dark);line-height:1.5}
+h1,h2,h3{font-family:Poppins,sans-serif;margin:0}
+.top{background:#fff;border-bottom:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;gap:12px}.top img{height:32px}
+main{max-width:760px;margin:0 auto;padding:18px 16px 110px}
+.lead{color:var(--muted);margin:6px 0 14px}
+.tabs{display:flex;gap:8px;margin:0 0 14px}.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 15px;font-weight:600;cursor:pointer}.tab.on{background:var(--red);border-color:var(--red);color:#fff}
+.day{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.day.today{border-color:var(--red);box-shadow:0 0 0 3px rgba(225,25,54,.08)}
+.day h3{font-size:15px;margin-bottom:6px}.day h3 small{color:var(--red);font-family:Inter;font-weight:600;margin-left:6px}
+.m{display:grid;grid-template-columns:86px 1fr;gap:4px 10px;font-size:14px}.m b{color:var(--muted);font-weight:600}
+.note{background:var(--pink2);border-radius:12px;padding:12px 14px;font-size:14px;margin-bottom:14px}
+.cta{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px}.cta a{display:block;max-width:760px;margin:0 auto;text-align:center;background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:14px;border-radius:12px}
+</style>
+</head>
+<body>
+<div class="top"><img src="images/logo.png" alt="Tayb Meals"><b>Monthly menu</b></div>
+<main>
+<h1 id="ttl">Our monthly menu</h1>
+<p class="lead">Fixed menu for every plan. Breakfast and lunch come together in the morning. Dinner comes in the evening, Monday to Saturday.</p>
+<div class="note">✅ Rice: Barik or Motta, your choice.<br>✅ No beef or no fish? On those days you get a vegetarian dish.<br>✅ No dinner on Sundays.</div>
+<div class="tabs"><button class="tab on" data-t="south">Kerala &amp; South Indian</button><button class="tab" data-t="north">North Indian</button></div>
+<div id="list"></div>
+</main>
+<div class="cta"><a href="https://taybmeals.com/register-new?src=menu_page">Register free</a></div>
+<script src="js/partner-menu.js"></script>
+<script>
+(function(){
+  var M=window.TAYB_MENU, tab=/north/i.test(location.search)?'north':'south';
+  function esc(t){ return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  var today=new Date(Date.now()+4*36e5).toISOString().slice(0,10), dow=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(today+'T00:00:00Z').getUTCDay()];
+  function row(title,isToday,b,l,d){ return '<div class="day'+(isToday?' today':'')+'"><h3>'+esc(title)+(isToday?'<small>Today</small>':'')+'</h3><div class="m"><b>Breakfast</b><span>'+esc(b)+'</span><b>Lunch</b><span>'+esc(l)+'</span><b>Dinner</b><span>'+(d?esc(d):'No dinner on Sunday')+'</span></div></div>'; }
+  function render(){
+    document.querySelectorAll('.tab').forEach(function(t){ t.classList.toggle('on',t.getAttribute('data-t')===tab); });
+    var h='';
+    if(tab==='south'){
+      document.getElementById('ttl').textContent='Kerala & South Indian menu, '+M.month;
+      var rest=M.south.filter(function(r){ return r[0]>=today; }); if(!rest.length) rest=M.south;
+      h=rest.map(function(r){ var d=new Date(r[0]+'T00:00:00Z'); return row(d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}),r[0]===today,r[1],r[2],r[3]); }).join('');
+    } else {
+      document.getElementById('ttl').textContent='North Indian weekly menu';
+      h=M.north.map(function(r){ return row(r[0],r[0]===dow,r[1],r[2],r[3]); }).join('');
+    }
+    document.getElementById('list').innerHTML=h;
+  }
+  document.querySelectorAll('.tab').forEach(function(t){ t.onclick=function(){ tab=t.getAttribute('data-t'); render(); try{ gtag('event','menu_tab',{tab:tab}); }catch(e){} }; });
+  render();
+})();
+</script>
+</body>
+</html>

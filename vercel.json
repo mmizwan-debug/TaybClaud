@@ -13,6 +13,10 @@
       "destination": "/register-mealato.html"
     },
     {
+      "source": "/meal-plan-menu",
+      "destination": "/meal-plan-menu.html"
+    },
+    {
       "source": "/whatsapp",
       "destination": "/whatsapp.html"
     },
