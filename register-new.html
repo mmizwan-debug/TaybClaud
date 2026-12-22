@@ -435,6 +435,8 @@ track('form_start',{});
   });
 })();
 render();
+/* resume from a follow-up link (?k=...): fill in what the client typed before, on any device */
+(function(){ var k=q.get('k'); if(!k||!/^K[a-z0-9]{6,24}$/.test(k)||(s.cid===k&&s.phone)) return; post({action:'k_load',cid:k}).then(function(j){ if(!j||!j.ok||!j.data) return; var d=j.data; ['name','phone','email','area','cuisine','meals','days','start','building','room','group','lang'].forEach(function(f){ if(d[f]!=null&&d[f]!=='') s[f]=d[f]; }); s.cid=k; s.step=Math.min(Number(d.step)||0, s.area&&COVERED[s.area]?3:0); persist(); render(); }).catch(function(){}); })();
 </script>
 </body>
 </html>
