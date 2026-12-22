@@ -82,23 +82,22 @@ FOLLOW HOOKS - "DON'T MISS US" (owner idea, 18 Dec 2026: people already in anoth
 so follow us now and don't miss it. "Fear of missing out ... make them follow the pages.")
 Rule: give a REAL reason to follow, true today. Never fake urgency: no "only 10 seats", "last day", "price going up", countdowns or waiting-
 list numbers unless the owner confirms them. Never name or insult another mess. No "try", no "free", no group discount.
-MAIN FOLLOW LINE (owner, 18 Dec 2026: "very important") - use it in EVERY reel, story and caption:
-   "Follow us now, so you don't miss us next month."
+MAIN FOLLOW LINE (owner, 18 Dec 2026: "very important"; new words since registrations opened, 22 Dec) - use it in EVERY reel and story:
+   "Follow us for next month's menu."
    Reel: on screen in the last 1.5-2 s and said in the voiceover (in the reel's own language). Caption: right after the hook. Story: above
-   the WhatsApp button. Best with: "In another mess now? Finish your month. Follow us now, so you don't miss us next month."
+   the WhatsApp button. Best with: "In another mess now? Finish your month. Register free now and join us after."
    The A-E lines below are extra openers and tests; they never replace this line.
 A. Already in another mess (MAIN SERIES, at least 2 reels a week):
    - "Already paid for another mess this month? Finish it. Follow us for the next one."
    - "Your mess ends on the 31st? Follow now. Thank yourself on the 1st."
    - "Don't switch today. Just follow. Switch when your month ends."
-   - "When does your mess month finish? Comment the date." (easy comment; reply with the normal paused-registration line)
+   - "When does your mess month finish? Comment the date." (easy comment; reply with the /join line)
    - "Same curry again? Follow us before your mess month ends."
    - Native openers: Malayalam "Ippo vere messil aano?" / Tamil "Ippo vera mess-la irukeengala?" / Hindi "Abhi kisi aur mess mein ho?"
      (owner checks the wording in the batch).
-B. Registration opening soon (only while it is paused; stop when the form opens):
-   - "New registration opens soon. Followers see it here first." (so ALWAYS post it on our pages the moment it opens)
-   - "Not open yet. Follow so you don't find out from your roommate."
-   - "Follow now, WhatsApp us, and we'll message you first."
+B. Registrations are open (since 22 Dec 2026; the old "opening soon" lines are retired):
+   - "Registrations are open. Register free today."
+   - "Your mess ends on the 31st? Register free now, eat with us from the 1st."
 C. Menu: "A new menu every month. Follow to see the next one." / "A different menu every day. Follow to see it."
 D. Moments: "New year, new mess? Follow us before January." / "Salary day is coming. Follow now, plan your food once." /
    "New to Dubai? Follow. You'll need this after week one."
@@ -109,7 +108,7 @@ WHERE: the main follow line closes every reel (an A-E line may open it). On scre
 TEST: rotate A, B, C for 7 days. Log follows per reel ("follows" column on FB; IG follows per post if shown, else the daily account total).
    Keep the two best openers, drop the rest; the main line always stays. Pin the best "already in a mess" reel (owner pins it in the app).
 PROFILE: the bio must say who we feed + why to follow. Suggested (owner pastes): "Homestyle Kerala, Tamil & North Indian meals in Dubai.
-   New menu every month. Follow: registration opens soon. WhatsApp +971 58 287 1967"
+   New menu every month. Registrations are open: taybmeals.com/join. WhatsApp +971 58 287 1967"
 SOURCES: clear reason in the bio, pin 3 best posts, test openings with trial reels (Sendible, 21 Oct 2026:
    https://www.sendible.com/insights/how-to-get-more-followers-on-instagram); a follow line tied to the next reel/series beats "Follow for
    more", 0.5-1.2% vs about 0.1% (iMark, 10 Sep 2026, gives no source - treat as a hint only:
@@ -168,6 +167,19 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
 
 ### All other social rules
 (Prices, 15 days, area and menu wording: the NEW PRICE rule of 22 Dec just below wins over everything else.)
+- **REGISTRATIONS ARE OPEN - POSTS TOO (owner, 22 Dec 2026, evening: he opened the form and clients are registering). For every new reel, end
+  card, image, story, caption, pinned comment, YouTube text and X/Threads post. It beats every "registration paused" / "opens soon" line in
+  this file and in any task prompt.**
+  - Never write or say: "opens soon", "registration paused", "we'll tell you first", "we'll message you first", "so you don't miss us next month".
+  - Instagram / YouTube line, right after the hook: "Registrations are open ✅ Register free: https://taybmeals.com/join"
+  - Facebook until 1 Jan (no taybmeals.com links): "Registrations are open ✅ Registration is free. WhatsApp us and we'll send you the link:
+    https://wa.me/971582871967"
+  - Menu link: https://taybmeals.com/meal-plan-menu. Other link: https://wa.me/971582871967. Never /register-new.
+  - Screen (end card): "Registrations are open" + "Register free: taybmeals.com/join" + "Follow us for next month's menu".
+  - Earliest plan start = the day after tomorrow. Don't promise tomorrow. "Finish your month, then join us from 1 January" is still fine.
+  - A dish is "tonight" / "today" only if it is on this month's menu for that day (js/partner-menu.js). If not, don't tie it to a day.
+  - Never mention how the kitchen or the business is set up. Say only "our kitchen" or "our team".
+  - Posts already published stay as they are.
 - **PINNED FACEBOOK COMMENT (owner, 22 Dec 2026 - overrides the task prompt and older lines): NO links in it (no WhatsApp, no menu link),
   so people comment instead of tapping away. Text: "Comment MENU and we'll DM you this month's menu 👇". Add it after the post goes live.**
   HOW (22 Dec): facebook.com/profile.php?id=61590433252817&sk=reels_tab > open reel > "Comment as Tayb meals" > type > Enter. Facebook web offers no
@@ -196,14 +208,16 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     delete or list them. The audit's hide rule stays only for the older prices: 199, 208.95, 359, 459, group 340/440.
   - NOT YET PUBLISHED (draft, scheduled) with 170/290/390 or "+ VAT": don't let it go out. Fix it and get his OK first.
   - End cards (1080x1920): general = endcard-450-250.png, North Indian = endcard-NI-350-200.png, in the social-media channel's files,
-    folder reels-new-prices. If you can't open them, build the same: "Comment MENU", big red "3 TIMES PLAN" pill, 30-day and 15-day
-    price side by side, "VAT included", "Delivering in many areas of Dubai", green WhatsApp button, follow line. Don't use
+    folder reels-open-registration (endcard-450-250-open.png and endcard-NI-350-200-open.png; the older ones in reels-new-prices say "opens
+    soon", don't use them). If you can't open them, build the same: "Comment MENU", big red "3 TIMES PLAN" pill, 30-day and 15-day
+    price side by side, "VAT included", "Delivering in many areas of Dubai", green WhatsApp button, the open-registration lines above. Don't use
     Tayb-Endcard-450.png (no 15-day price) or the 170/290/390 card for new reels.
   - OPEN, ask the owner: the E-Menu page (menu.html) still shows a weekly menu and 170/290/390. The page that matches the new plans is
     https://taybmeals.com/meal-plan-menu. His 19 Dec rule keeps menu.html as the menu link; keep it until he says to change it.
   - HELD 22 Dec: the Tue 22 Dec 8 PM Tamil reel ("9:30 PM in Chennai", old end card and caption) was taken off the schedule before it went
     out: Business Suite Drafts (FB + IG), YouTube Private. Don't publish that version. The corrected reel and new versions of the 3 Wed 23
-    Dec reels are in the social-media channel (folder reels-new-prices) and wait for his OK in that channel's price thread.
+    Dec reels are in the social-media channel (folder reels-open-registration, files ending -4) and wait for his OK in that channel's price
+    thread. The Tamil reel is offered for Fri 25 Dec, 8 PM: check that thread before filling that slot. Don't use the -3 files, they still say "opens soon".
   - Only social posts and replies change. Website pages are separate: he said only /join and its menu page show the new plans.
 - **WEBSITE LINK = https://taybmeals.com/join (owner, 19 Dec 2026, permanent: "you can use this link everywhere").** In every new
   caption, comment, DM reply, story link, pinned comment, YouTube description, X and Threads post, use /join wherever this file
@@ -230,16 +244,8 @@ this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
   meals are refunded at the plan end date.
 - No trials (never the word). For trial / 7-day / 15-day requests: offer the 15-day 3 times plan, AED 250 (North Indian AED 200), VAT
   included. (Replies: see REPLIES ONLY at the top.)
-- (COMMENT AND DM REPLIES: this block ended 22 Dec 2026, registrations are open, see REPLIES ONLY at the top.)
-  REGISTRATION IS PAUSED — NEW FORM OPENS SOON (owner, 16 Dec 2026; overrides the CTA below until the owner says the new
-  form is open): the old Paperform (taybmeals.paperform.co) is closed — never link it. New form: https://taybmeals.com/register-new
-  (opens soon). Goal: never lose a viral lead — send everyone to WhatsApp so we can notify them when it opens.
-  EVERY caption (FB, IG, YouTube description, TikTok, ads) carries these 2 lines before the hashtags:
-  "New registration opens soon: https://taybmeals.com/register-new"
-  "WhatsApp us now and we'll tell you first: https://wa.me/971582871967"
-  (WhatsApp API number = +971 58 287 1967, same as on the new form.) Don't write
-  "Register free at taybmeals.com" in new captions or end cards while paused; end cards say "WhatsApp us to get
-  notified" + the WhatsApp button. IG captions don't make links clickable — keep the WhatsApp link in bio.
+- REGISTRATION: open since 22 Dec 2026. The pause of 16 Dec and its two caption lines are retired; see REGISTRATIONS ARE OPEN at the top. The old
+  Paperform (taybmeals.paperform.co) stays closed, never link it.
   Typing tip: Business Suite editors eat characters after a typed URL; paste text (JS ClipboardEvent 'paste') instead.
 - FACEBOOK PAGE BUTTON = "Learn more" -> https://taybmeals.com/menu.html (owner 18 Dec; was Sign up).
 - MENU FIRST (owner, 18 Dec 2026 - overrides the link order below): people want to see the menu before they register.
@@ -247,10 +253,10 @@ this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
     this month's menu" -> the Business Suite "Comment to message" automation sends it automatically (FB + IG; keyword
     "menu" plus price, location, yes, register, join, link, interested, order, how). The DM leads with the E-Menu link
     https://taybmeals.com/menu.html (has Meta Pixel + Google tracking -> retargeting + WhatsApp follow-up), then plans,
-    WhatsApp, register-new, and a follow line. The live DM and public reply text are set in Business Suite; don't
+    WhatsApp, /join, and a follow line. The live DM and public reply text are set in Business Suite; don't
     change them without the owner's OK.
   * Link order in every caption/bio/story/pinned comment: 1) E-Menu https://taybmeals.com/menu.html  2) WhatsApp
-    https://wa.me/971582871967  3) registration https://taybmeals.com/register-new. Story link stickers = MENU link.
+    https://wa.me/971582871967  3) registration https://taybmeals.com/join. Story link stickers = MENU link.
   * Variety theme (at least 2 posts a week): "A new menu every month, a different menu every day - you won't get bored with the same
     food." Show dishes from the monthly menu (page /meal-plan-menu).
   * Ads (owner runs them): use "Comment MENU" in the ad text; the same automation answers ad comments - check the first
@@ -260,24 +266,24 @@ this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
   anything"). Organic posts cannot open the Instant Form that ads use, so:
   1. FB WhatsApp button: every NEW Facebook photo/carousel/text post made in Create post -> turn on "Get WhatsApp messages"
      (+971 58 287 1967). It is greyed out for reels and when editing scheduled/published posts - then rely on 2-6.
-  2. FB Page action button = "Sign up" -> https://taybmeals.com/register-new (set 18 Dec). Facebook captions: links are
-     clickable - always paste the 2 link lines (register-new + wa.me).
+  2. FB Page action button = "Sign up" (set 18 Dec to /register-new; use https://taybmeals.com/join now). Facebook captions: links are
+     clickable - paste the /join and wa.me lines (Facebook until 1 Jan: wa.me only).
   3. STORIES WITH LINKS: every reel and post also goes out as a Story (12:30, 5:30, 8 PM) via Business Suite Create story:
-     Facebook -> "Add link" (swipe-up) = https://taybmeals.com/register-new; Instagram -> Edit > Stickers > Link sticker
-     "Register" = https://taybmeals.com/register-new (or https://wa.me/971582871967 while registration is paused).
+     Facebook -> "Add link" (swipe-up) = https://taybmeals.com/join; Instagram -> Edit > Stickers > Link sticker
+     "Register" = https://taybmeals.com/join.
   4. Instagram bio + "Register" highlight: owner must do these in the Instagram APP (web cannot change links; web bio save
-     fails). Ask him once until done: Website/links = taybmeals.com/register-new + WhatsApp; bio text below; add each
+     fails). Ask him once until done: Website/links = taybmeals.com/join + WhatsApp; bio text below; add each
      link-sticker story to a pinned "Register" highlight (first highlight).
      Bio text (no green tick): "🍛 Homestyle Kerala, South & North Indian food / Halal · 300+ dishes · Many areas of Dubai /
      🔄 New menu every month / 👇 Menu, WhatsApp & register below"; links in this order: menu.html, taybmeals.com/whatsapp?src=instagram ("WhatsApp us" - tracked redirect to
      wa.me/971582871967 with a prefilled "found you on Instagram" message; Instagram won't link the WhatsApp API number
-     directly), register-new.
+     directly), taybmeals.com/join.
   5. "Comment REGISTER" auto-DM (Business Suite Inbox > Automations > "Comment to message", ON for FB + IG): keywords
      price, location, menu, yes, register, join, link, interested, order, how -> private message with prices +
-     register-new + wa.me link. Every caption/reel ends with "Comment REGISTER and we'll send you the link" (on-screen in
+     /join + wa.me link. Every caption/reel ends with "Comment REGISTER and we'll send you the link" (on-screen in
      the last seconds of reels too). Keep the auto-DM text in line with STRICT RULES (check it weekly).
-  6. Away message automation (FB + IG, always on) sends register-new + wa.me to every new DM (updated 18 Dec).
-  7. Pinned comment on every new reel/post: "👉 Register: taybmeals.com/register-new · WhatsApp +971 58 287 1967"
+  6. Away message automation (FB + IG, always on) sends the menu, /join and wa.me links to every new DM.
+  7. Pinned comment on every new reel/post: "👉 Register free: taybmeals.com/join · WhatsApp +971 58 287 1967"
      (FB comments make links tappable).
 - PAID LINK OPTIONS — TELL THE OWNER WHEN IT IS TIME (owner: "tell me to take the paid subscription, we will take it"):
   push him a short recommendation when ANY is true: a reel gets 2x the 14-day baseline views or 1,000+ views; new
@@ -763,7 +769,7 @@ Decisions from audit 22 Dec 2026 (apply to Wed 23 Dec posts and after, until rep
    The Hindi "Abhi kisi aur mess mein ho?" moves to Thu 24, 8 PM (drop the "movie night" idea); Tamil version stays Sat 26 8 PM. Do not change the format
    for these 3 - only language, area and dish. Proof: IG+FB above 1,000 (5x the old baseline) and 10+ shares.
 2. EVERY POST WED-SUN TALKS TO THE NEW VIEWERS: 99.7% of the viral viewers did not know us. In each reel, say in the first line or on screen what we are
-   ("Homestyle mess in Dubai"). Keep "Follow us now, so you don't miss us next month" - it worked (140 follows). Keep "Comment MENU" on every reel.
+   ("Homestyle mess in Dubai"). "Follow us now, so you don't miss us next month" worked (140 follows) while registration was paused; now use the open-registration lines. Keep "Comment MENU" on every reel.
 3. 12:30 AND 5:30 KEEP THE NEW WINNERS: "Monday. 1 PM. Dubai. Lunch alone at your desk again?" = 1,707 IG+FB, 6 shares, 10 saves, 4 follows (best lunch post ever);
    "Our Dubai flat's 2026, wrapped" = 638, 7 saves. So: dated Dubai moment + full-screen food at 12:30, flat jokes at 5:30, both as planned.
    Out-of-industry test (5:30, any day this week): "Giving notice to your old mess like a job resignation." Office-style letter on screen: "Dear Mess,
@@ -1055,7 +1061,7 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   (no menu link allowed on Facebook until 1 Jan).
 - 19 Dec 2026 FACEBOOK LINK LIMIT (important): Business Suite refuses new Facebook posts/reels/comments with a web link: "You've used all 8 of
   your Facebook links this month. Your limit resets January 1." It offers Meta One (paid) - never buy it, the owner decides. wa.me links are NOT
-  counted and still work. Until 1 Jan: Facebook captions = no taybmeals.com links; keep "Comment MENU" + the wa.me link + "New registration opens
+  counted and still work. Until 1 Jan: Facebook captions = no taybmeals.com links; keep "Comment MENU" + the wa.me link (from 22 Dec: the "Registrations are open" line, not the old "New registration opens
   soon." and no menu link in the pinned Facebook comment (comments count too). Facebook story "Add link" to menu.html was accepted on 19 Dec.
   Instagram and YouTube captions keep all 3 links. From January plan the 8 links: best reels only.
 - 19 Dec 2026 SCHEDULED (owner OK, 6:25 PM): Sun 20 = Tayb-W8-Sun-lunch-1 / -eve-1 / -night-1.mp4 on FB + IG + YouTube Shorts (12:30, 5:30,
@@ -1115,7 +1121,7 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   set to PRIVATE because its end card shows old prices. Remake the same idea with new prices (it was our best Short).
 - 17 Dec 2026 (building Fri 18 Dec): Used 1130 (10), (7), (9), (4) (Hindi lunch reel), 1214 (1) + 0917 (1)
   (5:30 DSF reel), 1214 (17), (18), (19), (20) (Malayalam night reel). All 3 slots are reels (audit decision 1). Music:
-  Premium-Plate, Premium-Bite, Snack-Time-Groove. NEW END CARD while registration is paused:
+  Premium-Plate, Premium-Bite, Snack-Time-Groove. (OLD, registrations are open since 22 Dec, don't use this card) NEW END CARD while registration was paused:
   Downloads\Tayb-Endcard-NewPrices-WhatsApp.png (prices + green WhatsApp button "WhatsApp us to get notified first" +
   "New registration opens soon") — use it, not Tayb-Endcard-NewPrices.png ("Register free"). ElevenLabs MCP audio
   downloads work in the sandbox from the fallback_download_url (storage.googleapis.com) — no Chrome needed. VO run at
