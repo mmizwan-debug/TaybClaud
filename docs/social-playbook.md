@@ -858,6 +858,13 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 22 Dec 2026 STUDIO (building Wed 23, WEEK 9 starts; waiting for the owner's OK): Tayb-W9-Wed-lunch-1 / -eve-1 / -night-1.mp4 + -story.jpg + captions in Downloads.
+  Used 23 Dec: pomelli 1221 (8) puttu balcony, (9), (10) fridge (10 cropped left: dark bottle at the right), tayb_video_1221_5 (cropped right of the used container).
+  New pictures made with the ElevenLabs connector (bytedance-seedream-5.5, 106 credits each, 50% off, reference = taybmeals.com/images/gallery/food-12.jpg):
+  Downloads\seedream_1222_plate.jpg (Thalassery chicken biryani plate, night window), _friends.jpg (3 different Malayali flatmates; small polo logo blurred in
+  the reel), _parotta.jpg (2 whole parottas + chicken curry, kitchen counter). Music: Snack-Time-Groove, Snack-Table, Premium-Plate. 8 PM = Part 2 of the viral reel
+  (calendar card made in Pillow, Mon-first grid, 1-23 crossed, 31 red). End card = last frame of Tayb-W8-Mon-night-2.mp4 (clean). Builder: render frames in Python
+  (pills + Ken Burns) piped to ffmpeg, voice + music mixed in numpy (no filter-chain gaps); VO atempo 1.15, word timings from the connector.
 - 22 Dec 2026 FIRST VIRAL REEL: "Dubai-il ippo vere messil aano?" (Malayalam, 21 Dec 8 PM, calendar + "No problem. Finish your month." + Comment MENU) = 30K IG views,
   506-607 shares, 139 comments, 140 follows in 13 h, organic. Lesson: a narrow, Dubai-only question to a clear group beats general food lines. Make sequels in the same format.
 - 21 Dec 2026 PEOPLE + LOGIC CHECK (owner, on the Tue 22 Dec batch: "the three people are same, keep different faces ... that image used in some other video ...
