@@ -620,29 +620,58 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
-Decisions from audit 21 Dec 2026 (apply to Tue 22 Dec posts and after, until replaced):
-1. 12:30 PM = CRICKET + FOOD AGAIN (our best Dubai content). The match-day lunch Short was watched 22.1% in the UAE (Rasam: 3.0%) and is also a
-   reach winner on IG+FB (271). Tue 22 Dec is the 1st T20I, India v Sri Lanka, 5:30 PM Dubai. Reel, 10-12 s, Hindi + English voice:
-   "Match at 5:30. Boss: meeting at 5:30." Frame 1 = full-screen open meal box on an office desk, max 6 words on it, "Dubai" said and shown in 2 s,
-   no price in the first 5 s. Then "At least dinner is sorted." Easy question: "Who's leaving office early today?" Keep it neutral: no team logos, players,
-   jersey copies, scores or predictions. It replaces the puttu post (move puttu to Wed or Thu). Proof: UAE share above 10%, IG+FB above 178.
-   Next match days, same 5:30 PM Dubai start: Thu 24 Dec and Sun 27 Dec. Make one cricket reel for each, with a new joke.
-2. 5:30 PM = OUTSIDE FOOD, BUT NEVER OPEN ON A PLAIN COLOUR CARD. Sunday's salary reel opened on a red card with an emoji: only 4.9% stayed,
-   our worst with real numbers, and 79 views. Tue: "Things our Dubai flat is leaving behind in 2026." 8-10 s, one line per beat over full-screen real-looking
-   scenes, from frame 1: sink full of plates ("I'll wash it tomorrow"), 11 PM instant noodles, the "who's cooking?" chat bubble, then a full plate = "Dinner:
-   sorted." Clearly a joke, no brands on packets. Ask: "What is your flat leaving behind?" Proof: stayed above 17.7%, IG+FB above 174, 1+ comment/share.
-   Salary v flat group chat: the CHAT won (174 v 79, 17.7% v 4.9%). It becomes the weekly 5:30 series if tonight's part 2 also passes 174.
-3. 8 PM = REMAKE "KAZHICHO?" IN TAMIL WITH A DUBAI-ONLY TWIST: the time difference. "9:30 PM in Chennai. 8 PM in Dubai. Amma: Saaptiya?" 10-12 s.
-   Frame 1 = full-screen plate + phone with the video call (that opening kept 33.8%, second best after Rasam). New dish from the week's menu, new
-   pictures, AI label on. End: "Call home. Then eat together." + the main follow line. It replaces the "longest night" idea. Owner checks the Tamil.
-   Proof: stayed above 33.8%, IG+FB above 178.
+Decisions from audit 22 Dec 2026 (apply to Wed 23 Dec posts and after, until replaced):
+0. WE HAVE A VIRAL REEL. Mon 21, 8 PM "Dubai-il ippo vere messil aano?" (Malayalam, calendar "Finish your month"): Instagram 30,570 views, 20,143 viewers,
+   99.7% non-followers, 506 shares, 279 saves, 139 comments, 140 follows in 13 h, NOT boosted ("Boost reel" still offered). IG followers 420 -> 582.
+   WHY (our reading): a Dubai-only, very specific question to people already in another mess; no pressure ("No problem. Finish your month."); a
+   calendar with the date circled = month-end timing; "Comment MENU" gave an easy reason to comment. Facebook did not pick it up (206 views).
+1. 8 PM WED 23 = PART 2 OF THE WINNER, SAME FORMAT, MALAYALAM. Keep what worked: same opening style (big question on screen in frame 1, Malayalam voice),
+   the December calendar, now with "8 days left" and 31 circled; "No problem. Finish your month. Then eat together from the 1st." New pictures and new people
+   (People + Logic rule). Caption: same first line style, "Comment MENU", "When does your mess month finish? Comment the date." Title "part 2" is fine.
+   The Hindi "Abhi kisi aur mess mein ho?" moves to Thu 24, 8 PM (drop the "movie night" idea); Tamil version stays Sat 26 8 PM. Do not change the format
+   for these 3 - only language, area and dish. Proof: IG+FB above 1,000 (5x the old baseline) and 10+ shares.
+2. EVERY POST WED-SUN TALKS TO THE NEW VIEWERS: 99.7% of the viral viewers did not know us. In each reel, say in the first line or on screen what we are
+   ("Homestyle mess, all over Dubai"). Keep "Follow us now, so you don't miss us next month" - it worked (140 follows). Keep "Comment MENU" on every reel.
+3. 12:30 AND 5:30 KEEP THE NEW WINNERS: "Monday. 1 PM. Dubai. Lunch alone at your desk again?" = 1,707 IG+FB, 6 shares, 10 saves, 4 follows (best lunch post ever);
+   "Our Dubai flat's 2026, wrapped" = 638, 7 saves. So: dated Dubai moment + full-screen food at 12:30, flat jokes at 5:30, both as planned.
+   Out-of-industry test (5:30, any day this week): "Giving notice to your old mess like a job resignation." Office-style letter on screen: "Dear Mess,
+   I am serving my notice period until 31 December..." then a full Tayb plate. Joke, no real mess names, no criticism of anyone.
+OWNER, NOT STUDIO: pin the viral reel on Instagram; answer the real questions in its comments (VAT amount, "Al Barsha undo?", "Sharjah Nahda available?").
 STILL VALID: captions = hook, follow line, Comment MENU; /join link on IG + YouTube; no taybmeals.com links on Facebook until 1 Jan; no AED 5 line on
 Tuesday; YouTube location Dubai + language on every upload. The full plate always comes from our real packaging, with non-veg.
-CHECK OF 20 DEC ORDERS: all three are scheduled for today on FB, IG and YouTube (desk lunch 12:30, flat 2026 wrapped 5:30, "Ippo vere messil aano?" 8 PM).
-Results tomorrow. YouTube numbers may be too low today because of the YouTube bug below: judge on FB + IG first.
+CHECK OF 21 DEC ORDERS: Tue 22 posts are scheduled on YouTube (desk match 12:30, Karama flat leaving behind 5:30, Amma Saaptiya 8 PM). Results tomorrow.
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
+
+### 22 Dec 2026 (posts 19-21 Dec; numbers read 9:25-9:50 AM Dubai)
+Views IG+FB from the Business Suite Content table (rows up to Mon 21). Watched % = avg play time / length. Older posts rose too: the viral reel sent people to the profile.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | Likes / comments / shares / saves (IG) | Follows | YouTube | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Mon 21 Dubai-il ippo vere messil aano? (Malayalam) | 8 PM | reel 14 s | 30,218+206=30,424 | 20,605 / 191 | 8s / 3s (57% / 21%) | 141 / 137 / 607 / 275 | 140 | 124 views, 64% avg viewed, 1 like | VIRAL (96x baseline) - specific Dubai question, no pressure, calendar, Comment MENU |
+| Mon 21 Our Dubai flat's 2026, wrapped | 5:30 | reel 13 s | 569+69=638 | 445 / 65 | 6s / 2s (46% / 15%) | 0 / 0 / 1 / 7 | 0 | 60 views | WIN (2x) - real scenes, joke, saves |
+| Mon 21 Monday. 1 PM. Dubai. Lunch alone at your desk? | 12:30 | reel 13 s | 1,678+29=1,707 | 1,388 / 24 | 5s / 4s (38%) | 12 / 0 / 6 / 10 | 4 | 573 views | WIN (5x) - dated Dubai moment + food |
+| Sun 20 Kazhicho? (Malayalam) | 8 PM | reel 15 s | 419+24=443 | 365 / 23 | 5s / 2s | 0 | 0 | 115 views | OK |
+| Sun 20 Where did all your salary go? | 5:30 | reel 11 s | 258+49=307 | 208 / 46 | 3s / 1s | 0 | 0 | 61 views | OK-low - red card opening |
+| Sun 20 Salna weather (Tamil) | 12:30 | reel 14 s | 416+11=427 | 375 / 10 | 4s / 3s | 2 / 0 / 0 / 1 | 1 | 562 views | OK |
+| Sat 19 19 December. Salary finished? | 8 PM | reel 12 s | 355+54=409 | 290 / 52 | 4s / 3s | 1 / 0 / 0 / 0 | 0 | not read | OK |
+| Sat 19 Flat group chat part 1 | 5:30 | reel 10 s | 279+17=296 | 247 / 16 | 3s / 2s | 0 | 0 | not read | OK |
+| Sat 19 Series decider? Lunch is sorted | 12:30 | reel 12 s | 290+100=390 | 235 / 96 | 4s / 2s | 2 / 0 / 0 / 0 | 0 | not read | OK |
+Instagram insights for the viral reel (read 9:40): 30,570 views, 20,143 viewers, followers 0.3% / non-followers 99.7%, 1,078 interactions, 737 accounts engaged,
+  140 profile follows. Comments are mostly "Menu" (each shows 1 reply, so the comment auto-reply looks active) plus real questions: VAT amount, Al Barsha, Sharjah Nahda.
+  Not boosted ("Boost reel" still shown). Facebook did not spread it (206 views).
+Stories Mon 21: IG 110 (5:30) and 93 (8 PM) views; FB 0 (FB story insights off); exits not visible.
+NORTH STAR: followers IG 582 (+162 vs 420 yesterday), FB 117 (same), YouTube 13 (+3). Meta's FB daily graph (to 20 Dec): 172, 166, 85 on 18-20 Dec - FB is still
+  falling. YouTube 48-hour views 1,724. UAE share on YouTube not read today.
+Baseline (median of reels 15-21 Dec, IG+FB, today's numbers for 19-21 Dec): 317 (was 178). Viral line for next week: 2x = 634+.
+- Working: Malayalam + a Dubai-only "already in another mess?" question + calendar + Comment MENU (viral); dated Dubai lunch moment (1,707); flat jokes with real scenes.
+- Not working: Facebook does not push our reels (viral one = 206 on FB); plain colour card openings stay weakest; YouTube views are small next to IG now.
+- Research found: "The viral post introduces you. The follow-up post defines you." - post follow-ups that continue the same conversation; follow-ups can get extra
+  reach on days 2-3; only 1-3% of viral viewers usually follow; pin a strong follow-up, make the bio clear (Toptal, no date, 2026:
+  https://www.toptal.com/creator/post/what-happens-when-you-go-viral). Mosseri names watch time, likes and sends as the top signals, sends weigh more with
+  non-followers; "when one post breaks out, follow it with a related one", a short series gives new viewers a reason to stay (SocialPilot, 18 Dec 2026:
+  https://www.socialpilot.co/strategy/how-to-go-viral-on-instagram). We got 140 follows from 20,143 viewers = 0.7%.
+- Old prices: none seen in the captions or end cards of 19-21 Dec posts; nothing hidden today. The Instagram highlight "Plans" and the 14-15 Dec reels still wait for the owner.
 
 ### 21 Dec 2026 (posts 18-20 Dec; numbers read 9:23-9:40 AM Dubai)
 Comments/shares/saves/follows on FB+IG = 0 for every post; link clicks 0 / not visible. Sun posts are only 13-21 h old. Watched % = avg watch time / length.
@@ -824,6 +853,8 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 22 Dec 2026 FIRST VIRAL REEL: "Dubai-il ippo vere messil aano?" (Malayalam, 21 Dec 8 PM, calendar + "No problem. Finish your month." + Comment MENU) = 30K IG views,
+  506-607 shares, 139 comments, 140 follows in 13 h, organic. Lesson: a narrow, Dubai-only question to a clear group beats general food lines. Make sequels in the same format.
 - 21 Dec 2026 PEOPLE + LOGIC CHECK (owner, on the Tue 22 Dec batch: "the three people are same, keep different faces ... that image used in some other video ...
   so many logic mistakes like phone is kept in the food"). RULE for every AI picture before sending: (1) people in one picture must look clearly different (age,
   face, hair, beard, body, clothes: write each person separately in the prompt); (2) new people and a new scene in every video; (3) logic check: phone on its own
