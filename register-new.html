@@ -281,7 +281,7 @@ function menuPreview(){
     '<div class="hint" style="margin-top:6px">Next month\'s menu is coming soon and will be mostly similar. Your plan runs for the full 30 days (or 15 days) from your start date.</div></div>';
 }
 function priceTable(){ var L=function(t){ return '<div class="r"><span>'+t[0]+'</span><span>'+t[1]+'</span></div>'; };
-  return '<div class="card sum"><h3>Prices for 30 days (VAT included)</h3>'+[['Kerala / South Indian','1 time AED 250 · 2 times AED 350 · 3 times AED 450'],['North Indian','1 time AED 200 · 2 times AED 300 · 3 times AED 350'],['15 days','half price + AED 25']].map(L).join('')+'</div>'; }
+  return '<div class="card sum"><h3>Prices (VAT and delivery included)</h3><div class="hint">For 1 / 2 / 3 times a day</div>'+[['Kerala / South Indian, 30 days','AED 250 / 350 / 450'],['North Indian, 30 days','AED 200 / 300 / 350'],['Kerala / South Indian, 15 days','AED 150 / 200 / 250'],['North Indian, 15 days','AED 125 / 175 / 200']].map(L).join('')+'</div>'; }
 
 function render(){
   var h='', st=s.step;
@@ -320,7 +320,7 @@ function render(){
       field('landmark','Nearest landmark',false,'text','e.g. near Nahda metro')+'<label class="f">Map location <span class="req">*</span></label>'+mapTools()+(errors.map?'<div class="err">'+esc(errors.map)+'</div>':'')+
       '<label class="f" for="note">Anything we should know?</label><textarea id="note" data-k="note" placeholder="Optional">'+esc(s.note)+'</textarea>'+
       '</div>'+
-      '<div class="card"><h3>Registering for a group?</h3><div class="hint">Registering for colleagues, roommates or family too? Tell us how many people, so our team calls you once for everyone. Please fill one form per person.</div>'+chips('group',['Just me','2-4 people','5-9 people','10-19 people','20+ people'],s.group)+'</div>'+
+      '<div class="card"><h3>Registering for a group?</h3><div class="hint">Registering for colleagues, roommates or family too? Tell us how many people, so our team calls you once for everyone. Please fill one form per person.</div>'+chips('group',['Just me','2-4 people','5-9 people','10-19 people','20+ people','100+ people'],s.group)+(s.group==='100+ people'?'<div class="hint" style="margin-top:8px">For 100 people or more we have special pricing. One form is enough: put your company name in the note below, and our team will contact you with the price.</div>':'')+'</div>'+
       '<div class="card"><h3>How will you pay the kitchen?</h3><div class="hint">You pay nothing here. The kitchen calls you to confirm and take full payment in advance, before 6 PM on the day before your start.</div>'+chips('pay',[['Bank transfer','Bank transfer'],['Cash','Cash'],['Card link','Card link (+3%)']],s.pay)+(errors.pay?'<div class="err">'+errors.pay+'</div>':'')+'</div></div>';
   }
   if(st===4){
