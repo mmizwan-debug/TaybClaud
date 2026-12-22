@@ -820,6 +820,27 @@
       .jt img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
       .jt:hover img{transform:scale(1.05)}
       .jt span{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .9rem .8rem;color:#fff;font:700 1rem var(--font-heading);background:linear-gradient(transparent,rgba(0,0,0,.65))}
+      /* New 30 and 15 day plans (22 Dec 2026), same design as /join */
+      #new-plans .np-sw{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 auto 1.6rem}
+      #new-plans .np-seg{display:inline-flex;background:var(--color-white,#fff);border:1.5px solid #e6e6e2;border-radius:999px;padding:4px}
+      #new-plans .np-seg button{border:0;background:transparent;color:var(--color-dark,#2D2D2D);border-radius:999px;padding:9px 15px;font-weight:600;font-family:inherit;font-size:14px;cursor:pointer}
+      #new-plans .np-seg button.on{background:#E11936;color:#fff}
+      @media(max-width:370px){#new-plans .np-seg button{padding:8px 9px;font-size:13px}}
+      :root[data-theme="dark"] #new-plans .np-seg{border-color:#33333a}
+      #new-plans .pricing-grid{margin-bottom:1.6rem}
+      @media(max-width:768px){#new-plans .pricing-grid{gap:1.4rem}}
+      #new-plans .np-name{font:700 1.15rem var(--font-heading);color:#666;margin:0 0 .4rem}
+      #new-plans .np-small{font-size:.95rem;margin:0;color:#666}
+      #new-plans .np-price{font:800 2.5rem var(--font-heading);color:var(--color-dark)}
+      #new-plans .np-price small{font-size:.7rem;font-weight:500;vertical-align:middle;opacity:.75}
+      :root[data-theme="dark"] #new-plans .np-name,:root[data-theme="dark"] #new-plans .np-small{color:#b9b9c0}
+      #new-plans .pricing-card.highlighted .np-name{color:#F6B6C1}
+      #new-plans .pricing-card.highlighted .np-small{color:#f3f3f5}
+      #new-plans .highlighted .np-price{color:#fff}
+      #new-plans .np-go{margin-top:1.1rem;width:100%}
+      #new-plans .np-note{text-align:center;font-size:.95rem;line-height:1.6;color:var(--color-soft,#666);margin:0 auto 1.2rem;max-width:640px}
+      .old-plans-note{max-width:640px;margin:0 auto 2rem;padding:.9rem 1.1rem;border:1.5px solid rgba(225,25,54,.35);border-radius:14px;background:var(--color-white,#fff);color:var(--color-dark,#2D2D2D);text-align:center;font-size:1rem;line-height:1.5}
+      .old-plans-note a{color:var(--color-red,#E11936);font-weight:700}
     </style>
 </head>
 <body>
@@ -841,8 +862,8 @@
                 <a href="eat-together.html">Eat Together</a>
                 <a href="save-money-in-dubai.html">Save Money</a>
                 <a href="#trial">Payment</a>
-                <a href="#pricing">Pricing</a>
-                <a href="menu.html">Menu Book</a>
+                <a href="#new-plans">Pricing</a>
+                <a href="/meal-plan-menu">Menu Book</a>
                 <a href="delivery-timings.html">Delivery Timings</a>
                 <a href="app.html">App</a>
                 <a href="#hub">Service Request</a>
@@ -874,7 +895,7 @@
                     <p>Monthly mess food and tiffin service in Dubai. Halal &amp; tayyib homestyle Kerala, Tamil Nadu, South Indian and North Indian meals delivered to your office or home in Jebel Ali, Al Quoz, Karama, DIP, Business Bay and all across Dubai. Big on variety. Light on the pocket.</p>
                     <div class="hero-actions">
                         <a href="https://taybmeals.com/register-new?src=home_hero" class="btn btn-primary">Register Now</a>
-                        <a href="#pricing" class="btn btn-outline">View Plans</a>
+                        <a href="#new-plans" class="btn btn-outline">View Plans</a>
                     </div>
                     <span class="jsub">or <a href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20start%20a%20meal%20plan." target="_blank" rel="noopener noreferrer">chat with us on WhatsApp</a></span>
                     <div class="jtrust"><span>All across Dubai</span><span>Halal &amp; tayyib</span><span>Cancel anytime</span></div>
@@ -915,6 +936,67 @@
             </div>
         </div></section>
 
+        <!-- New plans: 30 days and 15 days (22 Dec 2026). Prices must match /join. -->
+        <section id="new-plans" class="bg-white">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h2>New <span class="text-accent">30-day and 15-day plans</span></h2>
+                    <p>Pick your food and plan length. VAT and delivery included.</p>
+                </div>
+                <div class="np-sw">
+                    <div class="np-seg" role="group" aria-label="Food"><button type="button" class="on" data-c="std">Kerala &amp; South Indian</button><button type="button" data-c="ni">North Indian</button></div>
+                    <div class="np-seg" role="group" aria-label="Plan length"><button type="button" class="on" data-d="30">30 days</button><button type="button" data-d="15">15 days</button></div>
+                </div>
+                <div class="pricing-grid">
+                    <div class="pricing-card-wrapper highlighted-wrapper">
+                        <div class="popular-badge">Best value</div>
+                        <div class="pricing-card highlighted">
+                            <p class="np-name">3 times a day</p>
+                            <p class="np-small">Breakfast, lunch and dinner</p>
+                            <div class="np-price">AED <span class="np-p" data-m="3">450</span> <small>VAT incl.</small></div>
+                            <p class="np-small"><strong><span class="np-len">30 days</span> · about AED <span class="np-pm">5</span> a meal</strong></p>
+                            <a href="https://taybmeals.com/register-new?plan=3&days=30&src=home_newplans" data-plan="3" class="btn btn-primary np-go">Register free</a>
+                        </div>
+                    </div>
+                    <div class="pricing-card">
+                            <p class="np-name">2 times a day</p>
+                            <p class="np-small">Any 2 meals a day</p>
+                            <div class="np-price">AED <span class="np-p" data-m="2">350</span> <small>VAT incl.</small></div>
+                            <p class="np-small"><strong><span class="np-len">30 days</span></strong></p>
+                            <a href="https://taybmeals.com/register-new?plan=2&days=30&src=home_newplans" data-plan="2" class="btn btn-primary np-go">Register free</a>
+                        </div>
+                    <div class="pricing-card">
+                            <p class="np-name">1 time a day</p>
+                            <p class="np-small">Any 1 meal a day</p>
+                            <div class="np-price">AED <span class="np-p" data-m="1">250</span> <small>VAT incl.</small></div>
+                            <p class="np-small"><strong><span class="np-len">30 days</span></strong></p>
+                            <a href="https://taybmeals.com/register-new?plan=1&days=30&src=home_newplans" data-plan="1" class="btn btn-primary np-go">Register free</a>
+                        </div>
+                </div>
+                <p class="np-note">Breakfast and lunch every day before 7:30 AM. Dinner Monday to Saturday before 8 PM. Fixed monthly menu. We deliver in many areas of Dubai: register free and we'll check your building.</p>
+                <p class="text-center"><a href="/meal-plan-menu" class="btn btn-outline np-menu">See this month's menu</a></p>
+                <script>
+                (function(){
+                  var P={std:{30:{1:250,2:350,3:450},15:{1:150,2:200,3:250}},ni:{30:{1:200,2:300,3:350},15:{1:125,2:175,3:200}}};
+                  var PM={std:{30:5,15:6},ni:{30:4,15:5}}, c='std', d='30', sec=document.getElementById('new-plans');
+                  function all(q,f){ sec.querySelectorAll(q).forEach(f); }
+                  function draw(){
+                    all('.np-p',function(e){ e.textContent=P[c][d][e.getAttribute('data-m')]; });
+                    all('.np-pm',function(e){ e.textContent=PM[c][d]; });
+                    all('.np-len',function(e){ e.textContent=d+' days'; });
+                    all('.np-go',function(a){ var u=new URL(a.href); u.searchParams.set('days',d); if(c==='ni') u.searchParams.set('cuisine','north'); else u.searchParams.delete('cuisine'); a.href=u.toString(); });
+                    all('.np-menu',function(a){ a.href='/meal-plan-menu'+(c==='ni'?'?north':''); });
+                    all('[data-c]',function(b){ var on=b.getAttribute('data-c')===c; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); });
+                    all('[data-d]',function(b){ var on=b.getAttribute('data-d')===d; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); });
+                  }
+                  all('[data-c]',function(b){ b.onclick=function(){ c=b.getAttribute('data-c'); draw(); }; });
+                  all('[data-d]',function(b){ b.onclick=function(){ d=b.getAttribute('data-d'); draw(); }; });
+                  draw();
+                })();
+                </script>
+            </div>
+        </section>
+
         <!-- 4. Pricing -->
         <section id="pricing" class="bg-offwhite">
             <div class="container">
@@ -922,6 +1004,7 @@
                     <h2><span class="text-accent">Simple</span> Pricing</h2>
                     <p>Flexible plans delivered right to your door.</p>
                 </div>
+                <p class="old-plans-note">These earlier plans are closed for new clients right now. Please pick a <a href="#new-plans">new 30-day or 15-day plan</a>.</p>
                 
                 <div class="pricing-grid">
                     <!-- 1 Meal / Day -->
@@ -930,7 +1013,7 @@
                         <div style="font-size: 2.5rem; font-family: var(--font-heading); font-weight: 800; color: var(--color-dark);">
                             AED 170 <span style="font-size: .7rem; color: #888; font-weight: 500; vertical-align: middle;">+ VAT</span>
                         </div>
-                        <a href="https://taybmeals.com/register-new?plan=1&src=home_pricing" class="btn btn-primary" style="margin-top:1.1rem;width:100%">Register free</a>
+                        <a href="#new-plans" class="btn btn-primary" style="margin-top:1.1rem;width:100%">Register free</a>
                     </div>
                     
                     <!-- 2 Meals / Day -->
@@ -941,7 +1024,7 @@
                             <div style="font-size: 2.5rem; font-family: var(--font-heading); font-weight: 800;">
                                 AED 290 <span style="font-size: .7rem; color: #ccc; font-weight: 500; vertical-align: middle;">+ VAT</span>
                             </div>
-                        <a href="https://taybmeals.com/register-new?plan=2&src=home_pricing" class="btn btn-outline-white" style="margin-top:1.1rem;width:100%">Register free</a>
+                        <a href="#new-plans" class="btn btn-outline-white" style="margin-top:1.1rem;width:100%">Register free</a>
                         </div>
                     </div>
                     
@@ -951,7 +1034,7 @@
                         <div style="font-size: 2.5rem; font-family: var(--font-heading); font-weight: 800; color: var(--color-dark);">
                             AED 390 <span style="font-size: .7rem; color: #888; font-weight: 500; vertical-align: middle;">+ VAT</span>
                         </div>
-                        <a href="https://taybmeals.com/register-new?plan=3&src=home_pricing" class="btn btn-primary" style="margin-top:1.1rem;width:100%">Register free</a>
+                        <a href="#new-plans" class="btn btn-primary" style="margin-top:1.1rem;width:100%">Register free</a>
                     </div>
                 </div>
 
@@ -1031,7 +1114,7 @@
 
         <section class="bg-offwhite jfood"><div class="container">
             <div class="text-center mb-4"><h2>Choose <span class="text-accent">your food</span></h2><p>Tap to see this week's menu.</p></div>
-            <div class="jtiles"><a class="jt" href="menu.html"><img src="images/menu-mixed.jpg" alt="All meals from Tayb Meals: North and South Indian dishes" loading="lazy" decoding="async"><span>All meals</span></a><a class="jt" href="menu.html?style=kerala"><img src="images/food/kerala-fish-meal-spread.jpg" alt="Kerala meals with fish curry and rice" loading="lazy" decoding="async"><span>Kerala</span></a><a class="jt" href="menu.html?style=south"><img src="images/food/south-indian-dosa-idly-spread.jpg" alt="South Indian dosa, idly and sambar" loading="lazy" decoding="async"><span>South Indian</span></a><a class="jt" href="menu.html?style=north"><img src="images/food/chappathi-chana-masala.jpg" alt="North Indian chappathi with chana masala" loading="lazy" decoding="async"><span>North Indian</span></a></div>
+            <div class="jtiles"><a class="jt" href="/meal-plan-menu"><img src="images/menu-mixed.jpg" alt="All meals from Tayb Meals: North and South Indian dishes" loading="lazy" decoding="async"><span>All meals</span></a><a class="jt" href="/meal-plan-menu"><img src="images/food/kerala-fish-meal-spread.jpg" alt="Kerala meals with fish curry and rice" loading="lazy" decoding="async"><span>Kerala</span></a><a class="jt" href="/meal-plan-menu?south"><img src="images/food/south-indian-dosa-idly-spread.jpg" alt="South Indian dosa, idly and sambar" loading="lazy" decoding="async"><span>South Indian</span></a><a class="jt" href="/meal-plan-menu?north"><img src="images/food/chappathi-chana-masala.jpg" alt="North Indian chappathi with chana masala" loading="lazy" decoding="async"><span>North Indian</span></a></div>
         </div></section>
 
         <!-- Eat Together -->
@@ -1308,21 +1391,21 @@
                     <details class="faq-item">
                         <summary>Do you serve Kerala food?</summary>
                         <div class="faq-content">
-                            <p>Yes. Our menu has a dedicated Kerala selection, including matta rice meals, Kerala-style fish and chicken curries, parotta with beef or chicken, puttu, idiyappam and Kasargod-style choru, alongside South Indian and North Indian dishes. Use the <a href="menu.html?style=kerala">Kerala filter in our E-Menu Book</a> to see them, or read more about our <a href="kerala-mess-dubai.html">Kerala mess in Dubai</a>.</p>
+                            <p>Yes. Our menu has a dedicated Kerala selection, including matta rice meals, Kerala-style fish and chicken curries, parotta with beef or chicken, puttu, idiyappam and Kasargod-style choru, alongside South Indian and North Indian dishes. Use the <a href="/meal-plan-menu">Kerala filter in our E-Menu Book</a> to see them, or read more about our <a href="kerala-mess-dubai.html">Kerala mess in Dubai</a>.</p>
                         </div>
                     </details>
 
                     <details class="faq-item">
                         <summary>Do you serve South Indian food?</summary>
                         <div class="faq-content">
-                            <p>Yes. Besides our Kerala selection, our menu has South Indian meals such as sambar rice, curd rice, lemon rice, pongal and dosa, with Tamil Nadu-style lunches and dinners. Use the <a href="menu.html?style=south">South Indian filter in our E-Menu Book</a> to see them, or read more about our <a href="tamil-mess-dubai.html">Tamil mess in Dubai</a>.</p>
+                            <p>Yes. Besides our Kerala selection, our menu has South Indian meals such as sambar rice, curd rice, lemon rice, pongal and dosa, with Tamil Nadu-style lunches and dinners. Use the <a href="/meal-plan-menu?south">South Indian filter in our E-Menu Book</a> to see them, or read more about our <a href="tamil-mess-dubai.html">Tamil mess in Dubai</a>.</p>
                         </div>
                     </details>
 
                     <details class="faq-item">
                         <summary>Do you serve North Indian food?</summary>
                         <div class="faq-content">
-                            <p>Yes. Alongside our South Indian (Kerala and Tamil Nadu) dishes, the menu has a North Indian tiffin service with dishes such as chappathi with chole curry, poori with chole, chappathi with chicken curry, butter chicken with rice, basmati rice with paneer and Hyderabadi-style chicken biryani. The same monthly plan (from AED 170 + VAT) covers both, so you can mix South and North Indian meals. Use the <a href="menu.html?style=north">North Indian filter in our E-Menu Book</a>, or pick the <a href="menu.html?mode=fixed&amp;category=northindian">North Indian fixed menu</a>. Read more about our <a href="north-indian-tiffin-service-dubai.html">North Indian tiffin service in Dubai</a>.</p>
+                            <p>Yes. Alongside our South Indian (Kerala and Tamil Nadu) dishes, the menu has a North Indian tiffin service with dishes such as chappathi with chole curry, poori with chole, chappathi with chicken curry, butter chicken with rice, basmati rice with paneer and Hyderabadi-style chicken biryani. The same monthly plan (from AED 170 + VAT) covers both, so you can mix South and North Indian meals. Use the <a href="/meal-plan-menu?north">North Indian filter in our E-Menu Book</a>, or pick the <a href="/meal-plan-menu?north">North Indian fixed menu</a>. Read more about our <a href="north-indian-tiffin-service-dubai.html">North Indian tiffin service in Dubai</a>.</p>
                         </div>
                     </details>
 
@@ -1343,7 +1426,7 @@
                     <details class="faq-item">
                         <summary>Do you have veg meals?</summary>
                         <div class="faq-content">
-                            <p>Yes. Every week’s menu has veg meals, such as idly, dosa, pongal sambar, idiyappam, curd rice, sambar with rice and the Kerala veg meal with matta rice, plus North Indian veg dishes like chappathi with chole curry. All of these are vegetarian dishes. Turn on “Veg Only” in our <a href="menu.html">E-Menu Book</a> to see only veg dishes.</p>
+                            <p>Yes. Every week’s menu has veg meals, such as idly, dosa, pongal sambar, idiyappam, curd rice, sambar with rice and the Kerala veg meal with matta rice, plus North Indian veg dishes like chappathi with chole curry. All of these are vegetarian dishes. Turn on “Veg Only” in our <a href="/meal-plan-menu">E-Menu Book</a> to see only veg dishes.</p>
                         </div>
                     </details>
 
@@ -1520,9 +1603,9 @@
                         <img src="images/weekly-menu-spread.jpg" alt="Full spread of this week's Tayb Meals menu" class="action-img" loading="lazy">
                         <div class="action-content">
                             <h3>E-Menu Book</h3>
-                            <p>See this week’s <a href="menu.html">Dubai mess menu</a>: fresh, diverse meal options updated every week.</p>
+                            <p>See this week’s <a href="/meal-plan-menu">Dubai mess menu</a>: fresh, diverse meal options updated every week.</p>
                             <div style="margin-top: auto;">
-                                <a href="menu.html" class="btn btn-outline w-100">View E-Menu Book</a>
+                                <a href="/meal-plan-menu" class="btn btn-outline w-100">View E-Menu Book</a>
                             </div>
                         </div>
                     </div>
@@ -1640,8 +1723,8 @@
                         <p><a href="eat-together.html">Eat Together</a></p>
                         <p><a href="save-money-in-dubai.html">Save Money in Dubai</a></p>
                         <p><a href="blog.html">Blog</a></p>
-                        <p><a href="#pricing">Pricing</a></p>
-                        <p><a href="menu.html">E-Menu Book</a></p>
+                        <p><a href="#new-plans">Pricing</a></p>
+                        <p><a href="/meal-plan-menu">E-Menu Book</a></p>
                         <p><a href="#hub">Customer Hub</a></p>
                         <p><a href="#faq">FAQ</a></p>
                         <p><a href="about.html">About Us</a></p>
@@ -1685,7 +1768,7 @@
         </svg>
         <span>WhatsApp</span>
     </a>
-    <a href="menu.html" class="sticky-cta-btn sticky-cta-menu">
+    <a href="/meal-plan-menu" class="sticky-cta-btn sticky-cta-menu">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
             <path d="M4 6h16M4 12h16M4 18h10"></path>
         </svg>
