@@ -532,6 +532,16 @@
   render();
 })();
 </script>
+<script>
+/* Register button clicks on this page (owner, 22 Dec 2026): GA4 register_click + Meta RegisterClick. The 20-second pop-up keeps its own event. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="/register-new"]:not([data-freg])');
+  if (!a) return;
+  var sec = a.closest('section[id]'), where = a.getAttribute('data-plan') ? 'pricing_' + a.getAttribute('data-plan') + 'x' : (sec ? sec.id : (a.closest('.jsticky,.sticky-bar,.sticky') ? 'sticky' : 'page'));
+  try { if (typeof gtag === 'function') gtag('event', 'register_click', { link_location: where, page_path: location.pathname }); } catch (x) {}
+  try { if (typeof fbq === 'function') fbq('trackCustom', 'RegisterClick', { link_location: where, page_path: location.pathname }); } catch (x) {}
+}, true);
+</script>
 <script src="js/nav.js"></script>
 </body>
 </html>
