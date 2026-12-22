@@ -96,7 +96,9 @@
       #menu .v30 .ics{display:flex;margin-left:auto;flex:none}#menu .v30 .ics .ta-art+.ta-art{margin-left:-12px}
       @media(max-width:400px){#menu .v30 .big{font-size:18px}#menu .v30 .ics .ta-art:nth-child(3){display:none}}
       #menu .mnote{background:#fde8ec;color:#2D2D2D;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.5;margin-bottom:14px;text-align:left}
-      #menu .tabs{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}#menu .tab{border:1.5px solid #e6e6e2;background:#fff;color:#2D2D2D;border-radius:999px;padding:9px 15px;font-weight:600;cursor:pointer;font-family:inherit;font-size:14px}#menu .tab.on{background:#E11936;border-color:#E11936;color:#fff}
+      #menu .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}#menu .tab{border:2px solid #E11936;background:#fff;color:#E11936;border-radius:14px;min-height:60px;padding:8px 6px;font:700 16px/1.2 var(--font-heading);cursor:pointer}#menu .tab.on{background:#E11936;color:#fff;box-shadow:0 8px 20px rgba(225,25,54,.25)}@media(max-width:360px){#menu .tabs{gap:7px}#menu .tab{font-size:14.5px;padding:8px 3px}}
+      #menu .nm-pick{text-align:center;font-size:1.05rem;font-weight:600;color:var(--color-dark,#2D2D2D);margin:0 0 .8rem}
+      #menu .nm-name{font:700 1.25rem var(--font-heading);color:#E11936;margin:18px 0 10px;text-align:left}
       #menu .day{background:#fff;color:#2D2D2D;border:1px solid #e6e6e2;border-radius:14px;padding:12px 14px;margin-bottom:10px;text-align:left}
       #menu .day.today{border-color:#E11936;box-shadow:0 0 0 3px rgba(225,25,54,.08)}
       #menu .day h3{font-size:15px;margin:0 0 6px;color:#2D2D2D}#menu .day h3 small{color:#E11936;font-family:Inter,sans-serif;font-weight:600;margin-left:6px}
@@ -111,10 +113,12 @@
     <header class="jhead"><div class="container"><a href="/"><img src="images/logo.png" alt="Tayb Meals"></a><div class="header-cta"><a class="jwa" href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20start%20a%20meal%20plan." target="_blank" rel="noopener noreferrer">WhatsApp us</a></div></div></header>
     <main>
         <section id="menu" class="bg-offwhite"><div class="container"><div class="mwrap">
-            <div class="text-center mb-4"><h1 id="ttl">This month's <span class="text-accent">menu</span></h1><p>Fixed menu for every plan. Breakfast and lunch come together in the morning. Dinner comes in the evening, Monday to Saturday.</p></div>
+            <div class="text-center mb-4"><h1 id="ttl">Our menus<span id="ttlMonth"></span></h1><p>Fixed menu for every plan. Breakfast and lunch come together in the morning. Dinner comes in the evening, Monday to Saturday.</p></div>
+            <p class="nm-pick" id="nmPick">Choose your menu</p>
+            <div class="tabs" role="tablist" aria-labelledby="nmPick"><button type="button" role="tab" aria-selected="true" class="tab on" data-t="kerala">Kerala</button><button type="button" role="tab" aria-selected="false" class="tab" data-t="south">South Indian</button><button type="button" role="tab" aria-selected="false" class="tab" data-t="north">North Indian</button></div>
             <div class="v30"><div><div class="big" id="v30t">30 days, 30 varieties</div><div class="sub" id="v30s">A different homestyle menu every day.</div></div><div class="ics" id="v30i"></div></div>
-            <div class="mnote">✅ Kerala menu comes with Matta (red) rice. South Indian menu comes with Barik (white) rice.<br>✅ No beef or no fish? On those days you get a vegetarian dish.<br>✅ Sundays: breakfast and lunch. No dinner on Sundays.</div>
-            <div class="tabs" role="tablist"><button class="tab on" data-t="kerala">Kerala</button><button class="tab" data-t="south">South Indian</button><button class="tab" data-t="north">North Indian</button></div>
+            <div class="mnote">✅ Kerala menu comes with Matta rice. South Indian menu comes with Barik (white) rice.<br>✅ No beef or no fish? On those days you get a vegetarian dish.<br>✅ Sundays: breakfast and lunch. No dinner on Sundays.</div>
+            <p class="nm-name" id="nmName" aria-live="polite">Kerala menu</p>
             <div id="list"></div>
             <div class="text-center" style="margin-top:14px"><a class="jcta" href="https://taybmeals.com/register-new?src=menu_list">Register free</a></div>
         </div></div></section>
@@ -310,7 +314,7 @@
                     <details class="faq-item">
                         <summary>Do you serve Kerala food?</summary>
                         <div class="faq-content">
-                            <p>Yes. Our Kerala menu comes with Matta (red) rice and dishes such as fish curry, fish fry, chicken curry, beef curry, puttu, appam, idiyappam, poratha, aviyal, thoran and payasam. See <a href="/meal-plan-menu">this month's Kerala menu</a>, or read more about our <a href="kerala-mess-dubai.html">Kerala mess in Dubai</a>.</p>
+                            <p>Yes. Our Kerala menu comes with Matta rice and dishes such as fish curry, fish fry, chicken curry, beef curry, puttu, appam, idiyappam, poratha, aviyal, thoran and payasam. See <a href="/meal-plan-menu">this month's Kerala menu</a>, or read more about our <a href="kerala-mess-dubai.html">Kerala mess in Dubai</a>.</p>
                         </div>
                     </details>
 
@@ -508,18 +512,19 @@
   var A=window.TaybArt;
   function meal(lbl,t,lunch){ return '<div class="meal'+(t?'':' off')+'">'+(A?A.art(t,52):'')+'<div><div class="lbl">'+lbl+'</div><div class="txt">'+(t?esc(t):'No dinner on Sunday')+'</div>'+(lunch&&A?A.pills(t,4):'')+'</div></div>'; }
   function row(title,isToday,b,l,d){ return '<div class="day'+(isToday?' today':'')+'"><h3>'+esc(title)+(isToday?'<small>Today</small>':'')+'</h3>'+meal('Breakfast',b)+meal('Lunch',l,1)+meal('Dinner',d)+'</div>'; }
+  document.getElementById('ttlMonth').innerHTML=', <span class="text-accent">'+esc(M.month)+'</span>';
   function render(){
-    document.querySelectorAll('.tab').forEach(function(t){ t.classList.toggle('on',t.getAttribute('data-t')===tab); });
+    document.querySelectorAll('.tab').forEach(function(t){ var on=t.getAttribute('data-t')===tab; t.classList.toggle('on',on); t.setAttribute('aria-selected',on); });
     var h='';
     if(tab!=='north'){
       var cz=tab==='kerala'?'Kerala':'South Indian', fx=function(x){ return window.TAYB_RICE?window.TAYB_RICE(x,cz):x; };
-      document.getElementById('ttl').innerHTML=(tab==='kerala'?'Kerala menu, ':'South Indian menu, ')+'<span class="text-accent">'+esc(M.month)+'</span>';
+      document.getElementById('nmName').textContent=cz+' menu, '+M.month;
       var rest=M.south.filter(function(r){ return r[0]>=today; }); if(!rest.length) rest=M.south;
       h=rest.map(function(r){ var d=new Date(r[0]+'T00:00:00Z'); return row(d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}),r[0]===today,fx(r[1]),fx(r[2]),fx(r[3])); }).join('');
       var last=new Date(M.south[M.south.length-1][0]+'T00:00:00Z'); last.setUTCDate(last.getUTCDate()+1);
       var nm=last.toLocaleDateString('en-GB',{month:'long',timeZone:'UTC'});
     } else {
-      document.getElementById('ttl').innerHTML='North Indian <span class="text-accent">weekly menu</span>';
+      document.getElementById('nmName').textContent='North Indian weekly menu';
       h=M.north.map(function(r){ return row(r[0],r[0]===dow,r[1],r[2],r[3]); }).join('');
     }
     h+='<div class="mnote" style="margin-top:14px">🍽️ Next month\'s menu is coming soon and will be mostly similar. Your plan runs for the full 30 days (or 15 days) from your start date.</div>';
