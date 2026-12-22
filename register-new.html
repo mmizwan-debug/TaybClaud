@@ -268,12 +268,12 @@ function menuPreview(){
   var t=new Date(Date.now()+4*36e5).toISOString().slice(0,10), north=s.cuisine==='North Indian', days=[];
   if(north){ var W=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'], i0=new Date(t+'T00:00:00Z').getUTCDay(); for(var i=0;i<5;i++){ var w=W[(i0+i)%7]; var r=M.north.filter(function(x){ return x[0]===w; })[0]; if(r) days.push([w,r[1],r[2],r[3]]); } }
   else { days=M.south.filter(function(r){ return r[0]>=t; }).slice(0,5).map(function(r){ return [new Date(r[0]+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short',timeZone:'UTC'}),r[1],r[2],r[3]]; }); }
-  var full='/meal-plan-menu'+(north?'?north':''), btn='<a href="'+full+'" target="_blank" rel="noopener" style="display:inline-block;font-size:13px;font-weight:600;color:var(--red);border:1.5px solid var(--red);border-radius:999px;padding:6px 12px;text-decoration:none">See full menu</a>';
+  var full='/meal-plan-menu'+(north?'?north':s.cuisine==='South Indian'?'?south':''), fx=function(x){ return window.TAYB_RICE?window.TAYB_RICE(x,s.cuisine):x; }, btn='<a href="'+full+'" target="_blank" rel="noopener" style="display:inline-block;font-size:13px;font-weight:600;color:var(--red);border:1.5px solid var(--red);border-radius:999px;padding:6px 12px;text-decoration:none">See full menu</a>';
   if(!days.length) return '<p class="hint" style="margin-top:10px">Fixed monthly menu. '+btn+'</p>';
   if(A) setTimeout(function(){ A.observe($('app')); },0);
   var meal=function(lbl,txt,lunch){ return '<div style="display:flex;gap:9px;align-items:flex-start;padding:5px 0">'+(A?A.art(txt,40):'')+'<div style="font-size:13px;line-height:1.35"><div style="font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600">'+lbl+'</div>'+(txt?esc(txt):'<span style="color:var(--muted)">No dinner on Sunday</span>')+(lunch&&A?A.pills(txt,3):'')+'</div></div>'; };
   return '<div style="margin-top:12px;border-top:1px dashed var(--line);padding-top:10px"><div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px"><div style="font-weight:600;font-size:14px">Fixed menu: the next 5 days'+(north?'':'<div style="font-family:Poppins,sans-serif;color:var(--red);font-size:13px;font-weight:700">30 days, 30 varieties</div>')+'</div>'+btn+'</div>'+
-    days.map(function(d){ return '<div style="border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-bottom:8px;background:#fff"><b style="font-size:13.5px">'+esc(d[0])+'</b>'+meal('Breakfast',d[1])+meal('Lunch',d[2],1)+meal('Dinner',d[3])+'</div>'; }).join('')+
+    days.map(function(d){ return '<div style="border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-bottom:8px;background:#fff"><b style="font-size:13.5px">'+esc(d[0])+'</b>'+meal('Breakfast',fx(d[1]))+meal('Lunch',fx(d[2]),1)+meal('Dinner',fx(d[3]))+'</div>'; }).join('')+
     '<div class="hint" style="margin-top:6px">Next month\'s menu is coming soon and will be mostly similar. Your plan runs for the full 30 days (or 15 days) from your start date.</div></div>';
 }
 function priceTable(){ var L=function(t){ return '<div class="r"><span>'+t[0]+'</span><span>'+t[1]+'</span></div>'; };
@@ -305,7 +305,6 @@ function render(){
     var southy = s.cuisine!=='North Indian';
     h='<div class="step"><div class="eyebrow">Step 3 of 5</div><h2>Your preferences</h2><p class="lead">The menu is a fixed monthly menu, so you don\'t need to pick dishes.</p>'+
       '<div class="card"><h3>Beef and fish</h3><div class="hint">On beef or fish days you get a vegetarian dish instead.</div>'+chips('food',[['All','I eat everything'],['No beef','No beef'],['No fish','No fish'],['No beef, no fish','No beef, no fish']],s.food)+'</div>'+
-      (southy?'<div class="card"><h3>Rice</h3>'+chips('rice',[['Barik','Barik (white rice)'],['Motta','Motta (red Kerala rice)']],s.rice)+(errors.rice?'<div class="err">'+errors.rice+'</div>':'')+'</div>':'')+
       '<div class="card"><h3>Start date</h3><div class="hint">At least 2 days from today. Your 30 days start from your first delivery.</div>'+field('start','First delivery day',true,'date')+'</div></div>';
   }
   if(st===3){
@@ -351,7 +350,7 @@ function renderDone(){
 function bind(){
   document.querySelectorAll('[data-area]').forEach(function(b){ b.onclick=function(){ s.area=b.getAttribute('data-area'); delete errors.area; persist(); track('form_choice',{area:s.area,covered:covered()}); if(covered()){ s.wait=false; go(1); } else { s.wait=true; track('waitlist_view',{area:s.area}); render(); window.scrollTo(0,0); } }; });
   var qi=$('qf'); if(qi){ qi.oninput=function(){ qf=qi.value; var p=qi.selectionStart; render(); var n2=$('qf'); n2.focus(); try{ n2.setSelectionRange(p,p); }catch(e){} }; }
-  document.querySelectorAll('.chips').forEach(function(g){ var k=g.getAttribute('data-g'); g.querySelectorAll('.chip').forEach(function(c){ c.onclick=function(){ var v=c.getAttribute('data-v'); s[k]=k==='days'?+v:v; if(k==='cuisine' && v==='North Indian') s.rice=''; delete errors[k]; persist(); render(); }; }); });
+  document.querySelectorAll('.chips').forEach(function(g){ var k=g.getAttribute('data-g'); g.querySelectorAll('.chip').forEach(function(c){ c.onclick=function(){ var v=c.getAttribute('data-v'); s[k]=k==='days'?+v:v; if(k==='cuisine') s.rice=v==='Kerala'?'Motta':v==='South Indian'?'Barik':''; delete errors[k]; persist(); render(); }; }); });
   document.querySelectorAll('.tiles[data-g="meals"] .tile').forEach(function(t){ t.onclick=function(){ var v=t.getAttribute('data-v'), i=s.meals.indexOf(v); if(i>=0) s.meals.splice(i,1); else s.meals.push(v); s.meals.sort(function(a,b){ return ['Breakfast','Lunch','Dinner'].indexOf(a)-['Breakfast','Lunch','Dinner'].indexOf(b); }); delete errors.meals; persist(); render(); }; });
   document.querySelectorAll('[data-k]').forEach(function(el){ el.oninput=function(){ s[el.getAttribute('data-k')]=el.value; persist(); }; el.onchange=el.oninput; });
   document.querySelectorAll('[data-mact]').forEach(function(b){ b.onclick=function(){ mapAct(b.getAttribute('data-mact')); }; });
@@ -360,7 +359,7 @@ function bind(){
 function check(st){
   errors={};
   if(st===1){ if(!s.cuisine) errors.cuisine='Pick your food.'; if(!n()) errors.meals='Pick at least one meal.'; }
-  if(st===2){ if(s.cuisine!=='North Indian' && !s.rice) errors.rice='Pick your rice.'; if(!s.start||s.start<minStart()) errors.start='Pick a day from '+niceDate(minStart())+'.'; }
+  if(st===2){ if(!s.start||s.start<minStart()) errors.start='Pick a day from '+niceDate(minStart())+'.'; }
   if(st===3){ if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!String(s.building).trim()) errors.building='Please type your building name.'; if(!String(s.room).trim()) errors.room='Please type your flat or room number.'; if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.email).trim())) errors.email='Please type a valid email.'; if(!/^https?:\/\//.test(String(s.map||''))) errors.map='Please add your building location: paste a Google Maps link, use your location, or pick it on the map.'; if(!s.pay) errors.pay='Pick how you will pay.'; }
   if(st===4){ if(!s.terms) errors.terms='Please agree to the terms.'; }
   return !Object.keys(errors).length;

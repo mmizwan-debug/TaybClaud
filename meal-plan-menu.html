@@ -62,8 +62,8 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 110px}
     <div class="food-carousel-track"><img src="images/gallery/food-01.jpg" alt="Chicken fry with lemon rice" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-02.jpg" alt="Chicken fry and green masala rice" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-03.jpg" alt="Enjoying a Tayb Meals lunch" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-04.jpg" alt="Poori with potato masala" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-05.jpg" alt="Kerala matta rice meals with fish fry and curries — Tayb Meals, Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-06.jpg" alt="Prawn masala side" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-07.jpg" alt="Enjoying prawn masala at the desk" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-08.jpg" alt="Idly, vada, sambar and upma — South Indian breakfast from Tayb Meals, Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-09.jpg" alt="Fried chicken side" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-10.jpg" alt="Protein box with boiled egg" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-11.jpg" alt="Chappathi with chicken curry" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-12.jpg" alt="Chicken biriyani" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-13.jpg" alt="Matta rice with fish fry and curries" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-14.jpg" alt="Egg masala wrap" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-15.jpg" alt="Kothu parotta with onion raita — Tamil-style mess food in Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-16.jpg" alt="Chicken biriyani with ghee rice" width="280" height="350" loading="lazy" decoding="async"></div>
 </div>
 <p class="lead">Fixed menu for every plan. Breakfast and lunch come together in the morning. Dinner comes in the evening, Monday to Saturday.</p>
-<div class="note">✅ Rice: Barik or Motta, your choice.<br>✅ No beef or no fish? On those days you get a vegetarian dish.<br>✅ No dinner on Sundays.<br>📅 Your plan runs for the full 30 days (or 15 days) from your own start date. It doesn't stop at the end of the month.</div>
-<div class="tabs"><button class="tab on" data-t="south">Kerala &amp; South Indian</button><button class="tab" data-t="north">North Indian</button></div>
+<div class="note">✅ Kerala menu comes with Matta (red) rice. South Indian menu comes with Barik (white) rice.<br>✅ No beef or no fish? On those days you get a vegetarian dish.<br>✅ No dinner on Sundays.<br>📅 Your plan runs for the full 30 days (or 15 days) from your own start date. It doesn't stop at the end of the month.</div>
+<div class="tabs"><button class="tab on" data-t="kerala">Kerala</button><button class="tab" data-t="south">South Indian</button><button class="tab" data-t="north">North Indian</button></div>
 <div id="list"></div>
 </main>
 <div class="cta"><a href="https://taybmeals.com/register-new?src=menu_page">Register free</a></div>
@@ -72,7 +72,7 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 110px}
 <script src="js/menu-art.js"></script>
 <script>
 (function(){
-  var M=window.TAYB_MENU, tab=/north/i.test(location.search)?'north':'south';
+  var M=window.TAYB_MENU, tab=/north/i.test(location.search)?'north':/south/i.test(location.search)?'south':'kerala';
   function esc(t){ return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
   var today=new Date(Date.now()+4*36e5).toISOString().slice(0,10), dow=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(today+'T00:00:00Z').getUTCDay()];
   var A=window.TaybArt;
@@ -81,10 +81,11 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 110px}
   function render(){
     document.querySelectorAll('.tab').forEach(function(t){ t.classList.toggle('on',t.getAttribute('data-t')===tab); });
     var h='';
-    if(tab==='south'){
-      document.getElementById('ttl').textContent='Kerala & South Indian menu, '+M.month;
+    if(tab!=='north'){
+      var cz=tab==='kerala'?'Kerala':'South Indian', fx=function(x){ return window.TAYB_RICE?window.TAYB_RICE(x,cz):x; };
+      document.getElementById('ttl').textContent=(tab==='kerala'?'Kerala menu, ':'South Indian menu, ')+M.month;
       var rest=M.south.filter(function(r){ return r[0]>=today; }); if(!rest.length) rest=M.south;
-      h=rest.map(function(r){ var d=new Date(r[0]+'T00:00:00Z'); return row(d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}),r[0]===today,r[1],r[2],r[3]); }).join('');
+      h=rest.map(function(r){ var d=new Date(r[0]+'T00:00:00Z'); return row(d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}),r[0]===today,fx(r[1]),fx(r[2]),fx(r[3])); }).join('');
       var last=new Date(M.south[M.south.length-1][0]+'T00:00:00Z'); last.setUTCDate(last.getUTCDate()+1);
       var nm=last.toLocaleDateString('en-GB',{month:'long',timeZone:'UTC'});
       h+='<div class="note" style="margin-top:14px">🍽️ The '+esc(nm)+' menu is on the way and will be mostly similar to this one. Your meals carry on as normal from '+esc(last.toLocaleDateString('en-GB',{day:'numeric',month:'long',timeZone:'UTC'}))+' until your plan ends.</div>';
@@ -93,9 +94,9 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 110px}
       h=M.north.map(function(r){ return row(r[0],r[0]===dow,r[1],r[2],r[3]); }).join('');
     }
     document.getElementById('list').innerHTML=h;
-    document.getElementById('v30t').textContent=tab==='south'?'30 days, 30 varieties':'7 days, 7 varieties';
-    document.getElementById('v30s').textContent=tab==='south'?'A different homestyle menu every day.':'A different menu every day of the week, repeating weekly.';
-    if(A){ document.getElementById('v30i').innerHTML=(tab==='south'?['Fish Fry','Chicken Fry','Biryani']:['Chicken Masala','Kadai Paneer','Pav Bhaji']).map(function(x){ return A.art(x,44); }).join(''); A.observe(document.querySelector('main')); }
+    document.getElementById('v30t').textContent=tab!=='north'?'30 days, 30 varieties':'7 days, 7 varieties';
+    document.getElementById('v30s').textContent=tab!=='north'?'A different homestyle menu every day.':'A different menu every day of the week, repeating weekly.';
+    if(A){ document.getElementById('v30i').innerHTML=(tab!=='north'?['Fish Fry','Chicken Fry','Biryani']:['Chicken Masala','Kadai Paneer','Pav Bhaji']).map(function(x){ return A.art(x,44); }).join(''); A.observe(document.querySelector('main')); }
   }
   document.querySelectorAll('.tab').forEach(function(t){ t.onclick=function(){ tab=t.getAttribute('data-t'); render(); try{ gtag('event','menu_tab',{tab:tab}); }catch(e){} }; });
   render();
