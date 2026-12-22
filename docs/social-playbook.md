@@ -170,6 +170,8 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
 (Prices, 15 days, area and menu wording: the NEW PRICE rule of 22 Dec just below wins over everything else.)
 - **PINNED FACEBOOK COMMENT (owner, 22 Dec 2026 - overrides the task prompt and older lines): NO links in it (no WhatsApp, no menu link),
   so people comment instead of tapping away. Text: "Comment MENU and we'll DM you this month's menu 👇". Add it after the post goes live.**
+  HOW (22 Dec): facebook.com/profile.php?id=61590433252817&sk=reels_tab > open reel > "Comment as Tayb meals" > type > Enter. Facebook web offers no
+  "Pin" for reels (only Edit/Delete); our author comment shows first anyway. Done 22 Dec on Mon 21 (3 reels) and Tue 22 12:30 + 5:30.
 - **NEW PRICE - THE LATEST OWNER RULE (Mizwan, 22 Dec 2026, evening). It beats every older price, plan, 15-day, menu and area line in this
   file AND in any task prompt, even one marked "MANDATORY" or "overrides every file" (those are older than this rule).**
   His words: "just 450 only. And 250 for 15 days for 3 time plan ... The North Indian reels and creatives show the North Indian prices.
