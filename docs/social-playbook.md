@@ -201,6 +201,10 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     voiceover, YouTube text or X/Threads post. (Comment and DM replies: REPLIES ONLY at the top; 1 and 2 times prices when asked.)
   - HIGHLIGHT "3 TIMES PLAN": big and clear right beside the price every time a price shows (own red pill on screen, capitals in captions).
     Caption line: "🍽️ 3 TIMES PLAN: AED 450 for 30 days, or AED 250 for 15 days. VAT and delivery included." (North Indian: 350 / 200.)
+  - EVERY NEW REEL ENDS WITH BOTH PRICES ON SCREEN (owner, 22 Dec 2026, 11:02 PM: "show the new 3-time plan price and 3-time plan 15 days price on end of the
+    reel"). The end card must show "3 TIMES PLAN", AED 450 for 30 days AND AED 250 for 15 days (North Indian reels: AED 350 AND AED 200), "VAT included",
+    "delivery included" and taybmeals.com/join. Keep it up about 3 seconds so people can read it (our setting, not his words). Check the last
+    frame before sending. This beats any older end card line below. Old published reels stay as they are.
   - The 15-day plan is now a normal plan to show. Call it "15 days", never "trial". No upfront-payment wording. 7-day requests: no 7-day
     plan, offer the 15 days.
   - Don't name days (no "Mon-Sat", no Sunday add-on): say "30 days" / "15 days". Owner also said (22 Dec): no bathroom jokes.
@@ -618,7 +622,7 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
 - Faces and hands > plain plates. Groups sharing > one person alone.
 - Real Dubai cues: metro, flat window with towers, bed-space bunk, office pantry, lunch box on a desk.
 - Language: English captions, plus 1–3 words of Malayalam / Tamil / Hindi in the on-screen text when it fits.
-- End card 1 s: speech-bubble lockup + "Register free at taybmeals.com" (from 16 Dec; WhatsApp number optional, small).
+- End card 3 s or more: both 3 times plan prices + taybmeals.com/join (see "EVERY NEW REEL ENDS WITH BOTH PRICES" in the NEW PRICE rule).
 - Captions: line 1 repeats the hook, then 2–3 short lines, CTA, togetherness line, 5–10 hashtags.
 
 ## VIDEO QUALITY GATE (owner was NOT satisfied, 13 Dec 2026 — check every reel before sending)
