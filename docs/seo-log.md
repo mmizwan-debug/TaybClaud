@@ -4147,3 +4147,10 @@ Ideas for the morning run:
 - Restaurant lists ("best South Indian restaurants") are the WRONG segment: Tayb is a tiffin / mess service. Pick only mess, tiffin, meal-plan, budget/cost-of-living, bachelor, HR/staff-meal or directory opportunities.
 - The 2 Google reviews (lion king, Sujithlal) were already replied — don't list them again.
 - Registration reopening: don't mention it in reports or to-dos. The owner will say when it opens.
+
+## 2026-12-22 - X + Threads
+- Check: both logged in, no warnings. X: 19, 20, 21 Dec posts live, 0 replies/likes, 0 followers, 5 following. Threads: 2 followers, 30-day insights 138 views, 93 viewers, 5 interactions, net +1. New comment from gaandriani ("That first cool morning after the summer is the best feeling here") - reply drafted, not sent. New follows: 0.
+- Drafts sent to the owner (SendUserMessage + push), status: NOT APPROVED (no OK yet). No price used (new 450 rule noted).
+  - X: "22 December in Dubai. / Salary: finished. / Fridge: 1 egg, half a lemon and hope. / Flatmate: "Don't worry, only 9 days more." 😅 / #Dubai"
+  - Threads: "Our menu changes every week, so you don't eat the same curry every day. 🍛 / If you could add one dish from home to our menu, what would it be?"
+  - Threads reply draft: "Yes! Windows open, AC finally off… except for that one flatmate 😄"
