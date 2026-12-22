@@ -88,11 +88,11 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 110px}
       h=rest.map(function(r){ var d=new Date(r[0]+'T00:00:00Z'); return row(d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}),r[0]===today,fx(r[1]),fx(r[2]),fx(r[3])); }).join('');
       var last=new Date(M.south[M.south.length-1][0]+'T00:00:00Z'); last.setUTCDate(last.getUTCDate()+1);
       var nm=last.toLocaleDateString('en-GB',{month:'long',timeZone:'UTC'});
-      h+='<div class="note" style="margin-top:14px">🍽️ The '+esc(nm)+' menu is on the way and will be mostly similar to this one. Your meals carry on as normal from '+esc(last.toLocaleDateString('en-GB',{day:'numeric',month:'long',timeZone:'UTC'}))+' until your plan ends.</div>';
     } else {
       document.getElementById('ttl').textContent='North Indian weekly menu';
       h=M.north.map(function(r){ return row(r[0],r[0]===dow,r[1],r[2],r[3]); }).join('');
     }
+    h+='<div class="note" style="margin-top:14px">🍽️ Next month\'s menu is coming soon and will be mostly similar. Your plan runs for the full 30 days (or 15 days) from your start date.</div>';
     document.getElementById('list').innerHTML=h;
     document.getElementById('v30t').textContent=tab!=='north'?'30 days, 30 varieties':'7 days, 7 varieties';
     document.getElementById('v30s').textContent=tab!=='north'?'A different homestyle menu every day.':'A different menu every day of the week, repeating weekly.';
