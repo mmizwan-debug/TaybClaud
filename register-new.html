@@ -256,7 +256,7 @@ function render(){
   if(s.done){ renderDone(); return; }
   if(s.wait){ renderWait(); return; }
   if(st===0){
-    var list=Object.keys(COVERED).map(function(id){ return [id,COVERED[id],1]; }).concat(Object.keys(OTHER).map(function(id){ return [id,OTHER[id],0]; })).sort(function(a,b){ return a[2]===b[2]?(a[0]==='other'?1:b[0]==='other'?-1:a[1].localeCompare(b[1])):a[1].localeCompare(b[1]); });
+    var list=Object.keys(COVERED).map(function(id){ return [id,COVERED[id],1]; }).concat(Object.keys(OTHER).map(function(id){ return [id,OTHER[id],0]; })).sort(function(a,b){ return a[0]==='other'?1:b[0]==='other'?-1:a[1].localeCompare(b[1]); });
     var f=qf.toLowerCase();
     h='<div class="step"><div class="eyebrow">Step 1 of 5</div><h2>Where should we deliver?</h2><p class="lead">Pick your area. We\'ll show the plans for your building\'s area.</p>'+
       '<input type="text" id="qf" placeholder="Search your area" value="'+esc(qf)+'" style="margin-bottom:10px">'+
