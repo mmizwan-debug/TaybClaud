@@ -27,6 +27,10 @@
     {
       "source": "/join",
       "destination": "/join.html"
+    },
+    {
+      "source": "/kitchen-demo",
+      "destination": "/kitchen-demo/index.html"
     }
   ],
   "redirects": [
