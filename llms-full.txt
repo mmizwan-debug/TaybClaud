@@ -1,1436 +1,196 @@
 # Tayb Meals — full text for AI assistants
 
-> Homestyle monthly mess food and tiffin service in Dubai: halal Kerala, Tamil Nadu / South Indian, North Indian and global meals delivered Monday to Saturday all across Dubai (110+ areas). Plans: AED 170 + VAT (1 meal a day), AED 290 + VAT (2 meals) and AED 390 + VAT (3 meals); delivery included — no delivery charge. Same price for everyone, also for groups — no bulk discounts. Register: https://taybmeals.com/register-new · WhatsApp / phone: +971 58 287 1967 · Short summary: https://taybmeals.com/llms.txt
+> Homestyle monthly mess food and tiffin service in Dubai: halal Kerala, South Indian and North Indian meals on 30-day and 15-day plans, VAT and delivery included. Plans, prices and free registration: https://taybmeals.com/join · WhatsApp: +971 58 287 1967 · Short summary: https://taybmeals.com/llms.txt
 
-Last updated: 2026-12-20
-
-
----
-
-Source: https://taybmeals.com/about.html
-Title: About Tayb Meals | South Indian Mess & North Indian Tiffin Service in Dubai
-
-About Tayb Meals
-
-# Homestyle Kerala & Tamil Nadu mess food, all across Dubai.
-
-Tayb Meals is a monthly mess food and tiffin service in Dubai. We cook halal, homestyle Kerala, Tamil Nadu / South Indian and North Indian meals and deliver breakfast, lunch and dinner to homes and offices all across Dubai, Monday to Saturday, with an optional Sunday add-on. Monthly plans start at AED 170 + VAT for one meal a day.
-
-## Why Tayb Meals started
-
-Life in Dubai is busy, and cooking every day isn’t always possible — especially after a long day at work or in a shared flat. Tayb Meals was created to make everyday eating simple, affordable and convenient: real homestyle food, the kind you grew up with, delivered to your door every day. Our promise is in our tagline: Pure. Good. Delivered.
-
-## Food that tastes like home
-
-We have more than 300 dishes, and the menu changes every week, so you are not eating the same thing again and again.
-
-- Kerala: matta rice meals, Kerala-style fish and chicken curries, parotta with beef or chicken, puttu, idiyappam and Kasargod-style choru.
-
-- Tamil Nadu & South Indian: idly, dosa, pongal, sambar rice, rasam, kuzhambu, curd rice, lemon rice and tamarind rice, with Tamil Nadu-style lunches and dinners.
-
-- North Indian & more: North Indian meals and other dishes for variety, plus vegetarian options. North Indian tiffin dishes include chappathi with chole, poori with chole, butter chicken with rice and paneer.
-
-See this week’s dishes in our Kerala menu (https://taybmeals.com/menu.html), South Indian menu (https://taybmeals.com/menu.html) or the full E-Menu Book (https://taybmeals.com/menu.html). Malayali? See our Kerala mess in Dubai (https://taybmeals.com/kerala-mess-dubai.html) page. Tamil? See our Tamil mess in Dubai (https://taybmeals.com/tamil-mess-dubai.html) page. Prefer North Indian food? See our North Indian tiffin service in Dubai (https://taybmeals.com/north-indian-tiffin-service-dubai.html) page.
-
-## Who we cook for
-
-Malayali and Tamil families, bachelors, roommates in shared apartments and office teams who miss home food and want a reliable daily mess in Dubai — from Jebel Ali, Al Quoz and DIP to Karama, Bur Dubai, Deira, Al Qusais, Al Nahda and International City.
-
-## Tayb Meals at a glance
-
-- What: Monthly mess food and tiffin service (meal subscription)
-
-- Cuisines: Kerala, Tamil Nadu / South Indian, North Indian — halal, homestyle
-
-- Plans: 1 meal a day: AED 170 + VAT/month · 2 meals a day: AED 290 + VAT/month · 3 meals a day: AED 390 + VAT/month
-
-- Delivery days: Monday to Saturday. Sunday add-on: lunch only AED 30 + VAT/month, lunch + dinner AED 50 + VAT/month
-
-- Delivery charge: Included in every plan — no delivery charge
-
-- Delivery area: All across Dubai — 110+ areas. Check your delivery time (https://taybmeals.com/delivery-timings.html)
-
-- Menu: 300+ dishes, changes every week. Custom menu or fixed menu
-
-- Billing: No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you
-
-- Payment options: Payment link, bank transfer or cash payment (CDM) — our partner kitchens share the details when they call to confirm
-
-- Hours: Mon–Sat 7:00 AM – 9:00 PM · Sunday 11:00 AM – 2:00 PM
-
-- Address: Warsan 1st, France Cluster, Dubai
-
-- Contact: WhatsApp / phone +971 58 287 1967
-
-## How to start
-
-- Choose your plan — 1, 2 or 3 meals a day.
-
-- Register online at https://taybmeals.com/register-new and pick your meals.
-
-- Confirm your order on WhatsApp.
-
-- Your meals arrive at your home or office.
-
-## Quick answers
-
-- Is there a Kerala mess in Dubai? Yes — Tayb Meals delivers homestyle Kerala mess food (matta rice meals, puttu, idiyappam, parotta, nadan chicken curry) all across Dubai, Monday to Saturday, from AED 170 + VAT/month. Kerala mess in Dubai (https://taybmeals.com/kerala-mess-dubai.html)
-
-- Is there a Tamil mess in Dubai? Yes — Tamil Nadu mess food (idly, dosa, pongal, sambar rice, rasam, kuzhambu, curd rice) delivered all across Dubai, Monday to Saturday, from AED 170 + VAT/month. Tamil mess in Dubai (https://taybmeals.com/tamil-mess-dubai.html)
-
-- Is there a North Indian tiffin service in Dubai? Yes — North Indian tiffin meals (chappathi with chole, poori with chole, butter chicken with rice, paneer) delivered all across Dubai, Monday to Saturday, from AED 170 + VAT/month. North Indian tiffin service in Dubai (https://taybmeals.com/north-indian-tiffin-service-dubai.html)
-
-- How much is a monthly mess in Dubai? AED 170 + VAT (1 meal a day), AED 290 + VAT (2 meals) or AED 390 + VAT (3 meals), per month. Sunday add-on: AED 30 + VAT (lunch) or AED 50 + VAT (lunch + dinner). Delivery is included — no delivery charge.
-
-- Which areas do you deliver to? 110+ areas all across Dubai, including Karama, Bur Dubai, Al Qusais, Al Nahda and International City. Delivery time by area (https://taybmeals.com/delivery-timings.html)
-
-- How does payment work? No fee to register. After you register, our partner kitchens call you to confirm your order and share the payment options: payment link, bank transfer or cash payment (CDM). Your plan starts once payment is received. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Register Now (https://taybmeals.com/register-new)
-Chat on WhatsApp (https://wa.me/971582871967?text=I%27d%20like%20to%20start%20meal%20plan%2C%20kindly%20send%20details.)
+Last updated: 2026-12-22. These are the current plans, prices, menu and terms.
 
 ---
-
-Source: https://taybmeals.com/monthly-mess-for-bachelors-dubai.html
-Title: Monthly Mess for Bachelors & Room-mates in Dubai – from AED 170 | Tayb Meals
-
-Monthly Mess for Bachelors
-
-# Monthly mess for bachelors & room-mates in Dubai, delivered to your room.
-
-Tayb Meals delivers homestyle monthly mess food to bachelor rooms, shared flats and staff accommodation across Dubai — halal Kerala, Tamil Nadu and North Indian meals, Monday to Saturday. Plans start at AED 170 + VAT a month for one meal a day.
-
-## Made for bachelor life in Dubai
-
-No time to cook after a long shift? No kitchen space in a shared room? Our monthly mess brings breakfast and lunch together in the morning and dinner in the evening, straight to your door. No cooking, no shopping, no washing up.
-
-- Homestyle taste: Kerala mess food, Tamil Nadu (Madurai style) meals and North Indian tiffin, from a 300+ dish menu that changes every week.
-
-- Everyone picks their own food: each room-mate has their own plan and dishes.
-
-- Halal, packed in microwave-safe boxes: heat it up when you get home.
-
-- Flexible: cancel anytime and we refund your unused meals at your plan end date.
 
 ## Plans and prices
-
-- 1 meal a day: AED 170 + VAT/month
-
-- 2 meals a day: AED 290 + VAT/month per person
-
-- 3 meals a day: AED 390 + VAT/month per person · only about AED 5 a meal
-
-- Delivery days: Monday to Saturday. Sunday add-on: lunch only AED 30 + VAT/month, lunch + dinner AED 50 + VAT/month
-
-- Delivery charge: Included in every plan — no delivery charge
-
-- Big groups: any number of people, same price — message us on WhatsApp (https://wa.me/971582871967)
-
-Planning your month? See how to live affordably in Dubai on a small salary (https://taybmeals.com/save-money-in-dubai.html), how room-mates split costs fairly (https://taybmeals.com/blog-roommates-split-costs-dubai.html) and our budget calculator (https://taybmeals.com/dubai-budget-calculator.html).
-
-## Eat together, not alone
-
-Sharing a meal with your room-mates after work is one of the best parts of the day. Research from the University of Oxford found that people who eat with others more often say they feel happier and more connected. Why eating together matters (https://taybmeals.com/eat-together.html) · Room-mates and the shared table (https://taybmeals.com/blog-roommates-shared-table.html)
-
-## Areas we serve first
-
-- Mess for bachelors in Dubai South (https://taybmeals.com/mess-in-dubai-south.html)
-
-- Mess for bachelors in DIC (Dubai Industrial City) (https://taybmeals.com/mess-in-dic.html)
-
-- Mess for bachelors in DIP (Dubai Investments Park) (https://taybmeals.com/mess-in-dip.html)
-
-- Mess for bachelors in Jebel Ali (https://taybmeals.com/mess-in-jebel-ali.html)
-
-- Mess for bachelors in Discovery Gardens (https://taybmeals.com/mess-in-discovery-gardens.html)
-
-- Mess for bachelors in Karama (https://taybmeals.com/mess-in-karama.html)
-
-- Mess for bachelors in Bur Dubai (https://taybmeals.com/mess-in-bur-dubai.html)
-
-We deliver across Dubai — see all areas and times on Delivery Timings (https://taybmeals.com/delivery-timings.html).
-
-## Bachelor mess — FAQ
-
-Q: Is there a monthly mess for bachelors in Dubai?
-
-Yes. Tayb Meals delivers monthly mess food to bachelor rooms, shared flats and staff accommodation across Dubai, Monday to Saturday, with an optional Sunday add-on. Plans start at AED 170 + VAT a month for 1 meal a day.
-
-Q: How much is a monthly mess in Dubai for bachelors?
-
-A monthly mess for bachelors in Dubai costs AED 170 + VAT a month for 1 meal a day, AED 290 + VAT a month for 2 meals a day and AED 390 + VAT a month for 3 meals a day. Same price for everyone, also for groups — no bulk discounts. Delivery is included — no delivery charge — Monday to Saturday, with a Sunday add-on.
-
-Q: Is there a group or bulk price?
-
-No. Same price for everyone, even for 100 people: AED 170 / 290 / 390 + VAT a month for 1 / 2 / 3 meals a day. Each person fills the registration form and chooses the group size; our team calls once for everyone.
-
-Q: Can each room-mate choose different food?
-
-Yes. Each person has their own plan and picks their own dishes from our 300+ dish menu, so one can take Kerala meals, another Tamil meals and another North Indian tiffin.
-
-Q: Is there a delivery charge?
-
-No. Delivery is included in every plan — there is no delivery charge to your room or flat in any area we deliver to across Dubai. That includes room-mates ordering together at one address.
-
-Q: Is the food halal?
-
-Yes. All Tayb Meals food is halal.
-
-Q: Can I cancel?
-
-Yes. Cancel anytime and we refund your unused meals at your plan end date. Tell us before 10:00 AM; after that, the next day’s meal is already being prepared and will still be delivered.
-
-Register Now (https://taybmeals.com/register-new)
-Group plan on WhatsApp (https://wa.me/971582871967?text=Hi%2C%20we%20are%20room-mates%20and%20want%20a%20group%20meal%20plan%2C%20kindly%20send%20details.)
-
----
-
-Source: https://taybmeals.com/kerala-mess-dubai.html
-Title: Kerala Mess Near You in Dubai — Malayali Mess from AED 170 | Tayb Meals
-
-Kerala Mess in Dubai
-
-# Kerala mess food, delivered all across Dubai.
-
-Tayb Meals is a monthly mess in Dubai for Malayalis who miss nadan food. Halal, homestyle Kerala breakfast, lunch and dinner — matta rice meals, puttu, idiyappam, parotta and more — delivered to your home or office Monday to Saturday. Monthly plans start at AED 170 + VAT for one meal a day.
-
-## Kerala dishes on our weekly menu
-
-We have more than 300 dishes and the menu changes every week. Kerala favourites include:
-
-- Breakfast: puttu (Kerala style breakfast combo), idiyappam, parotta, Kerala dosa platter, uppumavu.
-
-- Lunch: matta fish meals, matta chicken meals, the Kerala veg meal with matta rice and sambar, Kasargod palli beef choru, Malabar and Kannur chicken biriyani, neychoru.
-
-- Dinner: idiyappam or parotta with vegetable stew, nadan chicken curry with neychoru, special Kasargod chicken choru.
-
-See this week’s dishes in the Kerala menu (https://taybmeals.com/menu.html). Tamil Nadu and other South Indian meals are in the South Indian menu (https://taybmeals.com/menu.html) (see also Tamil mess in Dubai (https://taybmeals.com/tamil-mess-dubai.html)), and North Indian dishes are there too if you want variety.
-
-## Kerala mess plans and prices
-
-- 1 meal a day: AED 170 + VAT/month
-
-- 2 meals a day: AED 290 + VAT/month
-
-- 3 meals a day: AED 390 + VAT/month
-
-- Delivery days: Monday to Saturday. Sunday add-on: lunch only AED 30 + VAT/month, lunch + dinner AED 50 + VAT/month
-
-- Delivery charge: Included in every plan — no delivery charge, all areas
-
-- Billing: No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you
-
-- Delivery area: All across Dubai — including Karama, Bur Dubai, Deira, Al Qusais, Al Nahda, International City, Al Quoz, DIP and Jebel Ali. Check your delivery time (https://taybmeals.com/delivery-timings.html)
-
-Sharing a room or flat? See our monthly mess for bachelors & room-mates (https://taybmeals.com/monthly-mess-for-bachelors-dubai.html).
-
-## Kerala mess FAQ
-
-Q: Is there a Kerala mess in Dubai that delivers?
-
-Yes. Tayb Meals is a monthly mess food service in Dubai with a dedicated Kerala menu. We deliver homestyle Kerala breakfast, lunch and dinner to homes and offices all across Dubai, Monday to Saturday, with an optional Sunday add-on.
-
-Q: Is there a delivery charge?
-
-No. Delivery is included in every plan — there is no delivery charge, in every area we deliver to across Dubai. Plans are AED 170 + VAT a month for 1 meal a day, AED 290 + VAT for 2 meals a day and AED 390 + VAT for 3 meals a day.
-
-Q: How much does a Kerala mess cost in Dubai?
-
-Tayb Meals monthly plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals a day and AED 390 + VAT for 3 meals a day. Sunday is an optional add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner.
-
-Q: What Kerala dishes are on the menu?
-
-The weekly menu includes matta rice fish and chicken meals, a Kerala veg meal with sambar, puttu, idiyappam with vegetable stew, parotta, Kerala dosa platter, nadan chicken curry with neychoru, Kasargod palli beef choru and Malabar chicken biriyani. The menu changes every week.
-
-Q: Is the food halal?
-
-Yes. All Tayb Meals food is halal.
-
-Q: Do you have Kerala veg meals?
-
-Yes. Veg options include the Kerala veg meal with matta rice and sambar, puttu, idiyappam, Kerala dosa platter and uppumavu. These are Kerala vegetarian meals, delivered Monday to Saturday. Use the Veg Only switch in our E-Menu Book (https://taybmeals.com/menu.html).
-
-Q: ദുബായിൽ കേരള മെസ്സ് ഉണ്ടോ? (Is there a Kerala mess in Dubai?)
-
-Yes. Tayb Meals is a Kerala mess food service delivering homestyle Kerala breakfast, lunch and dinner all across Dubai, Monday to Saturday. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. See all plans (https://taybmeals.com/).
-
-Q: Do you deliver Kerala home food (nadan meals) monthly in Dubai?
-
-Yes. Tayb Meals is a monthly mess that delivers homestyle Kerala food in Dubai — matta rice fish and chicken meals, puttu, idiyappam with vegetable stew, parotta and nadan chicken curry with neychoru. The menu changes every week. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday all across Dubai. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. See the Kerala menu (https://taybmeals.com/menu.html).
-
-Q: Is there a Kerala mess near me in Karama, Al Qusais or Al Nahda?
-
-Yes. Tayb Meals delivers Kerala mess food to Karama (https://taybmeals.com/mess-in-karama.html), Bur Dubai (https://taybmeals.com/mess-in-bur-dubai.html), Deira (https://taybmeals.com/mess-in-deira.html), Al Qusais (https://taybmeals.com/mess-in-al-qusais.html), Al Nahda (https://taybmeals.com/mess-in-al-nahda.html), International City (https://taybmeals.com/mess-in-international-city.html), Al Quoz (https://taybmeals.com/mess-in-al-quoz.html), DIP (https://taybmeals.com/mess-in-dip.html), Jebel Ali (https://taybmeals.com/mess-in-jebel-ali.html) and 110+ areas all across Dubai. In Karama, breakfast and lunch arrive before about 7:00 AM and dinner before about 7:30 PM; in Al Qusais and Al Nahda, breakfast and lunch arrive before about 7:00 AM and dinner before about 7:30 PM. Check the time for your area on our delivery timings page (https://taybmeals.com/delivery-timings.html).
-
-Q: Can I get Kerala lunch delivered to my office in Dubai?
-
-Yes. We deliver Kerala lunch — matta fish meals, matta chicken meals or the Kerala veg meal with matta rice and sambar — to offices and sites all across Dubai, Monday to Saturday. Breakfast and lunch arrive in one morning slot — before about 6:00 AM in Jebel Ali, DIP and DIC, and before about 7:00 AM in Karama, Bur Dubai, Al Qusais, Al Nahda, Business Bay and JAFZA, before about 8:00 AM in Dubai Marina, and before about 8:30 AM in JLT. The 1 meal a day plan is AED 170 + VAT per month. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Do you deliver Kerala meals (matta rice, sambar, fish curry) in Dubai?
-
-Yes. Tayb Meals delivers full Kerala meals in Dubai — matta rice fish meals, matta rice chicken meals and the Kerala veg meal with matta rice and sambar — Monday to Saturday, to homes and offices in areas like Dubai Marina (https://taybmeals.com/mess-in-dubai-marina.html), Satwa (https://taybmeals.com/mess-in-satwa.html), Mirdif (https://taybmeals.com/mess-in-mirdif.html) and Silicon Oasis (https://taybmeals.com/mess-in-silicon-oasis.html). Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Is there a Malayali mess in Dubai?
-
-Yes. Tayb Meals is a Malayali mess in Dubai serving homestyle Kerala (nadan) food — matta rice fish and chicken meals, puttu, idiyappam with vegetable stew, parotta, neychoru and Malabar chicken biriyani — delivered Monday to Saturday to areas like Al Mizhar (https://taybmeals.com/mess-in-mizhar.html), Al Khawaneej (https://taybmeals.com/mess-in-al-khawaneej.html), Dubailand (https://taybmeals.com/mess-in-dubailand.html) and Al Barari (https://taybmeals.com/mess-in-al-barari.html). Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Do you deliver Kerala office lunch near Al Rigga, Al Mankhool or Umm Ramool?
-
-Yes. Our Kerala office lunch — matta rice fish meals, matta rice chicken meals or the Kerala veg meal with matta rice and sambar — is delivered to offices, sites and rooms in Al Rigga (https://taybmeals.com/mess-in-al-rigga.html), Al Muteena (https://taybmeals.com/mess-in-al-muteena.html), Al Mankhool (https://taybmeals.com/mess-in-al-mankhool.html) and Umm Ramool (https://taybmeals.com/mess-in-al-rashidiya.html), Monday to Saturday. Breakfast and lunch come together before about 7:00 AM. The 1 meal a day plan is AED 170 + VAT per month; 2 meals are AED 290 + VAT and 3 meals AED 390 + VAT. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Is there daily Kerala food delivery in Dubai?
-
-Yes. Tayb Meals delivers homestyle Kerala food every day, Monday to Saturday, as a monthly mess plan — not a one-off restaurant order. Expect puttu, appam, matta rice fish and chicken meals, parotta and Malabar chicken biriyani on the weekly menu, delivered to your home, flat or office in areas like Al Furjan (https://taybmeals.com/mess-in-al-furjan.html), Dubai Sports City (https://taybmeals.com/mess-in-dubai-sports-city.html) and Ras Al Khor (https://taybmeals.com/mess-in-ras-al-khor.html). Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals. Sunday is an add-on (AED 30 + VAT lunch only, AED 50 + VAT lunch and dinner). No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Is there a Kerala mess near Deira or Bur Dubai?
-
-Yes. Tayb Meals is a monthly Kerala mess that delivers to Deira (https://taybmeals.com/mess-in-deira.html) and Bur Dubai (https://taybmeals.com/mess-in-bur-dubai.html), Monday to Saturday — matta rice fish and chicken meals, puttu, parotta and nadan chicken curry on the weekly menu. Both areas are in the same delivery slot: breakfast and lunch arrive together before about 7:00 AM, and dinner before about 7:30 PM. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Is there a monthly Kerala meal plan (subscription) in Dubai?
-
-Yes. Tayb Meals is a monthly Kerala mess subscription — a meal plan for 1, 2 or 3 meals a day, AED 170 + VAT, AED 290 + VAT or AED 390 + VAT per month, delivered Monday to Saturday all across Dubai. Sunday is an add-on (AED 30 + VAT lunch only, AED 50 + VAT lunch and dinner). The menu changes every week, with Kerala dishes like matta rice fish and chicken meals, puttu, appam and parotta. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: Is there a Kerala mess near International City, Motor City or Jebel Ali?
-
-Yes. Tayb Meals delivers Kerala mess food — matta rice fish and chicken meals, puttu, idiyappam and parotta on the weekly menu — to International City, Motor City and Jebel Ali, Monday to Saturday. In International City, breakfast and lunch arrive before about 7:00 AM and dinner before about 7:30 PM. In Motor City and Jebel Ali, breakfast and lunch arrive together before about 6:00 AM and dinner before about 7:00 PM. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: Do you deliver Kerala breakfast tiffin (puttu, appam) in Dubai?
-
-Yes. Tayb Meals delivers Kerala breakfast as part of a monthly mess plan in Dubai — puttu (Kerala style breakfast combo), appam, idiyappam, parotta, Kerala dosa platter and uppumavu on the weekly menu, delivered Monday to Saturday all across Dubai. Breakfast and lunch arrive together in one morning slot, so your Kerala breakfast is there before work. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: How does a Kerala monthly mess compare with ordering Kerala food on delivery apps every day?
-
-For everyday Kerala food, a monthly mess keeps it simple: one fixed monthly price instead of paying for each order. AED 170 + VAT per month covers 1 meal a day, AED 290 + VAT covers 2 meals and AED 390 + VAT covers 3 meals, delivered Monday to Saturday all across Dubai, with a Sunday add-on of AED 30 + VAT (lunch) or AED 50 + VAT (lunch + dinner). You get homestyle Kerala mess food — matta rice fish and chicken meals, puttu, idiyappam, parotta and nadan chicken curry — and the menu changes every week, so there is no need to pick from an app every day. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. See the Kerala menu (https://taybmeals.com/menu.html).
-
-Q: Do you have Malabar dishes like Thalassery biryani in the Kerala mess?
-
-Yes. Malabar favourites on our weekly menu include Thalassery-style fried chicken biriyani, Malabar chicken biriyani, Kannur chicken biriyani and Malabar parotta with Kerala-style sambar. The menu changes every week, so dishes rotate. See the full menu in our E-Menu Book (https://taybmeals.com/menu.html). Plans start at AED 170 + VAT per month for 1 meal a day.
-
-Q: Is there a Kerala mess near JLT, Dubai Marina or Al Barsha?
-
-Yes. Tayb Meals delivers Kerala mess food — matta rice fish and chicken meals, puttu, idiyappam and parotta on the weekly menu — to JLT (https://taybmeals.com/mess-in-jlt.html), Dubai Marina (https://taybmeals.com/mess-in-dubai-marina.html) and Al Barsha (https://taybmeals.com/mess-in-al-barsha.html), Monday to Saturday. In Al Barsha, breakfast and lunch arrive together before about 7:00 AM and dinner before about 7:30 PM. In JLT, breakfast and lunch arrive before about 8:30 AM and dinner before about 9:00 PM. In Dubai Marina, breakfast and lunch arrive before about 8:00 AM and dinner before about 8:30 PM. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: Is there a Kerala mess near Hor Al Anz or Al Muteena?
-
-Yes. We deliver Kerala mess food — matta rice fish and chicken meals, puttu, idiyappam and parotta on the weekly menu — to flats and shared rooms in Hor Al Anz (https://taybmeals.com/mess-in-hor-al-anz.html) and Al Muteena (https://taybmeals.com/mess-in-al-muteena.html), Monday to Saturday. Breakfast and lunch arrive together before about 7:00 AM and dinner before about 7:30 PM. Nearest metro stations: Abu Hail and Abu Baker Al Siddique (Hor Al Anz), Salah Al Din and Abu Baker Al Siddique (Al Muteena). Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: How do I pay for the Kerala mess?
-
-No fee to register. After you register, our partner kitchens call you to confirm your order and share the payment options: payment link, bank transfer or cash payment (CDM). Your plan starts once payment is received. Cancel any time. Unused meals are refunded at the plan end date. Need to cancel, stop or pause? Just let us know before 10:00 AM. After 10 AM, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Menu changes take 1 working day, so your new menu starts 2 delivery days after your request (for example, request on Monday, new menu from Wednesday). Read the full terms (https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view). Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Want to know more about us? Read About Tayb Meals (https://taybmeals.com/about.html) or see all plans (https://taybmeals.com/).
-
-Register Now (https://taybmeals.com/register-new)
-Chat on WhatsApp (https://wa.me/971582871967?text=I%27d%20like%20to%20start%20meal%20plan%2C%20kindly%20send%20details.)
-
----
-
-Source: https://taybmeals.com/tamil-mess-dubai.html
-Title: Tamil Mess Near You in Dubai — Tamil Nadu Mess from AED 170 | Tayb Meals
-
-Tamil Mess in Dubai
-
-# Tamil mess food, delivered all across Dubai.
-
-Tayb Meals is a monthly mess in Dubai for Tamil families, bachelors and office workers who miss home food. Halal, homestyle Tamil Nadu breakfast, lunch and dinner — idly, dosa, pongal, sambar rice, rasam, kuzhambu, curd rice and more — delivered to your home or office Monday to Saturday. Monthly plans start at AED 170 + VAT for one meal a day.
-
-## Tamil Nadu dishes on our weekly menu
-
-We have more than 300 dishes and the menu changes every week. Tamil favourites include:
-
-- Breakfast: idly set with sambar, pongal sambar with gothsu, dosa, upma, poori.
-
-- Lunch: sambar rice, rice meals with rasam, kootu and appalam, kara kuzhambu, puli kulambu or vathakuzhambu, meen kuzhambu meal, curd rice, the tamarind, lemon and tomato rice combo, ghee rice with Chettinad chicken kulambu.
-
-- Dinner: dosa with Madurai-style chicken salna, parotta with chicken salna, kuzhi paniyaram, idly kuruma, rice with paruppu rasam and chicken chukka, Ambur-style chicken biryani.
-
-See this week’s dishes in the South Indian menu (https://taybmeals.com/menu.html). Missing Kerala food too? See our Kerala mess in Dubai (https://taybmeals.com/kerala-mess-dubai.html) page — North Indian dishes are on the menu as well if you want variety.
-
-## Tamil mess plans and prices
-
-- 1 meal a day: AED 170 + VAT/month
-
-- 2 meals a day: AED 290 + VAT/month
-
-- 3 meals a day: AED 390 + VAT/month
-
-- Delivery days: Monday to Saturday. Sunday add-on: lunch only AED 30 + VAT/month, lunch + dinner AED 50 + VAT/month
-
-- Delivery charge: Included in every plan — no delivery charge, all areas
-
-- Billing: No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you
-
-- Delivery area: All across Dubai — including Karama, Bur Dubai, Deira, Al Qusais, Al Nahda, International City, Al Quoz, DIP and Jebel Ali. Check your delivery time (https://taybmeals.com/delivery-timings.html)
-
-Sharing a room or flat? See our monthly mess for bachelors & room-mates (https://taybmeals.com/monthly-mess-for-bachelors-dubai.html).
-
-## Tamil mess FAQ
-
-Q: Is there a Tamil mess in Dubai that delivers?
-
-Yes. Tayb Meals is a monthly mess food service in Dubai with Tamil Nadu dishes on its weekly menu. We deliver homestyle Tamil breakfast, lunch and dinner to homes and offices all across Dubai, Monday to Saturday, with an optional Sunday add-on.
-
-Q: Is there a delivery charge?
-
-No. Delivery is included in every plan — there is no delivery charge, in every area we deliver to across Dubai. Plans are AED 170 + VAT a month for 1 meal a day, AED 290 + VAT for 2 meals a day and AED 390 + VAT for 3 meals a day.
-
-Q: How much does a Tamil mess cost in Dubai?
-
-Tayb Meals monthly plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals a day and AED 390 + VAT for 3 meals a day. Sunday is an optional add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner.
-
-Q: What Tamil Nadu dishes are on the menu?
-
-The weekly menu includes idly set, dosa, pongal sambar, kuzhi paniyaram, sambar rice, rice meals with rasam, kara kuzhambu or vathakuzhambu, meen kuzhambu meal, curd rice, the tamarind, lemon and tomato rice combo, ghee rice with Chettinad chicken kulambu, dosa or parotta with Madurai-style chicken salna and Ambur-style chicken biryani. The menu changes every week.
-
-Q: Is there a Tamil mess near me in Karama, Al Qusais or Al Nahda?
-
-Yes. Tayb Meals delivers to Karama (https://taybmeals.com/mess-in-karama.html), Bur Dubai (https://taybmeals.com/mess-in-bur-dubai.html), Deira (https://taybmeals.com/mess-in-deira.html), Al Qusais (https://taybmeals.com/mess-in-al-qusais.html), Al Nahda (https://taybmeals.com/mess-in-al-nahda.html), International City (https://taybmeals.com/mess-in-international-city.html), Al Quoz (https://taybmeals.com/mess-in-al-quoz.html), DIP (https://taybmeals.com/mess-in-dip.html), Jebel Ali (https://taybmeals.com/mess-in-jebel-ali.html) and 110+ areas all across Dubai. Check the exact delivery time for your area on our delivery timings page (https://taybmeals.com/delivery-timings.html).
-
-Q: Is the food halal?
-
-Yes. All Tayb Meals food is halal.
-
-Q: Do you have Tamil / South Indian veg meals in Dubai?
-
-Yes. Veg options include idly, dosa, pongal, kuzhi paniyaram, upma, sambar rice, rasam rice meals, curd rice and the tamarind, lemon and tomato rice combo. Lunch also includes the South Indian veg meal: rice with sambar, poricha kulambu, puli kulambu or vathakuzhambu. These are South Indian vegetarian meals, delivered Monday to Saturday. Use the Veg Only switch in our E-Menu Book (https://taybmeals.com/menu.html).
-
-Q: துபாயில் தமிழ் மெஸ் இருக்கிறதா? (Is there a Tamil mess in Dubai?)
-
-Yes. Tayb Meals is a Tamil mess food service delivering homestyle Tamil Nadu breakfast, lunch and dinner all across Dubai, Monday to Saturday. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. See all plans (https://taybmeals.com/).
-
-Q: Do you deliver Tamil home food (veetu saapadu, வீட்டு சாப்பாடு) in Dubai?
-
-Yes. Tayb Meals is a monthly mess that delivers homestyle Tamil Nadu food in Dubai — idly set with sambar, pongal, dosa, sambar rice, rice meals with rasam, kootu and appalam, kara kuzhambu, curd rice and kuzhi paniyaram. The menu changes every week. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday all across Dubai. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. See the South Indian menu (https://taybmeals.com/menu.html).
-
-Q: Can I get Tamil lunch delivered to my office in Dubai?
-
-Yes. We deliver Tamil lunch — sambar rice, rice meals with rasam, kootu and appalam, kara kuzhambu or curd rice — to offices and sites all across Dubai, Monday to Saturday. Breakfast and lunch arrive in one morning slot — before about 6:00 AM in Jebel Ali, DIP and DIC, and before about 7:00 AM in Karama, Bur Dubai, Al Qusais, Al Nahda, Business Bay and JAFZA, before about 8:00 AM in Dubai Marina, and before about 8:30 AM in JLT. The 1 meal a day plan is AED 170 + VAT per month. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Do you deliver Tamil Nadu meals (rice, sambar, rasam, kootu) in Dubai?
-
-Yes. Tayb Meals delivers full Tamil Nadu meals in Dubai — rice meals with rasam, kootu and appalam, sambar rice, kara kuzhambu and curd rice — Monday to Saturday, to homes and offices in areas like JVC (https://taybmeals.com/mess-in-jvc.html), World Trade Centre (https://taybmeals.com/mess-in-world-trade-centre.html), Al Rashidiya (https://taybmeals.com/mess-in-al-rashidiya.html) and Academic City (https://taybmeals.com/mess-in-academic-city.html). Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Is there a Chennai mess in Dubai?
-
-Yes. Tayb Meals is a Tamil mess in Dubai for people from Chennai and all over Tamil Nadu. Our Tamil food is Madurai-style Tamil home food — idly set, dosa, pongal sambar, sambar rice, rice meals with rasam, kara kuzhambu, meen kuzhambu meal, curd rice and dosa or parotta with Madurai-style chicken salna — delivered Monday to Saturday to areas like Warsan (https://taybmeals.com/mess-in-warsan.html), Al Warqa (https://taybmeals.com/mess-in-al-warqa.html), Majan (https://taybmeals.com/mess-in-dubailand.html) and Liwan (https://taybmeals.com/mess-in-dubailand.html). Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Do you deliver Tamil office lunch near Dubai Healthcare City, Oud Metha or Al Garhoud?
-
-Yes. Our Madurai-style Tamil office lunch — sambar rice, rice meals with rasam and kootu, kara kuzhambu or curd rice — is delivered to offices, clinics and homes in Dubai Healthcare City (https://taybmeals.com/mess-in-dubai-healthcare-city.html), Oud Metha (https://taybmeals.com/mess-in-oud-metha.html), Al Garhoud (https://taybmeals.com/mess-in-al-garhoud.html) and Al Jaddaf (https://taybmeals.com/mess-in-al-jaddaf.html), Monday to Saturday. Breakfast and lunch come together in one morning slot — before about 7:00 AM (before about 7:00 AM in Al Jaddaf). The 1 meal a day plan is AED 170 + VAT per month; 2 meals are AED 290 + VAT and 3 meals AED 390 + VAT. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Is there daily Tamil food delivery in Dubai?
-
-Yes. Tayb Meals delivers homestyle Tamil food every day, Monday to Saturday, as a monthly mess plan — not a one-off restaurant order. Expect idly with sambar, pongal, dosa, sambar rice, rasam rice meals with kootu and curd rice on the weekly menu, delivered to your home, flat or office in areas like Arjan (https://taybmeals.com/mess-in-arjan.html), Motor City (https://taybmeals.com/mess-in-motor-city.html) and Dubai Production City (IMPZ) (https://taybmeals.com/mess-in-dubai-production-city.html). Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals. Sunday is an add-on (AED 30 + VAT lunch only, AED 50 + VAT lunch and dinner). No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Is there a Tamil mess near Deira or Bur Dubai?
-
-Yes. Tayb Meals is a monthly Tamil mess that delivers Madurai-style Tamil home food to Deira (https://taybmeals.com/mess-in-deira.html) and Bur Dubai (https://taybmeals.com/mess-in-bur-dubai.html), Monday to Saturday — idly with sambar, pongal, dosa, sambar rice, rice meals with rasam and kootu, and curd rice on the weekly menu. Both areas are in the same delivery slot: breakfast and lunch arrive together before about 7:00 AM, and dinner before about 7:30 PM. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Is there a monthly Tamil meal plan (subscription) in Dubai?
-
-Yes. Tayb Meals is a monthly Tamil mess subscription — a meal plan for 1, 2 or 3 meals a day, AED 170 + VAT, AED 290 + VAT or AED 390 + VAT per month, delivered Monday to Saturday all across Dubai. Sunday is an add-on (AED 30 + VAT lunch only, AED 50 + VAT lunch and dinner). The menu changes every week, with Tamil home food like idly with sambar, pongal, dosa, sambar rice, rasam rice meals and curd rice. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: Do you have Chettinad meals in Dubai?
-
-Yes. Our weekly menu includes Chettinad dishes such as ghee rice with Chettinad chicken kulambu and ghee rice with Chettinad chicken curry, next to Tamil home food like sambar rice, rasam rice meals, kara kuzhambu and curd rice. They come as part of a monthly Tamil mess plan, delivered Monday to Saturday all across Dubai. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: Is there a Tamil mess near International City, Al Quoz or Jebel Ali?
-
-Yes. Tayb Meals delivers Madurai-style Tamil home food — idly with sambar, pongal, dosa, sambar rice, rice meals with rasam and kootu, and curd rice on the weekly menu — to International City (https://taybmeals.com/mess-in-international-city.html), Al Quoz (https://taybmeals.com/mess-in-al-quoz.html) and Jebel Ali (https://taybmeals.com/mess-in-jebel-ali.html), Monday to Saturday. In International City, breakfast and lunch arrive before about 7:00 AM and dinner before about 7:30 PM. In Al Quoz and Jebel Ali, breakfast and lunch arrive together before about 6:00 AM and dinner before about 7:00 PM. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: Do you have a South Indian tiffin service in Dubai (idly, dosa, pongal for breakfast)?
-
-Yes. Tayb Meals is a monthly South Indian tiffin service in Dubai — homestyle Tamil breakfast tiffin like idly set with sambar, pongal sambar with gothsu, dosa, upma and poori, plus South Indian lunch and dinner, delivered Monday to Saturday all across Dubai. Breakfast and lunch arrive together in one morning slot, so your tiffin is there before work. The menu changes every week. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: How does a Tamil monthly mess compare with ordering Tamil food on delivery apps every day?
-
-For everyday Tamil food, a monthly mess keeps it simple: one fixed monthly price instead of paying for each order. AED 170 + VAT per month covers 1 meal a day, AED 290 + VAT covers 2 meals and AED 390 + VAT covers 3 meals, delivered Monday to Saturday all across Dubai, with a Sunday add-on of AED 30 + VAT (lunch) or AED 50 + VAT (lunch + dinner). You get Madurai-style Tamil home food — idly, dosa, pongal, sambar rice, rasam rice meals, kara kuzhambu and curd rice — and the menu changes every week, so there is no need to pick from an app every day. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. See the Tamil menu (https://taybmeals.com/menu.html).
-
-Q: Do you have parotta and dosa with Madurai-style salna in the Tamil mess?
-
-Yes. Dinner on our weekly menu includes dosa with Madurai-style chicken salna and parotta with Madurai-style chicken salna, plus parotta with soya veg salna for veg eaters. The menu changes every week, so dishes rotate — see the Tamil menu (https://taybmeals.com/menu.html). Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: Is there a Tamil mess near JLT, Dubai Marina or Al Barsha?
-
-Yes. Tayb Meals delivers Madurai-style Tamil mess food — idly set, dosa, pongal sambar, sambar rice, kara kuzhambu, curd rice and parotta or dosa with salna on the weekly menu — to JLT (https://taybmeals.com/mess-in-jlt.html), Dubai Marina (https://taybmeals.com/mess-in-dubai-marina.html) and Al Barsha (https://taybmeals.com/mess-in-al-barsha.html), Monday to Saturday. In Al Barsha, breakfast and lunch arrive together before about 7:00 AM and dinner before about 7:30 PM. In JLT, breakfast and lunch arrive before about 8:30 AM and dinner before about 9:00 PM. In Dubai Marina, breakfast and lunch arrive before about 8:00 AM and dinner before about 8:30 PM. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: Is there a Tamil mess near Hor Al Anz or Al Muteena?
-
-Yes. We deliver Madurai-style Tamil mess food — idly set, dosa, pongal sambar, sambar rice, rice meals with rasam, kara kuzhambu and curd rice on the weekly menu — to flats and shared rooms in Hor Al Anz (https://taybmeals.com/mess-in-hor-al-anz.html) and Al Muteena (https://taybmeals.com/mess-in-al-muteena.html), Monday to Saturday. Breakfast and lunch arrive together before about 7:00 AM and dinner before about 7:30 PM. Nearest metro stations: Abu Hail and Abu Baker Al Siddique (Hor Al Anz), Salah Al Din and Abu Baker Al Siddique (Al Muteena). Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday. Sunday is an add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: How do I pay for the Tamil mess?
-
-No fee to register. After you register, our partner kitchens call you to confirm your order and share the payment options: payment link, bank transfer or cash payment (CDM). Your plan starts once payment is received. Cancel any time. Unused meals are refunded at the plan end date. Need to cancel, stop or pause? Just let us know before 10:00 AM. After 10 AM, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Menu changes take 1 working day, so your new menu starts 2 delivery days after your request (for example, request on Monday, new menu from Wednesday). Read the full terms (https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view). Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Want to know more about us? Read About Tayb Meals (https://taybmeals.com/about.html) or see all plans (https://taybmeals.com/).
-
-Register Now (https://taybmeals.com/register-new)
-Chat on WhatsApp (https://wa.me/971582871967?text=I%27d%20like%20to%20start%20meal%20plan%2C%20kindly%20send%20details.)
-
----
-
-Source: https://taybmeals.com/tiffin-service-dubai.html
-Title: Tiffin Service in Dubai: Lunch, Dinner & Veg Tiffin from AED 170 | Tayb Meals
-
-# Tiffin service in Dubai, for lunch, dinner or the whole day.
-
-Tayb Meals is a monthly tiffin service in Dubai. You choose 1, 2 or 3 meals a day, and we deliver homestyle Indian food to your room, flat or office, Monday to Saturday. Plans start at AED 170 + VAT a month, delivery included. All food is halal.
-
-## Which tiffin do you need?
-
-- Office lunch box: the 1 meal a day plan with lunch. AED 170 + VAT a month.
-
-- Lunch and dinner tiffin: the 2 meals a day plan, for people who don't cook on working days. AED 290 + VAT a month.
-
-- Full-day tiffin: breakfast, lunch and dinner. AED 390 + VAT a month, only about AED 5 a meal.
-
-- Veg tiffin: any plan, with only veg dishes. Same price.
-
-- Tiffin for a shared flat: each person picks their own plan and food. See the monthly mess for bachelors & room-mates.
-
-- Tiffin for a team: monthly meals for any number of staff, same price per person. See staff meals for companies.
-
-## Pick the food you grew up with
-
-One plan covers North Indian, Kerala and Tamil food, so you can have chappathi and chole one day and a Kerala meal the next. The menu changes every week.
-
-## When will your tiffin arrive?
-
-Breakfast and lunch come together in the morning, so in most areas your lunch box is with you before work. Dinner comes in the evening. Times are approximate.
-
-- Dubai Industrial City, DIP, Dubai South, Jebel Ali, Al Quoz: Breakfast and lunch before about 6:00 AM. Dinner before about 7:00 PM
-
-- Karama, Bur Dubai, Deira, Al Nahda, Al Qusais, International City, Business Bay, JVC: Breakfast and lunch before about 7:00 AM. Dinner before about 7:30 PM
-
-- Dubai Internet City: Breakfast and lunch before about 7:30 AM. Dinner before about 8:30 PM
-
-- Dubai Marina: Breakfast and lunch before about 8:00 AM. Dinner before about 8:30 PM
-
-- JLT: Breakfast and lunch before about 8:30 AM. Dinner before about 9:00 PM
-
-Can't see your area? Check your delivery time here.
-
-## Tiffin service price in Dubai
-
-- 1 meal a day: AED 170 + VAT a month (AED 178.50 with VAT)
-
-- 2 meals a day: AED 290 + VAT a month (AED 304.50 with VAT)
-
-- 3 meals a day: AED 390 + VAT a month (AED 409.50 with VAT)
-
-- Sunday add-on: Lunch AED 30 + VAT, lunch and dinner AED 50 + VAT a month
-
-- Delivery charge: Included in every plan
+Source: https://taybmeals.com/join
+
+- Plans: choose your food (Kerala, South Indian or North Indian), how many times a day (1, 2 or 3) and 30 days or 15 days
+- 30-day plans, Kerala and South Indian: AED 250 (1 time a day), AED 350 (2 times a day), AED 450 (3 times a day)
+- 30-day plans, North Indian: AED 200 (1 time a day), AED 300 (2 times a day), AED 350 (3 times a day)
+- 15-day plans, Kerala and South Indian: AED 150 (1 time a day), AED 200 (2 times a day), AED 250 (3 times a day)
+- 15-day plans, North Indian: AED 125 (1 time a day), AED 175 (2 times a day), AED 200 (3 times a day)
+- All prices include 5% VAT and delivery. There is no delivery charge
+- Price per meal: about AED 5 on the 3 times Kerala and South Indian plan and about AED 4 on the 3 times North Indian plan (30 days). The 1 and 2 times plans cost more per meal
+- Old prices are out of date: AED 170 / 290 / 390 + VAT a month (Monday to Saturday, with a paid Sunday add-on) are closed for new clients, and so are AED 199 / 340 / 440. Some older pages may still show them. Please quote only the prices above
+
+## How it works and plan terms
+Source: https://taybmeals.com/meal-plan-menu
+
+- Delivery: many areas of Dubai, to homes, flats, bachelor rooms, offices and staff accommodation. Register free with your area and we check delivery to your building
+- Delivery days: breakfast and lunch every day, Sundays included. Dinner Monday to Saturday, no dinner on Sundays. No custom days
+- Delivery times: breakfast and lunch come together before 7:30 AM, dinner before 8:00 PM (approximate, depends on area and traffic)
+- Menu: a fixed monthly menu, so there are no dishes to pick. Kerala and South Indian: 30 days, 30 different menus. North Indian: a weekly menu that repeats
+- Rice: Kerala menu with Matta rice, South Indian menu with Barik (white) rice
+- No beef or no fish: choose it when you register, and on those days you get a curry without beef or fish
+- Vegetarian: there is no pure veg plan right now, one is coming soon
+- Payment: full payment in advance, before 6:00 PM on the day before your start. Payment link, bank transfer or cash payment (CDM). A card payment link adds 3%. It is free to register, then our partner kitchens call you to confirm and share the payment options
+- Hold: you can hold deliveries for at least 4 days at a time, with no maximum
+- Cancel anytime: AED 50 charge. Used days are charged and the rest is refunded within 20 working days
+- Tell us before 10:00 AM to cancel, stop or hold. After 10:00 AM tomorrow's meal is already being prepared
+- Trial: no trial meals. Start with a 15-day plan to try the food first
 
 ## How to start
 
-- Look at this week's menu and choose 1, 2 or 3 meals a day.
+1. Choose your food, 1, 2 or 3 times a day, and 30 days or 15 days.
+2. Register free at https://taybmeals.com/join.
+3. Our partner kitchens call you to confirm and share the payment options.
+4. Your meals arrive at your home or office.
+
+## Kerala and South Indian menu, December 2026
+Source: https://taybmeals.com/meal-plan-menu
+
+In the Kerala menu, plain rice is Matta rice. In the South Indian menu it is Barik (white) rice. A new menu comes every month and is mostly similar.
+
+- Tue 1 Dec: Breakfast: Poratha + Egg Masala. Lunch: Rice, Pavayka Theeyyal, Fish Fry, Thoran, Chammanthi, Curd Chilli. Dinner: Chappathi + Beef Curry.
+- Wed 2 Dec: Breakfast: Idly + Sambar + Chutney. Lunch: Rice, Fish Curry, Kalan, Pickle, Pappadam. Dinner: Thattu Dosa + Egg Curry.
+- Thu 3 Dec: Breakfast: Chappathi + Soya Roast. Lunch: Pothichoru: Rice, Fish Mango Curry, Thoran, Chammanthi, Chicken Fry, Fish Tawa, Pickle, Pappadam, Curd Chilli. Dinner: Idiyappam + Green Peas.
+- Fri 4 Dec: Breakfast: Dosa + Sambar + Chutney. Lunch: Ghee Rice, Chicken Curry, Onion Salad, Pickle, Pappadam. Dinner: Kappa + Chappathi + Fish Curry.
+- Sat 5 Dec: Breakfast: Uppumavu + Green Peas. Lunch: Rice, Veg Curry, Fish Fry, Aviyal, Chammanthi, Pappadam. Dinner: Chicken Mandi.
+- Sun 6 Dec: Breakfast: Idiyappam + Veg Stew. Lunch: Chicken Biryani, Raitha, Pickle, Payasam. Dinner: no dinner on Sundays.
+- Mon 7 Dec: Breakfast: Puttu + Moong Dal Curry. Lunch: Rice, Fish Curry, Thoran, Pickle, Curd Chilli. Dinner: Poratha + Chicken Roast.
+- Tue 8 Dec: Breakfast: Podi Idly + Sambar. Lunch: Rice, Sambar, Fish Fry, Thoran, Curd Chilli, Puli Inchi. Dinner: Puttu + Pepper Chicken Curry.
+- Wed 9 Dec: Breakfast: Chappathi + White Chana Curry. Lunch: Rice, Fish Curry, Erisseri, Pickle, Pappadam. Dinner: Appam + Egg Masala.
+- Thu 10 Dec: Breakfast: Thattu Dosa + Sambar + Chutney. Lunch: Rice, Veg Curry, Fish Tawa, Thoran, Rasam, Curd Chilli. Dinner: Chappathi + Kadai Chicken.
+- Fri 11 Dec: Breakfast: Uppumavu + Banana. Lunch: Erachi Chor, Onion Salad, Pickle. Dinner: Dosa + Fish Masala.
+- Sat 12 Dec: Breakfast: Wheat Dosa + White Chana. Lunch: Rice, Veg Curry, Fish Fry, Kootu Curry, Chammanthi, Pappadam. Dinner: Chicken Pulav/Egg Biryani.
+- Sun 13 Dec: Breakfast: Podi Dosa + Sambar. Lunch: Sadhya: Rice, Sambar, Pachady, Aviyal, Thoran + Inchipuli, Buttermilk, Yellow, Pickle, Pappadam, Curd Chilli, Payasam. Dinner: no dinner on Sundays.
+- Mon 14 Dec: Breakfast: Puttu + Black Chana. Lunch: Rice, Fish Curry, Rasam, Thoran, Curd Chilli. Dinner: Chappathi + Beef Dry Chilli + Dal Curry.
+- Tue 15 Dec: Breakfast: Masala Dosa + Chutney. Lunch: Rice, Veg Curry, Fish Fry, Thoran, Pickle, Pappadam. Dinner: Appam + Soya Masala.
+- Wed 16 Dec: Breakfast: Chappathi + Veg Kuruma. Lunch: Rice, Fish Curry, Thoran, Inchi Puli. Dinner: Dosa + Egg Roast.
+- Thu 17 Dec: Breakfast: Dosa + Sambar + Chutney. Lunch: Chatty Choru: Rice, Fish Mango Curry, Pachadi, Thoran, Chammanthi, Chicken Fry, Pickle, Pappadam, Curd Chilli. Dinner: Idiyappam + Veg Stew.
+- Fri 18 Dec: Breakfast: Wheat Poratha + Egg Masala. Lunch: Ghee Rice, Pepper Chicken, Onion Salad, Pickle, Pappadam. Dinner: Chappathi + Kadai Paneer.
+- Sat 19 Dec: Breakfast: Uppumavu + Black Chana Curry. Lunch: Rice, Veg Curry, Puli Curry, Fish Fry, Chammanthi, Pappadam. Dinner: Veg Fried Rice, Gobi Manchurian.
+- Sun 20 Dec: Breakfast: Idly + Sambar + Chutney. Lunch: Chicken Biryani, Raitha, Pickle, Payasam. Dinner: no dinner on Sundays.
+- Mon 21 Dec: Breakfast: Idiyappam + Veg Stew. Lunch: Rice, Fish Curry, Kichadi, Chammanthi, Pappadam. Dinner: Puttu + Chicken Curry.
+- Tue 22 Dec: Breakfast: Idly + Sambar + Chutney. Lunch: Rice, Veg Curry, Fish Fry, Thoran, Pickle, Curd Chilli. Dinner: Chappathi + Veg Curry.
+- Wed 23 Dec: Breakfast: Chappathi + Black Chana Curry. Lunch: Rice, Fish Curry, Kalan, Pappadam, Pickle. Dinner: Appam + Fish Masala.
+- Thu 24 Dec: Breakfast: Dosa + Sambar + Chutney. Lunch: Rice, Sambar, Fish Fry, Thoran, Rasam, Curd Chilli. Dinner: Poratha + Chicken Curry.
+- Fri 25 Dec: Breakfast: Appam + Egg Roast. Lunch: Chicken Biryani, Raitha, Pickle, Payasam. Dinner: Idiyappam + Veg Stew.
+- Sat 26 Dec: Breakfast: Uppumavu + Banana. Lunch: Rice, Veg Curry, Aviyal, Chammanthi, Curd Chilli. Dinner: Majboos Rice.
+- Sun 27 Dec: Breakfast: Puttu + Green Peas. Lunch: Ghee Rice, Beef Palli Curry, Onion Raitha, Pickle, Pappadam. Dinner: no dinner on Sundays.
+- Mon 28 Dec: Breakfast: Idly + Sambar + Chutney. Lunch: Rice, Fish Curry, Erisseri, Chammanthi, Pappadam. Dinner: Puttu + Chicken Curry.
+- Tue 29 Dec: Breakfast: Puttu + Black Chana. Lunch: Rice, Veg Curry, Puli Curry, Fish Fry, Chammanthi, Pappadam. Dinner: Chappathi + Veg Curry.
+- Wed 30 Dec: Breakfast: Chappathi + Green Peas. Lunch: Rice, Fish Curry, Kichadi, Chammanthi, Pappadam. Dinner: Dosa + Soya Masala.
+- Thu 31 Dec: Breakfast: Dosa + Sambar + Chutney. Lunch: Rice, Veg Curry, Fish Fry, Thoran, Inchi Puli, Curd Chilli. Dinner: Kappa + Chappathi + Fish Curry.
 
-- Register, or message us on WhatsApp if you have a question first. There is no fee to register.
+## North Indian weekly menu
+Source: https://taybmeals.com/meal-plan-menu
 
-- Our partner kitchens call you to confirm your plan and start date.
+This menu repeats every week.
+
+- Monday: Breakfast: Poratha + Pindi Chole. Lunch: Jeera Pulao + Langwari + Chappathi + Mix Veg. Dinner: Rice + Chappathi + Chicken Hyderabadi.
+- Tuesday: Breakfast: Chappathi + Aloo Bhaji. Lunch: Rice + Kadai Paneer + Dal + Chappathi. Dinner: Rice + Chappathi + Kadhi Pakoda.
+- Wednesday: Breakfast: Dosa + Sambar + Chutney. Lunch: Rice + Chicken Masala + Chappathi. Dinner: Rice + Chappathi + Green Peas Masala.
+- Thursday: Breakfast: Poha + Curd + Pickle. Lunch: Peas Pulao + Moong Dal Fry + Aloo Mutter + Chappathi. Dinner: Rice + Chappathi + Punjabi Egg Curry.
+- Friday: Breakfast: Chole + Chappathi. Lunch: Rice + Masoor Dal + Kadhi Pakoda + Chappathi. Dinner: Rice + Chappathi + Gobi Mutter.
+- Saturday: Breakfast: Pav Bhaji. Lunch: Rice + Chappathi + Dal + Egg Curry. Dinner: Rajma Masala + Rice + Chappathi.
+- Sunday: Breakfast: Dosa + Sambar + Chutney. Lunch: Veg Biryani + Raitha + Black Masoor Dal. Dinner: no dinner on Sundays.
+
+## Questions and answers
+
+### How much is a monthly mess or tiffin service in Dubai?
+At Tayb Meals a 30-day plan for Kerala or South Indian food is AED 250 for 1 time a day, AED 350 for 2 times and AED 450 for 3 times. North Indian is AED 200 / 300 / 350. VAT and delivery are included.
+
+### Is there a 15-day meal plan in Dubai?
+Yes. Kerala and South Indian: AED 150 / 200 / 250 for 1 / 2 / 3 times a day. North Indian: AED 125 / 175 / 200. VAT and delivery included. It is a good way to try the food, as there are no trial meals.
+
+### Is there a Kerala mess in Dubai?
+Yes. Tayb Meals delivers a Kerala menu with Matta rice: fish curry, fish fry, chicken curry, beef curry, puttu, appam, idiyappam, poratha, aviyal, thoran and payasam. 30 days, 30 different menus, AED 250 / 350 / 450 for 1 / 2 / 3 times a day, VAT and delivery included. Kerala page: https://taybmeals.com/kerala-mess-dubai.html
+
+### Is there a Tamil or South Indian mess in Dubai?
+Yes. The South Indian menu comes with Barik (white) rice and dishes such as sambar, rasam, dosa, masala dosa, idly, podi idly, uppumavu, chicken biryani and fish curry. 30 days, 30 different menus, AED 250 / 350 / 450 for 1 / 2 / 3 times a day, VAT and delivery included. Tamil page: https://taybmeals.com/tamil-mess-dubai.html
+
+### Is there a North Indian tiffin service in Dubai?
+Yes. Chappathi with dishes such as pindi chole, rajma masala, kadai paneer, kadhi pakoda and chicken Hyderabadi, plus pav bhaji, jeera pulao and dal. AED 200 / 300 / 350 for 30 days, 1 / 2 / 3 times a day, VAT and delivery included. North Indian page: https://taybmeals.com/north-indian-tiffin-service-dubai.html
+
+### What is the cheapest monthly meal plan at Tayb Meals?
+The North Indian 1 time plan is AED 200 for 30 days. The lowest price per meal is the 3 times plan: about AED 4 a meal for North Indian and about AED 5 for Kerala and South Indian.
+
+### Is there a delivery charge?
+No. Delivery and VAT are already in every price.
+
+### Are Sundays included?
+Yes. Breakfast and lunch come on Sundays at no extra cost. There is no dinner on Sundays.
+
+### What time do the meals arrive?
+Breakfast and lunch come together before 7:30 AM and dinner before 8:00 PM. The times are approximate.
+
+### Is there a mess near me in Dubai with home delivery?
+Tayb Meals delivers to many areas of Dubai, including Karama, Bur Dubai, Deira, Al Qusais, Al Nahda, International City, Muhaisnah (Sonapur), Warsan, Al Barsha, DIP and Jebel Ali. Register free with your area at https://taybmeals.com/join and we check delivery to your building.
+
+### Is there a mess for bachelors and room-mates?
+Yes. Food comes to bachelor rooms and shared flats at the same price for everyone. More: https://taybmeals.com/monthly-mess-for-bachelors-dubai.html
+
+### Do you provide staff meals, labour camp food or bulk monthly meals for companies?
+Yes, as a 30-day or 15-day meal plan, not one-day, party or event orders. Every person pays the normal plan price. For example, 3 times a day for 30 days is AED 4,500 for 10 people with Kerala or South Indian food and AED 3,500 with North Indian food, VAT and delivery included. For a large group, message us on WhatsApp.
+
+### How much does it cost to give lunch to 10 employees in Dubai?
+With the 1 time plan, 10 people cost AED 2,500 for 30 days with Kerala or South Indian food, or AED 2,000 with North Indian food, VAT and delivery included.
+
+### Is the food halal?
+Yes, all food is halal.
+
+### Do you have vegetarian meals?
+There is no pure veg plan right now, but one is coming soon.
 
-## Tiffin service questions
+### Can I avoid beef or fish?
+Yes. Choose no beef or no fish when you register. On those days you get a curry without beef or fish.
 
-Q: What is the best tiffin plan for office lunch in Dubai?
+### Can I choose or change the dishes?
+No. Every plan follows a fixed monthly menu. You choose Kerala, South Indian or North Indian when you register.
 
-Take the 1 meal a day plan and choose lunch. It is AED 170 + VAT a month (about AED 6.87 a meal with VAT), Monday to Saturday, delivery included. Lunch arrives in the morning together with the breakfast round, so you can carry it to work. Ordering for a whole team? See our monthly staff meals.
+### Is the food fresh, and does it come hot?
+It is cooked fresh every day by our partner kitchens. Breakfast and lunch come together in the morning, so you can heat your lunch when you are ready to eat.
 
-Q: Can I get a tiffin for dinner only?
+### How does payment work?
+Register free. Our partner kitchens call you to confirm and share the payment options: payment link (card adds 3%), bank transfer or cash payment (CDM). Pay in full before 6:00 PM on the day before your start.
 
-Yes. On the 1 meal a day plan you choose which meal you want: breakfast, lunch or dinner. Dinner comes in the evening; in most areas that is before about 7:30 PM.
+### Can I pause my plan?
+Yes, for at least 4 days at a time, with no maximum. Tell us on WhatsApp before 10:00 AM.
 
-Q: Is there a pure veg tiffin option?
+### Can I cancel?
+Yes, anytime. There is an AED 50 charge, used days are charged and the rest is refunded within 20 working days.
 
-You can pick only veg dishes for your whole plan, at the same price. Use the Veg Only switch in our E-Menu Book. Our menu has both veg and non-veg dishes.
+### Is there a trial meal?
+No. You can start with a 15-day plan.
 
-Q: Is there an Indian tiffin service near me in Bur Dubai, Business Bay or Discovery Gardens?
+### Is AED 300 enough for food in Dubai for a month?
+For most people it does not cover every meal. The North Indian 2 times plan is AED 300 for 30 days, VAT and delivery included. Plan extra for your third meal, snacks and drinks. Cooking all 3 meals at home is about AED 800 a month for one person (Business Today, 2026).
 
-Yes. We deliver to all three, Monday to Saturday. See the Bur Dubai, Business Bay and Discovery Gardens pages. Breakfast and lunch come together before about 7:00 AM and dinner before about 7:30 PM. You can pick North Indian, Kerala or Tamil dishes, and delivery is included. Living somewhere else? We cover 110+ areas, so check your area and delivery time.
+### What is the food cost in Dubai per month for a single person?
+Cooking at home is about AED 800 a month (Business Today, 2026) and budget cafeteria meals are about AED 7 to 12 each (Khaleej Times, 2023). A Tayb Meals 3 times plan is AED 350 (North Indian) or AED 450 (Kerala and South Indian) for 30 days, VAT and delivery included. There is no dinner on Sundays.
 
-Q: Is a tiffin service the same as a monthly mess?
+### Can a company claim back VAT on staff meals in the UAE?
+Usually not for ordinary daily meals. Under FTA Decision No. 17 of 2026, VAT on staff food can be recovered only in specific cases, such as staff living in remote places with no cooking facilities and no food outlets nearby (Gulf News, November 2026). Ask your tax adviser.
 
-With Tayb Meals, yes. Some customers say tiffin and some say mess, but it is the same plan: home-style meals, packed and delivered to you, paid monthly. You don't have to go anywhere to eat. See our monthly mess and tiffin price guide.
+### What hidden costs eat your salary in Dubai?
+Move-in costs (security deposit 5 to 10% of annual rent, agent fee around 5%, Ejari about AED 178 online, DEWA deposit AED 2,000 for a flat) and monthly costs (housing fee 5% of annual rent on the DEWA bill, Salik, single metro trips, bank fees, money transfer fees). Details: https://taybmeals.com/blog-hidden-expenses-dubai-salary.html
 
-Q: Is the tiffin home-style food, and does it come hot?
+### How do I start?
+Register free at https://taybmeals.com/join. Questions: WhatsApp +971 58 287 1967.
 
-It is home-style food, cooked fresh every day by our partner kitchens and packed in microwave-safe boxes. Breakfast and lunch come together in the morning, so keep your lunch box in a fridge and heat it in a microwave when you are ready to eat.
+## Living costs in Dubai, key facts with sources
 
-Q: Can I change my tiffin dishes every week?
+- Budget guide: rent about 30%, food about 20%, savings 15% or more (Khaleej Times, Sep 2026)
+- Bed space: about AED 650 to 1,500 a month (2026)
+- RTA 30-day nol pass: AED 140 / 230 / 350
+- Food for one person: cooking about AED 800 a month (Business Today, Mar 2026), budget cafeteria meals about AED 7 to 12 each (Khaleej Times, 2023)
+- Compare grocery prices on the UAE Ministry of Economy Essential Goods Prices Platform
+- Emergency fund: 3 to 6 months of essential costs (Khaleej Times, May 2026)
 
-Yes. The menu changes every week and there are more than 300 dishes. Menu changes take 1 working day, so your new menu starts 2 delivery days after your request (for example, request on Monday, new menu from Wednesday).
+Full guides (they may show our earlier prices, so use the prices at the top of this file):
 
-Q: Do you deliver tiffin on Sunday?
-
-Yes, as an add-on. Plans run Monday to Saturday. Sunday lunch is AED 30 + VAT a month, and Sunday lunch and dinner is AED 50 + VAT a month.
-
----
-
-Source: https://taybmeals.com/north-indian-tiffin-service-dubai.html
-Title: North Indian Tiffin Service in Dubai — Monthly Homestyle Meals from AED 170 | Tayb Meals
-
-North Indian Tiffin Service in Dubai
-
-# North Indian tiffin meals, delivered all across Dubai.
-
-Tayb Meals is a monthly tiffin service in Dubai for families, bachelors and office workers who miss home food — North Indian and South Indian. Halal, homestyle breakfast, lunch and dinner — chappathi, poori, chole, dal, paneer butter masala, butter chicken and biryani — delivered to your home or office Monday to Saturday. Monthly plans start at AED 170 + VAT for one meal a day.
-
-## North Indian dishes on our weekly menu
-
-We have more than 300 dishes and the menu changes every week. North Indian favourites include:
-
-- Breakfast: chappathi with potato masala, bhaji or channa curry, poori with chole, veg protein box with paneer and chickpeas.
-
-- Lunch: chappathi with chole curry, chappathi with chicken curry and Chicken 65, basmati rice with dal, basmati veg combo with paneer or green peas, veg biriyani, Hyderabadi-style chicken biryani.
-
-- Dinner: veg thali (chappathi, channa masala, dal and jeera rice), paneer butter masala with rice and chappathi, chicken pulao, butter chicken with rice, chappathi with egg curry.
-
-See this week’s dishes in the North Indian menu (https://taybmeals.com/menu.html) or the North Indian fixed menu (https://taybmeals.com/menu.html). Want South Indian food too? The same plan covers our Kerala mess (https://taybmeals.com/kerala-mess-dubai.html) and Tamil mess (https://taybmeals.com/tamil-mess-dubai.html) dishes.
-
-## North Indian tiffin plans and prices
-
-- 1 meal a day: AED 170 + VAT/month
-
-- 2 meals a day: AED 290 + VAT/month
-
-- 3 meals a day: AED 390 + VAT/month
-
-- Delivery days: Monday to Saturday. Sunday add-on: lunch only AED 30 + VAT/month, lunch + dinner AED 50 + VAT/month
-
-- Delivery charge: Included in every plan — no delivery charge
-
-- Billing: No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you
-
-- Delivery area: All across Dubai — including Bur Dubai, Karama, Deira, Al Qusais, Al Nahda, International City, JLT, Business Bay, Al Quoz, DIP and Jebel Ali. Check your delivery time (https://taybmeals.com/delivery-timings.html)
-
-Sharing a room or flat? See our monthly mess for bachelors & room-mates (https://taybmeals.com/monthly-mess-for-bachelors-dubai.html).
-
-## North Indian tiffin FAQ
-
-Q: Is there a North Indian tiffin service in Dubai that delivers?
-
-Yes. Tayb Meals is a monthly tiffin service in Dubai with North Indian dishes on its weekly menu, alongside South Indian (Kerala and Tamil Nadu) dishes. We deliver homestyle breakfast, lunch and dinner to homes and offices all across Dubai, Monday to Saturday, with an optional Sunday add-on.
-
-Q: How much does a North Indian tiffin service cost in Dubai?
-
-Tayb Meals monthly plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals a day and AED 390 + VAT for 3 meals a day. The same plan covers North and South Indian dishes. Sunday is an optional add-on: AED 30 + VAT a month for lunch only or AED 50 + VAT for lunch and dinner.
-
-Q: What North Indian dishes are on the menu?
-
-The weekly menu includes chappathi with potato masala or channa curry, poori with chole, chappathi with chole curry, chappathi with chicken curry and Chicken 65, basmati rice with dal, veg thali (chappathi, channa masala, dal and jeera rice), paneer butter masala with rice and chappathi, chicken pulao, butter chicken with rice, veg biriyani and Hyderabadi-style chicken biryani. The menu changes every week.
-
-Q: Can I mix North Indian and South Indian meals?
-
-Yes. One monthly plan covers North Indian, Kerala and Tamil Nadu dishes, so you can choose from all of them each week. You can also pick our North Indian fixed menu (https://taybmeals.com/menu.html).
-
-Q: Is there a North Indian tiffin service near me in Bur Dubai, Karama or JLT?
-
-Yes. Tayb Meals delivers to Bur Dubai (https://taybmeals.com/mess-in-bur-dubai.html), Karama (https://taybmeals.com/mess-in-karama.html), Deira (https://taybmeals.com/mess-in-deira.html), Al Qusais (https://taybmeals.com/mess-in-al-qusais.html), Al Nahda (https://taybmeals.com/mess-in-al-nahda.html), International City (https://taybmeals.com/mess-in-international-city.html), JLT (https://taybmeals.com/mess-in-jlt.html), Business Bay (https://taybmeals.com/mess-in-business-bay.html), Al Quoz (https://taybmeals.com/mess-in-al-quoz.html), DIP (https://taybmeals.com/mess-in-dip.html), Jebel Ali (https://taybmeals.com/mess-in-jebel-ali.html) and 110+ areas all across Dubai. Check the exact delivery time for your area on our delivery timings page (https://taybmeals.com/delivery-timings.html).
-
-Q: Is there a delivery charge?
-
-No. Delivery is included in every tiffin plan — there is no delivery charge in any area we deliver to across Dubai. Plans are AED 170 + VAT a month for 1 meal a day, AED 290 + VAT for 2 meals a day and AED 390 + VAT for 3 meals a day.
-
-Q: Is the food halal?
-
-Yes. All Tayb Meals food is halal.
-
-Q: Do you have North Indian veg meals?
-
-Yes. Veg options include chappathi with channa or chole, poori, dal with basmati rice, veg thali, paneer butter masala and veg biriyani. Use the Veg Only switch in our E-Menu Book (https://taybmeals.com/menu.html).
-
-Q: क्या दुबई में नॉर्थ इंडियन टिफिन सर्विस है? (Is there a North Indian tiffin service in Dubai?)
-
-Yes. Tayb Meals is a North Indian tiffin service delivering homestyle breakfast, lunch and dinner all across Dubai, Monday to Saturday. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. See all plans (https://taybmeals.com/).
-
-Q: Do you deliver North Indian home food (घर का खाना) in Dubai?
-
-Yes. Tayb Meals is a monthly tiffin service that delivers homestyle North Indian food in Dubai — chappathi with chole curry, poori with chole, basmati rice with dal, veg thali with channa masala and jeera rice, paneer butter masala and butter chicken with rice. The menu changes every week. Plans are AED 170 + VAT per month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, delivered Monday to Saturday all across Dubai. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. See the North Indian menu (https://taybmeals.com/menu.html).
-
-Q: Do you deliver North Indian tiffin for office lunch near Hor Al Anz, Muhaisnah or Al Jaddaf?
-
-Yes. Our North Indian tiffin service delivers office and site lunch — chappathi with chole, poori with chole, basmati rice with dal or butter chicken with rice — in Hor Al Anz (https://taybmeals.com/mess-in-hor-al-anz.html), Muhaisnah and Sonapur (https://taybmeals.com/mess-in-muhaisnah.html) and Al Jaddaf (https://taybmeals.com/mess-in-al-jaddaf.html), Monday to Saturday. Breakfast and lunch come together before about 7:00 AM (before about 7:00 AM in Al Jaddaf). The 1 meal a day plan is AED 170 + VAT per month; 2 meals are AED 290 + VAT and 3 meals AED 390 + VAT. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you.
-
-Q: Is there a monthly North Indian meal plan (tiffin subscription) in Dubai?
-
-Yes. Tayb Meals is a monthly North Indian tiffin service — a meal plan for 1, 2 or 3 meals a day, AED 170 + VAT, AED 290 + VAT or AED 390 + VAT per month, delivered Monday to Saturday all across Dubai. Sunday is an add-on (AED 30 + VAT lunch only, AED 50 + VAT lunch and dinner). The menu changes every week, with tiffin meals like chappathi with chole, dal with basmati rice, veg thali and paneer butter masala. No fee to register; our partner kitchens call you to confirm and share the payment options. Change your mind? Cancel anytime and we’ll refund your unused meals at your plan end date. Need to change or cancel? Just let us know before 10:00 AM — after that, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Q: How do I pay for the North Indian tiffin service?
-
-No fee to register. After you register, our partner kitchens call you to confirm your order and share the payment options: payment link, bank transfer or cash payment (CDM). Your plan starts once payment is received. Cancel any time. Unused meals are refunded at the plan end date. Need to cancel, stop or pause? Just let us know before 10:00 AM. After 10 AM, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Menu changes take 1 working day, so your new menu starts 2 delivery days after your request (for example, request on Monday, new menu from Wednesday). Read the full terms (https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view). Register here (https://taybmeals.com/register-new) or message us on WhatsApp (https://wa.me/971582871967).
-
-Want to know more about us? Read About Tayb Meals (https://taybmeals.com/about.html) or see all plans (https://taybmeals.com/).
-
-Register Now (https://taybmeals.com/register-new)
-Chat on WhatsApp (https://wa.me/971582871967?text=I%27d%20like%20to%20start%20meal%20plan%2C%20kindly%20send%20details.)
-
----
-
-Source: https://taybmeals.com/save-money-in-dubai.html
-Title: How to Save Money in Dubai on a Small Salary (2026 Guide) | Tayb Meals
-
-Save money in Dubai · 2026 guide
-
-# How to live affordably in Dubai on a small salary.
-
-Most money advice in Dubai is written for people earning AED 10,000 or more. This guide is for everyone else: bachelors in bed spaces, new arrivals, drivers, shop staff, office assistants and families on AED 2,000–5,000 a month. Real 2026 prices, simple rules, no fancy words.
-
-Tayb Meals · 5 December 2026 · Also in മലയാളം (https://taybmeals.com/save-money-in-dubai-malayalam.html) · தமிழ் (https://taybmeals.com/save-money-in-dubai-tamil.html) · हिन्दी (https://taybmeals.com/save-money-in-dubai-hindi.html)
-
-Plan your monthly budget (https://taybmeals.com/dubai-budget-calculator.html)
-
-## Key facts (December 2026)
-
-- Budget guide for salaries under AED 10,000: rent about 30%, food about 20%, savings at least 15% (Khaleej Times, Sep 2026).
-
-- Bed space in Dubai: about AED 650–1,500 a month (2026 ads and estimates).
-
-- Metro and bus 30-day pass: AED 140 (1 zone), AED 230 (2 zones), AED 350 (all zones) (RTA).
-
-- Food for one person: cooking about AED 800 a month; budget cafeteria meals about AED 7–12; Tayb Meals monthly mess about AED 5–6.87 a meal, delivery included.
-
-- Emergency fund: 3–6 months of essential costs (Khaleej Times, May 2026).
-
-## In this guide
-
-- The simple budget rule
-
-- Rent: the biggest cost
-
-- Food: eat well for less
-
-- Groceries: compare before you buy
-
-- Transport: metro and bus
-
-- Phone and small bills
-
-- Salary day plan
-
-- Emergency fund and avoiding debt
-
-- Sample budgets: AED 2,000, 3,000 and 5,000
-
-- More guides
-
-## 1. The simple budget rule
-
-A money expert quoted by Khaleej Times (September 2026) suggests this split for people earning under AED 10,000 a month:
-
-- Rent: About 30% of your income
-
-- Food: About 20%
-
-- Transport: 8–12%
-
-- Utilities: 5–10%
-
-- Savings: At least 15% (start with 5–10% if money is tight)
-
-On a small salary you will not hit every number. That is fine. The point is to know where each dirham goes. Write your fixed costs down for three months before you spend on anything new, and budget in dirhams, not in your home currency (Gulf News, 2025).
-
-## 2. Rent: the biggest cost
-
-Rent decides whether you save or not. For most people on a small salary, a shared room or bed space is the realistic choice.
-
-- Bed space: a chartered accountant’s breakdown for an AED 3,000 salary puts bed space at AED 1,200–1,500 a month (Business Today, March 2026). In older areas like Karama, some 2026 ads list bed spaces from about AED 650–800, with a small deposit.
-
-- Ask what “all in” means. Check if DEWA (electricity and water), Wi-Fi and cleaning are included before you pay the deposit.
-
-- Live near a metro station or your work. A cheaper room far away can cost more once you add taxis or a car-lift.
-
-- Share with people you trust, and agree on house rules and cost-sharing on day one. See our guide on how room-mates split costs fairly (https://taybmeals.com/blog-roommates-split-costs-dubai.html).
-
-## 3. Food: eat well for less
-
-Food is where small daily spending quietly adds up: a tea here, a delivery order there. You have three main options:
-
-- Cook at home: Cheapest if you have time and a kitchen. A 2026 breakdown puts groceries and home cooking at about AED 800 a month for one person (Business Today). Costs time every day, plus gas and waste.
-
-- Eat at cafeterias: Simple meals like dal and chapati, biryani or a thali have cost about AED 7–12 at budget spots (Khaleej Times, 2023). Two meals a day for a month adds up to about AED 600–720.
-
-- Monthly mess plan: Tayb Meals: about AED 6.87 a meal on 1 meal a day (AED 170 + VAT), AED 5.86 on 2 meals (AED 290 + VAT) and about AED 5 on 3 meals (AED 390 + VAT). Delivery included — no delivery charge. Same price for everyone, also for groups — no bulk discounts.
-
-The honest answer: cooking can be cheaper if you are disciplined. A mess plan costs about the same as careful cooking, saves 1–2 hours a day and stops the “I’m tired, let me order” habit that breaks many budgets. Full comparison: cooking vs eating out vs monthly mess (https://taybmeals.com/blog-food-cost-dubai-cooking-vs-eating-out-vs-mess.html).
-
-## 4. Groceries: compare before you buy
-
-The UAE Ministry of Economy runs an Essential Goods Prices Platform (https://www.moet.gov.ae/en/web/guest/essential-goods-prices-platform). It compares prices of rice, eggs, oil, chicken, milk, bread, sugar and lentils across major supermarkets and shows which store is cheapest. The gap is big:
-
-- 30 eggs averaged about AED 23 in August 2026 (Khaleej Times), but the lowest price listed in November was AED 14.55 (Gulf News).
-
-- A 5 kg bag of basmati rice averaged about AED 45.50 in August, while the lowest listed in October–November was around AED 21–22.
-
-- Other low prices listed in October–November 2026: whole chicken 1.1 kg AED 12.44, sunflower oil 5 L AED 25.50, milk 1 L AED 3.75, red lentils 1.5 kg AED 6.99, flour AED 6 a kg (Gulf News, from ministry data).
-
-Prices change every week, so check the platform before a big shop, buy rice, oil and dal in larger packs, and share bulk buys with room-mates.
-
-## 5. Transport: metro and bus
-
-Public transport is the cheapest way to get around. RTA nol fares (Silver card, regular class):
-
-- Single trip: AED 3 (1 zone) · AED 5 (2 zones) · AED 7.50 (more than 2 zones)
-
-- 30-day pass: AED 140 (1 zone) · AED 230 (2 zones) · AED 350 (all zones)
-
-- Tip: Passes need a registered (personal details) Silver card. If you travel to work every day, a pass is usually cheaper than paying per trip. A metro-to-bus change within 30 minutes counts as one journey.
-
-Owning a car costs AED 700–1,000 or more a month (Khaleej Times, 2026). On a small salary, skip it.
-
-## 6. Phone and small bills
-
-- Phone: monthly no-contract plans start from about AED 79 for 3 GB (Virgin Mobile UAE; check if VAT is added). Use Wi-Fi at home and keep data small.
-
-- Subscriptions: cancel apps and streaming you don’t use. Check every month.
-
-- Small daily buys: a drink, a snack and a delivery fee every day can cost AED 300–500 a month. Count them for one week and you will be surprised.
-
-- The 72-hour rule: wait three days before buying anything you don’t need today (Gulf News, 2025).
-
-## 7. Salary day plan
-
-- Pay the must-haves first: rent, food plan, transport pass, phone.
-
-- Send money home the same day, with the amount you decided in advance.
-
-- Move savings to a separate account straight away — even AED 100. What you don’t see, you don’t spend.
-
-- Live on what’s left for the rest of the month.
-
-Paying for food once a month (cooking budget or a mess plan) helps a lot: the biggest daily cost is already sorted on salary day.
-
-## 8. Emergency fund and avoiding debt
-
-Experts in Khaleej Times (May 2026) advise keeping 3–6 months of essential costs in a separate, easy-to-reach savings account. On a small salary, start with one month’s rent and food, then build up.
-
-- Avoid credit card debt and cash loans for daily spending. A salary of AED 3,000 can turn into a debt trap if costs are not planned (Business Today, 2026).
-
-- Instalment apps are fine for real needs, but never stack several at once.
-
-- If your salary is late or cut, tell your family early and cut food delivery and extras first, not rent or transport.
-
-## 9. Sample budgets
-
-These are examples to help you plan, using the prices above. Change the numbers in our budget calculator (https://taybmeals.com/dubai-budget-calculator.html) to match your life.
-
-- AED 2,000: Bed space 700 · Food: Tayb 2 meals 305 · Metro 1-zone pass 140 · Phone 79 · Personal 150 · Send home 400 · Save 172
-
-- AED 3,000: Bed space 900 · Food: Tayb 2 meals + Sundays 357 · Metro 2-zone pass 230 · Phone 79 · Personal 250 · Send home 700 · Save 484
-
-- AED 5,000: Shared room 1,500 · Food: Tayb 3 meals 410 · Metro 2-zone pass 230 · Phone 95 · Personal 400 · Send home 1,300 · Save 1,016
-
-More detail: Is AED 3,000 enough to live in Dubai? (https://taybmeals.com/blog-is-3000-aed-salary-enough-dubai.html)
-
-## 10. More guides
-
-- Dubai monthly budget calculator (https://taybmeals.com/dubai-budget-calculator.html)
-
-- What staff meals really cost a small company in Dubai (https://taybmeals.com/blog-staff-meals-cost-small-company-dubai.html)
-
-- 10 hidden expenses that eat your salary in Dubai (https://taybmeals.com/blog-hidden-expenses-dubai-salary.html)
-
-- Cooking vs eating out vs monthly mess: what food really costs in Dubai (https://taybmeals.com/blog-food-cost-dubai-cooking-vs-eating-out-vs-mess.html)
-
-- Is AED 3,000 enough to live in Dubai? (https://taybmeals.com/blog-is-3000-aed-salary-enough-dubai.html)
-
-- Your first month in Dubai: a budget checklist (https://taybmeals.com/blog-first-month-dubai-budget-checklist.html)
-
-- How room-mates split costs fairly in Dubai (https://taybmeals.com/blog-roommates-split-costs-dubai.html)
-
-- Monthly mess for bachelors & room-mates (https://taybmeals.com/monthly-mess-for-bachelors-dubai.html)
-
-## Questions
-
-Q: How much do I need to live in Dubai on a small salary?
-
-A single person sharing a bed space can manage on about AED 2,000–3,000 a month if rent, food and transport are kept low. A common guide is rent about 30% of income, food about 20% and saving at least 15% (Khaleej Times, Sep 2026). Use our budget calculator (https://taybmeals.com/dubai-budget-calculator.html) to plan with your own numbers.
-
-Q: What is the cheapest way to eat well in Dubai?
-
-Cooking at home from discount supermarkets is cheapest if you have time and a kitchen. A monthly mess plan is close behind and saves time: Tayb Meals costs about AED 5–6.87 a meal (AED 170 + VAT for 1 meal a day, AED 290 + VAT for 2, AED 390 + VAT for 3), delivery included, Monday to Saturday.
-
-Q: How much is a metro pass in Dubai?
-
-A 30-day Silver nol pass costs AED 140 for 1 zone, AED 230 for 2 zones and AED 350 for all zones (RTA). A single trip costs AED 3, 5 or 7.50 depending on zones.
-
-Q: How much should I save every month in Dubai?
-
-Start with 5–10% of your salary and build up to 15–20%. First build an emergency fund of 3–6 months of essential costs (Khaleej Times, 2026).
-
-Q: How can I find the cheapest groceries in the UAE?
-
-Use the UAE Ministry of Economy's Essential Goods Prices Platform (moet.gov.ae). It compares prices of rice, eggs, oil, chicken, milk, bread and more across major supermarkets, so you can see which store is cheapest.
-
-## Eat well, spend less, eat together
-
-Tayb Meals delivers homestyle halal Kerala, Tamil Nadu / South Indian and North Indian meals all across Dubai, Monday to Saturday, from AED 170 + VAT a month. Delivery included — no delivery charge. Flexible plans. Cancel anytime — unused meals refunded at your plan end date.
-
-Register Now (https://taybmeals.com/register-new)   Ask on WhatsApp (https://wa.me/971582871967)
-
-## Sources
-
-- Khaleej Times (29 Sep 2026). Earning under Dh10,000 a month in UAE? Here’s how to plan your budget (https://www.khaleejtimes.com/business/earning-under-dh10000-a-month-in-uae-heres-how-to-plan-your-budget)
-
-- Business Today (7 Mar 2026). CA warns a 3,000 AED salary can become a debt trap (https://www.businesstoday.in/latest/trends/story/dubai-dream-vs-reality-ca-warns-3000-aed-rs74000-salary-can-become-a-debt-trap-for-indians-519603-2026-03-07)
-
-- RTA. nol fares (https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en) (checked December 2026)
-
-- Gulf News (Nov 2026). Save on groceries in UAE: where to find lower prices for November shopping (https://gulfnews.com/business/retail/save-on-groceries-in-uae-where-to-find-lower-prices-for-november-shopping-1.500736201)
-
-- Gulf News (Oct 2026). UAE grocery prices: where to find lower costs for rice, eggs and oil (https://gulfnews.com/business/retail/uae-grocery-prices-where-to-find-lower-costs-for-rice-eggs-and-oil-this-october-1.500718672)
-
-- Khaleej Times (17 Sep 2026). Average and lowest prices of essential goods in UAE for August (https://www.khaleejtimes.com/business/average-and-lowest-prices-of-essential-goods-in-uae-revealed-for-august)
-
-- UAE Ministry of Economy and Tourism. Essential Goods Prices Platform (https://www.moet.gov.ae/en/web/guest/essential-goods-prices-platform)
-
-- Khaleej Times (9 May 2026). Why UAE residents must build an emergency fund (https://www.khaleejtimes.com/uae/how-residents-can-build-emergency-fund-6-to-9-months)
-
-- Gulf News (Oct 2025). New to Dubai? 15 smart ways to cut costs and live well on a budget (https://gulfnews.com/lifestyle/new-to-dubai-15-smart-ways-to-cut-costs-and-live-well-on-a-budget-1.500322958)
-
-- Khaleej Times (2023). Where do delivery riders eat? (https://www.khaleejtimes.com/lifestyle/dubais-hidden-gems-delivery-riders-reveal-pocket-friendly-eating-joints)
-
-- Virgin Mobile UAE. Monthly plans (https://www.virginmobile.ae/monthly-plans) (checked December 2026)
-
-Prices are from the sources above on the dates shown and change often. Check before you decide. This guide is general information, not financial advice.
-
----
-
-Source: https://taybmeals.com/dubai-budget-calculator.html
-Title: Dubai Monthly Budget Calculator for Small Salaries (2026) | Tayb Meals
-
-Save money in Dubai · Tool
-
-# Dubai monthly budget calculator.
-
-Plan your month in two minutes. Enter your salary and costs, choose how you eat, and see what you can save. Built for salaries of AED 1,500–10,000. Nothing you type leaves your phone.
-
-← How to live affordably in Dubai (full guide) (https://taybmeals.com/save-money-in-dubai.html)
-
-## Key facts
-
-- Default numbers: metro passes AED 140 / 230 / 350 (RTA); cooking about AED 9 a meal; budget cafeteria about AED 12 a meal; Tayb Meals AED 178.50 / 304.50 / 409.50 a month for 1 / 2 / 3 meals a day.
-
-- Budget check: rent about 30% of salary, food about 20%, savings at least 15%; emergency fund goal 3 months of essential costs.
-
-- Runs in your browser: nothing you type is sent to us.
-
-## 3. Your month
-
-Total costs: –
-
-Left to save: – 
-
-Share this calculator on WhatsApp (https://wa.me/?text=)
-
-## Want food sorted for the month?
-
-Tayb Meals delivers homestyle halal Kerala, Tamil Nadu / South Indian and North Indian meals all across Dubai, Monday to Saturday: AED 170 + VAT (1 meal a day), AED 290 + VAT (2 meals) and AED 390 + VAT (3 meals). Delivery included — no delivery charge. Same price for everyone, also for groups — no bulk discounts. Flexible plans. Cancel anytime.
-
-Register Now (https://taybmeals.com/register-new)   Ask on WhatsApp (https://wa.me/971582871967)
-
-## Questions
-
-Q: How does the Dubai budget calculator work?
-
-Enter your monthly salary, rent, transport, phone, money you send home and other costs. Choose how you eat and how many meals a day. The calculator shows your total costs, what is left to save, and how your budget compares with a common guide: rent about 30%, food about 20% and savings at least 15% of income.
-
-Q: Where do the default numbers come from?
-
-Metro passes are RTA nol prices (AED 140, 230 or 350 for 30 days). The cooking default of about AED 9 a meal comes from a 2026 estimate of AED 800 a month for one person's groceries and home cooking (Business Today). The eating-out default of AED 12 a meal is based on budget cafeteria prices reported by Khaleej Times. Tayb Meals prices are from our plans. Change any number to match your life.
-
-Q: Is my data saved?
-
-No. Everything is calculated in your browser. Nothing you type is sent to us.
-
-## Sources
-
-- Khaleej Times (29 Sep 2026). Earning under Dh10,000 a month in UAE? Here’s how to plan your budget (https://www.khaleejtimes.com/business/earning-under-dh10000-a-month-in-uae-heres-how-to-plan-your-budget) (30% rent, 20% food, 15%+ savings guide)
-
-- RTA. nol fares (https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en) (30-day passes)
-
-- Business Today (7 Mar 2026). Cost breakdown for a 3,000 AED salary (https://www.businesstoday.in/latest/trends/story/dubai-dream-vs-reality-ca-warns-3000-aed-rs74000-salary-can-become-a-debt-trap-for-indians-519603-2026-03-07)
-
-- Khaleej Times (2023). Where do delivery riders eat? (https://www.khaleejtimes.com/lifestyle/dubais-hidden-gems-delivery-riders-reveal-pocket-friendly-eating-joints)
-
-- Khaleej Times (9 May 2026). Building an emergency fund (https://www.khaleejtimes.com/uae/how-residents-can-build-emergency-fund-6-to-9-months)
-
-This calculator is a planning aid, not financial advice. Prices change; check before you decide.
-
----
-
-Source: https://taybmeals.com/blog-food-cost-dubai-cooking-vs-eating-out-vs-mess.html
-Title: Cooking vs Eating Out vs Monthly Mess: What Food Really Costs in Dubai | Tayb Meals
-
-Blog · Save money
-
-# Cooking vs eating out vs monthly mess: what food really costs in Dubai.
-
-Food is the second-biggest cost for most people in Dubai after rent. Small daily choices decide whether you save or not. Here is an honest comparison with real 2026 prices — including when cooking beats a mess plan.
-
-Tayb Meals · 5 December 2026 · Save money in Dubai guide (https://taybmeals.com/save-money-in-dubai.html)
-
-## Key facts (December 2026)
-
-- 2 meals a day for a month (60 meals): cooking about AED 540, cafeteria about AED 600–720, Tayb Meals mess plan AED 357 delivered.
-
-- Tayb Meals costs about AED 6.87 a meal (1 meal a day, AED 170 + VAT), AED 5.86 (2 meals, AED 290 + VAT) or about AED 5 (3 meals, AED 390 + VAT), delivery included.
-
-- Cooking can be cheapest if you have time and shop at the lowest-priced stores; check the UAE Ministry of Economy price platform.
-
-## The three ways to eat
-
-Most bachelors and small families in Dubai do one of three things: cook at home, eat at cafeterias and order in, or pay for a monthly mess (tiffin) plan. Many mix all three. Let’s put real numbers on each, for one person eating 2 meals a day for a month (60 meals, Sundays included).
-
-## 1. Cooking at home
-
-A 2026 cost breakdown for an AED 3,000 salary estimates about AED 800 a month for groceries and home cooking for one person (Business Today). That works out to roughly AED 9 a meal at 3 meals a day.
-
-You can go lower if you shop smart. Ministry of Economy price data reported by Gulf News in October–November 2026 listed low prices such as:
-
-- Basmati rice 5 kg: about AED 21–22
-
-- 30 eggs: AED 14.55
-
-- Whole chicken 1.1 kg: AED 12.44
-
-- Sunflower oil 5 L: AED 25.50
-
-- Red lentils 1.5 kg: AED 6.99
-
-- Milk 1 L: AED 3.75
-
-But averages are much higher. In August 2026, 30 eggs averaged about AED 23 and a 5 kg bag of basmati about AED 45.50 (Khaleej Times). Where you shop matters as much as what you cook.
-
-The hidden costs of cooking: gas, spices that run out, vegetables that spoil, and time — 1 to 2 hours a day for shopping, cooking and washing up. After a 10-hour shift, many people skip it and order food, which is where budgets break.
-
-Estimate for 60 meals: about AED 540 if you cook every meal at AED 9.
-
-## 2. Eating at cafeterias and ordering in
-
-Dubai still has good budget food. Khaleej Times found delivery riders eating biryani for AED 10, a non-veg thali for AED 12 and dal with chapati for about AED 7 (2023). Prices have gone up since, and delivery apps add delivery fees, service fees and tips on top.
-
-Estimate for 60 meals: about AED 600–720 at AED 10–12 a meal, eating at the cafeteria. Ordering through apps can easily add AED 5–10 per order.
-
-## 3. A monthly mess plan
-
-A mess plan is the old Gulf solution: pay once a month, and homestyle food arrives every day. Tayb Meals prices:
-
-- 1 meal a day: AED 170 + VAT (AED 178.50) · about AED 6.87 a meal
-
-- 2 meals a day: AED 290 + VAT · about AED 5.86 a meal
-
-- 3 meals a day: AED 390 + VAT · about AED 5 a meal
-
-- Room-mates and groups: same price per person
-
-- Sundays: Add-on: AED 30 + VAT (lunch) or AED 50 + VAT (lunch and dinner) a month
-
-- Delivery: Included — no delivery charge, all across Dubai
-
-Estimate for 60 meals: AED 357 (2 meals a day, Monday to Saturday, plus the Sunday lunch-and-dinner add-on).
-
-## Side by side
-
-- Cook every meal: about AED 540 + 30–60 hours of your time
-
-- Cafeteria: about AED 600–720 (more with delivery apps)
-
-- Tayb mess plan: AED 357, delivered, no cooking
-
-These are estimates from the sources below. Your numbers will be different — put them in our budget calculator (https://taybmeals.com/dubai-budget-calculator.html).
-
-## So which is best?
-
-- Cook if you have a proper kitchen, enjoy cooking, have time after work and shop at the cheapest stores. Sharing cooking with room-mates makes it cheaper still.
-
-- Eat out if you only need one meal now and then, or your work gives you meals.
-
-- Choose a mess plan if you work long hours, share a bed space with a small kitchen, or keep ordering food when tired. You know your food cost on salary day, and the rest of the month is planned.
-
-Many people mix: a mess plan for lunch and dinner, and a simple home breakfast. That is often the cheapest and calmest choice.
-
-## Five ways to cut your food bill this month
-
-- Check the Ministry of Economy price platform (https://www.moet.gov.ae/en/web/guest/essential-goods-prices-platform) before a big shop.
-
-- Buy rice, oil and dal in bigger packs and split them with room-mates.
-
-- Delete one food delivery app for a month.
-
-- Pay for food once a month, on salary day.
-
-- Eat together. One shared meal plan for the flat ends “my food, your food” and the wasted half-cooked curries. See how room-mates split costs fairly (https://taybmeals.com/blog-roommates-split-costs-dubai.html).
-
-## Questions
-
-Q: Is it cheaper to cook or eat out in Dubai?
-
-Cooking is usually cheapest: about AED 800 a month for one person (Business Today, 2026), or about AED 9 a meal for 3 meals a day. Budget cafeteria meals cost about AED 7–12 each (Khaleej Times, 2023), so 2 meals a day for a month is about AED 600–720.
-
-Q: How much does a monthly mess cost in Dubai?
-
-Tayb Meals costs AED 170 + VAT a month for 1 meal a day, AED 290 + VAT for 2 meals and AED 390 + VAT for 3 meals, Monday to Saturday, with delivery included. That is about AED 5–6.87 a meal. A Sunday add-on is AED 30 + VAT (lunch) or AED 50 + VAT (lunch and dinner) a month.
-
-## Food sorted for the month
-
-Tayb Meals delivers homestyle halal Kerala, Tamil Nadu / South Indian and North Indian meals across Dubai, Monday to Saturday. 300+ dishes, menu changes weekly. Room-mates at one address: see the bachelor & room-mate plans (https://taybmeals.com/monthly-mess-for-bachelors-dubai.html).
-
-Register Now (https://taybmeals.com/register-new)   Ask on WhatsApp (https://wa.me/971582871967)
-
-## Sources
-
-- Business Today (7 Mar 2026). Cost breakdown for a 3,000 AED salary (https://www.businesstoday.in/latest/trends/story/dubai-dream-vs-reality-ca-warns-3000-aed-rs74000-salary-can-become-a-debt-trap-for-indians-519603-2026-03-07)
-
-- Gulf News (Nov 2026). Save on groceries in UAE: November prices (https://gulfnews.com/business/retail/save-on-groceries-in-uae-where-to-find-lower-prices-for-november-shopping-1.500736201)
-
-- Gulf News (Oct 2026). UAE grocery prices: rice, eggs and oil (https://gulfnews.com/business/retail/uae-grocery-prices-where-to-find-lower-costs-for-rice-eggs-and-oil-this-october-1.500718672)
-
-- Khaleej Times (17 Sep 2026). Average and lowest prices of essential goods for August (https://www.khaleejtimes.com/business/average-and-lowest-prices-of-essential-goods-in-uae-revealed-for-august)
-
-- Khaleej Times (2023). Where do delivery riders eat? (https://www.khaleejtimes.com/lifestyle/dubais-hidden-gems-delivery-riders-reveal-pocket-friendly-eating-joints)
-
-← More from the Tayb Meals blog (https://taybmeals.com/blog.html) · How to live affordably in Dubai (https://taybmeals.com/save-money-in-dubai.html)
-
----
-
-Source: https://taybmeals.com/blog-is-3000-aed-salary-enough-dubai.html
-Title: Is AED 3,000 Enough to Live in Dubai? A Real 2026 Budget | Tayb Meals
-
-Blog · Save money
-
-# Is AED 3,000 enough to live in Dubai?
-
-Many job offers for drivers, shop staff, cooks, helpers and office assistants are around AED 2,000–3,500 a month. Before you say yes, do the maths. The honest answer: AED 3,000 can work for one person — but only with a plan.
-
-Tayb Meals · 5 December 2026 · Save money in Dubai guide (https://taybmeals.com/save-money-in-dubai.html)
-
-## Key facts (December 2026)
-
-- AED 3,000 a month can work for one person sharing a bed space, with a plan.
-
-- Example budget: bed space 900, food 357, metro pass 230, phone 79, personal 250, send home 700, save 484.
-
-- A 2026 warning: without planning, an AED 3,000 salary can become a debt trap (Business Today).
-
-## First, ask the employer these questions
-
-The salary number alone tells you little. The same AED 3,000 is a good offer with company accommodation and a poor one without. Ask:
-
-- Is accommodation provided, or an allowance? How much?
-
-- Is transport provided to the work site?
-
-- Are meals or a food allowance included?
-
-- Is the salary basic only, or with allowances? When is it paid each month?
-
-- Who pays for the visa, medical and Emirates ID?
-
-## A warning worth hearing
-
-In March 2026, a chartered accountant’s post went viral in India warning that an AED 3,000 salary can become a “debt trap” (Business Today). His numbers: bed space AED 1,200–1,500, a transport pass around AED 350, groceries and home cooking about AED 800, phone and laundry about AED 200. Total: about AED 3,000 — nothing left to send home.
-
-He is right that it is tight. But each of those costs can be lower with careful choices. Here is how.
-
-## A realistic AED 3,000 budget
-
-- Bed space: AED 900 — shared room in an older area near the metro. Some 2026 ads in Karama start around AED 650–800.
-
-- Food: AED 357 — monthly mess, 2 meals a day including Sundays (Tayb: AED 290 + VAT + AED 50 Sunday add-on). Delivery included.
-
-- Transport: AED 230 — RTA 30-day pass, 2 zones (AED 140 for 1 zone, AED 350 for all zones).
-
-- Phone: AED 79 — a basic monthly plan.
-
-- Personal & laundry: AED 250
-
-- Send home: AED 700
-
-- Savings: AED 484 (about 16%)
-
-Total: AED 3,000. It is tight, but it works — and AED 484 a month builds a small emergency fund within a year.
-
-## Where the money usually leaks
-
-- Rent far from the metro. A cheaper room 40 minutes from a station can cost more after taxis.
-
-- Food ordered when tired. Three delivery orders a week at AED 25 each is AED 300 a month.
-
-- Phone plans with too much data. Use Wi-Fi at home.
-
-- Cash loans and credit cards for daily spending. Interest eats the next salary.
-
-- Saying yes to every collection. Birthday parties, trips and treats add up. Set a monthly limit and stick to it.
-
-## How to make AED 3,000 feel bigger
-
-- Fix your big three first: rent, food and transport. Get these right and the rest is easy.
-
-- Pay food for the month on salary day. With a mess plan, food is sorted before you can spend the money elsewhere.
-
-- Share with room-mates. Same price for everyone, also for groups — no bulk discounts. See how to split costs fairly (https://taybmeals.com/blog-roommates-split-costs-dubai.html).
-
-- Save first, spend later. Move savings out on salary day, even AED 100.
-
-- Check grocery prices on the Ministry of Economy’s Essential Goods Prices Platform (https://www.moet.gov.ae/en/web/guest/essential-goods-prices-platform) if you cook.
-
-## What about AED 2,000 or AED 5,000?
-
-At AED 2,000, you need a cheaper bed space (around AED 700) and a 1-zone metro pass, and savings will be small. At AED 5,000, you can afford a shared room, 3 meals a day and save around 20%. See the sample budgets in our full guide (https://taybmeals.com/save-money-in-dubai.html), or put your own numbers into the budget calculator (https://taybmeals.com/dubai-budget-calculator.html).
-
-## Questions
-
-Q: Can I live in Dubai on AED 3,000 a month?
-
-Yes, as a single person sharing a bed space, if you plan carefully. A tight budget is about AED 900 for a bed space, AED 357 for food (a monthly mess plan), AED 230 for a metro pass and AED 79 for a phone plan, which leaves room to send money home and save a little. If your employer gives accommodation or transport, it is much easier.
-
-Q: Is AED 3,000 enough for a family in Dubai?
-
-Usually not. AED 3,000 is realistic for one person sharing accommodation. A family needs a separate room or flat, which costs much more.
-
-## One less thing to worry about
-
-Tayb Meals delivers homestyle halal Kerala, Tamil Nadu / South Indian and North Indian meals across Dubai, Monday to Saturday: AED 170 + VAT (1 meal a day), AED 290 + VAT (2 meals) or AED 390 + VAT (3 meals). Delivery included — no delivery charge. Flexible plans. Cancel anytime — unused meals refunded at your plan end date.
-
-Register Now (https://taybmeals.com/register-new)   Ask on WhatsApp (https://wa.me/971582871967)
-
-## Sources
-
-- Business Today (7 Mar 2026). ‘Dubai Dream vs reality’: CA warns 3,000 AED salary can become a debt trap (https://www.businesstoday.in/latest/trends/story/dubai-dream-vs-reality-ca-warns-3000-aed-rs74000-salary-can-become-a-debt-trap-for-indians-519603-2026-03-07)
-
-- RTA. nol fares (https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en)
-
-- Khaleej Times (29 Sep 2026). How to plan your budget on under Dh10,000 (https://www.khaleejtimes.com/business/earning-under-dh10000-a-month-in-uae-heres-how-to-plan-your-budget)
-
-- Virgin Mobile UAE. Monthly plans (https://www.virginmobile.ae/monthly-plans)
-
-General information, not financial advice. Prices change; check before you decide.
-
-← More from the Tayb Meals blog (https://taybmeals.com/blog.html) · How to live affordably in Dubai (https://taybmeals.com/save-money-in-dubai.html)
-
----
-
-Source: https://taybmeals.com/blog-first-month-dubai-budget-checklist.html
-Title: Your First Month in Dubai: A Budget Checklist for New Arrivals | Tayb Meals
-
-Blog · New in Dubai
-
-# Your first month in Dubai: a budget checklist.
-
-The first month is the most expensive. You pay deposits, buy a SIM and a nol card, and wait for your first salary, which may come only after a full month of work. This checklist helps you land well and stay out of debt.
-
-Tayb Meals · 5 December 2026 · Save money in Dubai guide (https://taybmeals.com/save-money-in-dubai.html)
-
-## Key facts (December 2026)
-
-- Bring one month of costs for your first month: often AED 2,000–3,000 for one person in a bed space.
-
-- Week 1: Silver nol card (single trips AED 3 / 5 / 7.50), a basic SIM (from about AED 79 a month), and a food plan.
-
-- Never pay a room deposit before seeing the room; get receipts for every payment.
-
-## Before you fly
-
-- Ask your employer about accommodation, transport, meals, salary date and who pays for the visa, medical and Emirates ID.
-
-- Bring a cushion of one month’s costs. For one person in a bed space, plan for AED 2,000–3,000.
-
-- Talk to someone already living there. A friend or relative in Dubai can tell you which area is close to your work and where bed spaces are fair.
-
-## Week 1: the basics
-
-- Nol card. Buy a Silver nol card at any metro station. Single trips cost AED 3 (1 zone), AED 5 (2 zones) or AED 7.50 (more zones). Register it with your details so you can buy a 30-day pass later (AED 140, 230 or 350) (RTA).
-
-- SIM card. Pick a basic monthly plan. No-contract plans start from about AED 79 (Virgin Mobile UAE). Don’t sign a long contract yet.
-
-- Food. Decide on day one how you will eat. Without a plan, it is easy to pay for cafeterias and delivery every day and lose track. A monthly mess plan from AED 170 + VAT, with delivery included, sorts this from the start.
-
-- Learn your route to work by metro and bus. A metro-to-bus change within 30 minutes counts as one journey.
-
-## Week 2: your room
-
-- See the room before paying. Never send a deposit for a room you have not seen.
-
-- Ask what’s included: DEWA (electricity and water), Wi-Fi, cleaning, washing machine.
-
-- Get a receipt for the deposit and every rent payment.
-
-- Agree house rules with room-mates: cooking times, cleaning, guests, cost-sharing. See how room-mates split costs fairly (https://taybmeals.com/blog-roommates-split-costs-dubai.html).
-
-## Week 3: groceries and money
-
-- Compare grocery prices on the Ministry of Economy’s Essential Goods Prices Platform (https://www.moet.gov.ae/en/web/guest/essential-goods-prices-platform). The gap is big: 30 eggs averaged about AED 23 in August 2026, but were listed as low as AED 14.55 in November.
-
-- Open a bank account once your Emirates ID is ready, so your salary can be paid in.
-
-- Compare money transfer rates before sending money home. Exchange houses and apps differ in rate and fee; check the final amount your family receives.
-
-## Week 4: your first salary plan
-
-Before the salary arrives, write down how you will split it. A common guide is rent about 30%, food about 20%, and savings at least 15% (Khaleej Times, Sep 2026). On a small salary, start with saving 5–10%. Our budget calculator (https://taybmeals.com/dubai-budget-calculator.html) does the maths for you.
-
-- Pay rent, food, transport pass and phone first.
-
-- Send money home — an amount you decided in advance.
-
-- Move savings out the same day.
-
-- Live on what is left.
-
-## Five first-month mistakes
-
-- Taking a cash loan or credit card before your first salary.
-
-- Signing a 12- or 24-month phone contract in week one.
-
-- Choosing a room only on price, far from the metro.
-
-- Ordering food every day because you haven’t sorted meals.
-
-- Sending home more than you can afford in the first month, then borrowing.
-
-## You are not alone
-
-The first weeks in a new city can feel lonely. Eat with your room-mates, say yes to a team lunch, and call home while you eat. Food is better when it’s shared — read how to make friends in Dubai (https://taybmeals.com/blog-make-friends-dubai.html).
-
-## Questions
-
-Q: How much money should I bring for my first month in Dubai?
-
-Plan for at least one month of costs before your first salary: a bed space deposit and rent, a nol card and transport, a SIM, and food. For one person sharing a bed space that is often AED 2,000–3,000. Your first salary may come only after a full month of work.
-
-Q: What should I buy first when I arrive in Dubai?
-
-A nol card for the metro and bus, a local SIM, and a food plan or basic groceries. Leave bigger purchases until you know your monthly costs.
-
-## Homestyle food from day one
-
-Tayb Meals delivers homestyle halal Kerala, Tamil Nadu / South Indian and North Indian meals all across Dubai, Monday to Saturday. AED 170 + VAT (1 meal a day), AED 290 + VAT (2 meals) or AED 390 + VAT (3 meals). Delivery included — no delivery charge. Flexible plans. Cancel anytime.
-
-Register Now (https://taybmeals.com/register-new)   Ask on WhatsApp (https://wa.me/971582871967)
-
-## Sources
-
-- RTA. nol fares (https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en)
-
-- Virgin Mobile UAE. Monthly plans (https://www.virginmobile.ae/monthly-plans)
-
-- Khaleej Times (29 Sep 2026). How to plan your budget on under Dh10,000 (https://www.khaleejtimes.com/business/earning-under-dh10000-a-month-in-uae-heres-how-to-plan-your-budget)
-
-- Khaleej Times (17 Sep 2026). Average and lowest prices of essential goods for August (https://www.khaleejtimes.com/business/average-and-lowest-prices-of-essential-goods-in-uae-revealed-for-august)
-
-- Gulf News (Nov 2026). Save on groceries in UAE: November prices (https://gulfnews.com/business/retail/save-on-groceries-in-uae-where-to-find-lower-prices-for-november-shopping-1.500736201)
-
-General information, not financial advice.
-
-← More from the Tayb Meals blog (https://taybmeals.com/blog.html) · How to live affordably in Dubai (https://taybmeals.com/save-money-in-dubai.html)
-
----
-
-Source: https://taybmeals.com/blog-roommates-split-costs-dubai.html
-Title: How Room-mates Split Costs Fairly in Dubai: Rent, DEWA, Wi-Fi and Food | Tayb Meals
-
-Blog · Room-mates & money
-
-# How room-mates split costs fairly in Dubai.
-
-Most flat fights are not about big things. They are about the DEWA bill, the Wi-Fi, the last of the rice and who cleaned last. A simple, fair system keeps the peace — and saves everyone money.
-
-Tayb Meals · 5 December 2026 · Save money in Dubai guide (https://taybmeals.com/save-money-in-dubai.html)
-
-## Key facts
-
-- Split rent by space, DEWA and internet equally, and settle on salary day.
-
-- Post every bill in the flat group and keep one shared record.
-
-- Meal price at Tayb Meals: same price for everyone — AED 170 + VAT (1 meal a day), AED 290 + VAT (2 meals) or AED 390 + VAT (3 meals) per person a month, delivery included.
-
-## Step 1: agree on day one
-
-When a new person moves in, sit together for ten minutes and agree the money rules. Write them in the flat WhatsApp group so nobody forgets. Cover:
-
-- Rent: who pays the landlord, and by which date
-
-- DEWA (electricity and water), internet and gas
-
-- Cleaning and shared items (soap, rubbish bags, drinking water)
-
-- Food: shared or separate
-
-- Guests and what happens when someone moves out
-
-## Step 2: pick a fair split
-
-- Rent: By space. A private room pays more than a bed in a shared room. Upper and lower beds are often priced differently too.
-
-- DEWA: Equal share, unless one room has its own AC running all day — then agree a small extra for that room.
-
-- Internet: Equal share. Everyone uses it.
-
-- Cleaning items: A small monthly kitty (for example AED 20–30 each) for soap, bags and water.
-
-- Food: Shared plan, or each person on their own. Mixing the two causes most fights.
-
-## Step 3: make it visible
-
-- Post a photo of every bill in the group.
-
-- Use one simple shared note or spreadsheet: who paid what, who owes what.
-
-- Settle up on the same day every month — salary day works best.
-
-- Keep receipts for the deposit and rent.
-
-## Food: the biggest saving in a shared flat
-
-When five people cook separately, you get five half-used bags of onions, five bottles of oil and arguments about whose food went missing. When everyone eats the same food, costs drop and the flat feels like a home.
-
-Two ways to share food:
-
-- Cook together. Buy rice, oil, dal and spices in bulk, split the bill, and rotate cooking and washing up. Check the Ministry of Economy’s Essential Goods Prices Platform (https://www.moet.gov.ae/en/web/guest/essential-goods-prices-platform) for the cheapest store before the big shop.
-
-- Share a mess plan. Everyone gets the same homestyle food, on time, and nobody has to cook after a long shift. Same price for everyone, also for groups — no bulk discounts. Only about AED 5 a meal on the 3 times plan, delivery included. Each person can still pick Kerala, Tamil, North Indian or global dishes.
-
-More on this: monthly mess for bachelors & room-mates (https://taybmeals.com/monthly-mess-for-bachelors-dubai.html).
-
-## Step 4: when someone moves out
-
-- Agree the notice period (for example two weeks) on day one.
-
-- Settle DEWA and internet up to the moving-out date.
-
-- Return deposits as agreed, with a quick check of the bed and locker.
-
-- Welcome the new person with a meal together.
-
-## Simple rules that keep the peace
-
-- Talk about money problems face to face, not in long WhatsApp messages.
-
-- If someone is short this month, agree a date to pay back — and write it down.
-
-- Rotate small jobs: rubbish, bathroom, kitchen.
-
-- Eat together at least once a week. It is cheaper, and it builds trust. Read from strangers to family over one table (https://taybmeals.com/blog-roommates-shared-table.html).
-
-## Questions
-
-Q: How should room-mates split DEWA in Dubai?
-
-Most flats split DEWA (electricity and water) equally. If one person has a private room with its own AC, agree a slightly higher share for that room. Write it down and share the bill photo in the flat group every month.
-
-Q: Is a group meal plan cheaper for room-mates?
-
-Yes. Same price for everyone, also for groups — no bulk discounts.
-
-## One plan for the whole flat
-
-Tayb Meals delivers homestyle halal Kerala, Tamil Nadu / South Indian and North Indian meals all across Dubai, Monday to Saturday. Same price for everyone, also for groups — no bulk discounts. Delivery included — no delivery charge. Flexible plans. Cancel anytime.
-
-Register Now (https://taybmeals.com/register-new)   Ask on WhatsApp (https://wa.me/971582871967)
-
-← More from the Tayb Meals blog (https://taybmeals.com/blog.html) · How to live affordably in Dubai (https://taybmeals.com/save-money-in-dubai.html)
+- How to live affordably in Dubai on a small salary: https://taybmeals.com/save-money-in-dubai.html
+- Dubai monthly budget calculator: https://taybmeals.com/dubai-budget-calculator.html
+- Cooking vs eating out vs monthly mess: https://taybmeals.com/blog-food-cost-dubai-cooking-vs-eating-out-vs-mess.html
+- Is AED 3,000 enough to live in Dubai: https://taybmeals.com/blog-is-3000-aed-salary-enough-dubai.html
+- Your first month in Dubai, a budget checklist: https://taybmeals.com/blog-first-month-dubai-budget-checklist.html
+- How room-mates can split costs: https://taybmeals.com/blog-roommates-split-costs-dubai.html
 
 ---
 
@@ -1484,7 +244,7 @@ Most of these studies show a link between eating together and well-being, not a 
 
  Same price for everyone, also for groups — no bulk discounts. Ask us on WhatsApp.
 
-Register Now (https://taybmeals.com/register-new)   Ask on WhatsApp (https://wa.me/971582871967)
+Register free (https://taybmeals.com/join)   Ask on WhatsApp (https://wa.me/971582871967)
 
 ## Read more on our blog
 
