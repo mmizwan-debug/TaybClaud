@@ -190,7 +190,7 @@ textarea{min-height:84px;resize:vertical}
    Registration pause: REG_OPEN = false shows "open soon"; ?preview=1 shows the form (owner tests). */
 var REG_OPEN = false;
 var API = 'https://europe-west1-tayb-app.cloudfunctions.net/webreg';
-var KITCHEN = 'Meals Waala';
+var KITCHEN = 'our partner kitchen'; /* kitchen brand names are never shown to clients */
 var COVERED = {'al-qusais':'Al Qusais','al-qusais-industrial':'Al Qusais Industrial Area','al-nahda':'Al Nahda 1 & 2','al-khail-gate':'Al Khail Gate','karama':'Karama','international-city':'International City','al-qiyadha':'Al Qiyadha','al-ittihad':'Union (Al Ittihad)','al-rigga':'Al Rigga','al-muteena':'Al Muteena','al-muraqqabat':'Al Muraqqabat','al-mankhool':'Al Mankhool','bur-dubai':'Bur Dubai','dafza':'DAFZA (Airport Freezone)','sheikh-colony':'Sheikh Colony','deira':'Deira','al-warqa':'Al Warqa 1 & 2','warsan':'Warsan','muhaisnah':'Muhaisnah','sonapur':'Sonapur','al-barsha':'Al Barsha','dip':'DIP (Dubai Investments Park)','jebel-ali':'Jebel Ali'};
 var OTHER = {'academic-city':'Academic City','al-barari':'Al Barari','al-furjan':'Al Furjan','al-garhoud':'Al Garhoud','al-jaddaf':'Al Jaddaf','al-khawaneej':'Al Khawaneej','al-quoz':'Al Quoz','al-rashidiya':'Al Rashidiya','arjan':'Arjan','barsha-heights':'Barsha Heights (TECOM)','business-bay':'Business Bay','dic':'Dubai Industrial City (DIC)','difc':'DIFC / Downtown','discovery-gardens':'Discovery Gardens','dubai-healthcare-city':'Dubai Healthcare City','dubai-internet-city':'Dubai Internet City','dubai-marina':'Dubai Marina','impz':'Dubai Production City (IMPZ)','dubai-south':'Dubai South','sports-city':'Dubai Sports City','studio-city':'Dubai Studio City','dubailand':'Dubailand','hor-al-anz':'Hor Al Anz','jlt':'JLT','jumeirah':'Jumeirah','jvc':'JVC','mirdif':'Mirdif','mizhar':'Mizhar','motor-city':'Motor City','nad-al-sheba':'Nad Al Sheba','oud-metha':'Oud Metha','ras-al-khor':'Ras Al Khor','satwa':'Satwa','silicon-oasis':'Silicon Oasis','world-trade-centre':'World Trade Centre','other':'Another area in Dubai'};
 var PRICES = {std:{1:250,2:350,3:450}, ni:{1:200,2:300,3:350}}, HALF_EXTRA = 25;
@@ -264,7 +264,7 @@ function render(){
       (errors.area?'<div class="err">'+esc(errors.area)+'</div>':'')+'</div>';
   }
   if(st===1){
-    h='<div class="step"><div class="eyebrow">Step 2 of 5</div><h2>Choose your plan</h2><p class="lead"><span class="kchip">✓ We deliver to '+esc(areaLabel())+'</span><br>Your meals are cooked by our partner kitchen <b>'+KITCHEN+'</b>.</p>'+
+    h='<div class="step"><div class="eyebrow">Step 2 of 5</div><h2>Choose your plan</h2><p class="lead"><span class="kchip">✓ We deliver to '+esc(areaLabel())+'</span><br>Your meals are cooked fresh by our partner kitchen.</p>'+
       '<div class="card"><h3>Food</h3>'+chips('cuisine',['Kerala','South Indian','North Indian'],s.cuisine)+(errors.cuisine?'<div class="err">'+errors.cuisine+'</div>':'')+'</div>'+
       '<div class="card"><h3>Meals</h3><div class="hint">Breakfast and lunch come together before 7:30 AM. Dinner comes before 8 PM. No dinner on Sundays.</div><div class="tiles" data-g="meals">'+
         [['Breakfast','🍳'],['Lunch','🍛'],['Dinner','🍲']].map(function(t){ return '<div class="tile'+(s.meals.indexOf(t[0])>=0?' on':'')+'" data-v="'+t[0]+'" role="button" tabindex="0"><div class="ic">'+t[1]+'</div><div class="t">'+t[0]+'</div></div>'; }).join('')+'</div>'+(errors.meals?'<div class="err">'+errors.meals+'</div>':'')+'</div>'+
@@ -284,17 +284,17 @@ function render(){
       field('building','Building name',true,'text','e.g. Al Nahda Tower')+'<div class="row2"><div>'+field('room','Flat / room number',true,'text','e.g. 504')+'</div><div>'+field('access','Building access code',false,'text','if any')+'</div></div>'+
       field('landmark','Nearest landmark',false,'text','e.g. near Nahda metro')+'<label class="f">Map location</label>'+mapTools()+
       '<label class="f" for="note">Anything we should know?</label><textarea id="note" data-k="note" placeholder="Optional">'+esc(s.note)+'</textarea>'+
-      field('email','Email',false,'email','Optional')+'</div>'+
+      field('email','Email',true,'email','you@example.com')+'</div>'+
       '<div class="card"><h3>How will you pay the kitchen?</h3><div class="hint">You pay nothing here. The kitchen calls you to confirm and take full payment in advance, before 6 PM on the day before your start.</div>'+chips('pay',[['Bank transfer','Bank transfer'],['Cash','Cash'],['Card link','Card link (+3%)']],s.pay)+(errors.pay?'<div class="err">'+errors.pay+'</div>':'')+'</div></div>';
   }
   if(st===4){
-    var rows=[['Area',areaLabel()],['Kitchen',KITCHEN],['Plan',s.cuisine+' · '+s.meals.join(' + ')],['Length',s.days+' days'],['Food',s.food+(s.rice?' · '+s.rice+' rice':'')],['Start',niceDate(s.start)],['Name',s.name],['Mobile',s.phone],['Address',s.building+', '+s.room+(s.landmark?', near '+s.landmark:'')],['Pay by',s.pay]];
+    var rows=[['Area',areaLabel()],['Plan',s.cuisine+' · '+s.meals.join(' + ')],['Length',s.days+' days'],['Food',s.food+(s.rice?' · '+s.rice+' rice':'')],['Start',niceDate(s.start)],['Name',s.name],['Mobile',s.phone],['Email',s.email],['Address',s.building+', '+s.room+(s.landmark?', near '+s.landmark:'')],['Pay by',s.pay]];
     h='<div class="step"><div class="eyebrow">Step 5 of 5</div><h2>Check and submit</h2><div class="card sum">'+rows.map(function(r){ return '<div class="r"><span>'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></div>'; }).join('')+
       '<div class="fee" style="margin:12px 0 0"><div><small>Plan fee</small><br><b>AED '+fee()+'</b></div><small>VAT included</small></div></div>'+
-      '<div class="card"><h3>'+KITCHEN+' terms</h3><ul class="terms" style="margin:6px 0 0 18px;padding:0;font-size:14px">'+
+      '<div class="card"><h3>Plan terms</h3><ul class="terms" style="margin:6px 0 0 18px;padding:0;font-size:14px">'+
         '<li>Full payment in advance, before 6 PM on the day before your start.</li><li>Breakfast and lunch every day before 7:30 AM. Dinner Monday to Saturday before 8 PM. No dinner on Sundays.</li><li>Hold for at least 4 days at a time, for example when you travel.</li><li>Cancelling costs AED 50, and the days used are charged. The balance is refunded within 20 working days.</li><li>Card payments have a 3% charge.</li></ul>'+
       '<label style="display:flex;gap:10px;align-items:flex-start;margin-top:12px;cursor:pointer"><input type="checkbox" id="terms" '+(s.terms?'checked':'')+' style="width:20px;height:20px;margin-top:2px"><span>I agree to these terms.</span></label>'+(errors.terms?'<div class="err">'+errors.terms+'</div>':'')+'</div>'+
-      '<div class="info">After you submit, we check delivery to your building. Then '+KITCHEN+' calls you to confirm and take payment.</div></div>';
+      '<div class="info">After you submit, we check delivery to your building. Then our partner kitchen calls you to confirm and take payment.</div></div>';
   }
   $('app').innerHTML=h;
   $('bar').style.width=((st+1)/STEPS.length*100)+'%';
@@ -314,7 +314,7 @@ function renderWait(){
 }
 function renderDone(){
   $('bar').style.width='100%'; $('back').style.display='none'; $('next').style.display='none';
-  $('app').innerHTML='<div class="step"><h2>Thank you, '+esc(String(s.name).split(' ')[0])+' ✅</h2><p class="lead">We\'ve got your registration. We\'ll check delivery to your building, and then '+KITCHEN+' will call you on '+esc(s.phone)+' to confirm and take payment.</p>'+
+  $('app').innerHTML='<div class="step"><h2>Thank you, '+esc(String(s.name).split(' ')[0])+' ✅</h2><p class="lead">We\'ve got your registration. We\'ll check delivery to your building, and then our partner kitchen will call you on '+esc(s.phone)+' to confirm and take payment.</p>'+
     '<div class="card sum"><div class="r"><span>Plan</span><span>'+esc(s.cuisine+' · '+s.meals.join(' + '))+'</span></div><div class="r"><span>Start</span><span>'+esc(niceDate(s.start))+'</span></div><div class="r"><span>Fee</span><span>AED '+esc(s.done.fee)+'</span></div></div>'+
     '<a class="btn wa" href="https://wa.me/971582871967?text='+encodeURIComponent('Hi Tayb Meals, I have submitted my registration.')+'">Questions? Chat with us on WhatsApp</a></div>';
 }
@@ -331,7 +331,7 @@ function check(st){
   errors={};
   if(st===1){ if(!s.cuisine) errors.cuisine='Pick your food.'; if(!n()) errors.meals='Pick at least one meal.'; }
   if(st===2){ if(s.cuisine!=='North Indian' && !s.rice) errors.rice='Pick your rice.'; if(!s.start||s.start<minStart()) errors.start='Pick a day from '+niceDate(minStart())+'.'; }
-  if(st===3){ if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!String(s.building).trim()) errors.building='Please type your building name.'; if(!String(s.room).trim()) errors.room='Please type your flat or room number.'; if(!s.pay) errors.pay='Pick how you will pay.'; }
+  if(st===3){ if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!String(s.building).trim()) errors.building='Please type your building name.'; if(!String(s.room).trim()) errors.room='Please type your flat or room number.'; if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.email).trim())) errors.email='Please type a valid email.'; if(!s.pay) errors.pay='Pick how you will pay.'; }
   if(st===4){ if(!s.terms) errors.terms='Please agree to the terms.'; }
   return !Object.keys(errors).length;
 }

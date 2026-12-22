@@ -9,6 +9,10 @@
       "destination": "/register-new.html"
     },
     {
+      "source": "/register-mealato",
+      "destination": "/register-mealato.html"
+    },
+    {
       "source": "/whatsapp",
       "destination": "/whatsapp.html"
     },
