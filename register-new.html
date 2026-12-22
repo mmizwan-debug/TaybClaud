@@ -348,11 +348,14 @@ function renderWait(){
     '<label class="f">Food you like</label>'+chips('cuisine',['Kerala','South Indian','North Indian'],s.cuisine)+'</div></div>';
   bind();
 }
+function waDone(){ var ref=String((s.done&&s.done.id)||'').slice(0,8).toUpperCase(); return 'https://wa.me/971582871967?text='+encodeURIComponent('Hi, I have submitted my registration'+(ref?' (Ref '+ref+')':'')); }
 function renderDone(){
   $('bar').style.width='100%'; $('back').style.display='none'; $('next').style.display='none';
-  $('app').innerHTML='<div class="step"><h2>Thank you, '+esc(String(s.name).split(' ')[0])+' ✅</h2><p class="lead">We\'ve got your registration. We\'ll check delivery to your building, and then our partner kitchen will call you on '+esc(s.phone)+' to confirm and take payment.</p>'+
-    '<div class="card sum"><div class="r"><span>Plan</span><span>'+esc(s.cuisine+' · '+s.meals.join(' + '))+'</span></div><div class="r"><span>Start</span><span>'+esc(niceDate(s.start))+'</span></div><div class="r"><span>Fee</span><span>AED '+esc(s.done.fee)+'</span></div></div>'+
-    '<a class="btn wa" href="https://wa.me/971582871967?text='+encodeURIComponent('Hi Tayb Meals, I have submitted my registration.')+'">Questions? Chat with us on WhatsApp</a></div>';
+  $('app').innerHTML='<div class="step"><h2>Thank you, '+esc(String(s.name).split(' ')[0])+' ✅</h2><p class="lead">We\'ve got your registration. One last step: send us the WhatsApp message below, so we can tell you about delivery to your building.</p>'+
+    '<a class="btn wa" style="display:block;text-align:center;font-size:17px;padding:16px" href="'+waDone()+'">Send on WhatsApp</a>'+
+    '<div class="hint" style="margin:8px 0 16px;text-align:center">WhatsApp opens with the message ready. Please tap Send there.</div>'+
+    '<div class="card sum"><div class="r"><span>Plan</span><span>'+esc(s.cuisine+' · '+s.meals.join(' + '))+'</span></div><div class="r"><span>Length</span><span>'+esc(s.days)+' days</span></div><div class="r"><span>Start</span><span>'+esc(niceDate(s.start))+'</span></div><div class="r"><span>Fee</span><span>AED '+esc(s.done.fee)+'</span></div></div>'+
+    '<p class="hint">We check delivery to your building first. Then our partner kitchen calls you on '+esc(s.phone)+' to confirm and take payment.</p></div>';
 }
 function bind(){
   document.querySelectorAll('[data-area]').forEach(function(b){ b.onclick=function(){ s.area=b.getAttribute('data-area'); delete errors.area; persist(); if(!check(0)){ render(); var e=document.querySelector('.err'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); return; } track('form_choice',{area:s.area,covered:covered()}); if(covered()){ s.wait=false; go(1); } else { s.wait=true; track('waitlist_view',{area:s.area}); render(); window.scrollTo(0,0); } }; });
@@ -397,6 +400,7 @@ $('next').onclick=function(){
     track('generate_lead',{currency:'AED',value:v});
     track('conversion',{send_to:'AW-18529136473/1Q2sCKPv66QdENnesINF',value:v,currency:'AED',transaction_id:j.id}); // Google Ads "Submit lead form"
     render(); window.scrollTo(0,0);
+    setTimeout(function(){ try{ track('wa_open_after_submit',{}); location.href=waDone(); }catch(e){} }, 1500);
   }).catch(function(){ busy(false); alert2('No connection. Please try again.'); });
 };
 /* pause until REG_OPEN, owner preview with ?preview=1 */
