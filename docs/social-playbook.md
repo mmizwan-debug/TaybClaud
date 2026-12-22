@@ -127,6 +127,8 @@ for the owner, at most one reminder a week. Never Delete. Log each one in Learni
 - 21 Dec 2026: "Do u deliver in Barsha? Pls send menu and cost" (DM) - area comes first, then menu and price: hook "Do you deliver to Barsha? Yes." and name one area per reel.
 
 ## STRICT RULES (from the owner — never break)
+- **PINNED FACEBOOK COMMENT (owner, 22 Dec 2026 - overrides the task prompt and older lines): NO links in it (no WhatsApp, no menu link),
+  so people comment instead of tapping away. Text: "Comment MENU and we'll DM you this week's menu 👇". Add it after the post goes live.**
 - **NEW PRICE (owner, 22 Dec 2026 - overrides every older price line below): show ONLY the 3 times plan: "AED 450 for 30 days, VAT
   included" (write "AED 450 incl. VAT", "3 times plan · 30 days"). Don't show the 1 time / 2 times plans or 170/290/390 in any new
   post, end card, voiceover or caption. Don't name days (no "Mon-Sat" / Sunday add-on): say "30 days". New end card:
