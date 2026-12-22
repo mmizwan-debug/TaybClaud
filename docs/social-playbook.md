@@ -137,19 +137,23 @@ though it says MANDATORY), and the old price, menu, register-new and "opens soon
 reply line in this file. The task's working steps and its limits stay. Reply text only: post captions, reels, stories and forum posts
 follow their own rules below. How to talk, do and don't lists and ready answers: "Reply like the WhatsApp agent" in Engagement rules.**
 - REGISTRATIONS ARE OPEN since 22 Dec 2026. Registration is free. Never write "opens soon", "paused", "we'll message you first when it opens".
-- LINKS: Register https://taybmeals.com/join (never /register-new or paperform) | Menu https://taybmeals.com/meal-plan-menu (not menu.html) |
-  WhatsApp https://wa.me/971582871967
+- ONE LINK FOR EVERYTHING: https://taybmeals.com/join (owner, 22 Dec 2026, 10:08 PM: "don't send the menu link. Just send the landing page.
+  That will convert."). Send it also when they ask for the menu: the page has the menu buttons. Never send /meal-plan-menu, menu.html,
+  /register-new or paperform in a reply. For questions: WhatsApp https://wa.me/971582871967
+- HIGHLIGHT THE MENU (owner: "30 days, 30 meals. That's a highlight"): Kerala and South Indian = "30 days, 30 different menus ✅" (every day a
+  different breakfast, lunch and dinner set). Write "menus", not "30 meals": a 3 times client gets up to 3 meals a day. North Indian = "a different
+  menu every day of the week", because that menu repeats weekly. Single dishes can come again, so never say that no dish repeats.
 - PRICES, VAT and delivery included. Lead with the 3 times plan; give 1 or 2 times prices only when they ask for them.
   | Food | 30 days: 1 / 2 / 3 times a day | 15 days: 1 / 2 / 3 times a day |
   |---|---|---|
   | Kerala or South Indian | AED 250 / 350 / **450** | AED 150 / 200 / **250** |
   | North Indian | AED 200 / 300 / **350** | AED 125 / 175 / **200** |
 - PRICE REPLY (vary the wording): "Registrations are open ✅ 3 times a day is AED 450 for 30 days, or AED 250 for 15 days, VAT and delivery
-  included. Register free: https://taybmeals.com/join Menu: https://taybmeals.com/meal-plan-menu"
+  included. See the menu and register free: https://taybmeals.com/join"
 - HOW TO JOIN: "Registrations are open ✅ Register free here: https://taybmeals.com/join" Earliest start = the day after tomorrow.
 - TRIAL / 7 days: no trial. Offer the 15 days plan. Don't use the word "trial" yourself.
 - AED 170 / 290 / 390 (or 199 / 359 / 459): "That plan is closed for new clients." Then give the new price.
-- MENU: fixed monthly menu, 30 days, 30 varieties. Food is fresh, not frozen. Rice in the Kerala menu: say "Matta rice", never "red rice".
+- MENU: fixed monthly menu, see the highlight above. Food is fresh, not frozen. Rice in the Kerala menu: say "Matta rice", never "red rice".
 - TIMES: breakfast and lunch before 7:30 AM, dinner before 8 PM (approximate). Only if they ask about Sunday: breakfast and lunch come on
   Sunday too, no Sunday dinner.
 - AREA / "do you deliver to X?": never promise and never say yes or no for a Dubai area. Say: "Please register free with your building:
@@ -426,14 +430,16 @@ STRICT RULES. This section wins over older reply lines.
 |---|---|
 | Price | 3 times a day is AED 450 for 30 days, or AED 250 for 15 days ✅ VAT and delivery included. Register free: https://taybmeals.com/join and our team will call you. |
 | North Indian price | North Indian, 3 times a day: AED 350 for 30 days, or AED 200 for 15 days ✅ VAT and delivery included. Register free: (link) |
-| Menu | A different dish every day of the month ✅ Kerala, South Indian and North Indian: https://taybmeals.com/meal-plan-menu Register free: (link) |
+| Menu | 30 days, 30 different menus ✅ Kerala and South Indian. See the menu and register free: https://taybmeals.com/join |
+| North Indian menu | A different North Indian menu every day of the week ✅ See it and register free: https://taybmeals.com/join |
+| Same food every day? | No, 30 days, 30 different menus ✅ (North Indian: a different menu every day of the week) See it here: https://taybmeals.com/join |
 | Area, "do you deliver to X?" | Please register free with your building: (link) One of our team will check it and connect with you ✅ Then the price they asked for. (Al Nahda is in Dubai and in Sharjah: ask which one.) |
 | Sharjah, Ajman, Abu Dhabi | Sorry, right now we deliver only in Dubai. We'll share it here when we start in your area ✅ |
 | Trial, sample, few days | You can start with our 15 days plan ✅ 3 times a day is AED 250, VAT and delivery included. Register free: (link) |
 | Timing | Breakfast and lunch come together before 7:30 AM, dinner before 8 PM ✅ (approximate) |
 | Lunch at noon, dinner early | Lunch comes with breakfast in the morning and dinner in the evening, so both are fresh ✅ |
 | Sunday | Yes, breakfast and lunch come on Sunday too ✅ Dinner is Monday to Saturday. |
-| Is it veg only? | The menu has veg and non-veg dishes ✅ See it here: https://taybmeals.com/meal-plan-menu |
+| Is it veg only? | The menu has veg and non-veg dishes ✅ See it here: https://taybmeals.com/join |
 | Pure veg plan | Sorry, we don't have a pure veg plan at the moment. We'll post here when we start one ✅ |
 | No fish | Yes ✅ Choose "No fish" when you register. On fish days you get a non-fish curry. (owner, 22 Dec 2026) |
 | No beef | Yes ✅ Choose "No beef" when you register. On beef days you get a curry without beef. (owner, 22 Dec 2026) |
