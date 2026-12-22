@@ -61,6 +61,11 @@
       .jtrust{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:1.4rem;font-size:.9rem;font-weight:600}
       .jtrust span::before{content:"✓ ";color:var(--color-red,#E11936)}
       .jtiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+      .jreal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px;-webkit-overflow-scrolling:touch}
+      .jreal img{flex:0 0 auto;width:62%;max-width:240px;aspect-ratio:4/5;height:auto;object-fit:cover;border-radius:14px;scroll-snap-align:start;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+      @media(min-width:900px){.jreal img{width:220px}}
+      .j15{max-width:640px;margin:16px auto 0;background:#FFF1F3;border:2px solid var(--color-accent,#E11936);border-radius:14px;padding:14px 16px;text-align:center;font-size:1rem;line-height:1.45}
+      .j15 b{color:var(--color-accent,#E11936)}
       @media(min-width:900px){.jtiles{grid-template-columns:repeat(4,1fr);gap:18px}}
       .jt{position:relative;border-radius:18px;overflow:hidden;display:block;aspect-ratio:4/3.2;text-decoration:none}
       .jt img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
@@ -106,6 +111,12 @@
         <section class="bg-white"><div class="container">
             <div class="text-center mb-4"><h2>Choose <span class="text-accent">your food</span></h2><p>Tap to see this month's menu.</p></div>
             <div class="jtiles"><a class="jt" href="/meal-plan-menu"><img src="images/menu-mixed.jpg" alt="All meals from Tayb Meals: North and South Indian dishes" loading="lazy"><span>All meals</span></a><a class="jt" href="/meal-plan-menu"><img src="images/food/kerala-fish-meal-spread.jpg" alt="Kerala meals with fish curry and rice" loading="lazy"><span>Kerala</span></a><a class="jt" href="/meal-plan-menu?south"><img src="images/food/south-indian-dosa-idly-spread.jpg" alt="South Indian dosa, idly and sambar" loading="lazy"><span>South Indian</span></a><a class="jt" href="/meal-plan-menu?north"><img src="images/food/chappathi-chana-masala.jpg" alt="North Indian chappathi with chana masala" loading="lazy"><span>North Indian</span></a></div>
+        </div></section>
+
+        <section class="bg-offwhite"><div class="container">
+            <div class="text-center mb-4"><h2>Real food, <span class="text-accent">cooked fresh daily</span></h2><p>Real photos of the meals we deliver. Swipe to see more.</p></div>
+            <div class="jreal"><img src="images/real-meals/m01.webp" alt="Kerala meals on banana leaf with curries" loading="lazy" width="480" height="600"><img src="images/real-meals/m03.webp" alt="Kerala fish fry" loading="lazy" width="480" height="600"><img src="images/real-meals/m05.webp" alt="Kerala parotta with chicken fry" loading="lazy" width="480" height="600"><img src="images/real-meals/m02.webp" alt="Matta rice with dal curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m04.webp" alt="Beef fry and chicken stew" loading="lazy" width="480" height="600"><img src="images/real-meals/m07.webp" alt="Idiyappam with curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m06.webp" alt="Chapati with dal makhani" loading="lazy" width="480" height="600"><img src="images/real-meals/m08.webp" alt="Homestyle curries and fry" loading="lazy" width="480" height="600"><img src="images/real-meals/m10.webp" alt="Chicken biryani, packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m14.webp" alt="Idiyappam with chicken curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m12.webp" alt="Biryani cooking in the pot" loading="lazy" width="480" height="600"><img src="images/real-meals/m09.webp" alt="Chicken fry with rice, packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m15.webp" alt="Idiyappam with chicken curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m11.webp" alt="Chicken biryani boxes" loading="lazy" width="480" height="600"><img src="images/real-meals/m13.webp" alt="Fresh curry being packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m16.webp" alt="Fresh curries packed for delivery" loading="lazy" width="480" height="600"><img src="images/real-meals/m17.webp" alt="Curries ready for delivery" loading="lazy" width="480" height="600"><img src="images/real-meals/m18.webp" alt="Curries packed for delivery" loading="lazy" width="480" height="600"></div>
+            <div class="j15"><b>Not sure yet? Start with 15 days.</b><br>Every plan comes in 15 days for half the 30-day price + AED 25. The 3 times plan is <b>AED 250 for 15 days</b>, VAT included.</div>
         </div></section>
 
         <section id="pricing" class="bg-offwhite"><div class="container">
