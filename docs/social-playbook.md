@@ -127,6 +127,10 @@ for the owner, at most one reminder a week. Never Delete. Log each one in Learni
 - 21 Dec 2026: "Do u deliver in Barsha? Pls send menu and cost" (DM) - area comes first, then menu and price: hook "Do you deliver to Barsha? Yes." and name one area per reel.
 
 ## STRICT RULES (from the owner — never break)
+- **NEW PRICE (owner, 22 Dec 2026 - overrides every older price line below): show ONLY the 3 times plan: "AED 450 for 30 days, VAT
+  included" (write "AED 450 incl. VAT", "3 times plan · 30 days"). Don't show the 1 time / 2 times plans or 170/290/390 in any new
+  post, end card, voiceover or caption. Don't name days (no "Mon-Sat" / Sunday add-on): say "30 days". New end card:
+  Downloads\Tayb-Endcard-450.png. Owner also said (22 Dec): no bathroom jokes.**
 - **WEBSITE LINK = https://taybmeals.com/join (owner, 19 Dec 2026, permanent: "you can use this link everywhere").** In every new
   caption, comment, DM reply, story link, pinned comment, YouTube description, X and Threads post, use /join wherever this file
   or a task prompt says taybmeals.com or taybmeals.com/register-new. It overrides all older link lines below. The E-Menu link
@@ -858,7 +862,7 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
-- 22 Dec 2026 STUDIO (building Wed 23, WEEK 9 starts; waiting for the owner's OK): Tayb-W9-Wed-lunch-1 / -eve-1 / -night-1.mp4 + -story.jpg + captions in Downloads.
+- 22 Dec 2026 STUDIO (building Wed 23, WEEK 9 starts; waiting for the owner's OK): Tayb-W9-Wed-lunch-2 / -eve-2 / -night-2.mp4 + -story.jpg + captions-2 in Downloads (-1 files = old prices + bathroom hook, never post them). 12:30 hook changed to "Metro at 7:40. No time to cook."
   Used 23 Dec: pomelli 1221 (8) puttu balcony, (9), (10) fridge (10 cropped left: dark bottle at the right), tayb_video_1221_5 (cropped right of the used container).
   New pictures made with the ElevenLabs connector (bytedance-seedream-5.5, 106 credits each, 50% off, reference = taybmeals.com/images/gallery/food-12.jpg):
   Downloads\seedream_1222_plate.jpg (Thalassery chicken biryani plate, night window), _friends.jpg (3 different Malayali flatmates; small polo logo blurred in
