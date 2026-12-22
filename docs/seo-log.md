@@ -4258,3 +4258,12 @@ Ideas for the morning run:
 1. Area pages lost clicks week on week (Karama 21 → 5, Discovery Gardens 37 → 17, DIP 35 → 16, Bur Dubai 25 → 12): compare their queries 15–21 vs 8–14 Dec before any title change.
 2. "kerala mess near me" fell to pos 10.5 (46 impr): check which page ranks now (Kerala vs homepage).
 3. Bing Webmaster Tools: resubmit staff + camp pages (ChatGPT still shows 199 / 340 / 440).
+
+## 2026-12-22 - Threads light activity
+- Likes: 7 (Dubai weather, Christmassy Dubai, chilly morning, Emirates ID milestone, Ain Dubai sunsets, "AC on 22" cottagecore, Khaleej Times NYE fireworks). The Liked page listed 4 of them when checked; the other 3 showed a red heart and a higher count when I liked them.
+- Comments: 1
+  - "AC on 22 and a balcony basil plant, that's the whole Dubai personality 😄" - https://www.threads.com/@thebossbabedubai/post/DhPJRnlAUtQ
+- Follows: 0. I followed @itsbyrenee by accident (a profile hover card opened over the button) and unfollowed her straight away.
+- Activity: nothing new to answer. emil23x was already replied to on 20 Dec, and the rest are likes.
+- Followers: 2
+- Warnings / blocks: none
