@@ -126,6 +126,9 @@ for the owner, at most one reminder a week. Never Delete. Log each one in Learni
 - 18 Dec 2026: "Three time meals rate and menu pls" (DM) - people ask for price and menu together, in one line.
 - 18 Dec 2026: "Please share the menu" / "Menu" (several DMs) - the menu is the first thing people want to see.
 - 21 Dec 2026: "Do u deliver in Barsha? Pls send menu and cost" (DM) - area comes first, then menu and price: hook "Do you deliver to Barsha? Yes." and name one area per reel.
+- 22 Dec 2026: "Sharjah available?" / "Sharja undoo" (3 DMs in one evening) + DIP, Jebel Ali, DIC, Sonapur, Qusais, Majan - many ask "is my area covered?" before anything else.
+- 22 Dec 2026: "Can I get it morning 4:00 am?" (comment) - early shift workers care about breakfast time; a "breakfast before your shift" angle.
+- 22 Dec 2026: "450 + vat?" (DM) - people expect VAT on top; say "VAT included" big and clear next to the price.
 
 ## STRICT RULES (from the owner — never break)
 ### REPLIES ONLY - REGISTRATIONS ARE OPEN (owner Mizwan, 22 Dec 2026, 9:12 PM: "Tell him the registration forms are open. Give him the new instructions.")
