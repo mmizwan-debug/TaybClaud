@@ -353,7 +353,7 @@
   function tags(text){ var t=String(text||''), out=[]; TAGS.forEach(function(x){ if(x[1].test(t)) out.push(x[0]); }); return out; }
   function hot(tag){ return !!HOT[tag]; }
   function esc(t){ return String(t).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  function pills(text,max){ var a=tags(text); a.sort(function(x,y){ return hot(y)-hot(x); }); if(max) a=a.slice(0,max);
+  function pills(text,max){ return ''; /* owner asked: no highlight tags on dishes (22 Dec) */ var a=tags(text); a.sort(function(x,y){ return hot(y)-hot(x); }); if(max) a=a.slice(0,max);
     return a.length?'<span class="ta-pills">'+a.map(function(x){ return '<span class="ta-pill'+(hot(x)?' hot':'')+'">'+(hot(x)?'🔥 ':'')+esc(x)+'</span>'; }).join('')+'</span>':''; }
 
   /* ---------- styles + scroll animation ---------- */
