@@ -210,7 +210,7 @@ var COVERED = {'al-qusais':'Al Qusais','al-qusais-industrial':'Al Qusais Industr
 var OTHER = {'academic-city':'Academic City','al-barari':'Al Barari','al-furjan':'Al Furjan','al-garhoud':'Al Garhoud','al-jaddaf':'Al Jaddaf','al-khawaneej':'Al Khawaneej','al-quoz':'Al Quoz','al-rashidiya':'Al Rashidiya','arjan':'Arjan','barsha-heights':'Barsha Heights (TECOM)','business-bay':'Business Bay','dic':'Dubai Industrial City (DIC)','difc':'DIFC / Downtown','discovery-gardens':'Discovery Gardens','dubai-healthcare-city':'Dubai Healthcare City','dubai-internet-city':'Dubai Internet City','dubai-marina':'Dubai Marina','impz':'Dubai Production City (IMPZ)','dubai-south':'Dubai South','sports-city':'Dubai Sports City','studio-city':'Dubai Studio City','dubailand':'Dubailand','hor-al-anz':'Hor Al Anz','jlt':'JLT','jumeirah':'Jumeirah','jvc':'JVC','mirdif':'Mirdif','mizhar':'Mizhar','motor-city':'Motor City','nad-al-sheba':'Nad Al Sheba','oud-metha':'Oud Metha','ras-al-khor':'Ras Al Khor','satwa':'Satwa','silicon-oasis':'Silicon Oasis','world-trade-centre':'World Trade Centre','other':'Another area in Dubai'};
 var PRICES = {std:{1:250,2:350,3:450}, ni:{1:200,2:300,3:350}}, HALF_EXTRA = 25;
 var q = new URLSearchParams(location.search);
-var s = {step:0, area:'', meals:[], days:30, cuisine:'', food:'All', group:'Just me', rice:'', start:'', name:'', phone:'', whatsapp:'', building:'', room:'', access:'', landmark:'', map:'', note:'', pay:'', email:'', terms:false, lang:'English', src:(q.get('src')||q.get('utm_source')||'').slice(0,80), wait:false, done:null};
+var s = {step:0, area:'', meals:[], days:30, cuisine:'', food:'All', group:'Just me', cid:'', rice:'', start:'', name:'', phone:'', whatsapp:'', building:'', room:'', access:'', landmark:'', map:'', note:'', pay:'', email:'', terms:false, lang:'English', src:(q.get('src')||q.get('utm_source')||'').slice(0,80), wait:false, done:null};
 var errors = {}, busyNow = false, qf = '';
 try{ var sv=JSON.parse(localStorage.getItem('tayb_kreg')||'null'); if(sv && !sv.done && Date.now()-(sv.at||0)<7*864e5){ for(var k in sv) if(k in s && k!=='step' && k!=='done') s[k]=sv[k]; } }catch(e){}
 (function(){ var p=+q.get('plan'); if(!s.meals.length && p===3) s.meals=['Breakfast','Lunch','Dinner']; var a=(q.get('area')||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(a && !s.area){ var all=Object.assign({},COVERED,OTHER); Object.keys(all).forEach(function(id){ var l=all[id].toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(l===a || l.indexOf(a)===0 || id.replace(/-/g,' ')===a) s.area=id; }); } })();
@@ -225,7 +225,10 @@ function iso(d){ return new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOStr
 function minStart(){ var d=new Date(Date.now()+4*36e5); d=new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()+2)); return d.toISOString().slice(0,10); }
 function niceDate(v){ return v ? new Date(v+'T00:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'}) : ''; }
 function phoneOk(v){ var d=String(v||'').replace(/\D/g,''); return d.length>=9; }
-function persist(){ try{ s.at=Date.now(); localStorage.setItem('tayb_kreg',JSON.stringify(s)); }catch(e){} }
+function persist(){ try{ s.at=Date.now(); localStorage.setItem('tayb_kreg',JSON.stringify(s)); }catch(e){} saveServer(); }
+/* unfinished forms are saved on our server too (like the old form), so the team can follow up if a client stops half way */
+var saveT=null, lastSaved='';
+function saveServer(){ if(!s.cid) s.cid='K'+Date.now().toString(36)+Math.random().toString(36).slice(2,8); if(s.done||(!phoneOk(s.phone)&&!/@/.test(String(s.email||'')))) return; clearTimeout(saveT); saveT=setTimeout(function(){ var d={cid:s.cid,step:s.step,name:s.name,phone:s.phone,email:s.email,area:s.area,areaLabel:areaLabel(),cuisine:s.cuisine,meals:s.meals,days:s.days,start:s.start,building:s.building,room:s.room,group:s.group,lang:s.lang,src:s.src,wait:!!s.wait}; var body=JSON.stringify({action:'k_save',data:d}); if(body===lastSaved) return; lastSaved=body; try{ fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true}).catch(function(){}); }catch(e){} }, 1500); }
 function track(ev,params){ params=params||{}; try{ gtag('event',ev,params); }catch(e){} try{ var C={form_start:'RegFormStart',form_step:'RegStep',map_location:'RegMapLocation',waitlist_join:'RegWaitlist'}; if(C[ev]) fbq('trackCustom',C[ev],params); }catch(e){} }
 
 /* map location (same tools as the old form) */
@@ -288,7 +291,9 @@ function render(){
     var list=Object.keys(COVERED).map(function(id){ return [id,COVERED[id],1]; }).concat(Object.keys(OTHER).map(function(id){ return [id,OTHER[id],0]; })).sort(function(a,b){ return a[0]==='other'?1:b[0]==='other'?-1:a[1].localeCompare(b[1]); });
     var f=qf.toLowerCase();
     h='<div class="media"><video autoplay muted loop playsinline preload="metadata" poster="images/register/plan-hot.jpg"><source src="images/register/plan-hot.mp4" type="video/mp4"></video><div class="cap">Hot homestyle meals, delivered daily. Breakfast &amp; lunch in the morning, dinner in the evening.</div></div>'+
-      '<div class="step"><div class="eyebrow">Step 1 of 5</div><h2>Where should we deliver?</h2><p class="lead">Pick your area. We\'ll show the plans for your building\'s area.</p>'+
+      '<div class="step"><div class="eyebrow">Step 1 of 5</div><h2>Let\'s get started</h2><p class="lead">Your answers are saved as you go, so you can come back any time and continue.</p>'+
+      '<div class="card"><h3>Your contact</h3><div class="hint">So we can save your progress and help you if you get stuck.</div>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div>'+
+      '<h2 style="margin-top:18px">Where should we deliver?</h2><p class="lead">Pick your area. We\'ll show the plans for your building\'s area.</p>'+
       '<input type="text" id="qf" placeholder="Search your area" value="'+esc(qf)+'" style="margin-bottom:10px">'+
       '<div class="areas">'+list.filter(function(a){ return !f || a[1].toLowerCase().indexOf(f)>=0; }).map(function(a){ return '<button type="button" data-area="'+a[0]+'"><span>'+esc(a[1])+'</span>'+(s.area===a[0]?'<small>✓ selected</small>':'')+'</button>'; }).join('')+'</div>'+
       (errors.area?'<div class="err">'+esc(errors.area)+'</div>':'')+'</div>';
@@ -310,12 +315,11 @@ function render(){
       '<div class="card"><h3>Start date</h3><div class="hint">At least 2 days from today. Your 30 days start from your first delivery.</div>'+field('start','First delivery day',true,'date')+'</div></div>';
   }
   if(st===3){
-    h='<div class="step"><div class="eyebrow">Step 4 of 5</div><h2>Your details</h2><p class="lead">Delivery in '+esc(areaLabel())+'.</p><div class="card">'+
-      field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+
+    h='<div class="step"><div class="eyebrow">Step 4 of 5</div><h2>Your address</h2><p class="lead">Delivery in '+esc(areaLabel())+'.</p><div class="card">'+
       field('building','Building name',true,'text','e.g. Al Nahda Tower')+'<div class="row2"><div>'+field('room','Flat / room number',true,'text','e.g. 504')+'</div><div>'+field('access','Building access code',false,'text','if any')+'</div></div>'+
       field('landmark','Nearest landmark',false,'text','e.g. near Nahda metro')+'<label class="f">Map location <span class="req">*</span></label>'+mapTools()+(errors.map?'<div class="err">'+esc(errors.map)+'</div>':'')+
       '<label class="f" for="note">Anything we should know?</label><textarea id="note" data-k="note" placeholder="Optional">'+esc(s.note)+'</textarea>'+
-      field('email','Email',true,'email','you@example.com')+'</div>'+
+      '</div>'+
       '<div class="card"><h3>Registering for a group?</h3><div class="hint">Registering for colleagues, roommates or family too? Tell us how many people, so our team calls you once for everyone. Please fill one form per person.</div>'+chips('group',['Just me','2-4 people','5-9 people','10-19 people','20+ people'],s.group)+'</div>'+
       '<div class="card"><h3>How will you pay the kitchen?</h3><div class="hint">You pay nothing here. The kitchen calls you to confirm and take full payment in advance, before 6 PM on the day before your start.</div>'+chips('pay',[['Bank transfer','Bank transfer'],['Cash','Cash'],['Card link','Card link (+3%)']],s.pay)+(errors.pay?'<div class="err">'+errors.pay+'</div>':'')+'</div></div>';
   }
@@ -351,7 +355,7 @@ function renderDone(){
     '<a class="btn wa" href="https://wa.me/971582871967?text='+encodeURIComponent('Hi Tayb Meals, I have submitted my registration.')+'">Questions? Chat with us on WhatsApp</a></div>';
 }
 function bind(){
-  document.querySelectorAll('[data-area]').forEach(function(b){ b.onclick=function(){ s.area=b.getAttribute('data-area'); delete errors.area; persist(); track('form_choice',{area:s.area,covered:covered()}); if(covered()){ s.wait=false; go(1); } else { s.wait=true; track('waitlist_view',{area:s.area}); render(); window.scrollTo(0,0); } }; });
+  document.querySelectorAll('[data-area]').forEach(function(b){ b.onclick=function(){ s.area=b.getAttribute('data-area'); delete errors.area; persist(); if(!check(0)){ render(); var e=document.querySelector('.err'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); return; } track('form_choice',{area:s.area,covered:covered()}); if(covered()){ s.wait=false; go(1); } else { s.wait=true; track('waitlist_view',{area:s.area}); render(); window.scrollTo(0,0); } }; });
   var qi=$('qf'); if(qi){ qi.oninput=function(){ qf=qi.value; var p=qi.selectionStart; render(); var n2=$('qf'); n2.focus(); try{ n2.setSelectionRange(p,p); }catch(e){} }; }
   document.querySelectorAll('.chips').forEach(function(g){ var k=g.getAttribute('data-g'); g.querySelectorAll('.chip').forEach(function(c){ c.onclick=function(){ var v=c.getAttribute('data-v'); s[k]=k==='days'?+v:v; if(k==='cuisine') s.rice=v==='Kerala'?'Motta':v==='South Indian'?'Barik':''; delete errors[k]; persist(); render(); }; }); });
   document.querySelectorAll('.tiles[data-g="meals"] .tile').forEach(function(t){ t.onclick=function(){ var v=t.getAttribute('data-v'), i=s.meals.indexOf(v); if(i>=0) s.meals.splice(i,1); else s.meals.push(v); s.meals.sort(function(a,b){ return ['Breakfast','Lunch','Dinner'].indexOf(a)-['Breakfast','Lunch','Dinner'].indexOf(b); }); delete errors.meals; persist(); render(); }; });
@@ -363,7 +367,8 @@ function check(st){
   errors={};
   if(st===1){ if(!s.cuisine) errors.cuisine='Pick your food.'; if(!n()) errors.meals='Pick at least one meal.'; }
   if(st===2){ if(!s.start||s.start<minStart()) errors.start='Pick a day from '+niceDate(minStart())+'.'; }
-  if(st===3){ if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!String(s.building).trim()) errors.building='Please type your building name.'; if(!String(s.room).trim()) errors.room='Please type your flat or room number.'; if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.email).trim())) errors.email='Please type a valid email.'; if(!/^https?:\/\//.test(String(s.map||''))) errors.map='Please add your building location: paste a Google Maps link, use your location, or pick it on the map.'; if(!s.pay) errors.pay='Pick how you will pay.'; }
+  if(st===0){ if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.email).trim())) errors.email='Please type a valid email.'; }
+  if(st===3){ if(!String(s.building).trim()) errors.building='Please type your building name.'; if(!String(s.room).trim()) errors.room='Please type your flat or room number.'; if(!/^https?:\/\//.test(String(s.map||''))) errors.map='Please add your building location: paste a Google Maps link, use your location, or pick it on the map.'; if(!s.pay) errors.pay='Pick how you will pay.'; }
   if(st===4){ if(!s.terms) errors.terms='Please agree to the terms.'; }
   return !Object.keys(errors).length;
 }
@@ -377,16 +382,16 @@ $('next').onclick=function(){
     errors={}; if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.';
     if(Object.keys(errors).length){ renderWait(); return; }
     busy(true);
-    post({action:'k_wait',data:{name:s.name,phone:s.phone,area:s.area,areaLabel:areaLabel(),building:s.building,cuisine:s.cuisine,src:s.src}}).then(function(j){ busy(false); if(j&&j.ok){ s.wait='sent'; persist(); track('waitlist_join',{area:s.area}); renderWait(); } else alert2('Could not send. Please try again.'); }).catch(function(){ busy(false); alert2('No connection. Please try again.'); });
+    post({action:'k_wait',data:{cid:s.cid,name:s.name,phone:s.phone,area:s.area,areaLabel:areaLabel(),building:s.building,cuisine:s.cuisine,src:s.src}}).then(function(j){ busy(false); if(j&&j.ok){ s.wait='sent'; persist(); track('waitlist_join',{area:s.area}); renderWait(); } else alert2('Could not send. Please try again.'); }).catch(function(){ busy(false); alert2('No connection. Please try again.'); });
     return;
   }
   if(!check(s.step)){ render(); var e=document.querySelector('.err'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); return; }
   if(s.step<4){ go(s.step+1); return; }
   busy(true);
-  post({action:'k_submit',data:{area:s.area,areaLabel:areaLabel(),cuisine:s.cuisine,meals:s.meals,days:s.days,food:s.food,rice:s.rice,start:s.start,name:s.name,phone:s.phone,whatsapp:s.phone,building:s.building,room:s.room,access:s.access,landmark:s.landmark,map:s.map,note:s.note,pay:s.pay,email:s.email,terms:s.terms,src:s.src,lang:s.lang,group:s.group}}).then(function(j){
+  post({action:'k_submit',data:{area:s.area,areaLabel:areaLabel(),cuisine:s.cuisine,meals:s.meals,days:s.days,food:s.food,rice:s.rice,start:s.start,name:s.name,phone:s.phone,whatsapp:s.phone,building:s.building,room:s.room,access:s.access,landmark:s.landmark,map:s.map,note:s.note,pay:s.pay,email:s.email,terms:s.terms,src:s.src,lang:s.lang,group:s.group,cid:s.cid}}).then(function(j){
     busy(false);
     if(!j||!j.ok){ alert2(j&&j.error==='area'?'Sorry, we can\'t deliver to this area yet.':'Please check the form and try again.'); return; }
-    s.done={id:j.id,fee:j.fee}; persist(); try{ localStorage.removeItem('tayb_kreg'); }catch(e){}
+    s.done={id:j.id,fee:j.fee}; persist(); try{ clearTimeout(saveT); localStorage.removeItem('tayb_kreg'); }catch(e){}
     var v=j.fee||fee();
     try{ fbq('track','CompleteRegistration',{currency:'AED',value:v,content_name:s.cuisine+' '+n()+' times'},{eventID:'kreg-'+j.id}); }catch(e){}
     track('generate_lead',{currency:'AED',value:v});
