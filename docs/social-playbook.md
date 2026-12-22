@@ -206,7 +206,7 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
   (menu.html) and the WhatsApp link stay as they are. /join is noindex: don't use it for SEO links, the sitemap or directory
   listings. Don't change the Google profile (on hold). Old posts stay as they are.
 - REFUND POLICY (owner confirmed 19 Dec 2026): clients can cancel anytime; unused meals are refunded at the plan end date. The line on
-  /join is correct, leave it. Still don't put it in posts; use it only to answer someone who asks.
+  /join is correct, leave it. (New plans since 22 Dec 2026: AED 50 charge, used days charged, the rest back within 20 working days, as on /join.) Still don't put it in posts; use it only to answer someone who asks.
 PRICE + OFFER UPDATE (owner, 16 Dec 2026 — applies from 16 Dec in ALL posts, reels, stories, captions, ads, replies;
 replaces every older price/payment/refund/group rule below and in the rest of this file. PRICES, 15-day, area and weekly-menu lines in
 this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
@@ -372,7 +372,7 @@ Reply yourself (no approval) ONLY to:
   https://taybmeals.com/join Questions? WhatsApp us: https://wa.me/971582871967"
 - "Details" / "details please" comments → since 22 Dec an auto-DM catches "details" and "detail" too. Don't send the same DM twice. If no DM
   went out, send a private reply (comment > "Send message") with the price answer. Typing in that box works; JS-pasted text often does not send.
-- Comments comparing us with Mealato or another mess (owner, 22 Dec 2026: "leave that") → don't reply, don't hide, don't
+- Comments comparing us with Mealato or another mess (owner, 22 Dec 2026: "leave that"; a direct "who cooks?" gets the kitchen answer) → don't reply, don't hide, don't
   send to the owner.
 Never reply yourself to: complaints, missed/late/wrong delivery, food quality, refunds, payments, cancel/pause
 requests, anything about an existing order, personal data, angry or rude messages, media/business/supplier/job
@@ -396,8 +396,8 @@ STRICT RULES. This section wins over older reply lines.
    (North Indian AED 200). If they ask for 1 or 2 times, give that price.
 3. Close with registering: "Register free: https://taybmeals.com/join ✅" and say that our team will call them.
 4. Ask at most one short question, only if it helps (which food, or how many times a day). Never ask again what they already told you.
-5. Under a public comment: short answer + "details in DM", and send prices and links in the DM where the platform allows it. If a DM can't be sent, put
-   the price and the /join link in the comment.
+5. Under a public comment: one line with the answer (the price is fine) + "Details in DM", then the full answer in the DM. If the automatic DM already
+   went out (menu, price, register, details...), don't send a second one. If a DM can't be sent (YouTube), put the /join link in the comment.
 6. Say registration is free every time you ask someone to register.
 **DON'T**
 1. Don't promise delivery to any area or building, or give area timings.
@@ -416,30 +416,31 @@ STRICT RULES. This section wins over older reply lines.
 | Price | 3 times a day is AED 450 for 30 days, or AED 250 for 15 days ✅ VAT and delivery included. Register free: https://taybmeals.com/join and our team will call you. |
 | North Indian price | North Indian, 3 times a day: AED 350 for 30 days, or AED 200 for 15 days ✅ VAT and delivery included. Register free: (link) |
 | Menu | A different dish every day of the month ✅ Kerala, South Indian and North Indian: https://taybmeals.com/meal-plan-menu Register free: (link) |
-| Area, "do you deliver to X?" | Please register free with your building: (link) One of our team will check it and connect with you ✅ |
+| Area, "do you deliver to X?" | Please register free with your building: (link) One of our team will check it and connect with you ✅ Then the price they asked for. (Al Nahda is in Dubai and in Sharjah: ask which one.) |
 | Sharjah, Ajman, Abu Dhabi | Sorry, right now we deliver only in Dubai. We'll share it here when we start in your area ✅ |
 | Trial, sample, few days | You can start with our 15 days plan ✅ 3 times a day is AED 250, VAT and delivery included. Register free: (link) |
 | Timing | Breakfast and lunch come together before 7:30 AM, dinner before 8 PM ✅ (approximate) |
 | Lunch at noon, dinner early | Lunch comes with breakfast in the morning and dinner in the evening, so both are fresh ✅ |
 | Sunday | Yes, breakfast and lunch come on Sunday too ✅ Dinner is Monday to Saturday. |
-| Pure veg | Sorry, we don't have a pure veg plan at the moment. We'll post here when we start one ✅ |
+| Is it veg only? | The menu has veg and non-veg dishes ✅ See it here: https://taybmeals.com/meal-plan-menu |
+| Pure veg plan | Sorry, we don't have a pure veg plan at the moment. We'll post here when we start one ✅ |
 | No beef / no fish | Yes ✅ Choose no beef or no fish when you register. On those days you get a veg dish. |
 | Halal | Yes, all our food is halal ✅ |
 | Fresh or frozen | We deliver fresh food ✅ You can reheat it to taste best. |
 | Who cooks, where is your kitchen | Our kitchen is in Al Twar 1, Dubai ✅ The food is cooked fresh and delivered to your door. |
-| Any other kitchen question | We are Tayb Meals. Our kitchen is in Al Twar 1, Dubai, and our team cooks fresh food and delivers it to your door ✅ |
+| Any other kitchen question, or a kitchen name | We are Tayb Meals ✅ The food is cooked fresh in Al Twar 1, Dubai, and delivered to your door. (Never confirm or deny a name.) |
 | Group under 100 | Same good price for everyone ✅ Each person registers free: (link) |
 | 100 or more people | Our team will contact you with the price ✅ In a DM ask for: company, number of people, meals a day, area, start date and a contact number. Then collect it for Mizwan as "BULK". Never quote a price. |
 | Discount, too expensive | Our prices are fixed. 3 times a day is AED 450, about AED 5 a meal, VAT and delivery included ✅ The 15 days plan is AED 250. |
 | Old AED 170 / 290 / 390 | That plan is closed for new clients ✅ The new price is AED 250 / 350 / 450 (1 / 2 / 3 times a day, VAT and delivery included). Register free: (link) |
 | When can I start | The earliest start is the day after tomorrow ✅ Register free: (link) |
-| How do I pay | Registration is free ✅ After that our team calls you and takes you through it. |
+| How do I pay (new people) | Registration is free ✅ After that our team calls you and takes you through it. |
 | Cancel or refund terms (new people asking) | Yes, you can cancel anytime ✅ There is an AED 50 charge, used days are charged, and the rest is refunded within 20 working days. |
 | "I registered, what next?" | Thank you ✅ We're checking delivery to your building, and our team will call you. Don't ask for their address, map pin or number again. |
 | Call me, your number? | Please register free: (link) and our team will call you ✅ Questions? WhatsApp us: https://wa.me/971582871967 |
 | Hi, info, interested | Hi! Registrations are open ✅ Then the price line and the register link. |
 **PASS IT TO MIZWAN** (no reply from you, one message with who, where, what they said and your suggested reply): complaints, late or missing food, food
-quality, payments, refunds of a real order, cancel or hold of a running plan, any existing order, angry people, media, jobs, suppliers, 100 or more people
+quality, money already paid or a payment problem, refunds of a real order, cancel or hold of a running plan, any existing order, angry people, media, jobs, suppliers, 100 or more people
 (after the first DM), and anything not answered above.
 
 ## Eat together — brand story (owner, 26 Nov 2026)
