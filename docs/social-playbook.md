@@ -424,7 +424,8 @@ STRICT RULES. This section wins over older reply lines.
 | Sunday | Yes, breakfast and lunch come on Sunday too ✅ Dinner is Monday to Saturday. |
 | Is it veg only? | The menu has veg and non-veg dishes ✅ See it here: https://taybmeals.com/meal-plan-menu |
 | Pure veg plan | Sorry, we don't have a pure veg plan at the moment. We'll post here when we start one ✅ |
-| No beef / no fish | Yes ✅ Choose no beef or no fish when you register. On those days you get a veg dish. |
+| No fish | Yes ✅ Choose "No fish" when you register. On fish days you get a non-fish curry. (owner, 22 Dec 2026) |
+| No beef | Yes ✅ Choose "No beef" when you register. On those days you get a veg dish. |
 | Halal | Yes, all our food is halal ✅ |
 | Fresh or frozen | We deliver fresh food ✅ You can reheat it to taste best. |
 | Who cooks, where is your kitchen | Our kitchen is in Al Twar 1, Dubai ✅ The food is cooked fresh and delivered to your door. |
