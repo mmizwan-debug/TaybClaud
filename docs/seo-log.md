@@ -4154,3 +4154,9 @@ Ideas for the morning run:
   - X: "22 December in Dubai. / Salary: finished. / Fridge: 1 egg, half a lemon and hope. / Flatmate: "Don't worry, only 9 days more." 😅 / #Dubai"
   - Threads: "Our menu changes every week, so you don't eat the same curry every day. 🍛 / If you could add one dish from home to our menu, what would it be?"
   - Threads reply draft: "Yes! Windows open, AC finally off… except for that one flatmate 😄"
+
+## 2026-12-22 — Forum reply list
+- POSTED: none. SUGGESTED: no new thread today. Still waiting: the 20 Dec approved Facebook reply ("Tiffin Service Gardens", https://www.facebook.com/groups/476831276841370/posts/1845040093353808) and the 21 Dec suggestions 2 and 3 (Dubai South, https://www.facebook.com/groups/476831276841370/posts/1798505991340552 · JBR / Marina, https://www.facebook.com/groups/5395741490488673/posts/29949737264662421). Facebook selfie check still not confirmed done, so nothing posted.
+- Week count (16–22 Dec): 2 posts (18 Dec Facebook group post, 19 Dec Quora). 1 more allowed this week.
+- Live check 22 Dec (Chrome): Quora 19 Dec answer live (3 views, 1 of 1 answer). Facebook group post of 18 Dec still pending admin approval ("1 post" under Manage posts).
+- Checked and skipped: Facebook "Monthly Mess & Tiffin in dubai" newest posts + search "looking for mess", "need tiffin" (only cook ads, Zara Kitchen Ajman, and threads already suggested) · group "monthly mess & tiffin service in dubai uae" search "looking for" (only threads already suggested + ads) · Facebook post search "Looking for Monthly Tamil/Kerala Mess in Deira" (only a 16 Dec Ajman request, Dubai only rule) and "need monthly mess dubai" (ads only) · web search: mumsnet "Dubai salary query" (Mumsnet, business posts not allowed; bot-check before), old expat.com threads (banned). Quora not before 26 Dec (backup: South Indian food question, see 19 Dec); expat.com, expatforum.com, ExpatWoman banned; Reddit can't be opened from here.
