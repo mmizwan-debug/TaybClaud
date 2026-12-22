@@ -4160,3 +4160,7 @@ Ideas for the morning run:
 - Week count (16–22 Dec): 2 posts (18 Dec Facebook group post, 19 Dec Quora). 1 more allowed this week.
 - Live check 22 Dec (Chrome): Quora 19 Dec answer live (3 views, 1 of 1 answer). Facebook group post of 18 Dec still pending admin approval ("1 post" under Manage posts).
 - Checked and skipped: Facebook "Monthly Mess & Tiffin in dubai" newest posts + search "looking for mess", "need tiffin" (only cook ads, Zara Kitchen Ajman, and threads already suggested) · group "monthly mess & tiffin service in dubai uae" search "looking for" (only threads already suggested + ads) · Facebook post search "Looking for Monthly Tamil/Kerala Mess in Deira" (only a 16 Dec Ajman request, Dubai only rule) and "need monthly mess dubai" (ads only) · web search: mumsnet "Dubai salary query" (Mumsnet, business posts not allowed; bot-check before), old expat.com threads (banned). Quora not before 26 Dec (backup: South Indian food question, see 19 Dec); expat.com, expatforum.com, ExpatWoman banned; Reddit can't be opened from here.
+- Indexing area pages 2026-12-22: https://taybmeals.com/mess-in-jumeirah.html ✅ requested
+- Indexing area pages 2026-12-22: https://taybmeals.com/mess-in-al-mankhool.html ✅ already indexed
+- Indexing area pages 2026-12-22: https://taybmeals.com/mess-in-hor-al-anz.html ✅ requested
+- Indexing area pages 2026-12-22: https://taybmeals.com/mess-in-al-khail-gate.html ✅ already indexed
