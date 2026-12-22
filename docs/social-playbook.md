@@ -218,6 +218,12 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     Tayb-Endcard-450.png (no 15-day price) or the 170/290/390 card for new reels.
   - OPEN, ask the owner: the E-Menu page (menu.html) still shows a weekly menu and 170/290/390. The page that matches the new plans is
     https://taybmeals.com/meal-plan-menu. His 19 Dec rule keeps menu.html as the menu link; keep it until he says to change it.
+  - PUTTU (owner, 22 Dec 2026: "non-performing meal"): don't use puttu as the dish of a reel. Prefer dishes that performed: chapati + chicken curry (best 12:30
+    post, 21 Dec, 1,707 views), chicken pulao / biryani, ghee rice + chicken, parotta + chicken curry. The dish must be on this month's menu.
+  - END CARD (owner, 22 Dec 2026: "animate the comment menu and let them comment it"): on new reels animate "Comment MENU" (MENU in a pulsing red pill, a comment
+    box that types MENU, taps send, then "Menu sent to your DM"). Sample: wed-lunch-5.mp4 in the social-media channel files, waiting for his OK.
+  - WED 23 DEC STATUS (22 Dec, 10:30 PM): on FB + IG the new 5:30 PM (fridge) and 8 PM (part 2) reels are scheduled; the old ones are in Drafts. The puttu reel is off at
+    12:30 on all 3 platforms; its replacement waits for his OK. YouTube still has the OLD 5:30 and 8 PM Shorts until he answers. Don't schedule these slots again.
   - HELD 22 Dec: the Tue 22 Dec 8 PM Tamil reel ("9:30 PM in Chennai", old end card and caption) was taken off the schedule before it went
     out: Business Suite Drafts (FB + IG), YouTube Private. Don't publish that version. The corrected reel and new versions of the 3 Wed 23
     Dec reels are in the social-media channel (folder reels-open-registration, files ending -4) and wait for his OK in that channel's price
