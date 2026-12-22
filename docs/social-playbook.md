@@ -391,6 +391,11 @@ Reply yourself (no approval) ONLY to:
 - Customer care number / "can I call" / "I want to talk to someone" (owner, 16 Dec 2026) → NEVER give any phone number except the WhatsApp
   link (never 050 948 7880 or +971509487880). Example: "Please register free first and one of our team will connect with you ✅
   https://taybmeals.com/join Questions? WhatsApp us: https://wa.me/971582871967"
+- VIRAL REEL "Dubai-il ippo vere messil aano?" (owner, 22 Dec 2026): do NOT send private messages ("Send message" under a comment) to people who
+  commented there. One separate job messages them on 23 Dec, slowly, because Meta may block the account. Public comment replies are fine. If any
+  "Send message" fails or Instagram shows a warning, stop private messages for that run and tell the owner.
+- AUTOMATIC DM TEXTS (Business Suite, live since 22 Dec 2026, 11 PM, owner OK): MENU / price / details comments, every new DM and Location now say
+  registrations are open and send only https://taybmeals.com/join. This replaces the older DM text notes below and above in this file.
 - "Details" / "details please" comments → since 22 Dec an auto-DM catches "details" and "detail" too. Don't send the same DM twice. If no DM
   went out, send a private reply (comment > "Send message") with the price answer. Typing in that box works; JS-pasted text often does not send.
 - Comments comparing us with Mealato or another mess (owner, 22 Dec 2026: "leave that"; a direct "who cooks?" gets the kitchen answer) → don't reply, don't hide, don't
