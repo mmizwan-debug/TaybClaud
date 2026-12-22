@@ -9,8 +9,8 @@
       "destination": "/register-new.html"
     },
     {
-      "source": "/register-mealato",
-      "destination": "/register-mealato.html"
+      "source": "/register-classic",
+      "destination": "/register-classic.html"
     },
     {
       "source": "/meal-plan-menu",
