@@ -43,12 +43,24 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 110px}
 .note{background:var(--pink2);border-radius:12px;padding:12px 14px;font-size:14px;margin-bottom:14px}
 .cta{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px}.cta a{display:block;max-width:760px;margin:0 auto;text-align:center;background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:14px;border-radius:12px}
 </style>
+<style>
+.food-carousel{overflow:hidden;margin:4px 0 16px;-webkit-mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent)}
+.food-carousel-track{display:flex;gap:12px;width:max-content;animation:food-scroll 70s linear infinite;will-change:transform}
+.food-carousel:hover .food-carousel-track{animation-play-state:paused}
+.food-carousel-track img{flex:0 0 auto;width:180px;height:225px;object-fit:cover;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+@keyframes food-scroll{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 6px))}}
+@media(max-width:600px){.food-carousel-track{gap:10px;animation-duration:55s}.food-carousel-track img{width:140px;height:175px}@keyframes food-scroll{to{transform:translateX(calc(-50% - 5px))}}}
+@media(prefers-reduced-motion:reduce){.food-carousel{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.food-carousel-track{animation:none}}
+</style>
 </head>
 <body>
 <div class="top"><img src="images/logo.png" alt="Tayb Meals"><b>Monthly menu</b></div>
 <main>
 <h1 id="ttl">Our monthly menu</h1>
 <div class="v30"><div><div class="big" id="v30t">30 days, 30 varieties</div><div class="sub" id="v30s">A different homestyle menu every day.</div></div><div class="ics" id="v30i"></div></div>
+<div class="food-carousel" data-food-carousel aria-label="Tayb Meals food gallery">
+    <div class="food-carousel-track"><img src="images/gallery/food-01.jpg" alt="Chicken fry with lemon rice" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-02.jpg" alt="Chicken fry and green masala rice" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-03.jpg" alt="Enjoying a Tayb Meals lunch" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-04.jpg" alt="Poori with potato masala" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-05.jpg" alt="Kerala matta rice meals with fish fry and curries — Tayb Meals, Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-06.jpg" alt="Prawn masala side" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-07.jpg" alt="Enjoying prawn masala at the desk" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-08.jpg" alt="Idly, vada, sambar and upma — South Indian breakfast from Tayb Meals, Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-09.jpg" alt="Fried chicken side" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-10.jpg" alt="Protein box with boiled egg" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-11.jpg" alt="Chappathi with chicken curry" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-12.jpg" alt="Chicken biriyani" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-13.jpg" alt="Matta rice with fish fry and curries" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-14.jpg" alt="Egg masala wrap" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-15.jpg" alt="Kothu parotta with onion raita — Tamil-style mess food in Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-16.jpg" alt="Chicken biriyani with ghee rice" width="280" height="350" loading="lazy" decoding="async"></div>
+</div>
 <p class="lead">Fixed menu for every plan. Breakfast and lunch come together in the morning. Dinner comes in the evening, Monday to Saturday.</p>
 <div class="note">✅ Rice: Barik or Motta, your choice.<br>✅ No beef or no fish? On those days you get a vegetarian dish.<br>✅ No dinner on Sundays.<br>📅 Your plan runs for the full 30 days (or 15 days) from your own start date. It doesn't stop at the end of the month.</div>
 <div class="tabs"><button class="tab on" data-t="south">Kerala &amp; South Indian</button><button class="tab" data-t="north">North Indian</button></div>
@@ -56,6 +68,7 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 110px}
 </main>
 <div class="cta"><a href="https://taybmeals.com/register-new?src=menu_page">Register free</a></div>
 <script src="js/partner-menu.js"></script>
+<script src="js/carousel.js"></script>
 <script src="js/menu-art.js"></script>
 <script>
 (function(){
