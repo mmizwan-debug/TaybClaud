@@ -298,7 +298,7 @@ function render(){
     h='<div class="step"><div class="eyebrow">Step 4 of 5</div><h2>Your details</h2><p class="lead">Delivery in '+esc(areaLabel())+'.</p><div class="card">'+
       field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+
       field('building','Building name',true,'text','e.g. Al Nahda Tower')+'<div class="row2"><div>'+field('room','Flat / room number',true,'text','e.g. 504')+'</div><div>'+field('access','Building access code',false,'text','if any')+'</div></div>'+
-      field('landmark','Nearest landmark',false,'text','e.g. near Nahda metro')+'<label class="f">Map location</label>'+mapTools()+
+      field('landmark','Nearest landmark',false,'text','e.g. near Nahda metro')+'<label class="f">Map location <span class="req">*</span></label>'+mapTools()+(errors.map?'<div class="err">'+esc(errors.map)+'</div>':'')+
       '<label class="f" for="note">Anything we should know?</label><textarea id="note" data-k="note" placeholder="Optional">'+esc(s.note)+'</textarea>'+
       field('email','Email',true,'email','you@example.com')+'</div>'+
       '<div class="card"><h3>How will you pay the kitchen?</h3><div class="hint">You pay nothing here. The kitchen calls you to confirm and take full payment in advance, before 6 PM on the day before your start.</div>'+chips('pay',[['Bank transfer','Bank transfer'],['Cash','Cash'],['Card link','Card link (+3%)']],s.pay)+(errors.pay?'<div class="err">'+errors.pay+'</div>':'')+'</div></div>';
@@ -347,7 +347,7 @@ function check(st){
   errors={};
   if(st===1){ if(!s.cuisine) errors.cuisine='Pick your food.'; if(!n()) errors.meals='Pick at least one meal.'; }
   if(st===2){ if(s.cuisine!=='North Indian' && !s.rice) errors.rice='Pick your rice.'; if(!s.start||s.start<minStart()) errors.start='Pick a day from '+niceDate(minStart())+'.'; }
-  if(st===3){ if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!String(s.building).trim()) errors.building='Please type your building name.'; if(!String(s.room).trim()) errors.room='Please type your flat or room number.'; if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.email).trim())) errors.email='Please type a valid email.'; if(!s.pay) errors.pay='Pick how you will pay.'; }
+  if(st===3){ if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!String(s.building).trim()) errors.building='Please type your building name.'; if(!String(s.room).trim()) errors.room='Please type your flat or room number.'; if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.email).trim())) errors.email='Please type a valid email.'; if(!/^https?:\/\//.test(String(s.map||''))) errors.map='Please add your building location: paste a Google Maps link, use your location, or pick it on the map.'; if(!s.pay) errors.pay='Pick how you will pay.'; }
   if(st===4){ if(!s.terms) errors.terms='Please agree to the terms.'; }
   return !Object.keys(errors).length;
 }
