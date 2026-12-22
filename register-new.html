@@ -183,6 +183,12 @@ textarea{min-height:84px;resize:vertical}
 <div class="top"><div class="in"><img src="images/logo.png" alt="Tayb Meals"><div class="ttl">Registration<small style="display:block;font-size:11px;font-weight:500;opacity:.75;line-height:1.2">Free to register · no payment here</small></div><div class="save" id="saveState"></div></div><div class="bar"><i id="bar"></i></div></div>
 <main id="app"></main>
 <div class="nav" id="nav"><div class="in"><button class="btn g" id="back">Back</button><button class="btn p" id="next">Continue</button></div></div>
+<button class="chatbtn" id="chatBtn" type="button"><span class="dot"></span><span class="lbl">Need help? Chat</span></button>
+<div class="chat hidden" id="chat">
+  <div class="h"><b>Tayb Meals team</b><button type="button" id="chatX" aria-label="Close">×</button></div>
+  <div class="msgs" id="msgs"></div>
+  <form id="chatForm"><input id="chatIn" type="text" autocomplete="off" placeholder="Type your question..."><button type="submit">Send</button></form>
+</div>
 <script src="js/partner-menu.js"></script>
 <script>
 /* Tayb Meals registration, partner-kitchen model (22 Dec 2026).
@@ -377,6 +383,36 @@ $('next').onclick=function(){
 /* visit counter for the console dashboard (no personal data); owner previews are not counted */
 (function(){ try{ if(sessionStorage.getItem('tayb_preview')==='1') return; var sid=sessionStorage.getItem('tayb_vsid'); if(!sid){ sid=Math.random().toString(36).slice(2)+Date.now().toString(36); sessionStorage.setItem('tayb_vsid',sid); } post({action:'view',sid:sid,src:s.src,paused:!REG_OPEN}).catch(function(){}); }catch(e){} })();
 track('form_start',{});
+/* ===== Need help? chat: same registration assistant as the other form, answering for THIS form (ctx.form = 'partner') ===== */
+(function(){
+  var WA='971582871967', open=false, chat=[], cid='';
+  try{ chat=JSON.parse(localStorage.getItem('tayb_kchat')||'[]'); cid=localStorage.getItem('tayb_kchat_id')||''; }catch(e){}
+  if(!/^W[a-z0-9]{15}$/.test(cid)){ cid='W'; var a='abcdefghijklmnopqrstuvwxyz0123456789'; for(var i=0;i<15;i++) cid+=a[Math.floor(Math.random()*36)]; try{ localStorage.setItem('tayb_kchat_id',cid); }catch(e){} }
+  function save(){ try{ localStorage.setItem('tayb_kchat',JSON.stringify(chat.filter(function(x){return x.r!=='t';}).slice(-40))); }catch(e){} }
+  function draw(){ var m=$('msgs'); m.innerHTML=chat.map(function(x){ return '<div class="m '+(x.r==='u'?'u':x.r==='t'?'t':'a')+'">'+esc(x.t)+'</div>'; }).join(''); m.scrollTop=m.scrollHeight; }
+  function add(r,t){ chat.push({r:r,t:t}); if(chat.length>60) chat=chat.slice(-60); save(); draw(); }
+  function handoff(t){
+    var msg='Hi Tayb Meals, I am registering on your website and need help: '+t+' (I am at the "'+STEPS[s.step]+'" step'+(s.name?', name: '+s.name:'')+')';
+    add('a','Our team will answer you on WhatsApp. Tap the button below. Your form answers stay saved here.');
+    var x=document.createElement('a'); x.className='btn wa'; x.style.margin='4px 0'; x.target='_blank'; x.rel='noopener'; x.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg); x.textContent='💬 Continue on WhatsApp'; $('msgs').appendChild(x); $('msgs').scrollTop=$('msgs').scrollHeight;
+    track('chat_whatsapp_handoff',{step:s.step});
+  }
+  function ctx(){ return { form:'partner', page:'register-new', step:STEPS[s.step], area:s.area, cuisine:s.cuisine, meals:s.meals.join(', '), days:s.days, start:s.start, fee:fee(), pay:s.pay, errors:errors }; }
+  $('chatBtn').addEventListener('click',function(){
+    open=true; $('chat').classList.remove('hidden'); $('chatBtn').classList.add('hidden');
+    if(!chat.length) add('a','Hi'+(s.name?' '+s.name.split(' ')[0]:'')+'! 👋 I\'m the Tayb registration assistant. Questions about plans, prices, dates, the menu or delivery? Ask me here.');
+    draw(); $('chatIn').focus(); track('chat_open',{step:s.step});
+  });
+  $('chatX').addEventListener('click',function(){ open=false; $('chat').classList.add('hidden'); $('chatBtn').classList.remove('hidden'); });
+  $('chatForm').addEventListener('submit',function(e){
+    e.preventDefault(); var t=$('chatIn').value.trim(); if(!t) return; $('chatIn').value='';
+    add('u',t); chat.push({r:'t',t:'typing…'}); draw();
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'chat',id:cid,phone:String(s.phone||'').replace(/\D/g,''),name:s.name,text:t,ctx:ctx()})})
+      .then(function(r){return r.json();})
+      .then(function(d){ chat=chat.filter(function(x){return x.r!=='t';}); if(!d.ok||!d.reply) throw new Error('x'); add('a',d.reply); })
+      .catch(function(){ chat=chat.filter(function(x){return x.r!=='t';}); handoff(t); });
+  });
+})();
 render();
 </script>
 </body>
