@@ -4200,3 +4200,61 @@ Ideas for the morning run:
 - Live check (Chrome): North Indian page loads, new FAQ visible, 13 Register and 13 WhatsApp links; llms.txt shows the new Q&A.
 - Indexing requested: none (no new page).
 - Next idea: if the owner wants it, a short "office lunch for employees" section on the staff page (PR); after 2 Jan, tiffin FAQ on the Bur Dubai page.
+
+## 2026-12-22 — GSC + GA daily
+
+Data: Search Console 15–21 Dec vs 8–14 Dec (custom dates; 21 Dec may still fill in) + Google Analytics 4, same dates (each week read on its own).
+
+### Search Console KPIs
+- Clicks **771** (prev 768, **flat**). Impressions **15.3k** (11.1k, +38%). CTR **5.0%** (6.9%). Avg position **5.4** (5.8).
+- Non-brand (query filter without "tayb"): **136** clicks (140) · 4.51k impr (3.24k) · CTR 3.0% · pos 7.5 (7.7).
+
+### Indexing
+- Indexed **63**, not indexed **31** (Discovered 22, Alternative canonical 5, Crawled – not indexed 3, noindex 1). Report last updated 18 Dec — same as yesterday.
+
+### Top 10 queries (clicks | impr | pos)
+tayb meals 111 | 169 | 1.1 · mess near me 14 | 183 | 4.1 (prev 8, pos 5.5) · tiffin service dubai 8 | 76 | 5.5 (14) · monthly mess near me 7 | 113 | 3.8 (11) · mess food near me 6 | 92 | 4.0 (1, pos 6.9) · tayb meals review 6 | 34 | 1.0 · taybmeals 6 | 8 · monthly mess dubai 5 | 26 | 1.5 · monthly mess 5 | 24 | 9.0 (was 2.9) · tayb 5 | 13.
+
+### Top pages (clicks | impr | pos; prev clicks)
+/ 410 | 5,276 | 5.4 (439) · menu 29 | 724 | 6.5 (15) · international-city 24 | 223 (8) · north-indian 20 | 773 | 9.5 (19) · kerala 19 | 687 | 9.9 (32) · al-barsha 18 (19) · deira 17 (25) · discovery-gardens 17 (37) · dip 16 (35) · tamil 15 | 526 | 8.8 (19) · silicon-oasis 15 (1) · jvc 13 (0) · bur-dubai 12 (25) · al-qusais 12 (16) · jebel-ali 12 (10) · al-quoz 11 (1) · food-cost blog 10 | 1,969 · al-nahda 10 (0) · academic-city 9 (0) · satwa 9 (0) · price page 7 | 541 | 3.9 · staff page 7 | 151 | 5.8 (0) · karama 5 | 247 | 7.3 (21).
+- Down a lot: Discovery Gardens 37 → 17, DIP 35 → 16, Bur Dubai 25 → 12, Karama 21 → 5, Kerala 32 → 19. Up: International City, Silicon Oasis, JVC, Al Quoz, Al Nahda, menu.
+
+### Flagged (clicks | impr | pos)
+- Low CTR (>50 impr, <3%): cost of living in dubai 0 | 255 | 1.0 (AI answer, not a normal result) · pandhi 1 | 141 (not buyers) · mess 0 | 130 | 6.4 · meals near me 0 | 72 | 8.3 · dubai mess menu 0 | 66 | 8.4 (menu test to 2 Jan) · mess food 1 | 55.
+- Push 4–15: kerala mess near me 2 | 46 | **10.5** (was ~5) · food mess near me 1 | 38 | 14.7 · indian meal plans dubai 1 | 18 | 12.4 · food cost in dubai per month for single person 0 | 40 | 5.8 · is 3000 aed a good salary 0 | 36 | 5.1 · food cost in dubai for 7 days 0 | 29 | 7.5 · tiffin service in dubai 0 | 26 | 6.1.
+- Segments: kerala executive mess in dubai 0 | 10 | 8.7 · malayali delivery dubai 0 | 25 | 24.8 · north indian takeout dubai 0 | 18 | 32.6 · staff food 1 | 3. No new office / bulk / camp queries.
+
+### Google Analytics (15–21 Dec vs 8–14 Dec)
+- Active users ~**1,391**; new users ~1,206 (1,237). Sessions **1,967** (2,143, −8%). Engagement rate 69.8% (63.6%).
+- Channels (sessions; prev): Organic Search **1,003** (1,126, −11%) · **Direct 525 (672, −22%)** · AI Assistant **267** (249, +7%) · Organic Social 82 (28, up, small) · Referral 44 (44) · Unassigned 36 (9) · Paid Social 11 (13) · Paid Search 4.
+- Events: whatsapp_click **467** | 384 users (430 | 345, **+9%**) · contact_whatsapp 151 · reg_paused_view 362 · floating_register_shown 871 · click 732 (760). app_register / form_step not in top 10 this week (29 / 74 last week).
+- Landing pages (sessions | avg engagement): / 625 | 1m 35s · menu 508 | 48s · (not set) 73 | 5s · app 70 · register-new 48 | 31s · north-indian 43 · deira 34 · kerala 30 · al-barsha 30 | 1m 58s · international-city 28.
+- UAE 1,105 (79%), India 129, US 34, China 22 (bots). Device: not read.
+
+### Market gaps (today: area tiffin, mess service/price, bulk order)
+1. **Area tiffin** — autocomplete for "mess service in dubai" shows "tiffin service in dubai sports city", "… internet city", "… dubailand", "mess service in international city dubai". google.ae "tiffin service in dubai sports city": Tayb **#1 web result, but via the delivery-timings page**; the Sports City page had no tiffin question; "People also search": "… price", "Indian …", "cheap …". Dubailand page also had no tiffin FAQ. → used.
+2. **Bulk / AI freshness** — ChatGPT still quotes OLD staff prices (see below) though the staff page shows "Prices valid from 16 December 2026". → dateModified + price date on staff and camp pages.
+3. **"bulk food order dubai"** — mostly groceries (EmiratesBulk, QualityFood, Union Coop, Kibsons). AI Overview has a "recurring meal/mess supply" part naming Alot Kitchen, Smart Catering; Tayb **not visible**. Not used (grocery intent).
+4. **"mess service in dubai" / "mess price in dubai"** — GSC 28 d pos 19.6 / 20.8, but google.ae (personalised) shows Tayb **#1** and the AI Overview names Tayb "starting at AED 170 + VAT". Nothing to change.
+5. Not used: "malayali delivery dubai/uae" (~210 impr in 28 d, pos 12–21; intent unclear) · "veg mess in dubai" (vegetarian gap logged 19 Dec) · no autocomplete for "food supply for company staff dubai", "canteen food supply dubai", "meals for workers dubai", "monthly food contract dubai".
+
+### AI answers
+- **Google AI Overview:** "mess service in dubai" → names Tayb with **new** prices (from AED 170 + VAT), with Mealato. "bulk food order dubai" → Tayb not named. Paused Google Ad preview still shows the old "Starter Plan: Pay on Day 2" text (known).
+- **ChatGPT (web search, 1 question: monthly bulk meals for staff / labour camps):** Tayb **named**, but still **OLD prices** (AED 199 + VAT, 340, 440, "minimum five people"). Others: Public Kitchen from AED 7.99, Al Attar Public Kitchen from AED 6.99 (min 50), Pinoy Tambayan from AED 14, Messify AED 715/month lunch; quote-only: Al Yusuf, ProCat, Southern Food, Al Mazroui, National Catering, Taste of Home, LIMS, Daily Mess Dubai.
+- ChatGPT Business Hub: not changed (prices and pages already right; today's changes are only FAQs).
+
+### Gaps used (pushed to main, 58120bd)
+- mess-in-dubai-sports-city.html: new FAQ "Is there a tiffin service in Dubai Sports City, and how much does it cost?" (lunch tiffin AED 170 + VAT = 178.50, Zone A times 6:00 AM / 7:00 PM, North Indian dishes from the page, about AED 5 a meal, delivery included, monthly only, link to tiffin page). Visible + FAQPage JSON-LD.
+- mess-in-dubailand.html: new FAQ "Is there a tiffin service in Dubailand?" (DLRC, Damac Hills, Villanova, Serena, Mira; 7:00 AM as on the page; same prices). Visible + JSON-LD.
+- staff-meals-bulk-mess-dubai.html + construction-site-camp-meals-dubai.html: WebPage "dateModified": "2026-12-22"; camp page price table now has "Prices valid from 16 December 2026 (monthly plans only)" (staff page already had it).
+- llms.txt: 1 new Q&A (tiffin in Sports City / Dubailand). Sitemap lastmod for the 4 pages.
+- Checks: tags balanced, JSON-LD parses, sitemap parses, diff scan clean (no old prices, "free", "try", refund, discount). Live in Chrome: Sports City FAQ visible, 8 Register + 9 WhatsApp links; llms.txt shows the Q&A.
+
+Indexing requested (6 ✅): mess-in-dubai-sports-city, mess-in-dubailand, staff-meals-bulk-mess-dubai, construction-site-camp-meals-dubai (all changed today, already on Google), mess-in-al-muteena, mess-in-al-warqa ("unknown to Google"). mess-in-arjan → "Oops! Something went wrong" (likely daily limit; 5 were already used at noon) → stopped.
+Already indexed: the 4 changed pages above.
+Left for tomorrow: mess-in-arjan, mess-in-dubai-healthcare-city, then other "Discovered – currently not indexed" area pages; then (changed, on Google) mess-in-al-quoz, monthly-mess-price-dubai, north-indian-tiffin-service-dubai, save-money-in-dubai.
+
+Ideas for the morning run:
+1. Area pages lost clicks week on week (Karama 21 → 5, Discovery Gardens 37 → 17, DIP 35 → 16, Bur Dubai 25 → 12): compare their queries 15–21 vs 8–14 Dec before any title change.
+2. "kerala mess near me" fell to pos 10.5 (46 impr): check which page ranks now (Kerala vs homepage).
+3. Bing Webmaster Tools: resubmit staff + camp pages (ChatGPT still shows 199 / 340 / 440).
