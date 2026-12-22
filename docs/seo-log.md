@@ -4132,7 +4132,7 @@ Ideas for the morning run:
 - **Rankings (google.ae, owner's Chrome, logged in = personalised, rough; web results only):** bachelor mess dubai → bachelor page **#1**, home #3, Studio City #4 · mess for bachelors karama → Karama page **#1**, bachelor page #2 · staff meals for companies dubai → staff page **#1**, staff cost blog #5 · kerala mess near me → Kerala page **#1** · kerala mess dubai → Kerala page **#2** (Mealswaala #1) · tamil mess dubai → Tamil page **#1**, Deira #2, Jebel Ali #5 · monthly mess price dubai → home **#1**, price page #3 (Mealato #2) · **not found:** office lunch for employees dubai (myCHEF, cateringuae, Zomato, Epik, Taste Studio, myhealthymeals, Messify) · south indian veg meals dubai (Zomato, Careem, Sangeetha, Mami's Illam: restaurants) · cost of living in dubai (Numbeo, DMCC, Wise… our page not in the top 7).
 - **AI/GEO:** Google AI Overview names Tayb with the NEW prices for "bachelor mess dubai" (170 / 290 / 390 + VAT) and "staff meals for companies dubai"; AI box for "mess for bachelors karama" also names us. "office lunch for employees dubai": AI Overview shown, Tayb not named. "kerala mess dubai": AI Overview shown, Tayb not in its text.
 - ChatGPT: not checked inside ChatGPT today (21 Dec: old 340 / 440 in a camp answer; Bing resubmitted 21 Dec).
-- **Authority opportunity:** lydiatravels.com "best South Indian restaurants in Dubai" (2022 list, ranks #2 for "south indian veg meals dubai"). Pitch: an update line about monthly South Indian home meals (Tayb, AED 170 + VAT, delivery included) with a link to the Tamil page. Not sent.
+- **Authority opportunity:** dubaimoneymatters.com budget guide (no mess / tiffin row). Email drafted from hello@taybmeals.com to contact@dubaimoneymatters.com (owner asked 22 Dec); sent only after the owner OKs the text.
 - **Site health (repo + live Chrome for the changed pages):** old-price / old-number / retired-wording scan clean (only the intentional llms.txt lines and register-new.html form code). Delivery included stated on index.html, llms.txt and both CSV feeds. JSON-LD, tags, sitemap OK.
 - **Morning fixes (f2f561f, pushed to main):**
   - kerala-mess-dubai.html + tamil-mess-dubai.html (same shape): new FAQ "Is there a Kerala / Tamil executive mess in Dubai for working professionals?" (visible + JSON-LD; prices, about AED 5 a meal, delivery included, CTA sentence, link to the staff page). Targets GSC "kerala executive mess in dubai" (9 impr, pos 10.8).
@@ -4141,4 +4141,9 @@ Ideas for the morning run:
   - Checks: tags balanced, JSON-LD parses, sitemap parses, diff scan clean ("free" only in the CTA sentence). Live check in Chrome: all 3 pages + llms.txt show the changes, Register links present.
   - **Indexing requested:** kerala-mess-dubai ✅, tamil-mess-dubai ✅. Staff page skipped (requested 21 Dec).
 - **Plan for tonight:** GSC task: queue from 21 Dec (mess-in-al-muteena, al-warqa, arjan, dubai-healthcare-city, other discovered area pages); staff page only if quota is left. Evening: blog post due Wed 23 Dec (not tonight). Idea: a short "office lunch for employees" section on the staff page needs owner OK (new section → not morning work).
-- **Owner to-do:** pitch lydiatravels.com (South Indian list) and dubaimoneymatters.com (budget table) · reply to 2 Google reviews (lion king, Sujithlal) · registration opening date.
+- **Owner to-do:** OK the dubaimoneymatters.com email draft.
+
+### 2026-12-22 — Owner feedback on the morning report
+- Restaurant lists ("best South Indian restaurants") are the WRONG segment: Tayb is a tiffin / mess service. Pick only mess, tiffin, meal-plan, budget/cost-of-living, bachelor, HR/staff-meal or directory opportunities.
+- The 2 Google reviews (lion king, Sujithlal) were already replied — don't list them again.
+- Registration reopening: don't mention it in reports or to-dos. The owner will say when it opens.
