@@ -312,7 +312,7 @@ function render(){
     var southy = s.cuisine!=='North Indian';
     h='<div class="step"><div class="eyebrow">Step 3 of 5</div><h2>Your preferences</h2><p class="lead">The menu is a fixed monthly menu, so you don\'t need to pick dishes.</p>'+
       '<div class="card"><h3>Beef and fish</h3><div class="hint">On beef or fish days you get a vegetarian dish instead.</div>'+chips('food',[['All','I eat everything'],['No beef','No beef'],['No fish','No fish'],['No beef, no fish','No beef, no fish']],s.food)+'</div>'+
-      '<div class="card"><h3>Start date</h3><div class="hint">At least 2 days from today. Your 30 days start from your first delivery.</div>'+field('start','First delivery day',true,'date')+'</div></div>';
+      '<div class="card"><h3>Start date</h3><div class="hint">The earliest start is the day after tomorrow, '+esc(niceDate(minStart()))+'. Your '+s.days+' days start from your first delivery.'+(s.meals.length===1&&s.meals[0]==='Dinner'?' Dinner-only plans can\'t start on a Sunday.':'')+'</div>'+field('start','First delivery day',true,'date')+'</div></div>';
   }
   if(st===3){
     h='<div class="step"><div class="eyebrow">Step 4 of 5</div><h2>Your address</h2><p class="lead">Delivery in '+esc(areaLabel())+'.</p><div class="card">'+
@@ -366,7 +366,7 @@ function bind(){
 function check(st){
   errors={};
   if(st===1){ if(!s.cuisine) errors.cuisine='Pick your food.'; if(!n()) errors.meals='Pick at least one meal.'; }
-  if(st===2){ if(!s.start||s.start<minStart()) errors.start='Pick a day from '+niceDate(minStart())+'.'; }
+  if(st===2){ if(!s.start||s.start<minStart()) errors.start='Pick a day from '+niceDate(minStart())+'.'; else if(s.meals.length===1&&s.meals[0]==='Dinner'&&new Date(s.start+'T00:00:00Z').getUTCDay()===0) errors.start='There is no dinner on Sundays, so a dinner-only plan can start on Monday.'; }
   if(st===0){ if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.email).trim())) errors.email='Please type a valid email.'; }
   if(st===3){ if(!String(s.building).trim()) errors.building='Please type your building name.'; if(!String(s.room).trim()) errors.room='Please type your flat or room number.'; if(!/^https?:\/\//.test(String(s.map||''))) errors.map='Please add your building location: paste a Google Maps link, use your location, or pick it on the map.'; if(!s.pay) errors.pay='Pick how you will pay.'; }
   if(st===4){ if(!s.terms) errors.terms='Please agree to the terms.'; }
