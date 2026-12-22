@@ -190,6 +190,7 @@ textarea{min-height:84px;resize:vertical}
   <form id="chatForm"><input id="chatIn" type="text" autocomplete="off" placeholder="Type your question..."><button type="submit">Send</button></form>
 </div>
 <script src="js/partner-menu.js"></script>
+<script src="js/menu-art.js"></script>
 <script>
 /* Tayb Meals registration, partner-kitchen model (22 Dec 2026).
    Area first: an area a partner kitchen serves goes on to the plan; any other area joins the wait list.
@@ -255,14 +256,19 @@ function openMap(){
 var STEPS = ['Area','Plan','Preferences','Address','Review'];
 function chips(group, opts, val){ return '<div class="chips" data-g="'+group+'">'+opts.map(function(o){ var v=o[0]!==undefined&&Array.isArray(o)?o[0]:o, l=Array.isArray(o)?o[1]:o; return '<button type="button" class="chip'+(val===v?' on':'')+'" data-v="'+esc(v)+'">'+esc(l)+'</button>'; }).join('')+'</div>'; }
 function field(k,label,req,type,ph){ return '<label class="f" for="'+k+'">'+esc(label)+(req?' <span class="req">*</span>':'')+'</label><input id="'+k+'" data-k="'+k+'" type="'+(type||'text')+'" value="'+esc(s[k])+'" placeholder="'+esc(ph||'')+'"'+(type==='date'?' min="'+minStart()+'"':'')+'>'+(errors[k]?'<div class="err">'+esc(errors[k])+'</div>':''); }
-/* fixed menu preview: the next 3 days of the chosen food (js/partner-menu.js) */
+/* fixed menu preview: the next 5 days of the chosen food, with cartoon meal icons (js/partner-menu.js, js/menu-art.js) */
 function menuPreview(){
-  var M=window.TAYB_MENU; if(!M||!s.cuisine) return '';
+  var M=window.TAYB_MENU, A=window.TaybArt; if(!M||!s.cuisine) return '';
   var t=new Date(Date.now()+4*36e5).toISOString().slice(0,10), north=s.cuisine==='North Indian', days=[];
-  if(north){ var W=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'], i0=new Date(t+'T00:00:00Z').getUTCDay(); for(var i=0;i<3;i++){ var w=W[(i0+i)%7]; var r=M.north.filter(function(x){ return x[0]===w; })[0]; if(r) days.push([w,r[1],r[2],r[3]]); } }
-  else { days=M.south.filter(function(r){ return r[0]>=t; }).slice(0,3).map(function(r){ return [new Date(r[0]+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short',timeZone:'UTC'}),r[1],r[2],r[3]]; }); }
-  if(!days.length) return '<p class="hint" style="margin-top:10px">Fixed monthly menu. <a href="/meal-plan-menu" target="_blank" rel="noopener">See the menu</a></p>';
-  return '<div style="margin-top:12px;border-top:1px dashed var(--line);padding-top:10px"><div style="font-weight:600;font-size:14px;margin-bottom:6px">Fixed menu: the next few days</div>'+days.map(function(d){ return '<div style="font-size:13px;margin-bottom:8px"><b>'+esc(d[0])+'</b><br>🍳 '+esc(d[1])+'<br>🍛 '+esc(d[2])+'<br>🍲 '+(d[3]?esc(d[3]):'No dinner on Sunday')+'</div>'; }).join('')+'<a href="/meal-plan-menu'+(north?'?north':'')+'" target="_blank" rel="noopener" style="font-weight:600">See the full menu →</a><div class="hint" style="margin-top:6px">Your plan runs for the full 30 days (or 15 days) from your start date. Next month\'s menu will be mostly similar.</div></div>';
+  if(north){ var W=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'], i0=new Date(t+'T00:00:00Z').getUTCDay(); for(var i=0;i<5;i++){ var w=W[(i0+i)%7]; var r=M.north.filter(function(x){ return x[0]===w; })[0]; if(r) days.push([w,r[1],r[2],r[3]]); } }
+  else { days=M.south.filter(function(r){ return r[0]>=t; }).slice(0,5).map(function(r){ return [new Date(r[0]+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short',timeZone:'UTC'}),r[1],r[2],r[3]]; }); }
+  var full='/meal-plan-menu'+(north?'?north':''), btn='<a href="'+full+'" target="_blank" rel="noopener" style="display:inline-block;font-size:13px;font-weight:600;color:var(--red);border:1.5px solid var(--red);border-radius:999px;padding:6px 12px;text-decoration:none">See full menu</a>';
+  if(!days.length) return '<p class="hint" style="margin-top:10px">Fixed monthly menu. '+btn+'</p>';
+  if(A) setTimeout(function(){ A.observe($('app')); },0);
+  var meal=function(lbl,txt,lunch){ return '<div style="display:flex;gap:9px;align-items:flex-start;padding:5px 0">'+(A?A.art(txt,40):'')+'<div style="font-size:13px;line-height:1.35"><div style="font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600">'+lbl+'</div>'+(txt?esc(txt):'<span style="color:var(--muted)">No dinner on Sunday</span>')+(lunch&&A?A.pills(txt,3):'')+'</div></div>'; };
+  return '<div style="margin-top:12px;border-top:1px dashed var(--line);padding-top:10px"><div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px"><div style="font-weight:600;font-size:14px">Fixed menu: the next 5 days'+(north?'':'<div style="font-family:Poppins,sans-serif;color:var(--red);font-size:13px;font-weight:700">30 days, 30 varieties</div>')+'</div>'+btn+'</div>'+
+    days.map(function(d){ return '<div style="border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-bottom:8px;background:#fff"><b style="font-size:13.5px">'+esc(d[0])+'</b>'+meal('Breakfast',d[1])+meal('Lunch',d[2],1)+meal('Dinner',d[3])+'</div>'; }).join('')+
+    '<div class="hint" style="margin-top:6px">Next month\'s menu is coming soon and will be mostly similar. Your plan runs for the full 30 days (or 15 days) from your start date.</div></div>';
 }
 function priceTable(){ var L=function(t){ return '<div class="r"><span>'+t[0]+'</span><span>'+t[1]+'</span></div>'; };
   return '<div class="card sum"><h3>Prices for 30 days (VAT included)</h3>'+[['Kerala / South Indian','1 time AED 250 · 2 times AED 350 · 3 times AED 450'],['North Indian','1 time AED 200 · 2 times AED 300 · 3 times AED 350'],['15 days','half price + AED 25']].map(L).join('')+'</div>'; }
