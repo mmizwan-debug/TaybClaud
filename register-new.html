@@ -210,7 +210,7 @@ var COVERED = {'al-qusais':'Al Qusais','al-qusais-industrial':'Al Qusais Industr
 var OTHER = {'academic-city':'Academic City','al-barari':'Al Barari','al-furjan':'Al Furjan','al-garhoud':'Al Garhoud','al-jaddaf':'Al Jaddaf','al-khawaneej':'Al Khawaneej','al-quoz':'Al Quoz','al-rashidiya':'Al Rashidiya','arjan':'Arjan','barsha-heights':'Barsha Heights (TECOM)','business-bay':'Business Bay','dic':'Dubai Industrial City (DIC)','difc':'DIFC / Downtown','discovery-gardens':'Discovery Gardens','dubai-healthcare-city':'Dubai Healthcare City','dubai-internet-city':'Dubai Internet City','dubai-marina':'Dubai Marina','impz':'Dubai Production City (IMPZ)','dubai-south':'Dubai South','sports-city':'Dubai Sports City','studio-city':'Dubai Studio City','dubailand':'Dubailand','hor-al-anz':'Hor Al Anz','jlt':'JLT','jumeirah':'Jumeirah','jvc':'JVC','mirdif':'Mirdif','mizhar':'Mizhar','motor-city':'Motor City','nad-al-sheba':'Nad Al Sheba','oud-metha':'Oud Metha','ras-al-khor':'Ras Al Khor','satwa':'Satwa','silicon-oasis':'Silicon Oasis','world-trade-centre':'World Trade Centre','other':'Another area in Dubai'};
 var PRICES = {std:{1:250,2:350,3:450}, ni:{1:200,2:300,3:350}}, HALF_EXTRA = 25;
 var q = new URLSearchParams(location.search);
-var s = {step:0, area:'', meals:[], days:30, cuisine:'', food:'All', group:'Just me', cid:'', rice:'', start:'', name:'', phone:'', whatsapp:'', building:'', room:'', access:'', landmark:'', map:'', note:'', pay:'', email:'', terms:false, lang:'English', src:(q.get('src')||q.get('utm_source')||'').slice(0,80), wait:false, done:null};
+var s = {attr:null, started:0, leadSent:false, step:0, area:'', meals:[], days:30, cuisine:'', food:'All', group:'Just me', cid:'', rice:'', start:'', name:'', phone:'', whatsapp:'', building:'', room:'', access:'', landmark:'', map:'', note:'', pay:'', email:'', terms:false, lang:'English', src:(q.get('src')||q.get('utm_source')||'').slice(0,80), wait:false, done:null};
 var errors = {}, busyNow = false, qf = '';
 try{ var sv=JSON.parse(localStorage.getItem('tayb_kreg')||'null'); if(sv && !sv.done && Date.now()-(sv.at||0)<7*864e5){ for(var k in sv) if(k in s && k!=='step' && k!=='done') s[k]=sv[k]; } }catch(e){}
 (function(){ var p=+q.get('plan'); if(!s.meals.length && p===3) s.meals=['Breakfast','Lunch','Dinner']; if(q.get('days')==='15') s.days=15; else if(q.get('days')==='30') s.days=30; if(!s.cuisine && q.get('cuisine')==='north') s.cuisine='North Indian'; var a=(q.get('area')||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(a && !s.area){ var all=Object.assign({},COVERED,OTHER); Object.keys(all).forEach(function(id){ var l=all[id].toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(l===a || l.indexOf(a)===0 || id.replace(/-/g,' ')===a) s.area=id; }); } })();
@@ -229,7 +229,10 @@ function persist(){ try{ s.at=Date.now(); localStorage.setItem('tayb_kreg',JSON.
 /* unfinished forms are saved on our server too (like the old form), so the team can follow up if a client stops half way */
 var saveT=null, lastSaved='';
 function saveServer(){ if(!s.cid) s.cid='K'+Date.now().toString(36)+Math.random().toString(36).slice(2,8); if(s.done||(!phoneOk(s.phone)&&!/@/.test(String(s.email||'')))) return; clearTimeout(saveT); saveT=setTimeout(function(){ var d={cid:s.cid,step:s.step,name:s.name,phone:s.phone,email:s.email,area:s.area,areaLabel:areaLabel(),cuisine:s.cuisine,meals:s.meals,days:s.days,start:s.start,building:s.building,room:s.room,group:s.group,lang:s.lang,src:s.src,wait:!!s.wait}; var body=JSON.stringify({action:'k_save',data:d}); if(body===lastSaved) return; lastSaved=body; try{ fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true}).catch(function(){}); }catch(e){} }, 1500); }
-function track(ev,params){ params=params||{}; try{ gtag('event',ev,params); }catch(e){} try{ var C={form_start:'RegFormStart',form_step:'RegStep',map_location:'RegMapLocation',waitlist_join:'RegWaitlist'}; if(C[ev]) fbq('trackCustom',C[ev],params); }catch(e){} }
+/* tracking, same IDs and event names as the old form (register-classic): GA4 gets every event; Meta gets the useful ones */
+var META_STD={chat_whatsapp_handoff:'Contact',contact_whatsapp:'Contact',contact_call:'Contact',add_payment_info:'AddPaymentInfo'};
+var META_CUSTOM={form_start:'RegFormStart',form_step:'RegStep',form_choice:'RegChoice',chat_open:'RegChatOpen',map_location:'RegMapLocation',form_abandon:'RegAbandon',followup_return:'RegFollowupReturn',ai_referral:'RegAIReferral',waitlist_join:'RegWaitlist'};
+function track(ev,params){ params=params||{}; try{ gtag('event',ev,params); }catch(e){} try{ if(META_STD[ev]) fbq('track',META_STD[ev],params); else if(META_CUSTOM[ev]) fbq('trackCustom',META_CUSTOM[ev],params); }catch(e){} }
 
 /* map location (same tools as the old form) */
 function gmaps(lat,lng){ return 'https://www.google.com/maps?q='+(+lat).toFixed(6)+','+(+lng).toFixed(6); }
@@ -348,11 +351,31 @@ function renderWait(){
     '<label class="f">Food you like</label>'+chips('cuisine',['Kerala','South Indian','North Indian'],s.cuisine)+'</div></div>';
   bind();
 }
+/* after a successful submit (same as the old form's finish): thank-you page, user data for Google / Meta matching,
+   conversions once per registration (a refresh or Back can't count it twice), then WhatsApp opens by itself */
+function finish(id, v){
+  render(); window.scrollTo(0,0);
+  try{ history.replaceState(null,'',location.pathname+'#thank-you'); }catch(e){}
+  var once=true; try{ once=!sessionStorage.getItem('tayb_conv_'+id); sessionStorage.setItem('tayb_conv_'+id,'1'); }catch(e){}
+  if(once){
+    try{
+      var em=String(s.email||'').trim().toLowerCase(), ph=String(s.phone||'').replace(/\D/g,''), nm=String(s.name||'').trim().toLowerCase().split(/\s+/);
+      if(ph.length===10&&ph[0]==='0') ph='971'+ph.slice(1); if(ph.length===9&&ph[0]==='5') ph='971'+ph;
+      gtag('set','user_data',{email:em||undefined, phone_number:ph?'+'+ph:undefined, address:{first_name:nm[0]||undefined, last_name:nm.slice(1).join(' ')||undefined, city:'dubai', country:'AE'}});
+      fbq('init','2105430750001737',{em:em||undefined, ph:ph||undefined, fn:nm[0]||undefined, ln:nm.slice(1).join(' ')||undefined, ct:'dubai', country:'ae', external_id:id});
+    }catch(e){}
+    track('page_view',{page_title:'Registration thank you',page_location:location.origin+'/register-new/thank-you',page_path:'/register-new/thank-you'});
+    try{ fbq('track','CompleteRegistration',{currency:'AED',value:v,content_name:planName()},{eventID:'reg-'+id}); }catch(e){}
+    track('generate_lead',{currency:'AED',value:v});
+    track('conversion',{send_to:'AW-18529136473/1Q2sCKPv66QdENnesINF',value:v,currency:'AED',transaction_id:id}); // Google Ads "Submit lead form"
+  }
+  if(!s.waOpened){ s.waOpened=true; setTimeout(function(){ track('whatsapp_auto_open',{value:v,currency:'AED'}); setTimeout(function(){ location.href=waDone(); },400); },1600); }
+}
 function waDone(){ var ref=String((s.done&&s.done.id)||'').slice(0,8).toUpperCase(); return 'https://wa.me/971582871967?text='+encodeURIComponent('Hi, I have submitted my registration'+(ref?' (Ref '+ref+')':'')); }
 function renderDone(){
   $('bar').style.width='100%'; $('back').style.display='none'; $('next').style.display='none';
   $('app').innerHTML='<div class="step"><h2>Thank you, '+esc(String(s.name).split(' ')[0])+' ✅</h2><p class="lead">We\'ve got your registration. One last step: send us the WhatsApp message below, so we can tell you about delivery to your building.</p>'+
-    '<a class="btn wa" style="display:block;text-align:center;font-size:17px;padding:16px" href="'+waDone()+'">Send on WhatsApp</a>'+
+    '<a class="btn wa" id="waSend" style="display:block;text-align:center;font-size:17px;padding:16px" href="'+waDone()+'" onclick="track(\'contact_whatsapp\',{step:\'thank-you\',link_text:\'Send on WhatsApp\'})">Send on WhatsApp</a>'+
     '<div class="hint" style="margin:8px 0 16px;text-align:center">WhatsApp opens with the message ready. Please tap Send there.</div>'+
     '<div class="card sum"><div class="r"><span>Plan</span><span>'+esc(s.cuisine+' · '+s.meals.join(' + '))+'</span></div><div class="r"><span>Length</span><span>'+esc(s.days)+' days</span></div><div class="r"><span>Start</span><span>'+esc(niceDate(s.start))+'</span></div><div class="r"><span>Fee</span><span>AED '+esc(s.done.fee)+'</span></div></div>'+
     '<p class="hint">We check delivery to your building first. Then our partner kitchen calls you on '+esc(s.phone)+' to confirm and take payment.</p></div>';
@@ -360,7 +383,7 @@ function renderDone(){
 function bind(){
   document.querySelectorAll('[data-area]').forEach(function(b){ b.onclick=function(){ s.area=b.getAttribute('data-area'); delete errors.area; persist(); if(!check(0)){ render(); var e=document.querySelector('.err'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); return; } track('form_choice',{area:s.area,covered:covered()}); if(covered()){ s.wait=false; go(1); } else { s.wait=true; track('waitlist_view',{area:s.area}); render(); window.scrollTo(0,0); } }; });
   var qi=$('qf'); if(qi){ qi.oninput=function(){ qf=qi.value; var p=qi.selectionStart; render(); var n2=$('qf'); n2.focus(); try{ n2.setSelectionRange(p,p); }catch(e){} }; }
-  document.querySelectorAll('.chips').forEach(function(g){ var k=g.getAttribute('data-g'); g.querySelectorAll('.chip').forEach(function(c){ c.onclick=function(){ var v=c.getAttribute('data-v'); s[k]=k==='days'?+v:v; if(k==='cuisine') s.rice=v==='Kerala'?'Motta':v==='South Indian'?'Barik':''; delete errors[k]; persist(); render(); }; }); });
+  document.querySelectorAll('.chips').forEach(function(g){ var k=g.getAttribute('data-g'); g.querySelectorAll('.chip').forEach(function(c){ c.onclick=function(){ var v=c.getAttribute('data-v'); s[k]=k==='days'?+v:v; track('form_choice',{field:k,value:String(v)}); if(k==='cuisine') s.rice=v==='Kerala'?'Motta':v==='South Indian'?'Barik':''; delete errors[k]; persist(); render(); }; }); });
   document.querySelectorAll('.tiles[data-g="meals"] .tile').forEach(function(t){ t.onclick=function(){ var v=t.getAttribute('data-v'), i=s.meals.indexOf(v); if(i>=0) s.meals.splice(i,1); else s.meals.push(v); s.meals.sort(function(a,b){ return ['Breakfast','Lunch','Dinner'].indexOf(a)-['Breakfast','Lunch','Dinner'].indexOf(b); }); delete errors.meals; persist(); render(); }; });
   document.querySelectorAll('[data-k]').forEach(function(el){ el.oninput=function(){ s[el.getAttribute('data-k')]=el.value; persist(); }; el.onchange=el.oninput; });
   document.querySelectorAll('[data-mact]').forEach(function(b){ b.onclick=function(){ mapAct(b.getAttribute('data-mact')); }; });
@@ -375,7 +398,10 @@ function check(st){
   if(st===4){ if(!s.terms) errors.terms='Please agree to the terms.'; }
   return !Object.keys(errors).length;
 }
-function go(st){ s.step=st; persist(); render(); window.scrollTo({top:0,behavior:'smooth'}); track('form_step',{step:st,name:STEPS[st]}); }
+function go(st){ s.step=st; persist(); render(); window.scrollTo({top:0,behavior:'smooth'}); track('form_step',{step:st,name:STEPS[st]});
+  if(st>=1 && !s.leadSent && phoneOk(s.phone)){ s.leadSent=true; persist(); try{ fbq('track','Lead',{currency:'AED',value:fee(),content_name:planName()},{eventID:'lead-'+s.cid}); }catch(e){} track('form_contact_added',{value:fee(),currency:'AED'}); }
+  if(st===4){ try{ fbq('track','InitiateCheckout',{currency:'AED',value:fee()}); }catch(e){} track('begin_checkout',{currency:'AED',value:fee()}); } }
+function planName(){ return (s.cuisine||'')+' '+n()+' times '+s.days+' days'; }
 function post(body){ return fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){ return r.json(); }); }
 function busy(b){ busyNow=b; $('next').disabled=b; $('next').textContent=b?'Sending…':(s.wait?'Join the wait list':s.step===4?'Submit registration':'Continue'); }
 $('back').onclick=function(){ if(s.wait){ s.wait=false; s.step=0; render(); return; } if(s.step>0) go(s.step-1); };
@@ -388,26 +414,36 @@ $('next').onclick=function(){
     post({action:'k_wait',data:{cid:s.cid,name:s.name,phone:s.phone,area:s.area,areaLabel:areaLabel(),building:s.building,cuisine:s.cuisine,src:s.src}}).then(function(j){ busy(false); if(j&&j.ok){ s.wait='sent'; persist(); track('waitlist_join',{area:s.area}); renderWait(); } else alert2('Could not send. Please try again.'); }).catch(function(){ busy(false); alert2('No connection. Please try again.'); });
     return;
   }
-  if(!check(s.step)){ render(); var e=document.querySelector('.err'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); return; }
+  if(!check(s.step)){ track('form_error',{step:s.step,fields:Object.keys(errors).join(',')}); render(); var e=document.querySelector('.err'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); return; }
   if(s.step<4){ go(s.step+1); return; }
   busy(true);
-  post({action:'k_submit',data:{area:s.area,areaLabel:areaLabel(),cuisine:s.cuisine,meals:s.meals,days:s.days,food:s.food,rice:s.rice,start:s.start,name:s.name,phone:s.phone,whatsapp:s.phone,building:s.building,room:s.room,access:s.access,landmark:s.landmark,map:s.map,note:s.note,pay:s.pay,email:s.email,terms:s.terms,src:s.src,lang:s.lang,group:s.group,cid:s.cid}}).then(function(j){
+  post({action:'k_submit',data:{area:s.area,areaLabel:areaLabel(),cuisine:s.cuisine,meals:s.meals,days:s.days,food:s.food,rice:s.rice,start:s.start,name:s.name,phone:s.phone,whatsapp:s.phone,building:s.building,room:s.room,access:s.access,landmark:s.landmark,map:s.map,note:s.note,pay:s.pay,email:s.email,terms:s.terms,src:s.src,lang:s.lang,group:s.group,cid:s.cid,attr:s.attr}}).then(function(j){
     busy(false);
     if(!j||!j.ok){ alert2(j&&j.error==='area'?'Sorry, we can\'t deliver to this area yet.':'Please check the form and try again.'); return; }
     s.done={id:j.id,fee:j.fee}; persist(); try{ clearTimeout(saveT); localStorage.removeItem('tayb_kreg'); }catch(e){}
-    var v=j.fee||fee();
-    try{ fbq('track','CompleteRegistration',{currency:'AED',value:v,content_name:s.cuisine+' '+n()+' times'},{eventID:'kreg-'+j.id}); }catch(e){}
-    track('generate_lead',{currency:'AED',value:v});
-    track('conversion',{send_to:'AW-18529136473/1Q2sCKPv66QdENnesINF',value:v,currency:'AED',transaction_id:j.id}); // Google Ads "Submit lead form"
-    render(); window.scrollTo(0,0);
-    setTimeout(function(){ try{ track('wa_open_after_submit',{}); location.href=waDone(); }catch(e){} }, 1500);
+    finish(j.id, j.fee||fee());
   }).catch(function(){ busy(false); alert2('No connection. Please try again.'); });
 };
 /* pause until REG_OPEN, owner preview with ?preview=1 */
 (function(){ var prev=false; try{ if(/[?&]preview=1/.test(location.search)) sessionStorage.setItem('tayb_preview','1'); prev=sessionStorage.getItem('tayb_preview')==='1'; }catch(e){} if(!REG_OPEN && !prev){ $('regPause').style.display='block'; track('reg_paused_view',{}); } })();
 /* visit counter for the console dashboard (no personal data); owner previews are not counted */
 (function(){ try{ if(sessionStorage.getItem('tayb_preview')==='1') return; var sid=sessionStorage.getItem('tayb_vsid'); if(!sid){ sid=Math.random().toString(36).slice(2)+Date.now().toString(36); sessionStorage.setItem('tayb_vsid',sid); } post({action:'view',sid:sid,src:s.src,paused:!REG_OPEN}).catch(function(){}); }catch(e){} })();
-track('form_start',{});
+/* first interaction with the form (old form: form_start with form_id) */
+var formStarted=!!s.started;
+function markStart(){ if(formStarted) return; formStarted=true; s.started=Date.now(); try{persist();}catch(e){} track('form_start',{form_id:'tayb_registration'}); }
+document.addEventListener('input',markStart,true); document.addEventListener('click',function(e){ if(e.target.closest && e.target.closest('#app')) markStart(); },true);
+/* where the visitor came from (first touch), saved with the registration */
+(function(){
+  var ref=document.referrer||'', host=''; try{ host=ref?new URL(ref).hostname.replace(/^www\./,''):''; }catch(e){}
+  var AI={'chatgpt.com':'chatgpt','chat.openai.com':'chatgpt','perplexity.ai':'perplexity','claude.ai':'claude','gemini.google.com':'gemini','copilot.microsoft.com':'copilot','meta.ai':'meta_ai','grok.com':'grok','deepseek.com':'deepseek','chat.deepseek.com':'deepseek'};
+  var ai=AI[host]||'';
+  if(!s.attr){ var a={landing:location.pathname+location.search, at:new Date().toISOString(), ref:host||''};
+    ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid','fbclid','ttclid','msclkid'].forEach(function(k){ var v=q.get(k); if(v) a[k]=v.slice(0,200); });
+    if(ai) a.ai=ai; s.attr=a; }
+  if(ai){ track('ai_referral',{ai_source:ai}); try{ gtag('set','user_properties',{ai_source:ai}); }catch(e){} }
+  if(q.get('k')) track('followup_return',{});
+})();
+window.addEventListener('pagehide',function(){ if(formStarted && !s.done && !s.wait) try{ gtag('event','form_abandon',{step:s.step,step_name:STEPS[s.step],transport_type:'beacon'}); fbq('trackCustom','RegAbandon',{step:s.step}); }catch(e){} });
 /* ===== Need help? chat: same registration assistant as the other form, answering for THIS form (ctx.form = 'partner') ===== */
 (function(){
   var WA='971582871967', open=false, chat=[], cid='';
