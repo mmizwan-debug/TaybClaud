@@ -587,9 +587,9 @@
   var box=document.getElementById("jarea");
   if(box){box.innerHTML="";var b=document.createElement("b");
     if(served){b.textContent="\u2713 Yes, we deliver to "+label;box.appendChild(b);box.appendChild(document.createTextNode("Breakfast & lunch before 7:30 AM  \u00b7  Dinner before 8 PM (approx.)"));}
-    else{b.textContent="Coming soon to "+label;box.appendChild(b);box.appendChild(document.createTextNode("Register free to join the wait list. You'll hear first when we start."));}
+    else{b.textContent="We'll check delivery to your building in "+label;box.appendChild(b);box.appendChild(document.createTextNode("Register free. We check your building and tell you on WhatsApp."));}
     box.style.display="block";}
-  var chip=document.querySelector(".jtrust span"); if(chip) chip.textContent=served?"Delivering in "+(sub||area):"Coming soon to "+(sub||area);
+  var chip=document.querySelector(".jtrust span"); if(chip) chip.textContent=served?"Delivering in "+(sub||area):"Register free in "+(sub||area);
   var q="&area="+encodeURIComponent(area)+(sub?"&sub="+encodeURIComponent(sub):"");
   document.querySelectorAll('a[href*="register-new"]').forEach(function(a){a.href+=q;});
   if(window.gtag) gtag("event","join_area_view",{area:area});
