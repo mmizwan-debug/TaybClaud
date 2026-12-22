@@ -4164,3 +4164,29 @@ Ideas for the morning run:
 - Indexing area pages 2026-12-22: https://taybmeals.com/mess-in-al-mankhool.html ✅ already indexed
 - Indexing area pages 2026-12-22: https://taybmeals.com/mess-in-hor-al-anz.html ✅ requested
 - Indexing area pages 2026-12-22: https://taybmeals.com/mess-in-al-khail-gate.html ✅ already indexed
+
+## 2026-12-22 — GBP daily
+(Audit ~13:25 Dubai time. Google profile: look only, ON HOLD.)
+- **Status:** Verified ✅ (business.google.com/locations). Not suspended.
+- **Service area: review looks FINISHED.** Edit profile → Location shows all 20 areas (Dubai, Deira, Mirdif, Al Quoz, Al Barsha, Al Karama, Al Qusais, Bur Dubai, Muhaisnah, Business Bay, Dubai Marina, Al Nahda First, Mena Jabal Ali, Dubai Industrial City, DIP First, Nadd Hessa/DSO, Discovery Gardens, Warsan First/International City, JLT, JVC) and there is no "taking longer to review" note any more (opened the editor, closed without saving). Owner asked once to lift the hold (see push). Hold stays until he answers.
+- **Panel:** shows for "Tayb Meals" (google.com, logged in). Public check: incognito not available today; it was public in incognito on 21 Dec.
+- **KPIs (Jul–Dec 2026) vs 21 Dec:** views 18 (17) · interactions 3 (3) · searches "<50" (same) · search terms: not visible ("more searches are needed").
+- **Reviews: 6, rating 4.3** (21 Dec: 4, 5.0). Goal: 6 of 10.
+  - ❗ NEW: **Muaaz Shaikh, 1★, "Very worst service..same food everyday"** (~15 h ago). **No reply.** Draft (NOT posted): "Sorry to hear this, Muaaz. Our menu changes every week, but we want to know what went wrong for you. Please message us on WhatsApp at +971 58 287 1967 so we can fix it. – Team Tayb Meals"
+  - NEW: Thameena Shazaman, 5★, no text (~19 h ago). **No reply.** Draft (NOT posted): "Thank you, Thameena, for the 5 stars! We are happy to serve you. – Team Tayb Meals"
+  - lion king, Sujithlal P R, Senthil kumar: replied. Farhan Khan (19 Dec) counted in the 6. Arshiya Samsun still missing.
+- **Photos:** not counted today.
+- **Edit profile:** name, category (Meal Delivery), description (170/290/390 + VAT), phone 052 598 0829, website, menu link https://taybmeals.com/menu.html, hours Mon 06:30–21:00 OK. Social profiles: still empty.
+- **Issues (same as before):** WhatsApp chat link removed by Google · NOT APPROVED: payments list, "Has no-contact delivery" · paused Google Ad still has old text ("Starter Plan: Pay on Day 2", "Pay only for meals received") — fix before anyone resumes it.
+
+| Search (google.ae, Dubai International City) | Mode | Web position | Map top 3 (reviews) | Change vs last time |
+|---|---|---|---|---|
+| mess near me | pws=0 (logged in) | #2 home (Instagram "monthly mess" page #1) | Deli Bite (217), Divine (155), Erode Amman Mess (5.1K) | new mode = new baseline; not in map |
+| tiffin service near me | pws=0 (logged in) | #5 North Indian page; home not seen on page 1 (tiffinservice.ae #1, tiffinservicedubai.com #2) | Deli Bite (217), Divine (155), Lajawab rasoi (167) | new baseline; not in map |
+| monthly mess near me | pws=0 (logged in) | #1 home | Deli Bite (217), Lajawab rasoi (167), Divine (155) | first log for this search |
+
+  incognito not available, pws=0 (only the normal window was reachable). Sponsored map listings: Mealato (2.3K) on "mess near me", Fuel-Up by Kcal on "tiffin service near me". tiffin-service-dubai.html not seen on page 1 yet.
+- **Changed on the profile:** nothing (hold).
+- **Changed on the website:** mess-in-karama.html: new FAQ "Is there a tiffin service in Karama for office lunch?" (visible + JSON-LD; 1 meal plan as lunch tiffin, AED 170 + VAT = AED 178.50, lunch with the morning delivery before about 7:00 AM as on the page / delivery-zones, link to tiffin-service-dubai.html). Title, H1, buttons, reviews not changed. Sitemap lastmod 2026-12-22. Checks: tags balanced, JSON-LD parses, sitemap parses, no "free"/"try"/"restaurant" in the diff.
+- **Request indexing:** https://taybmeals.com/mess-in-karama.html
+- **Next run:** owner's answer on the hold; reviews + replies; photos count. Website: next page is mess-in-al-nahda.html.
