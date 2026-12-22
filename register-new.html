@@ -306,7 +306,7 @@ function render(){
   if(st===2){
     var southy = s.cuisine!=='North Indian';
     h='<div class="step"><div class="eyebrow">Step 3 of 5</div><h2>Your preferences</h2><p class="lead">The menu is a fixed monthly menu, so you don\'t need to pick dishes.</p>'+
-      '<div class="card"><h3>Beef and fish</h3><div class="hint">On beef or fish days you get a vegetarian dish instead.</div>'+chips('food',[['All','I eat everything'],['No beef','No beef'],['No fish','No fish'],['No beef, no fish','No beef, no fish']],s.food)+'</div>'+
+      '<div class="card"><h3>Beef and fish</h3><div class="hint">On beef or fish days you get a curry without beef or fish.</div>'+chips('food',[['All','I eat everything'],['No beef','No beef'],['No fish','No fish'],['No beef, no fish','No beef, no fish']],s.food)+'</div>'+
       '<div class="card"><h3>Start date</h3><div class="hint">The earliest start is the day after tomorrow, '+esc(niceDate(minStart()))+'. Your '+s.days+' days start from your first delivery.'+(s.meals.length===1&&s.meals[0]==='Dinner'?' Dinner-only plans can\'t start on a Sunday.':'')+'</div>'+field('start','First delivery day',true,'date')+'</div></div>';
   }
   if(st===3){
