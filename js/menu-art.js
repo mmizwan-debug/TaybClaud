@@ -18,16 +18,49 @@
       '<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+r+'" ry="'+(r*.28)+'" fill="'+curry+'"'+S+'/>';
   }
   function face(x,y,k){ k=k||1; return '<g><circle cx="'+(x-5*k)+'" cy="'+y+'" r="'+(1.9*k)+'" fill="'+D+'"/><circle cx="'+(x+5*k)+'" cy="'+y+'" r="'+(1.9*k)+'" fill="'+D+'"/><path d="M'+(x-3*k)+' '+(y+3*k)+'q'+(3*k)+' '+(3*k)+' '+(6*k)+' 0" fill="none" stroke="'+D+'" stroke-width="'+(1.8*k)+'" stroke-linecap="round"/><ellipse cx="'+(x-9*k)+'" cy="'+(y+3*k)+'" rx="'+(2.4*k)+'" ry="'+(1.5*k)+'" fill="#F49AAB"/><ellipse cx="'+(x+9*k)+'" cy="'+(y+3*k)+'" rx="'+(2.4*k)+'" ry="'+(1.5*k)+'" fill="#F49AAB"/></g>'; }
+  /* ---------- expressive faces (22 Dec 2026, samples on fishfry, chickenfry, idli) ----------
+     Our own simple dot-and-round cartoon eyes on the food itself. Every svg() call shifts the
+     timing a little (J) so icons in one list never blink together. data-c = centre, used by the GIF preview script. */
+  var J=0;
+  function dly(b){ return ' style="animation-delay:'+(b+J).toFixed(2)+'s"'; }
+  /* googly eye: white ball, black pupil, tiny shine; pupil looks left/right, eye blinks */
+  function googly(x,y,r,d,dx){ dx=dx||0;
+    return '<g class="ta-blink" data-c="'+x+' '+y+'"'+dly(d)+'><circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#fff"'+S2+'/>'+
+      '<g class="ta-look"'+dly(d*.5)+'><circle cx="'+(x+dx)+'" cy="'+(y+r*.12)+'" r="'+(r*.5)+'" fill="'+D+'"/><circle cx="'+(x+dx-r*.18)+'" cy="'+(y-r*.12)+'" r="'+(r*.17)+'" fill="#fff"/></g></g>'; }
+  function blush(x,y,rx,ry,cls){ return '<ellipse'+(cls?' class="'+cls+'"':'')+' cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="#F49AAB"/>'; }
+  /* fish: two googly eyes, a cheeky open grin with tongue, a sweat drop (it's hot!) */
+  function fishFace(){
+    return '<path d="M24 69Q31 80 41 71Q32 73.5 24 69Z" fill="#7A1E12"'+S2+'/><path d="M30 74.2q4 -2.6 7.4 -1.4q-2.6 3.6 -7.4 1.4Z" fill="#F47C8A"/>'+
+      '<path d="M25.5 69.6l2.4 1.4M38.5 71.5l1.6 -.8" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>'+
+      blush(46,68.5,3.2,1.9)+googly(33,62,5.6,0,-.8)+googly(45,58.5,6.2,.08,-.8)+
+      '<path class="ta-sweat" data-c="58 47" opacity="0" d="M58 42q-4.4 6 -2.2 8.6q2.2 1.6 4.4 0q2.2 -2.6 -2.2 -8.6Z" fill="#8FD3F5" stroke="#2D2D2D" stroke-width="1.4" stroke-linejoin="round"/>'; }
+  /* chicken: left eye open, right eye winks, bouncing eyebrows, big happy open grin */
+  function chickFace(){
+    var eye=function(x,cls,d){ return '<g class="'+cls+'" data-c="'+x+' -3"'+dly(d)+'><ellipse cx="'+x+'" cy="-3" rx="2.5" ry="3.3" fill="'+D+'"/><circle cx="'+(x-.8)+'" cy="-4.3" r=".95" fill="#fff"/></g>'; };
+    return '<g class="ta-brow" data-c="0 -10"'+dly(.4)+'><path d="M-8.6 -9.2q2.6 -2.6 5.4 -1M3.2 -10.2q2.8 -1.6 5.4 1" fill="none" stroke="'+D+'" stroke-width="1.6" stroke-linecap="round"/></g>'+
+      eye(-5,'ta-blink2',.3)+eye(5,'ta-wink',0)+
+      '<path class="ta-winkarc" opacity="0" d="M2.2 -2.6q2.8 -3.6 5.6 0"'+dly(0)+' fill="none" stroke="'+D+'" stroke-width="1.7" stroke-linecap="round"/>'+
+      '<path d="M-5.6 1.6Q0 2.6 5.6 1.6Q4.6 9.2 0 9.4Q-4.6 9.2 -5.6 1.6Z" fill="#7A1E12" stroke="'+D+'" stroke-width="1.5" stroke-linejoin="round"/>'+
+      '<path d="M-3 6.8q3 -2.4 6 0q-3 2.6 -6 0Z" fill="#F47C8A"/><path d="M-4.4 2.3h8.8" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/>'+
+      blush(-9,2.4,2.3,1.4)+blush(9,2.4,2.3,1.4); }
+  /* idli: shy smile, glowing blush with little marks, slow sleepy blinks */
+  function shyFace(x,y,k,d){
+    var e=function(ex){ return '<ellipse cx="'+ex+'" cy="'+y+'" rx="'+(1.5*k)+'" ry="'+(2.1*k)+'" fill="'+D+'"/>'; };
+    return '<g class="ta-sleepy" data-c="'+x+' '+y+'"'+dly(d)+'>'+e(x-5*k)+e(x+5*k)+'</g>'+
+      '<path d="M'+(x-2.6*k)+' '+(y+3.4*k)+'q'+(2.6*k)+' '+(2.4*k)+' '+(5.2*k)+' 0" fill="none" stroke="'+D+'" stroke-width="'+(1.6*k)+'" stroke-linecap="round"/>'+
+      '<g class="ta-blush" data-c="'+x+' '+(y+3*k)+'"'+dly(d*.6)+'>'+blush(x-9.5*k,y+3*k,3*k,1.8*k)+blush(x+9.5*k,y+3*k,3*k,1.8*k)+
+      '<path d="M'+(x-11*k)+' '+(y+3.8*k)+'l'+(1.2*k)+' '+(-1.8*k)+'M'+(x-8.4*k)+' '+(y+3.8*k)+'l'+(1.2*k)+' '+(-1.8*k)+'M'+(x+8*k)+' '+(y+3.8*k)+'l'+(1.2*k)+' '+(-1.8*k)+'M'+(x+10.6*k)+' '+(y+3.8*k)+'l'+(1.2*k)+' '+(-1.8*k)+'" stroke="#E0607A" stroke-width="'+(.9*k)+'" stroke-linecap="round"/></g>'; }
   function spark(x,y,r){ return '<path class="ta-spark" d="M'+x+' '+(y-r)+'Q'+x+' '+y+' '+(x+r)+' '+y+'Q'+x+' '+y+' '+x+' '+(y+r)+'Q'+x+' '+y+' '+(x-r)+' '+y+'Q'+x+' '+y+' '+x+' '+(y-r)+'Z" fill="#FFC83D"/>'; }
   function leaf(x,y,rot,c){ return '<ellipse cx="0" cy="0" rx="6" ry="2.8" transform="translate('+x+' '+y+') rotate('+rot+')" fill="'+(c||GREEN)+'"/>'; }
   function lemon(x,y){ return '<path d="M'+(x-8)+' '+y+'A8 8 0 0 0 '+(x+8)+' '+y+'Z" fill="#FFD43B"'+S2+'/><path d="M'+x+' '+y+'v6M'+x+' '+y+'l-5 4M'+x+' '+y+'l5 4" stroke="#F0A800" stroke-width="1.5" stroke-linecap="round"/>'; }
   function onion(x,y){ return '<ellipse cx="'+x+'" cy="'+y+'" rx="6" ry="3.2" fill="none" stroke="#C2477A" stroke-width="2"/><ellipse cx="'+x+'" cy="'+y+'" rx="3" ry="1.5" fill="none" stroke="#C2477A" stroke-width="1.5"/>'; }
   function dots(arr,c,r){ return arr.map(function(p){ return '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+(r||1.6)+'" fill="'+c+'"/>'; }).join(''); }
-  function drum(x,y,rot,sc,col){
+  function drum(x,y,rot,sc,col,fc){
     return '<g transform="translate('+x+' '+y+') rotate('+rot+') scale('+sc+')">'+
       '<rect x="12" y="-3.5" width="15" height="7" rx="3" fill="#FFF8EC"'+S2+'/><circle cx="28" cy="-4" r="4" fill="#FFF8EC"'+S2+'/><circle cx="28" cy="4" r="4" fill="#FFF8EC"'+S2+'/><rect x="20" y="-3" width="7" height="6" fill="#FFF8EC"/>'+
       '<path d="M-20 0C-20 -17 4 -18 14 -6L14 6C4 18 -20 17 -20 0Z" fill="'+(col||FRY)+'"'+S+'/>'+
-      dots([[-12,-5],[-6,4],[0,-8],[4,3],[-14,6],[6,-2]],FRY2,1.6)+'<path d="M-14 -8q6 -5 13 -3" fill="none" stroke="#FFC48A" stroke-width="2.5" stroke-linecap="round"/></g>';
+      (fc?dots([[-17,3],[9,1],[-15,-6]],FRY2,1.5)+'<g transform="translate(-5 1) rotate('+(-rot)+')">'+fc+'</g>':
+      dots([[-12,-5],[-6,4],[0,-8],[4,3],[-14,6],[6,-2]],FRY2,1.6)+'<path d="M-14 -8q6 -5 13 -3" fill="none" stroke="#FFC48A" stroke-width="2.5" stroke-linecap="round"/>')+'</g>';
   }
   function chilli(x,y,rot){ return '<g transform="translate('+x+' '+y+') rotate('+rot+')"><path d="M-9 0q8 -5 16 -1q-6 6 -16 1z" fill="'+RED+'"'+S2+'/><path d="M7 -1l4 -2" stroke="'+GREEN+'" stroke-width="2.5" stroke-linecap="round"/></g>'; }
   function food(inner){ return '<g class="ta-food">'+inner+'</g>'; }
@@ -40,20 +73,20 @@
 
   /* ---------- the icons (viewBox 0 0 120 120) ---------- */
   var A={};
-  A.fishfry=function(){ return bg(PINK)+steam([44,60,76],38)+food(plate(84,48,15)+
-    '<path d="M86 66L104 52Q99 66 104 80Z" fill="'+FRY+'"'+S+'/>'+
+  A.fishfry=function(){ return bg(PINK)+steam([46,62,78],38)+food(plate(84,48,15)+
+    '<g class="ta-tail" data-c="87 66"><path d="M86 66L104 52Q99 66 104 80Z" fill="'+FRY+'"'+S+'/><path d="M92 62l7 -4M92 70l7 4" stroke="'+FRY2+'" stroke-width="2" stroke-linecap="round"/></g>'+
     '<path d="M22 68Q48 42 88 66Q48 92 22 68Z" fill="'+FRY+'"'+S+'/>'+
-    '<path d="M52 56q5 10 0 22M63 57q5 9 0 19M74 60q4 6 0 13" fill="none" stroke="'+FRY2+'" stroke-width="2.5" stroke-linecap="round"/>'+
-    dots([[44,64],[48,72],[58,68],[69,65],[80,67],[40,70]],'#B8461F',1.5)+
-    '<path d="M30 60q10 -8 22 -7" fill="none" stroke="#FFC48A" stroke-width="2.5" stroke-linecap="round"/>'+
-    '<circle cx="33" cy="65" r="4.5" fill="#fff"'+S2+'/><circle cx="34" cy="65" r="2" fill="'+D+'"/>'+
+    '<path d="M55 57q5 10 0 21M65 58q5 9 0 18M75 61q4 6 0 12" fill="none" stroke="'+FRY2+'" stroke-width="2.5" stroke-linecap="round"/>'+
+    dots([[50,74],[60,68],[70,65],[80,67],[62,76]],'#B8461F',1.5)+
+    '<path d="M58 58q9 -3 18 2" fill="none" stroke="#FFC48A" stroke-width="2.5" stroke-linecap="round"/>'+
+    fishFace()+
     lemon(84,86)+onion(36,88)+leaf(52,90,-20)+leaf(60,92,15))+spark(98,36,6)+spark(22,46,4.5); };
   A.fishcurry=function(){ return bg(PEACH)+steam([46,60,74],36)+food(bowl(60,64,36,'#fff','#D9481C',
     '<path d="M28 74q32 10 64 0" fill="none" stroke="'+RED+'" stroke-width="3"/>')+
     '<rect x="40" y="56" width="16" height="11" rx="4" fill="#F7C99A"'+S2+'/><rect x="62" y="57" width="17" height="10" rx="4" fill="#F7C99A"'+S2+'/>'+
     '<path d="M44 60h8M66 61h9" stroke="#E39A5E" stroke-width="2" stroke-linecap="round"/>'+leaf(56,70,-15)+leaf(84,66,20)+dots([[34,66],[48,70],[76,70],[88,63]],'#9E2A0E',1.4)); };
   A.chickenfry=function(){ return bg(PINK)+steam([46,62,78],36)+food(plate(86,48,14)+
-    drum(52,74,-18,1.05,FRY)+drum(66,66,-38,.95,'#D4501C')+onion(30,88)+onion(40,92)+lemon(88,86)+leaf(76,92,10))+spark(98,40,6)+spark(24,52,4.5); };
+    drum(52,74,-18,1.05,FRY)+drum(66,66,-38,.95,'#D4501C',chickFace())+onion(30,88)+onion(40,92)+lemon(88,86)+leaf(76,92,10))+spark(98,40,6)+spark(24,52,4.5); };
   A.chickencurry=function(){ return bg(CREAM)+steam([46,60,74],30)+food(bowl(60,66,36,RED,'#E8792B',
     '<circle cx="40" cy="80" r="2.5" fill="#fff"/><circle cx="60" cy="86" r="2.5" fill="#fff"/><circle cx="80" cy="80" r="2.5" fill="#fff"/>')+
     drum(50,60,-22,.78,'#C0561E')+
@@ -102,7 +135,7 @@
     '<ellipse cx="86" cy="74" rx="8" ry="4.5" fill="#F2C230"'+S2+'/><ellipse cx="88" cy="86" rx="8" ry="4.5" fill="#E8792B"'+S2+'/><ellipse cx="26" cy="78" rx="6" ry="3.5" fill="'+RED+'"'+S2+'/><ellipse cx="28" cy="88" rx="7" ry="4" fill="#8BC34A"'+S2+'/>'+
     '<circle cx="64" cy="90" r="6" fill="#F9E6BE"'+S2+'/>'+face(56,72,.7)); };
   A.idli=function(){ var one=function(x,y){ return '<path d="M'+(x-13)+' '+y+'Q'+(x-13)+' '+(y-14)+' '+x+' '+(y-14)+'Q'+(x+13)+' '+(y-14)+' '+(x+13)+' '+y+'Q'+x+' '+(y+5)+' '+(x-13)+' '+y+'Z" fill="#fff"'+S+'/>'; };
-    return bg(MINT)+steam([40,54,68],36)+food(plate(86,48,14)+one(42,80)+one(64,82)+one(53,68)+face(53,60,.6)+face(42,72,.6)+face(64,74,.6)+
+    return bg(MINT)+steam([40,54,68],36)+food(plate(86,48,14)+one(42,80)+one(64,82)+shyFace(42,73,.6,1.1)+shyFace(64,75,.6,2.3)+one(53,68)+shyFace(53,61,.72,0)+
     bowl(88,70,11,'#fff','#E8792B')+'<path d="M80 86q6 -5 12 0q-6 4 -12 0Z" fill="#DDEFD0"'+S2+'/>'); };
   A.dosa=function(){ return bg(PEACH)+steam([46,62],28)+food(plate(86,50,14)+
     '<path d="M14 70L98 44Q108 56 100 72Z" fill="'+GOLD+'"'+S+'/>'+
@@ -227,8 +260,9 @@
     }
     return 'bowl';
   }
+  var seq=0;
   function svg(key,size){
-    var f=A[key]||A.bowl; size=size||52;
+    var f=A[key]||A.bowl; size=size||52; J=(seq++*1.37)%4;
     return '<svg viewBox="0 0 120 120" width="'+size+'" height="'+size+'" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">'+f()+'</svg>';
   }
   /* highlight tags; hot ones get the red style */
@@ -249,7 +283,24 @@
   var CSS='.ta-art{display:inline-block;flex:none;line-height:0}.ta-art svg{display:block;width:100%;height:100%;overflow:visible}'+
     '.ta-art .ta-steam path{opacity:0;transform-box:fill-box;transform-origin:50% 100%}'+
     '.ta-art.ta-in .ta-steam path{animation:ta-rise 2.6s ease-in-out infinite}.ta-art.ta-in .ta-steam path:nth-child(2){animation-delay:.85s}.ta-art.ta-in .ta-steam path:nth-child(3){animation-delay:1.7s}'+
-    '@keyframes ta-rise{0%{opacity:0;transform:translateY(10px)}25%{opacity:.9}70%{opacity:.45}100%{opacity:0;transform:translateY(-14px)}}'+
+    '@keyframes ta-rise{0%{opacity:0;transform:translateY(10px) scale(.85)}20%{opacity:1}65%{opacity:.5;transform:translateY(-6px) translateX(1.5px) scale(1)}100%{opacity:0;transform:translateY(-18px) translateX(-1px) scale(1.15)}}'+
+    /* faces: blinks squash the eye group, pupils slide, wink swaps in a closed arc */
+    '.ta-art .ta-blink,.ta-art .ta-blink2,.ta-art .ta-wink,.ta-art .ta-sleepy,.ta-art .ta-look,.ta-art .ta-brow,.ta-art .ta-blush,.ta-art .ta-sweat,.ta-art .ta-winkarc{transform-box:fill-box;transform-origin:center}'+
+    '.ta-art .ta-tail{transform-box:fill-box;transform-origin:0% 50%}.ta-art .ta-sweat,.ta-art .ta-winkarc{opacity:0}'+
+    '.ta-art.ta-in .ta-blink{animation:ta-blink 3.6s ease-in-out infinite}.ta-art.ta-in .ta-blink2{animation:ta-blink 5.2s ease-in-out infinite}'+
+    '@keyframes ta-blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}'+
+    '.ta-art.ta-in .ta-look{animation:ta-look 4s ease-in-out infinite}'+
+    '@keyframes ta-look{0%,12%{transform:translateX(0)}22%,42%{transform:translateX(-1.8px)}54%,76%{transform:translateX(1.8px)}88%,100%{transform:translateX(0)}}'+
+    '.ta-art.ta-in .ta-wink{animation:ta-wink 4.4s ease-in-out infinite}.ta-art.ta-in .ta-winkarc{animation:ta-winkarc 4.4s ease-in-out infinite}'+
+    '@keyframes ta-wink{0%,60%,86%,100%{transform:scaleY(1);opacity:1}64%,82%{transform:scaleY(.1);opacity:0}}'+
+    '@keyframes ta-winkarc{0%,60%,86%,100%{opacity:0}64%,82%{opacity:1}}'+
+    '.ta-art.ta-in .ta-brow{animation:ta-brow 1.1s ease-in-out infinite}@keyframes ta-brow{0%,100%{transform:translateY(0)}40%{transform:translateY(-2.2px)}}'+
+    '.ta-art.ta-in .ta-sleepy{animation:ta-sleepy 5s ease-in-out infinite}'+
+    '@keyframes ta-sleepy{0%,58%,100%{transform:scaleY(1)}70%,80%{transform:scaleY(.12)}88%{transform:scaleY(.7)}}'+
+    '.ta-art.ta-in .ta-blush{animation:ta-blush 2.6s ease-in-out infinite}@keyframes ta-blush{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.12)}}'+
+    '.ta-art.ta-in .ta-sweat{animation:ta-sweat 3s ease-in infinite}'+
+    '@keyframes ta-sweat{0%,30%{opacity:0;transform:translateY(-3px) scale(.6)}42%{opacity:1;transform:translateY(0) scale(1)}80%{opacity:.9;transform:translateY(7px)}100%{opacity:0;transform:translateY(11px)}}'+
+    '.ta-art.ta-in .ta-tail{animation:ta-fan .55s ease-in-out infinite alternate}@keyframes ta-fan{0%{transform:rotate(-11deg)}100%{transform:rotate(11deg)}}'+
     '.ta-art .ta-food{transform-box:fill-box;transform-origin:50% 100%}'+
     '.ta-art.ta-in .ta-food{animation:ta-pop .75s cubic-bezier(.3,1.6,.5,1) both,ta-bob 3.4s ease-in-out .75s infinite}'+
     '@keyframes ta-pop{0%{transform:scale(.55) rotate(-8deg)}60%{transform:scale(1.07) rotate(3deg)}100%{transform:none}}'+
@@ -258,7 +309,7 @@
     '@keyframes ta-twinkle{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}'+
     '.ta-pills{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.ta-pill{font-size:11.5px;font-weight:600;line-height:1;padding:5px 8px;border-radius:999px;background:#FFF1DA;color:#7a5a2a;white-space:nowrap}'+
     '.ta-pill.hot{background:#E11936;color:#fff;box-shadow:0 2px 6px rgba(225,25,54,.25)}'+
-    '@media (prefers-reduced-motion:reduce){.ta-art.ta-in .ta-food,.ta-art.ta-in .ta-steam path,.ta-art.ta-in .ta-spark{animation:none}.ta-art .ta-steam path{opacity:.6}.ta-art .ta-spark{opacity:.9}}';
+    '@media (prefers-reduced-motion:reduce){.ta-art.ta-in .ta-food,.ta-art.ta-in .ta-steam path,.ta-art.ta-in .ta-spark,.ta-art.ta-in .ta-blink,.ta-art.ta-in .ta-blink2,.ta-art.ta-in .ta-look,.ta-art.ta-in .ta-wink,.ta-art.ta-in .ta-winkarc,.ta-art.ta-in .ta-brow,.ta-art.ta-in .ta-sleepy,.ta-art.ta-in .ta-blush,.ta-art.ta-in .ta-sweat,.ta-art.ta-in .ta-tail{animation:none}.ta-art .ta-steam path{opacity:.6}.ta-art .ta-spark{opacity:.9}}';
   function style(){ if(document.getElementById('ta-style')) return; var st=document.createElement('style'); st.id='ta-style'; st.textContent=CSS; document.head.appendChild(st); }
   var io=null, seen=[];
   function observe(root){
