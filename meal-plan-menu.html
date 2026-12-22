@@ -1,74 +1,473 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cut">
-<title>Monthly Menu | Tayb Meals</title>
-<meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#E11936">
-<link rel="icon" type="image/png" href="images/favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-TC0PL992N7"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-TC0PL992N7');
-  gtag('config', 'AW-18529136473', {allow_enhanced_conversions: true});
-</script>
-<!-- Meta Pixel -->
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '2105430750001737');
-fbq('track', 'PageView');
-</script>
-<style>
-:root{--red:#E11936;--pink2:#fde8ec;--dark:#2D2D2D;--off:#F4F4F2;--muted:#6b6b6b;--line:#e6e6e2}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--off);color:var(--dark);line-height:1.5}
-h1,h2,h3{font-family:Poppins,sans-serif;margin:0}
-.top{background:#fff;border-bottom:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;gap:12px}.top img{height:32px}
-main{max-width:760px;margin:0 auto;padding:18px 16px 110px}
-.lead{color:var(--muted);margin:6px 0 14px}
-.tabs{display:flex;gap:8px;margin:0 0 14px}.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 15px;font-weight:600;cursor:pointer}.tab.on{background:var(--red);border-color:var(--red);color:#fff}
-.day{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
-.day.today{border-color:var(--red);box-shadow:0 0 0 3px rgba(225,25,54,.08)}
-.day h3{font-size:15px;margin-bottom:6px}.day h3 small{color:var(--red);font-family:Inter;font-weight:600;margin-left:6px}
-.meal{display:flex;gap:10px;align-items:flex-start;padding:7px 0}.meal+.meal{border-top:1px dashed var(--line)}
-.meal .ta-art{margin-top:2px}.meal .lbl{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;line-height:1.3}
-.meal .txt{font-size:14px;line-height:1.4}.meal.off .txt{color:var(--muted)}
-.v30{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0 12px;box-shadow:0 6px 18px rgba(225,25,54,.07)}
-.v30 .big{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;color:var(--red);line-height:1.15}.v30 .sub{font-size:13px;color:var(--muted);margin-top:2px}
-.v30 .ics{display:flex;margin-left:auto;flex:none}.v30 .ics .ta-art+.ta-art{margin-left:-12px}
-@media(max-width:400px){.v30 .big{font-size:18px}.v30 .ics .ta-art:nth-child(3){display:none}}
-.note{background:var(--pink2);border-radius:12px;padding:12px 14px;font-size:14px;margin-bottom:14px}
-.cta{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px}.cta a{display:block;max-width:760px;margin:0 auto;text-align:center;background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:14px;border-radius:12px}
-</style>
-<style>
-.food-carousel{overflow:hidden;margin:4px 0 16px;-webkit-mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent)}
-.food-carousel-track{display:flex;gap:12px;width:max-content;animation:food-scroll 70s linear infinite;will-change:transform}
-.food-carousel:hover .food-carousel-track{animation-play-state:paused}
-.food-carousel-track img{flex:0 0 auto;width:180px;height:225px;object-fit:cover;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
-@keyframes food-scroll{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 6px))}}
-@media(max-width:600px){.food-carousel-track{gap:10px;animation-duration:55s}.food-carousel-track img{width:140px;height:175px}@keyframes food-scroll{to{transform:translateX(calc(-50% - 5px))}}}
-@media(prefers-reduced-motion:reduce){.food-carousel{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.food-carousel-track{animation:none}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monthly Menu – Kerala, South Indian &amp; North Indian | Tayb Meals</title>
+    <meta name="description" content="This month's Tayb Meals menu: Kerala, South Indian and North Indian homestyle meals delivered across Dubai. See every day's breakfast, lunch and dinner, plans and prices.">
+    <!-- Monthly menu page (new partner kitchen model). Not indexed, so it never competes with the homepage or menu.html in Google. -->
+    <meta name="robots" content="noindex, follow">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <meta property="og:title" content="This month's menu – Tayb Meals, Dubai">
+    <meta property="og:image" content="https://taybmeals.com/images/video/mixed-spread-share.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>try{var t=localStorage.getItem("tayb-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TC0PL992N7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-TC0PL992N7');
+      gtag('config', 'AW-18529136473');
+    </script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '2105430750001737');
+      fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=2105430750001737&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+      .jhead{position:sticky;top:0;z-index:600;background:var(--color-red,#E11936);padding:12px 0}
+      .jhead .container{display:flex;align-items:center;justify-content:space-between}
+      .jhead img{height:34px;background:#fff;border-radius:10px;padding:4px 10px}
+      .jhead a.jwa{color:#fff;font:600 .9rem var(--font-heading);text-decoration:none;opacity:.95}
+      .jhero{padding:2.2rem 0 2.6rem}
+      .jhero-grid{display:grid;gap:1.6rem;align-items:center}
+      @media(min-width:900px){.jhero-grid{grid-template-columns:1.05fr 1fr;gap:3rem}.jhero{padding:4rem 0}}
+      .jhero h1{font-size:clamp(1.9rem,5.6vw,3.1rem);line-height:1.12;margin:0 0 .8rem}
+      .jhero p.lead{font-size:1.08rem;margin:0 0 1.4rem;color:var(--color-gray,#555)}
+      .jhero video{width:100%;border-radius:20px;display:block;box-shadow:0 18px 50px rgba(0,0,0,.14);aspect-ratio:16/9.5;object-fit:cover;background:#eee}
+      .jcta{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--color-red,#E11936);color:#fff;font:700 1.08rem var(--font-heading);padding:1.05rem 2.2rem;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px rgba(225,25,54,.35)}
+      .jsub{display:block;margin-top:.8rem;font-size:.92rem;opacity:.8}
+      .jsub a{color:inherit}
+      .jarea{display:none;margin:1rem 0 1.1rem;padding:.75rem 1rem;border-left:4px solid var(--color-red,#E11936);background:rgba(246,182,193,.28);border-radius:8px;font-size:.95rem;line-height:1.45}
+      .jarea b{display:block;font-size:1.02rem}
+      .jtrust{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:1.4rem;font-size:.9rem;font-weight:600}
+      .jtrust span::before{content:"✓ ";color:var(--color-red,#E11936)}
+      .jtiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+      .jreal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px;-webkit-overflow-scrolling:touch}
+      .jreal img{flex:0 0 auto;width:62%;max-width:240px;aspect-ratio:4/5;height:auto;object-fit:cover;border-radius:14px;scroll-snap-align:start;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+      @media(min-width:900px){.jreal img{width:220px}}
+      .j15{max-width:640px;margin:16px auto 0;background:#FFF1F3;border:2px solid var(--color-accent,#E11936);border-radius:14px;padding:14px 16px;text-align:center;font-size:1rem;line-height:1.45;color:#2D2D2D}
+      .j15 b{color:var(--color-accent,#E11936)}
+      @media(min-width:900px){.jtiles{grid-template-columns:repeat(4,1fr);gap:18px}}
+      .jt{position:relative;border-radius:18px;overflow:hidden;display:block;aspect-ratio:4/3.2;text-decoration:none}
+      .jt img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+      .jt:hover img{transform:scale(1.05)}
+      .jt span{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .9rem .8rem;color:#fff;font:700 1rem var(--font-heading);background:linear-gradient(transparent,rgba(0,0,0,.65))}
+      .jfinal{text-align:center;padding:3.2rem 0}
+      .jcall{padding:0;margin-top:-1.2rem;position:relative;z-index:2}
+      .jcall-in{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;background:var(--color-white,#fff);border:1px solid rgba(225,25,54,.18);border-radius:18px;padding:1rem 1.2rem;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+      .jcall-ic{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(225,25,54,.1);color:var(--color-red,#E11936)}
+      .jcall-ic svg{width:20px;height:20px}
+      .jcall p{flex:1;min-width:200px;margin:0;font-size:1.05rem;line-height:1.4;color:var(--color-dark,#222)}
+      .jcall p strong{color:var(--color-red,#E11936)}
+      .jcall a{font:700 .95rem var(--font-heading);color:var(--color-red,#E11936);text-decoration:none;white-space:nowrap}
+      .jhead .header-cta{display:flex;align-items:center;gap:.6rem}
+      .jhead .tt-mobile{display:none!important}
+      .jhead .header-cta .theme-toggle{display:inline-flex!important}
+    </style>
+    <style>
+      #menu .mwrap{max-width:780px;margin:0 auto}
+      #menu .v30{display:flex;align-items:center;gap:10px;background:#fff;color:#2D2D2D;border:1px solid #e6e6e2;border-radius:16px;padding:12px 14px;margin:10px 0 12px;box-shadow:0 6px 18px rgba(225,25,54,.07);text-align:left}
+      #menu .v30 .big{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;color:#E11936;line-height:1.15}#menu .v30 .sub{font-size:13px;color:#6b6b6b;margin-top:2px}
+      #menu .v30 .ics{display:flex;margin-left:auto;flex:none}#menu .v30 .ics .ta-art+.ta-art{margin-left:-12px}
+      @media(max-width:400px){#menu .v30 .big{font-size:18px}#menu .v30 .ics .ta-art:nth-child(3){display:none}}
+      #menu .mnote{background:#fde8ec;color:#2D2D2D;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.5;margin-bottom:14px;text-align:left}
+      #menu .tabs{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}#menu .tab{border:1.5px solid #e6e6e2;background:#fff;color:#2D2D2D;border-radius:999px;padding:9px 15px;font-weight:600;cursor:pointer;font-family:inherit;font-size:14px}#menu .tab.on{background:#E11936;border-color:#E11936;color:#fff}
+      #menu .day{background:#fff;color:#2D2D2D;border:1px solid #e6e6e2;border-radius:14px;padding:12px 14px;margin-bottom:10px;text-align:left}
+      #menu .day.today{border-color:#E11936;box-shadow:0 0 0 3px rgba(225,25,54,.08)}
+      #menu .day h3{font-size:15px;margin:0 0 6px;color:#2D2D2D}#menu .day h3 small{color:#E11936;font-family:Inter,sans-serif;font-weight:600;margin-left:6px}
+      #menu .meal{display:flex;gap:10px;align-items:flex-start;padding:7px 0}#menu .meal+.meal{border-top:1px dashed #e6e6e2}
+      #menu .meal .ta-art{margin-top:2px}#menu .meal .lbl{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:#6b6b6b;font-weight:600;line-height:1.3}
+      #menu .meal .txt{font-size:14px;line-height:1.4;color:#2D2D2D}#menu .meal.off .txt{color:#6b6b6b}
+      .terms-list{max-width:780px;margin:0 auto;padding-left:1.1rem;line-height:1.7;text-align:left}
+      .terms-list li{margin-bottom:.35rem}
+    </style>
 </head>
 <body>
-<div class="top"><img src="images/logo.png" alt="Tayb Meals"><b>Monthly menu</b></div>
-<main>
-<h1 id="ttl">Our monthly menu</h1>
-<div class="v30"><div><div class="big" id="v30t">30 days, 30 varieties</div><div class="sub" id="v30s">A different homestyle menu every day.</div></div><div class="ics" id="v30i"></div></div>
-<div class="food-carousel" data-food-carousel aria-label="Tayb Meals food gallery">
-    <div class="food-carousel-track"><img src="images/gallery/food-01.jpg" alt="Chicken fry with lemon rice" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-02.jpg" alt="Chicken fry and green masala rice" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-03.jpg" alt="Enjoying a Tayb Meals lunch" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-04.jpg" alt="Poori with potato masala" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-05.jpg" alt="Kerala matta rice meals with fish fry and curries — Tayb Meals, Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-06.jpg" alt="Prawn masala side" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-07.jpg" alt="Enjoying prawn masala at the desk" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-08.jpg" alt="Idly, vada, sambar and upma — South Indian breakfast from Tayb Meals, Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-09.jpg" alt="Fried chicken side" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-10.jpg" alt="Protein box with boiled egg" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-11.jpg" alt="Chappathi with chicken curry" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-12.jpg" alt="Chicken biriyani" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-13.jpg" alt="Matta rice with fish fry and curries" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-14.jpg" alt="Egg masala wrap" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-15.jpg" alt="Kothu parotta with onion raita — Tamil-style mess food in Dubai" width="280" height="350" loading="lazy" decoding="async"><img src="images/gallery/food-16.jpg" alt="Chicken biriyani with ghee rice" width="280" height="350" loading="lazy" decoding="async"></div>
+    <header class="jhead"><div class="container"><a href="/"><img src="images/logo.png" alt="Tayb Meals"></a><div class="header-cta"><a class="jwa" href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20start%20a%20meal%20plan." target="_blank" rel="noopener noreferrer">WhatsApp us</a></div></div></header>
+    <main>
+        <section id="menu" class="bg-offwhite"><div class="container"><div class="mwrap">
+            <div class="text-center mb-4"><h1 id="ttl">This month's <span class="text-accent">menu</span></h1><p>Fixed menu for every plan. Breakfast and lunch come together in the morning. Dinner comes in the evening, Monday to Saturday.</p></div>
+            <div class="v30"><div><div class="big" id="v30t">30 days, 30 varieties</div><div class="sub" id="v30s">A different homestyle menu every day.</div></div><div class="ics" id="v30i"></div></div>
+            <div class="mnote">✅ Kerala menu comes with Matta (red) rice. South Indian menu comes with Barik (white) rice.<br>✅ No beef or no fish? On those days you get a vegetarian dish.<br>✅ Sundays: breakfast and lunch. No dinner on Sundays.</div>
+            <div class="tabs" role="tablist"><button class="tab on" data-t="kerala">Kerala</button><button class="tab" data-t="south">South Indian</button><button class="tab" data-t="north">North Indian</button></div>
+            <div id="list"></div>
+            <div class="text-center" style="margin-top:14px"><a class="jcta" href="https://taybmeals.com/register-new?src=menu_list">Register free</a></div>
+        </div></div></section>
+
+        <section class="jcall"><div class="container">
+            <div class="jcall-in">
+                <span class="jcall-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+                <p><strong>Register now for free.</strong> One of our agents will connect with you on a call.</p>
+                <a href="https://taybmeals.com/register-new?src=menu_callstrip">Register free →</a>
+            </div>
+        </div></section>
+        <section class="bg-offwhite"><div class="container">
+            <div class="text-center mb-4"><h2>Real food, <span class="text-accent">cooked fresh daily</span></h2><p>Real photos of the meals we deliver. Swipe to see more.</p></div>
+            <div class="jreal"><img src="images/real-meals/m01.webp" alt="Kerala meals on banana leaf with curries" loading="lazy" width="480" height="600"><img src="images/real-meals/chicken-curry-box.webp" alt="North Indian chicken curry, packed" loading="lazy" width="480" height="600"><img src="images/real-meals/tamil-banana-leaf-meal.webp" alt="Tamil meals on banana leaf with fish fry" loading="lazy" width="480" height="600"><img src="images/real-meals/m03.webp" alt="Kerala fish fry" loading="lazy" width="480" height="600"><img src="images/real-meals/chapati-on-tawa.webp" alt="Chapati on the tawa" loading="lazy" width="480" height="600"><img src="images/real-meals/dosa-on-tawa.webp" alt="Dosa on the tawa" loading="lazy" width="480" height="600"><img src="images/real-meals/m05.webp" alt="Kerala parotta with chicken fry" loading="lazy" width="480" height="600"><img src="images/real-meals/poha-with-curries.webp" alt="Poha with curries, packed" loading="lazy" width="480" height="600"><img src="images/real-meals/rice-fish-fry-bowl.webp" alt="Rice with fish fry and curries" loading="lazy" width="480" height="600"><img src="images/real-meals/m02.webp" alt="Matta rice with dal curry" loading="lazy" width="480" height="600"><img src="images/real-meals/chicken-fry.webp" alt="Chicken fry" loading="lazy" width="480" height="600"><img src="images/real-meals/sambar-pot.webp" alt="Sambar in the pot" loading="lazy" width="480" height="600"><img src="images/real-meals/m04.webp" alt="Beef fry and chicken stew" loading="lazy" width="480" height="600"><img src="images/real-meals/dal-bowls.webp" alt="Dal in bowls" loading="lazy" width="480" height="600"><img src="images/real-meals/parotta-on-tawa.webp" alt="Parotta on the tawa" loading="lazy" width="480" height="600"><img src="images/real-meals/m07.webp" alt="Idiyappam with curry" loading="lazy" width="480" height="600"><img src="images/real-meals/rice-trays-chicken-fry.webp" alt="Rice trays with chicken fry" loading="lazy" width="480" height="600"><img src="images/real-meals/egg-curry-cups.webp" alt="Egg curry, packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m06.webp" alt="Chapati with dal makhani" loading="lazy" width="480" height="600"><img src="images/real-meals/curries-packed.webp" alt="North Indian curries, packed" loading="lazy" width="480" height="600"><img src="images/real-meals/besan-chilla-tawa.webp" alt="Besan chilla on the tawa" loading="lazy" width="480" height="600"><img src="images/real-meals/m08.webp" alt="Homestyle curries and fry" loading="lazy" width="480" height="600"><img src="images/real-meals/yellow-rice-pot.webp" alt="Yellow rice in the pot" loading="lazy" width="480" height="600"><img src="images/real-meals/curry-ladle.webp" alt="Curry being served" loading="lazy" width="480" height="600"><img src="images/real-meals/m10.webp" alt="Chicken biryani, packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m14.webp" alt="Idiyappam with chicken curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m12.webp" alt="Biryani cooking in the pot" loading="lazy" width="480" height="600"><img src="images/real-meals/m09.webp" alt="Chicken fry with rice, packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m15.webp" alt="Idiyappam with chicken curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m11.webp" alt="Chicken biryani boxes" loading="lazy" width="480" height="600"><img src="images/real-meals/m13.webp" alt="Fresh curry being packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m16.webp" alt="Fresh curries packed for delivery" loading="lazy" width="480" height="600"><img src="images/real-meals/m17.webp" alt="Curries ready for delivery" loading="lazy" width="480" height="600"><img src="images/real-meals/m18.webp" alt="Curries packed for delivery" loading="lazy" width="480" height="600"></div>
+            <div class="j15"><b>Not sure yet? Start with 15 days.</b><br>Every plan comes in 15 days for half the 30-day price + AED 25. The 3 times plan is <b>AED 250 for 15 days</b>, VAT included.</div>
+        </div></section>
+        <section id="pricing" class="bg-offwhite"><div class="container">
+            <div class="text-center mb-4"><h2><span class="text-accent">Monthly</span> plans</h2><p>30-day plans delivered to your door. Breakfast and lunch every day, dinner Monday to Saturday.</p></div>
+            <div class="pricing-grid">
+                    <!-- 1 Meal / Day -->
+                    <div class="pricing-card">
+                        <h3 style="color: #666; margin-bottom: 1rem;">1 Time Plan</h3>
+                        <div style="font-size: 2.5rem; font-family: var(--font-heading); font-weight: 800; color: var(--color-dark);">
+                            <span style="font-size: 1.35rem; font-weight: 700;">Depends on your area</span>
+                        </div>
+                        <a href="https://taybmeals.com/register-new?plan=1&src=menu_pricing" class="btn btn-primary" style="margin-top:1.1rem;width:100%">Register free</a>
+                    </div>
+                    
+                    <!-- 2 Meals / Day -->
+                    <div class="pricing-card-wrapper highlighted-wrapper">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="pricing-card highlighted">
+                            <h3 style="color: var(--color-pink); margin-bottom: 1rem;">2 Times Plan</h3>
+                            <div style="font-size: 2.5rem; font-family: var(--font-heading); font-weight: 800;">
+                                <span style="font-size: 1.35rem; font-weight: 700;">Depends on your area</span>
+                            </div>
+                        <a href="https://taybmeals.com/register-new?plan=2&src=menu_pricing" class="btn btn-outline-white" style="margin-top:1.1rem;width:100%">Register free</a>
+                        </div>
+                    </div>
+                    
+                    <!-- 3 Meals / Day -->
+                    <div class="pricing-card">
+                        <h3 style="color: #666; margin-bottom: 1rem;">3 Times Plan</h3>
+                        <div style="font-size: 2.5rem; font-family: var(--font-heading); font-weight: 800; color: var(--color-dark);">
+                            AED 450 <span style="font-size: .7rem; color: #888; font-weight: 500; vertical-align: middle;">VAT incl.</span>
+                        </div>
+                        <div style="font-size: .95rem; font-weight: 600; color: var(--color-accent, #E11936); margin-top: .25rem;">About AED 5 a meal</div>
+                        <a href="https://taybmeals.com/register-new?plan=3&src=menu_pricing" class="btn btn-primary" style="margin-top:1.1rem;width:100%">Register free</a>
+                    </div>
+                </div>
+
+                
+        </div></section>
+        <section id="how-it-works" class="bg-offwhite">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h2>How It <span class="text-accent">Works</span></h2>
+                    <p>Freshly cooked and delivered to your desk — in four simple steps.</p>
+                </div>
+                
+                <div class="timeline">
+                    
+                    <div class="timeline-step">
+                        <div class="step-num">1</div>
+                        <div>
+                            <h3 style="margin-top: 0.5rem;">Choose Your Plan</h3>
+                            <p style="margin-bottom: 0;">Select the meal frequency that fits your schedule.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-connector"></div>
+                    
+                    <div class="timeline-step">
+                        <div class="step-num">2</div>
+                        <div>
+                            <h3 style="margin-top: 0.5rem;">Complete Registration</h3>
+                            <p style="margin-bottom: 0;">Fill out your details securely online.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-connector"></div>
+
+                    <div class="timeline-step">
+                        <div class="step-num">3</div>
+                        <div>
+                            <h3 style="margin-top: 0.5rem;">Our Agent Will Call You</h3>
+                            <p style="margin-bottom: 0;">One of our agents will connect with you on a call.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-connector"></div>
+
+                    <div class="timeline-step">
+                        <div class="step-num" style="background: var(--color-red); color: var(--color-white);">4</div>
+                        <div>
+                            <h3 style="margin-top: 0.5rem;">Fresh Meals Delivered</h3>
+                            <p style="margin-bottom: 0;">Enjoy tasty meals delivered across Dubai.</p>
+                        </div>
+                    </div>
+
+                </div>
+            
+                <div class="text-center reg-cta-inline" style="margin-top:2.25rem">
+                    <a href="https://taybmeals.com/register-new?src=menu_how" class="btn btn-primary" style="font-size:1.05rem;padding:.95rem 2.2rem">Register free</a>
+                    <p style="margin:.7rem 0 0;font-size:.9rem;opacity:.75">No fee to register. One of our agents will call you back.</p>
+                </div>
+            </div>
+        </section>
+        <section class="bg-offwhite"><div class="container">
+<div class="zone-select-wrap" id="deliveryZonesWidget">
+                <div class="text-center mb-4">
+                    <h3>Find Your Delivery Time</h3>
+                    <p>Delivery times vary slightly by area — pick yours to see exactly when your meals arrive.</p>
+                </div>
+
+                <select class="area-select" aria-label="Select your area"></select>
+
+                <div class="zone-result" style="display:none;">
+                    <div class="zone-time-row">
+                        <div class="zone-time-card">
+                            <span class="zone-time-label">Breakfast &amp; Lunch</span>
+                            <span class="zone-approx-tag">Approx.</span>
+                            <span class="zone-time-value zone-bf-time"></span>
+                        </div>
+                        <div class="zone-time-card">
+                            <span class="zone-time-label">Dinner</span>
+                            <span class="zone-approx-tag">Approx.</span>
+                            <span class="zone-time-value zone-dinner-time"></span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20ask%20if%20delivery%20could%20be%20earlier%20than%20the%20usual%20slot.%20Kindly%20advise." target="_blank" rel="noopener noreferrer" class="btn btn-outline zone-earlier-btn">Want it earlier? Ask on WhatsApp</a>
+                    <p class="zone-disclaimer"><strong>⏱️ Approximate timings</strong> — delivery may vary slightly depending on traffic and location.</p>
+                    <div class="zone-share-row">
+                        <button type="button" class="zone-share-btn zone-copy-link">Copy link</button>
+                    </div>
+                </div>
+            
+        </div></div></section>
+        <section id="terms" class="bg-white"><div class="container">
+            <div class="text-center mb-4"><h2>Plan <span class="text-accent">terms</span></h2><p>Simple rules, so you know exactly what you get.</p></div>
+            <ul class="terms-list">
+                <li><b>Plans:</b> 30 days, VAT and delivery included. 15 days is half the 30-day price + AED 25.</li>
+                <li><b>Payment:</b> full payment in advance, before 6 PM on the day before your start. Card payment link adds 3%.</li>
+                <li><b>Delivery:</b> breakfast and lunch together before 7:30 AM, dinner before 8 PM (approximate, depends on traffic).</li>
+                <li><b>Sundays:</b> breakfast and lunch are delivered. No dinner on Sundays. No custom days.</li>
+                <li><b>Menu:</b> fixed menu for every plan. No beef or no fish? On those days you get a vegetarian dish.</li>
+                <li><b>Hold:</b> minimum 4 days at a time, no maximum.</li>
+                <li><b>Cancellation:</b> AED 50 charge. Used days are charged and the rest is refunded within 20 working days.</li>
+                <li><b>Trial:</b> no trial meals. Start with 15 days if you want to try us first.</li>
+            </ul>
+        </div></section>
+
+        <section id="faq" class="bg-white">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h2>Frequently Asked <span class="text-accent">Questions</span></h2>
+                </div>
+                
+                <div class="faq-accordion">
+                    
+                    <details class="faq-item">
+                        <summary>Is Tayb Meals a monthly mess / tiffin service?</summary>
+                        <div class="faq-content">
+                            <p>Yes. Tayb Meals is a monthly mess and tiffin service in Dubai. Choose a 30-day meal plan, about AED 5 a meal on the 3 times plan, and get homestyle breakfast, lunch and dinner delivered to your home or office.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Do you serve Kerala food?</summary>
+                        <div class="faq-content">
+                            <p>Yes. Our Kerala menu comes with Matta (red) rice and dishes such as fish curry, fish fry, chicken curry, beef curry, puttu, appam, idiyappam, poratha, aviyal, thoran and payasam. See <a href="/meal-plan-menu">this month's Kerala menu</a>, or read more about our <a href="kerala-mess-dubai.html">Kerala mess in Dubai</a>.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Do you serve South Indian food?</summary>
+                        <div class="faq-content">
+                            <p>Yes. Our South Indian menu comes with Barik (white) rice and dishes such as sambar, rasam, dosa, masala dosa, idly, podi idly, uppumavu, chicken biryani and fish curry. See <a href="/meal-plan-menu?south">this month's South Indian menu</a>, or read more about our <a href="tamil-mess-dubai.html">Tamil mess in Dubai</a>.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Do you serve North Indian food?</summary>
+                        <div class="faq-content">
+                            <p>Yes. Our North Indian menu has chappathi with dishes such as pindi chole, rajma masala, kadai paneer, kadai chicken, chicken Hyderabadi, pav bhaji, jeera pulao and dal. North Indian has its own prices, and you pick it when you register. See <a href="/meal-plan-menu?north">the North Indian weekly menu</a>, or read more about our <a href="north-indian-tiffin-service-dubai.html">North Indian tiffin service in Dubai</a>.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How much is a Kerala or Tamil mess in Dubai?</summary>
+                        <div class="faq-content">
+                            <p>The 3 times plan is AED 450 a month, VAT included, which is about AED 5 a meal. The 1 and 2 times plan prices depend on your area, and you see your exact price when you register. Plans cover Kerala, South Indian and North Indian meals from a monthly menu. Breakfast and lunch come every day, and dinner Monday to Saturday. See <a href="#pricing">our plans</a>.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Is there a delivery charge?</summary>
+                        <div class="faq-content">
+                            <p>No. Delivery is included in every plan — there is no delivery charge, in every area we deliver to across Dubai. The 3 times plan is AED 450 a month, VAT included, and the 1 and 2 times prices depend on your area.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Do you have veg meals?</summary>
+                        <div class="faq-content">
+                            <p>We don’t have a pure veg plan right now, but one is coming soon. If you avoid beef or fish, choose no beef or no fish when you register, and on those days you get a vegetarian dish.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Can I change my menu?</summary>
+                        <div class="faq-content">
+                            <p>Yes. You can change your menu anytime or update it weekly to explore more meal options from our menu.</p>
+                        </div>
+                    </details>
+                    
+                    <details class="faq-item">
+                        <summary>Can I pause deliveries?</summary>
+                        <div class="faq-content">
+                            <p>Yes. You can pause or hold your deliveries by contacting our support team on <a href="https://wa.me/971582871967" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Can I cancel anytime?</summary>
+                        <div class="faq-content">
+                            <p>Yes — cancel anytime. We’ll refund your unused meals at your plan end date. For example, if you cancel on day 12, we refund the unused meals at your plan end date.</p>
+                            <p>Need to cancel, stop or pause? Just let us know before 10:00 AM. After 10 AM, tomorrow’s meal is already being freshly prepared, so it will still be delivered to you. Menu changes take 1 working day, so your new menu starts 2 delivery days after your request (for example, request on Monday, new menu from Wednesday). Read the <a href="https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view" target="_blank" rel="noopener noreferrer">full terms</a>.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How does payment work?</summary>
+                        <div class="faq-content">
+                            <p>No fee to register; our partner kitchen calls you to confirm and shares the payment options.</p>
+                            <p>No fee to register. After you register, our partner kitchen calls you to confirm your order and shares the payment options: payment link, bank transfer or cash payment (CDM). Your plan starts once payment is received.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How can I pay?</summary>
+                        <div class="faq-content">
+                            <p>No fee to register; our partner kitchen calls you to confirm and shares the payment options. Payment options:</p>
+                            <ul style="margin: 0.5rem 0 1rem 1.25rem; padding: 0;">
+                                <li>Payment link</li>
+                                <li>Bank transfer</li>
+                                <li>Cash payment (CDM)</li>
+                            </ul>
+                            <p></p>
+                            
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Is there a South Indian mess or North Indian tiffin service near me in Karama, Bur Dubai or Al Qusais?</summary>
+                        <div class="faq-content">
+                            <p>Yes. Tayb Meals delivers South Indian (Kerala, Tamil Nadu) mess food and North Indian tiffin meals to Karama, Bur Dubai, Al Qusais and all across Dubai. In Karama, Bur Dubai and Al Qusais, breakfast and lunch arrive before 7:00 AM and dinner before 7:30 PM. Check your own area on our <a href="delivery-timings.html">delivery timings</a> page, and see our <a href="kerala-mess-dubai.html">Kerala mess</a> and <a href="tamil-mess-dubai.html">Tamil mess</a> pages.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Is there a mess food service near me in Dubai?</summary>
+                        <div class="faq-content">
+                            <p>Yes. Tayb Meals is a monthly mess food service that delivers to your room, flat or office across Dubai, so it works like a mess near you. Register with your area to see if we deliver to your building. The 3 times plan is about AED 5 a meal, and delivery is included — no delivery charge. Sharing a flat with room-mates? See our <a href="monthly-mess-for-bachelors-dubai.html">monthly mess for bachelors</a>. Ordering for your staff? See <a href="staff-meals-bulk-mess-dubai.html">staff meals for companies</a> and <a href="construction-site-camp-meals-dubai.html">meals for construction sites &amp; labour camps</a>. Nearby area pages: <a href="mess-in-dubai-south.html">Dubai South</a>, <a href="mess-in-dic.html">DIC</a>, <a href="mess-in-dip.html">DIP</a>, <a href="mess-in-jebel-ali.html">Jebel Ali</a>, <a href="mess-in-discovery-gardens.html">Discovery Gardens</a>, <a href="mess-in-karama.html">Karama</a> and <a href="mess-in-bur-dubai.html">Bur Dubai</a>.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Do you deliver home-cooked Indian food in Dubai?</summary>
+                        <div class="faq-content">
+                            <p>Yes. Tayb Meals delivers homestyle, home-cooked Indian food in Dubai &mdash; Kerala, Tamil / South Indian and North Indian meals cooked fresh every day by our partner kitchen and delivered to your room, flat or office. It is a monthly meal plan, not a restaurant order: only about AED 5 a meal on the 3 times plan (AED 450 a month, VAT included), delivery included. See the <a href="kerala-mess-dubai.html">Kerala mess</a>, <a href="tamil-mess-dubai.html">Tamil mess</a> and <a href="north-indian-tiffin-service-dubai.html">North Indian tiffin</a> pages.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Where do you deliver?</summary>
+                        <div class="faq-content">
+                            <p>We deliver all across Dubai — including <a href="mess-in-dubai-marina.html">Dubai Marina</a>, <a href="mess-in-jlt.html">JLT</a>, JBR, <a href="mess-in-business-bay.html">Business Bay</a>, <a href="mess-in-difc.html">Downtown &amp; DIFC</a>, <a href="mess-in-discovery-gardens.html">Discovery Gardens</a>, <a href="mess-in-al-furjan.html">Al Furjan</a>, <a href="mess-in-jebel-ali.html">Jebel Ali</a>, <a href="mess-in-dubai-production-city.html">Dubai Production City (IMPZ)</a>, <a href="mess-in-jvc.html">JVC</a>, <a href="mess-in-dubai-sports-city.html">Sports City</a>, <a href="mess-in-motor-city.html">Motor City</a>, Damac Hills, Dubai Hills, <a href="mess-in-al-barsha.html">Al Barsha</a>, <a href="mess-in-al-quoz.html">Al Quoz</a>, <a href="mess-in-dip.html">DIP</a>, <a href="mess-in-dubai-south.html">Dubai South</a>, <a href="mess-in-karama.html">Karama</a>, <a href="mess-in-bur-dubai.html">Bur Dubai</a>, <a href="mess-in-deira.html">Deira</a>, <a href="mess-in-al-nahda.html">Al Nahda</a>, <a href="mess-in-al-qusais.html">Al Qusais</a>, <a href="mess-in-mirdif.html">Mirdif</a>, <a href="mess-in-international-city.html">International City</a>, <a href="mess-in-silicon-oasis.html">Silicon Oasis</a>, <a href="mess-in-warsan.html">Warsan</a>, <a href="mess-in-al-warqa.html">Al Warqa</a> and <a href="mess-in-al-jaddaf.html">Al Jaddaf</a>. Check your area’s delivery time on our <a href="delivery-timings.html">Delivery Timings</a> page or ask us on WhatsApp. More area pages: <a href="mess-in-dic.html">DIC</a>, <a href="mess-in-world-trade-centre.html">World Trade Centre</a>, <a href="mess-in-jumeirah.html">Jumeirah</a>, <a href="mess-in-satwa.html">Satwa</a>, <a href="mess-in-al-khail-gate.html">Al Khail Gate</a>, <a href="mess-in-academic-city.html">Academic City</a>, <a href="mess-in-al-rashidiya.html">Al Rashidiya</a>, <a href="mess-in-mizhar.html">Mizhar</a>, <a href="mess-in-al-khawaneej.html">Al Khawaneej</a>, <a href="mess-in-dubailand.html">Dubailand</a>, <a href="mess-in-dubailand.html">Majan</a>, <a href="mess-in-dubailand.html">Liwan</a>, <a href="mess-in-al-barari.html">Al Barari</a>, <a href="mess-in-al-muteena.html">Al Muteena</a>, <a href="mess-in-al-rigga.html">Al Rigga</a>, <a href="mess-in-hor-al-anz.html">Hor Al Anz</a>, <a href="mess-in-al-garhoud.html">Al Garhoud</a>, <a href="mess-in-al-mankhool.html">Al Mankhool</a>, <a href="mess-in-oud-metha.html">Oud Metha</a>, <a href="mess-in-dubai-healthcare-city.html">Dubai Healthcare City</a>, <a href="mess-in-al-rashidiya.html">Umm Ramool</a>, <a href="mess-in-muhaisnah.html">Muhaisnah</a>, <a href="mess-in-ras-al-khor.html">Ras Al Khor</a>, <a href="mess-in-nad-al-sheba.html">Nad Al Sheba</a>, <a href="mess-in-arjan.html">Arjan</a>, <a href="mess-in-barsha-heights-tecom.html">Barsha Heights (TECOM)</a>, <a href="mess-in-dubai-internet-city.html">Dubai Internet City</a> and <a href="mess-in-dubai-studio-city.html">Dubai Studio City</a>.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>What is the cost per meal?</summary>
+                        <div class="faq-content">
+                            <p>Per meal cost is from about AED 5, depending on your plan. No fee to register — our partner kitchen calls you to confirm the order and payment.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>What are your service days?</summary>
+                        <div class="faq-content">
+                            <p>Breakfast and lunch are delivered every day, Sundays included. Dinner is delivered Monday to Saturday, with no dinner on Sundays.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Is Sunday included?</summary>
+                        <div class="faq-content">
+                            <p>Yes. Sunday breakfast and lunch are part of every plan at no extra cost. There is no dinner on Sundays.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Do you offer fixed menus?</summary>
+                        <div class="faq-content">
+                            <p>Yes. Every plan follows a fixed monthly menu for Kerala, South Indian or North Indian food, so you don't need to pick dishes. You can choose no beef or no fish, and on those days you get a vegetarian dish.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How often is the menu updated?</summary>
+                        <div class="faq-content">
+                            <p>Our menu is updated regularly, and customers can review and update their meal selections weekly.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Can I change my delivery address?</summary>
+                        <div class="faq-content">
+                            <p>Yes. Delivery address changes can be requested through our support team, subject to service availability and route coverage.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Do you deliver to homes and offices?</summary>
+                        <div class="faq-content">
+                            <p>Yes. We deliver to both homes and offices all across Dubai.</p>
+                        </div>
+                    </details>
+                    
+                </div>
+            
+                <div class="text-center reg-cta-inline" style="margin-top:2.25rem">
+                    <a href="https://taybmeals.com/register-new?src=menu_faq" class="btn btn-primary" style="font-size:1.05rem;padding:.95rem 2.2rem">Register free</a>
+                    <p style="margin:.7rem 0 0;font-size:.9rem;opacity:.75">No fee to register. One of our agents will call you back.</p>
+                </div>
+            </div>
+        </section>
+        <section class="jfinal bg-offwhite"><div class="container">
+            <h2>Ready to <span class="text-accent">start?</span></h2>
+            <p>Register now for free. One of our agents will connect with you on a call.</p>
+            <a class="jcta" href="https://taybmeals.com/register-new?src=menu_final">Register free</a>
+        </div></section>
+    </main>
+<div class="sticky-cta-bar" id="stickyCtaBar">
+    <a href="https://wa.me/971582871967?text=I%27d%20like%20to%20start%20meal%20plan%2C%20kindly%20send%20details." target="_blank" rel="noopener noreferrer" class="sticky-cta-btn sticky-cta-whatsapp">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.011 0C5.385 0 0 5.383 0 12.011c0 2.12.553 4.185 1.602 6.002L.113 23.513l5.632-1.478A11.966 11.966 0 0012.011 24c6.626 0 12.011-5.385 12.011-12.011S18.637 0 12.011 0zM12.011 21.986c-1.802 0-3.565-.486-5.111-1.405l-.367-.217-3.799.996 1.018-3.702-.239-.379a9.957 9.957 0 01-1.53-5.304C1.983 6.495 6.474 2.014 12.011 2.014c5.495 0 9.986 4.49 9.986 9.997 0 5.496-4.491 9.975-9.986 9.975zm5.485-7.498c-.3-.151-1.782-.879-2.059-.979-.276-.1-.478-.151-.678.151-.202.302-.78 1.006-.957 1.206-.176.2-.352.226-.653.076-.301-.151-1.27-.468-2.422-1.493-.896-.798-1.503-1.782-1.679-2.084-.176-.302-.019-.465.132-.616.135-.135.301-.352.452-.528.151-.176.202-.302.301-.502.102-.202.051-.378-.024-.528-.076-.151-.678-1.634-.93-2.238-.244-.588-.492-.508-.678-.517-.176-.008-.378-.01-.578-.01s-.528.075-.805.377c-.276.302-1.054 1.03-1.054 2.512 0 1.482 1.08 2.914 1.23 3.115.151.202 2.127 3.245 5.148 4.545.719.309 1.28.494 1.716.632.721.23 1.378.197 1.895.12.578-.087 1.782-.729 2.033-1.433.251-.703.251-1.306.176-1.433-.075-.126-.276-.2-.578-.352z"></path>
+        </svg>
+        <span>WhatsApp</span>
+    </a>
+    <a href="https://taybmeals.com/register-new?src=menu_sticky" class="sticky-cta-btn sticky-cta-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6h16M4 12h16M4 18h10"></path>
+        </svg>
+        <span>Register free</span>
+    </a>
 </div>
-<p class="lead">Fixed menu for every plan. Breakfast and lunch come together in the morning. Dinner comes in the evening, Monday to Saturday.</p>
-<div class="note">✅ Kerala menu comes with Matta (red) rice. South Indian menu comes with Barik (white) rice.<br>✅ No beef or no fish? On those days you get a vegetarian dish.<br>✅ No dinner on Sundays.<br>📅 Your plan runs for the full 30 days (or 15 days) from your own start date. It doesn't stop at the end of the month.</div>
-<div class="tabs"><button class="tab on" data-t="kerala">Kerala</button><button class="tab" data-t="south">South Indian</button><button class="tab" data-t="north">North Indian</button></div>
-<div id="list"></div>
-</main>
-<div class="cta"><a href="https://taybmeals.com/register-new?src=menu_page">Register free</a></div>
+<script src="js/delivery-zones.js"></script>
 <script src="js/partner-menu.js"></script>
-<script src="js/carousel.js"></script>
 <script src="js/menu-art.js"></script>
 <script>
 (function(){
@@ -83,16 +482,16 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 110px}
     var h='';
     if(tab!=='north'){
       var cz=tab==='kerala'?'Kerala':'South Indian', fx=function(x){ return window.TAYB_RICE?window.TAYB_RICE(x,cz):x; };
-      document.getElementById('ttl').textContent=(tab==='kerala'?'Kerala menu, ':'South Indian menu, ')+M.month;
+      document.getElementById('ttl').innerHTML=(tab==='kerala'?'Kerala menu, ':'South Indian menu, ')+'<span class="text-accent">'+esc(M.month)+'</span>';
       var rest=M.south.filter(function(r){ return r[0]>=today; }); if(!rest.length) rest=M.south;
       h=rest.map(function(r){ var d=new Date(r[0]+'T00:00:00Z'); return row(d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}),r[0]===today,fx(r[1]),fx(r[2]),fx(r[3])); }).join('');
       var last=new Date(M.south[M.south.length-1][0]+'T00:00:00Z'); last.setUTCDate(last.getUTCDate()+1);
       var nm=last.toLocaleDateString('en-GB',{month:'long',timeZone:'UTC'});
     } else {
-      document.getElementById('ttl').textContent='North Indian weekly menu';
+      document.getElementById('ttl').innerHTML='North Indian <span class="text-accent">weekly menu</span>';
       h=M.north.map(function(r){ return row(r[0],r[0]===dow,r[1],r[2],r[3]); }).join('');
     }
-    h+='<div class="note" style="margin-top:14px">🍽️ Next month\'s menu is coming soon and will be mostly similar. Your plan runs for the full 30 days (or 15 days) from your start date.</div>';
+    h+='<div class="mnote" style="margin-top:14px">🍽️ Next month\'s menu is coming soon and will be mostly similar. Your plan runs for the full 30 days (or 15 days) from your start date.</div>';
     document.getElementById('list').innerHTML=h;
     document.getElementById('v30t').textContent=tab!=='north'?'30 days, 30 varieties':'7 days, 7 varieties';
     document.getElementById('v30s').textContent=tab!=='north'?'A different homestyle menu every day.':'A different menu every day of the week, repeating weekly.';
@@ -102,5 +501,6 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 110px}
   render();
 })();
 </script>
+<script src="js/nav.js"></script>
 </body>
 </html>
