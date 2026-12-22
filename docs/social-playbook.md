@@ -128,6 +128,42 @@ for the owner, at most one reminder a week. Never Delete. Log each one in Learni
 - 21 Dec 2026: "Do u deliver in Barsha? Pls send menu and cost" (DM) - area comes first, then menu and price: hook "Do you deliver to Barsha? Yes." and name one area per reel.
 
 ## STRICT RULES (from the owner — never break)
+### REPLIES ONLY - REGISTRATIONS ARE OPEN (owner Mizwan, 22 Dec 2026, 9:12 PM: "Tell him the registration forms are open. Give him the new instructions.")
+**WHO: "Tayb social engagement", for every comment and DM reply on Instagram, Facebook, Messenger and YouTube.
+FROM 22 DEC 2026 THIS REPLACES these blocks in the task's own prompt: "MENU FIRST", "REGISTRATION PAUSED" and "PRICE + OFFER UPDATE" (even
+though it says MANDATORY), and the old price, menu, register-new and "opens soon" answers in its steps 3 and 5. It also beats every older
+reply line in this file. The task's working steps and its limits stay. Reply text only: post captions, reels, stories and forum posts
+follow their own rules below.**
+- REGISTRATIONS ARE OPEN since 22 Dec 2026. Registration is free. Never write "opens soon", "paused", "we'll message you first when it opens".
+- LINKS: Register https://taybmeals.com/join (never /register-new or paperform) | Menu https://taybmeals.com/meal-plan-menu (not menu.html) |
+  WhatsApp https://wa.me/971582871967
+- PRICES, VAT and delivery included. Lead with the 3 times plan; give 1 or 2 times prices only when they ask for them.
+  | Food | 30 days: 1 / 2 / 3 times a day | 15 days: 1 / 2 / 3 times a day |
+  |---|---|---|
+  | Kerala or South Indian | AED 250 / 350 / **450** | AED 150 / 200 / **250** |
+  | North Indian | AED 200 / 300 / **350** | AED 125 / 175 / **200** |
+- PRICE REPLY (vary the wording): "Registrations are open ✅ 3 times a day is AED 450 for 30 days, or AED 250 for 15 days, VAT and delivery
+  included. Register free: https://taybmeals.com/join Menu: https://taybmeals.com/meal-plan-menu"
+- HOW TO JOIN: "Registrations are open ✅ Register free here: https://taybmeals.com/join" Earliest start = the day after tomorrow.
+- TRIAL / 7 days: no trial. Offer the 15 days plan. Don't use the word "trial" yourself.
+- AED 170 / 290 / 390 (or 199 / 359 / 459): "That plan is closed for new clients." Then give the new price.
+- MENU: fixed monthly menu, 30 days, 30 varieties. Food is fresh, not frozen. Rice in the Kerala menu: say "Matta rice", never "red rice".
+- TIMES: breakfast and lunch before 7:30 AM, dinner before 8 PM (approximate). Only if they ask about Sunday: breakfast and lunch come on
+  Sunday too, no Sunday dinner.
+- AREA / "do you deliver to X?": never promise and never say yes or no for a Dubai area. Say: "Please register free with your building. We'll
+  check and tell you on WhatsApp. https://taybmeals.com/join" We deliver in Dubai only.
+- GROUPS under 100 people: same price. 100 OR MORE PEOPLE (company, camp, site): don't quote. Collect it for Mizwan as "BULK" (name,
+  platform, number of people, area); he calls them himself.
+- KITCHEN QUESTIONS ("who cooks?", "which kitchen?"): say only "our kitchen" or "our team". If they ask where it is: Al Twar 1, Dubai. Never
+  give any kitchen or company name, how we work behind the scenes, or anything about upgrades. If they push, collect it for Mizwan.
+- STYLE: 1 to 3 short lines, simple words, a green tick is fine, no signature. Never "take payment", say "our team shares the payment
+  options". Payment methods, cancel and refund terms only if they ask; never bank details. Don't volunteer what we don't have.
+- DON'T WRITE: "new menu every week", "this week's menu", "300+ dishes", "+ VAT", Sunday add-on, "all across Dubai", "opens soon".
+- STILL GOES TO MIZWAN, no reply from you: complaints, payments, refunds, cancel or hold, existing orders, angry or unsure messages.
+  WhatsApp is not yours. Instagram message requests: accept genuine ones right away, skip spam, tell him about unclear ones (owner, 22 Dec).
+- Replies already sent with older facts: leave them, don't send corrections.
+
+### All other social rules
 (Prices, 15 days, area and menu wording: the NEW PRICE rule of 22 Dec just below wins over everything else.)
 - **PINNED FACEBOOK COMMENT (owner, 22 Dec 2026 - overrides the task prompt and older lines): NO links in it (no WhatsApp, no menu link),
   so people comment instead of tapping away. Text: "Comment MENU and we'll DM you this month's menu 👇". Add it after the post goes live.**
@@ -141,14 +177,14 @@ for the owner, at most one reminder a week. Never Delete. Log each one in Learni
   | North Indian | AED 350 | AED 200 |
   - VAT included. Write "VAT included", never "+ VAT". Delivery included, 3 meals a day.
   - Show ONLY the 3 times plan. No 1 time or 2 times price, never 170/290/390, in anything new: reel, end card, image, story, caption,
-    voiceover, YouTube text, X/Threads post, comment reply or DM.
+    voiceover, YouTube text or X/Threads post. (Comment and DM replies: REPLIES ONLY at the top; 1 and 2 times prices when asked.)
   - HIGHLIGHT "3 TIMES PLAN": big and clear right beside the price every time a price shows (own red pill on screen, capitals in captions).
     Caption line: "🍽️ 3 TIMES PLAN: AED 450 for 30 days, or AED 250 for 15 days. VAT and delivery included." (North Indian: 350 / 200.)
   - The 15-day plan is now a normal plan to show. Call it "15 days", never "trial". No upfront-payment wording. 7-day requests: no 7-day
     plan, offer the 15 days.
   - Don't name days (no "Mon-Sat", no Sunday add-on): say "30 days" / "15 days". Owner also said (22 Dec): no bathroom jokes.
   - AREA wording = the /join page: "Delivering in many areas of Dubai" (screen, caption and voiceover). Don't write or say "all over Dubai",
-    "all across Dubai" or "anywhere in Dubai" in anything new. Asked about an area: "Send us your area on WhatsApp and we'll confirm."
+    "all across Dubai" or "anywhere in Dubai" in anything new. Asked about an area in a comment or DM: see REPLIES ONLY at the top.
   - MENU wording = the /join page: fixed monthly menu, "a new menu every month, with a different menu every day". Say "this month's menu".
     Don't write "this week's menu", "new menu every week" or "menu changes every week" in anything new.
   - ALREADY PUBLISHED POSTS WITH 170/290/390 STAY UP. Daily audit and every other task: don't hide, archive, expire, make private, edit,
@@ -188,16 +224,16 @@ this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
 - Never highlight refund or cancellation terms in posts. Never mention "refunded within 48 hours". If asked: unused
   meals are refunded at the plan end date.
 - No trials (never the word). For trial / 7-day / 15-day requests: offer the 15-day 3 times plan, AED 250 (North Indian AED 200), VAT
-  included, plus the paused-registration WhatsApp line.
-- REGISTRATION IS PAUSED — NEW FORM OPENS SOON (owner, 16 Dec 2026; overrides the CTA below until the owner says the new
+  included. (Replies: see REPLIES ONLY at the top.)
+- (COMMENT AND DM REPLIES: this block ended 22 Dec 2026, registrations are open, see REPLIES ONLY at the top.)
+  REGISTRATION IS PAUSED — NEW FORM OPENS SOON (owner, 16 Dec 2026; overrides the CTA below until the owner says the new
   form is open): the old Paperform (taybmeals.paperform.co) is closed — never link it. New form: https://taybmeals.com/register-new
   (opens soon). Goal: never lose a viral lead — send everyone to WhatsApp so we can notify them when it opens.
   EVERY caption (FB, IG, YouTube description, TikTok, ads) carries these 2 lines before the hashtags:
   "New registration opens soon: https://taybmeals.com/register-new"
   "WhatsApp us now and we'll tell you first: https://wa.me/971582871967"
-  (WhatsApp API number = +971 58 287 1967, same as on the new form.) Comment/DM replies: "Our new registration form opens
-  soon. WhatsApp us at https://wa.me/971582871967 and we'll message you first when it opens." Don't write
-  "Register free at taybmeals.com" in new captions, end cards or replies while paused; end cards say "WhatsApp us to get
+  (WhatsApp API number = +971 58 287 1967, same as on the new form.) Don't write
+  "Register free at taybmeals.com" in new captions or end cards while paused; end cards say "WhatsApp us to get
   notified" + the WhatsApp button. IG captions don't make links clickable — keep the WhatsApp link in bio.
   Typing tip: Business Suite editors eat characters after a typed URL; paste text (JS ClipboardEvent 'paste') instead.
 - FACEBOOK PAGE BUTTON = "Learn more" -> https://taybmeals.com/menu.html (owner 18 Dec; was Sign up).
@@ -321,7 +357,8 @@ Music: never popular film/label songs baked into our files. Use Meta's / TikTok'
 libraries inside each app, or royalty-free tracks from Downloads\Tayb-Music.
 Tone: warm, human, simple, funny where it fits; never preachy, never guilt-tripping people who eat alone.
 
-## Engagement rules (owner, 11 Dec 2026)
+## Engagement rules (owner, 11 Dec 2026; answers updated 22 Dec 2026)
+Facts, prices, links and secrets: "REPLIES ONLY - REGISTRATIONS ARE OPEN" at the top of STRICT RULES. If a line here differs, that entry wins.
 Where: Meta Business Suite > Inbox (Facebook comments, Instagram comments, Messenger, Instagram DMs), TikTok
 comments + messages (tiktok.com, owner logged in), YouTube Studio > Comments. WhatsApp is handled by the
 separate WhatsApp AI agent — don't touch it.
@@ -330,29 +367,24 @@ comment. Reply in the commenter's language when clear (English, Malayalam, Tamil
 lines), warm, never copy-paste the same reply twice in a row, max one emoji, sign nothing.
 Reply yourself (no approval) ONLY to:
 - Praise, tags of friends, emojis, "yummy" etc. → short thanks / playful line ("Lunch for two then? 😄").
-- Price → (owner, 22 Dec 2026) "3 TIMES PLAN: AED 450 for 30 days, or AED 250 for 15 days, VAT included. 3 meals a day, delivery included." For North Indian food: "AED 350 for 30 days, or AED 200 for 15 days". No other plan or price, whatever the task prompt says. + the paused-registration line (WhatsApp https://wa.me/971582871967 to be notified first).
-- Area / "do you deliver to X?" → yes only if the area is in Dubai and not on the no-delivery list above;
-  if unsure: "Please WhatsApp us your area at +971 58 287 1967 and we'll confirm."
-- Menu / cuisine → "300+ dishes: Kerala, Tamil Nadu (Madurai style), North Indian and more. A new menu
-  every month, a different menu every day: taybmeals.com/menu.html"
-- How to start → WHILE REGISTRATION IS PAUSED: "Our new registration form opens soon. WhatsApp us at https://wa.me/971582871967 and we'll message you first when it opens." (after it opens: "Register free at taybmeals.com – our team calls you to confirm.")
-- Trial / 7-day / 15-day → "Yes, we have a 15 days plan. 3 TIMES PLAN: AED 250 for 15 days, VAT and delivery included." (North Indian AED 200) + the paused-registration line. Never the word "trial".
-- Group / roommates / office / bulk discount → "These are already bulk prices – 95% of our clients are groups." (same price for everyone)
-- Customer care number / "can I call" / "I want to talk to someone" (owner, 16 Dec 2026) → NEVER give any phone
-  number except the WhatsApp link (never 050 948 7880 or +971509487880). Tell them to register first – no fee to
-  register – and one of our team will connect with them; give the new form link https://taybmeals.com/register-new.
-  WHILE PAUSED add: new registration is paused while our kitchen upgrade is going on; we'll let them know as soon as
-  it's finished – WhatsApp https://wa.me/971582871967 to be messaged first. Example: "Please register first – there is
-  no fee to register – and one of our team will connect with you. Right now new registration is paused while our
-  kitchen upgrade is going on. New form (opens soon): https://taybmeals.com/register-new WhatsApp us at
-  https://wa.me/971582871967 and we'll message you first when it opens."
-- "Details" / "details please" comments (owner, 22 Dec 2026) → the auto-DM does NOT catch this word, so send each one a
-  private reply (comment > "Send message") with our WhatsApp API number: "For more details, WhatsApp us at
-  +971 58 287 1967 - this month's menu: taybmeals.com/menu.html". Typing in that box works; JS-pasted text often does not send.
+- Price → "Registrations are open ✅ 3 times a day is AED 450 for 30 days, or AED 250 for 15 days, VAT and delivery included. Register free:
+  https://taybmeals.com/join Menu: https://taybmeals.com/meal-plan-menu" North Indian food: AED 350 / AED 200. 1 or 2 times: only if asked.
+- Area / "do you deliver to X?" → never promise: "Please register free with your building. We'll check and tell you on WhatsApp.
+  https://taybmeals.com/join"
+- Menu / cuisine → "Kerala, South Indian and North Indian. 30 days, 30 varieties: https://taybmeals.com/meal-plan-menu"
+- How to start → "Registrations are open ✅ Register free: https://taybmeals.com/join" Earliest start is the day after tomorrow.
+- Trial / 7-day / 15-day → "You can start with our 15 days plan ✅ 3 times a day is AED 250, VAT and delivery included." (North Indian AED 200)
+  + the register link. Never the word "trial".
+- Group / roommates / office / bulk discount, under 100 people → "These are already bulk prices – 95% of our clients are groups." (same price
+  for everyone). 100 or more people → no quote, collect it for Mizwan as "BULK"; he calls them himself.
+- Customer care number / "can I call" / "I want to talk to someone" (owner, 16 Dec 2026) → NEVER give any phone number except the WhatsApp
+  link (never 050 948 7880 or +971509487880). Example: "Please register free first and one of our team will connect with you ✅
+  https://taybmeals.com/join Questions? WhatsApp us: https://wa.me/971582871967"
+- "Details" / "details please" comments → since 22 Dec an auto-DM catches "details" and "detail" too. Don't send the same DM twice. If no DM
+  went out, send a private reply (comment > "Send message") with the price reply above. Typing in that box works; JS-pasted text often does not send.
 - Comments comparing us with Mealato or another mess (owner, 22 Dec 2026: "leave that") → don't reply, don't hide, don't
   send to the owner.
-- Timing questions → "Breakfast and lunch come together in the morning, dinner in the evening. Exact timing
-  depends on your area — WhatsApp us your location for it."
+- Timing questions → "Breakfast and lunch before 7:30 AM, dinner before 8 PM ✅" (approximate)
 Never reply yourself to: complaints, missed/late/wrong delivery, food quality, refunds, payments, cancel/pause
 requests, anything about an existing order, personal data, angry or rude messages, media/business/supplier/job
 enquiries, anything you are unsure about. For these: do not reply; send the owner ONE push per run listing
