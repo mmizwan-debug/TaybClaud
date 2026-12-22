@@ -308,6 +308,11 @@ Reply yourself (no approval) ONLY to:
   no fee to register – and one of our team will connect with you. Right now new registration is paused while our
   kitchen upgrade is going on. New form (opens soon): https://taybmeals.com/register-new WhatsApp us at
   https://wa.me/971582871967 and we'll message you first when it opens."
+- "Details" / "details please" comments (owner, 22 Dec 2026) → the auto-DM does NOT catch this word, so send each one a
+  private reply (comment > "Send message") with our WhatsApp API number: "For more details, WhatsApp us at
+  +971 58 287 1967 - this week's menu: taybmeals.com/menu.html". Typing in that box works; JS-pasted text often does not send.
+- Comments comparing us with Mealato or another mess (owner, 22 Dec 2026: "leave that") → don't reply, don't hide, don't
+  send to the owner.
 - Timing questions → "Breakfast and lunch come together in the morning, dinner in the evening. Exact timing
   depends on your area — WhatsApp us your location for it."
 Never reply yourself to: complaints, missed/late/wrong delivery, food quality, refunds, payments, cancel/pause
