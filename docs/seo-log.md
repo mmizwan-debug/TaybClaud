@@ -4370,3 +4370,59 @@ Google Business Profile reached **10 Google reviews, 4.5 average** (checked toda
 - Owner: use the latest price; on pages show only the per-meal cost ("around AED 5 to 6") and send people to WhatsApp for full plan details (leads); must not hurt rankings; **PR first**.
 - **Proposed (PR): https://github.com/mmizwan-debug/TaybClaud/pull/14** — 75 pages: old 170/290/390 + VAT and Sunday add-on → "about AED 5–6 a meal on the 2 and 3 times plans, VAT and delivery included" + "WhatsApp us for full plan details" link; Sunday = breakfast + lunch every day, dinner Mon–Sat; FAQ JSON-LD in sync; Offer JSON-LD = per-meal unit price; titles/H1/URLs unchanged (except price page title + og/twitter "from AED 170"); budget calculator JS → 250/350/450; feeds/whatsapp-catalog.csv = chatgpt-products.csv. Checks: all JSON-LD parses, tag counts unchanged, 214 FAQ answers match visible text, calculator renders (AED 350, 5.83 a meal).
 - Left for the owner: homepage + menu.html old-plan cards and homepage calculator (170/290/390, "closed for new clients"); "Monday to Saturday", "300+ dishes", "weekly menu", "veg options" wording site-wide.
+
+## 2026-12-23 — GSC + GA daily
+
+Data: Search Console 16–22 Dec vs 9–15 Dec (custom dates) + GA4, same dates (each week read on its own).
+
+### Search Console KPIs
+- Clicks **851** (prev 746, **+14%**). Impressions **16.1k** (11.1k, +45%). CTR 5.3% (6.7%). Avg position 5.3 (5.9).
+- Non-brand (query not containing "tayb"): **139** clicks (142, flat) · 4.82k impr (3.29k) · CTR 2.9% · pos 7.4 (8.0).
+
+### Indexing
+- Indexed **63**, not indexed **31** (Discovered 22, Alternative canonical 5, Crawled – not indexed 3, noindex 1). Report still last updated 18 Dec.
+
+### Top 10 queries (clicks | impr; prev clicks)
+tayb meals 122 | 179 (105) · taybmeals 23 | 30 (6) · mess near me 13 | 174 (10) · monthly mess near me 10 | 131 (11) · tayb meals review 10 | 48 (11) · mess food near me 7 | 102 (1) · monthly mess dubai 7 | 31 (5) · tiffin service dubai 6 | 66 (10) · monthly mess 6 | 32 (1) · tayb 6 | 14 (6).
+
+### Top pages (clicks | impr; prev clicks)
+/ 460 | 5,675 (430) · menu 33 | 830 (13) · international-city 28 (10) · north-indian 21 | 797 (20) · kerala 20 | 771 (27) · tamil 20 | 480 (15) · dip 20 (33) · discovery-gardens 19 (38) · deira 18 (23) · al-barsha 18 (17) · silicon-oasis 14 · jvc 14 · al-quoz 13 · al-qusais 13 (14, pos 13.2 vs 7.5) · al-nahda 11 · bur-dubai 11 (24, pos 12.8 vs 6.4) · jebel-ali 11 · satwa 10.
+- Still down: Discovery Gardens 38 → 19, DIP 33 → 20, Bur Dubai 24 → 11 (position fell 6.4 → 12.8), Al Qusais position 7.5 → 13.2.
+
+### Flagged (28 days; clicks | impr | pos)
+- Low CTR: mess 0 | 514 | 8.2 · tiffin 0 | 113 | 8.9 · dubai mess menu 0 | 109 | 8.7 (menu test to 2 Jan) · food mess near me 4 | 146 | 11.2.
+- Weak positions: indian food delivery dubai 0 | 84 | 26 · malayali delivery dubai 0 | 81 | 12.6 · indian meal delivery near me 0 | 77 | 23.7 · home cooked indian food delivery dubai 0 | 76+66 | 17–18 (FAQ added 22 Dec, wait) · indian lunch delivery near me 0 | 50 | 21.3 (North Indian page pos 14.4, home 8.6) · kerala executive mess in dubai 0 | 35 | 8.5 · north indian takeout dubai 0 | 30 | 31.6.
+- No new office / bulk / camp queries in GSC.
+
+### Google Analytics (16–22 Dec vs 9–15 Dec)
+- Active users **2,892** (1,410, **+105%**); new users 2,623 (1,180). Sessions **3,553** (2,055, +73%). Engagement rate 76.9% (62.9%).
+- Channels (sessions; prev): Organic Search 1,090 (1,110, −2%) · **Organic Social 1,071 (25)** — viral reel · **Direct 1,011 (616, +64%)** · AI Assistant 264 (230, +15%) · Referral 72 (47) · Unassigned 44 · Paid Social 12 · Paid Search 4.
+- Key events now show in reports (new this week): Direct 91, Organic Search 28, Organic Social 10, AI 4. Not changed by this task.
+- Events: **whatsapp_click 980 | 815 users (415 | 336, +136%)** · floating_register_shown 2,792 · reg_paused_view 707 · form_choice 642 (new) · click 1,202. app_register / form_step not in top 10.
+- Landing pages (sessions | avg engagement | key events): **menu.html 1,343 | 55s | 9** (social traffic, few key events) · / 722 | 1m 43s · /join 272 | 1m 41s | 78 · /meal-plan-menu 150 | 22 · /whatsapp 150 · /register-new 111 | 15 · (not set) 91 · app 65 · north-indian 48 · deira 32.
+- UAE 2,452 (87%), India 183, US 43, China 25 (bots). Browsers: Chrome 1,227, Safari 1,035, Android Webview 417 (in-app social).
+
+### Market gaps (today: bulk/camp, Kerala executive, office/Indian lunch)
+1. **"labour camp food supply dubai"** — google.ae: Tayb camp page now **#1** (16 Dec: not visible). AI Overview names Taza, Procat, LIMS — **not Tayb**. → GEO line used.
+2. **"kerala executive mess in dubai"** — Tayb Kerala page **#2** (Mealswaala #1, Mealato, MealsKart). AI Overview names Alot Kitchen + Mealswaala, not Tayb. Kerala page already has the FAQ → GEO line used.
+3. **"indian lunch delivery near me"** (50 impr, pos 21) — North Indian page already has a lunch-tiffin FAQ, so no page change (would repeat). AI Overview cites tiffinservice.ae. → GEO line used.
+4. Autocomplete: "office lunch dubai" → only "business lunch …" restaurant terms (not our intent). "kerala executive mess", "catering for labour camp" → no suggestions.
+5. Not used: "indian food delivery dubai" (restaurant intent), "malayali delivery" (unclear).
+
+### AI answers
+- **Google AI Overview:** labour camp food supply → Taza, Procat, LIMS (Tayb page #1 in web results but not in AI text). Kerala executive mess → Alot Kitchen, Mealswaala. Indian lunch delivery near me → tiffinservice.ae. No Tayb prices shown in these three.
+- **ChatGPT (web search, 1 question: monthly meals for labour camps/sites, names + per-meal prices):** answer is personalised (account knows Tayb as the user's business) — Tayb not listed as a supplier, no Tayb prices. Others: Al Attar Public Kitchen from AED 6.99, Public Kitchen from AED 6.99 (veg box 6.49), "packed worker meals" from AED 14; quote-only: Al Yusuf, Al Ghaf, ProCat, XL Catering, Royal Emirates, Al Imtiaz; also Al Mazroui, Quadrant, National Catering, Daily Mess Dubai, Tasty Eats.
+- ChatGPT Business Hub: **not changed** — prices are in flux (new 30/15-day plans live, PR #14 open, owner wants PR first).
+
+### Gaps used (pushed to main, 0d3334b)
+- llms.txt "Common questions": 3 new Q&As — labour camp / site / staff accommodation food supply (monthly only, any quantity, delivery included, camp page link); Kerala executive mess for office workers (packed Matta rice meals to flat or office, microwave-safe boxes, breakfast + lunch before 7:30 AM); Indian lunch delivery near me (monthly or 15-day plan, no single orders, North Indian page link). No prices added. Diff scan clean. Live llms.txt shows the lines.
+- No HTML page changed (owner 23 Dec: no major changes while prices are open).
+
+Indexing requested (5 ✅): / (new plans), menu.html (E-Menu fixes), mess-in-arjan, mess-in-dubai-healthcare-city, construction-site-camp-meals-dubai. All were already "on Google".
+Already indexed: the 5 above.
+Left for tomorrow: "Discovered – currently not indexed" area pages (list from Pages report); kerala-mess-dubai, north-indian-tiffin-service-dubai, mess-in-al-quoz, monthly-mess-price-dubai, save-money-in-dubai.
+
+Ideas for the morning run:
+1. menu.html got 1,343 sessions (social) with only 9 key events — check it has a clear WhatsApp / Register button near the top on mobile.
+2. Bur Dubai and Al Qusais pages lost ~6 positions week on week — compare their queries before any change.
+3. After PR #14 is decided: update ChatGPT Business Hub description + agent info with the final prices.
