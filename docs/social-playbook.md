@@ -178,7 +178,7 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
   - Instagram / YouTube line, right after the hook: "Registrations are open ✅ Register free: https://taybmeals.com/join"
   - Facebook until 1 Jan (no taybmeals.com links): "Registrations are open ✅ Registration is free. WhatsApp us and we'll send you the link:
     https://wa.me/971582871967"
-  - Menu link: https://taybmeals.com/meal-plan-menu. Other link: https://wa.me/971582871967. Never /register-new.
+  - MENU LINK = https://taybmeals.com/join (owner, 23 Dec 2026: "change the menu link to the join page. That's better."). One /join line in captions: "Registrations are open ✅ See the menu and register free: https://taybmeals.com/join". No menu.html or meal-plan-menu in new posts/stories. Other link: https://wa.me/971582871967. Never /register-new.
   - Screen (end card): "Registrations are open" + "Register free: taybmeals.com/join" + "Follow us for next month's menu".
   - Earliest plan start = the day after tomorrow. Don't promise tomorrow. "Finish your month, then join us from 1 January" is still fine.
   - A dish is "tonight" / "today" only if it is on this month's menu for that day (js/partner-menu.js). If not, don't tie it to a day.
@@ -1043,7 +1043,7 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   flatmates in Al Qusais (in /tmp only - not saved to Downloads); pomelli 1221 (3) office team. Voices: English Chiranth C AScNsLIKkpdQaPVKgArY, English Ratan M clQkv8oNi3XoH2rJC0oc,
   Hindi Raunak M oHxj8sUpVpscBK7Mmroq. Music: Snack-Time-Groove, Flat-Banter, Premium-Plate. New end card built in Pillow: animated Comment MENU (typing + "Menu sent to your DM"),
   3 TIMES PLAN with the 30 and 15 day prices, VAT included, dark "Delivering in many areas of Dubai" band, open registration, green WhatsApp button, follow line.
-  Captions use taybmeals.com/meal-plan-menu as the menu link (menu.html still shows 170/290/390) - asked the owner.
+  Owner (23 Dec): menu link = /join (captions-2.txt). He uploads Thu 24 himself - studio did not schedule it.
 - 22 Dec 2026 SCHEDULED (owner OK ~1 PM): Wed 23 = Tayb-W9-Wed-lunch-2 / -eve-2 / -night-2.mp4 on FB + IG (Create reel, separate FB/IG captions) +
   YouTube Shorts (12:30, 17:30, 20:00; language + location Dubai + AI yes) + 3 stories FB (Add link menu.html) + IG (link sticker "See this week's menu").
   All 6 reels and 6 stories checked in Content > Scheduled. Comment to message auto-DM now says "3 times plan: AED 450 for 30 days, VAT included" (owner OK).
