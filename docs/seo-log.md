@@ -4310,3 +4310,11 @@ Ideas for the morning run:
 - Owner OK ("Yes") for suggestion 1 ("Tiffin Service Gardens"). Typed the exact text and pressed Send once. **FACEBOOK BLOCKED it again:** "Open Facebook on your mobile device to confirm your identity. Certain actions have been restricted due to unusual activity."
 - Reloaded the thread: our comment is NOT there. Not retried. POSTED: none today.
 - **No Facebook comments, posts or group joins from forum runs until the phone identity check is done.** The approved text is ready for after that.
+- Indexing area pages 2026-12-23: https://taybmeals.com/mess-in-warsan.html ✅ already indexed
+- Indexing area pages 2026-12-23: https://taybmeals.com/mess-in-dubailand.html ✅ already indexed
+- Indexing area pages 2026-12-23: https://taybmeals.com/mess-in-arjan.html ✅ already indexed
+- Indexing area pages 2026-12-23: https://taybmeals.com/mess-in-difc.html ✅ already indexed
+- Indexing area pages 2026-12-23: https://taybmeals.com/mess-in-world-trade-centre.html ✅ already indexed
+- Indexing area pages 2026-12-23: https://taybmeals.com/mess-in-al-rashidiya.html ✅ already indexed
+- Indexing area pages 2026-12-23: https://taybmeals.com/mess-in-oud-metha.html ✅ already indexed
+- Indexing area pages 2026-12-23: https://taybmeals.com/mess-in-al-warqa.html ✅ already indexed
