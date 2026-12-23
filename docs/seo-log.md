@@ -4426,3 +4426,13 @@ Ideas for the morning run:
 1. menu.html got 1,343 sessions (social) with only 9 key events — check it has a clear WhatsApp / Register button near the top on mobile.
 2. Bur Dubai and Al Qusais pages lost ~6 positions week on week — compare their queries before any change.
 3. After PR #14 is decided: update ChatGPT Business Hub description + agent info with the final prices.
+
+## 2026-12-23 - Threads light activity
+- Likes: 7 (freezing in Dubai, Dubai coffee drive, food/bank balance joke, Dubai delivery convenience, Pad Thai, Visit Dubai New Year, Dubai winter walks - last one not visually confirmed).
+- Comments (2):
+  - "That Pad Thai looks restaurant level. Your guests are lucky!" - https://www.threads.com/@itsbyrenee/post/DhSxqqRJB17
+  - "The Burj show on New Year's night never gets old. Early spot is the secret!" - https://www.threads.com/@visit.dubai/post/DhS5my-lPzR
+- Follows: 0.
+- Followers: 2.
+- Activity: only likes from emil23x and gaandriani, no new comments to reply to.
+- Warnings or blocks: none.
