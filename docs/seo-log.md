@@ -4284,3 +4284,9 @@ Ideas for the morning run:
 - Prices: the 170 / 290 / 390 + VAT pages can stay, shown as the old plans **without Sunday**. **No major changes that could affect rankings.** (Whether to delete the Sunday add-on text from the pages: asked, not answered yet — don't change until he says.)
 - dubaimoneymatters.com email: **SENT** 23 Dec from hello@taybmeals.com to contact@dubaimoneymatters.com (owner OK; Sunday add-on line removed first). Check for a reply in later runs.
 - addressguru.ae free listing: owner said yes. **Not added** — needs login / new account (owner must create it); then the listing can be filled in.
+
+## 2026-12-23 - X + Threads
+- Check: both logged in, no warnings. X: 19, 20, 21 Dec posts live, 0 replies/likes, 0 followers, 5 following (notification: a Community Note on a post our account replied to/liked - not made by this task). Threads: 2 followers, 30-day insights 184 views, 110 viewers, 6 interactions, net +1; post views 41 (19 Dec), 13 (20 Dec), 33 (21 Dec). No new comments to answer (gaandriani reply from 22 Dec still not sent). New follows: 0.
+- Drafts sent to the owner (SendUserMessage + push), status: NOT APPROVED (no OK yet). No price used (new 450 rule).
+  - X: "Wednesday in Dubai. / Half the office is already on leave. / The other half is "working from home" with the camera off. 😄 / #Dubai"
+  - Threads: "Registrations are open ✅ taybmeals.com/join / A new menu every month, a different menu every day. / Kerala, Tamil or North Indian: which would you pick for your first month? 🍛"
