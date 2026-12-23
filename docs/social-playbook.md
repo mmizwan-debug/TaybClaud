@@ -1043,7 +1043,13 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   flatmates in Al Qusais (in /tmp only - not saved to Downloads); pomelli 1221 (3) office team. Voices: English Chiranth C AScNsLIKkpdQaPVKgArY, English Ratan M clQkv8oNi3XoH2rJC0oc,
   Hindi Raunak M oHxj8sUpVpscBK7Mmroq. Music: Snack-Time-Groove, Flat-Banter, Premium-Plate. New end card built in Pillow: animated Comment MENU (typing + "Menu sent to your DM"),
   3 TIMES PLAN with the 30 and 15 day prices, VAT included, dark "Delivering in many areas of Dubai" band, open registration, green WhatsApp button, follow line.
-  Owner (23 Dec): menu link = /join (captions-2.txt). He uploads Thu 24 himself - studio did not schedule it.
+  Owner (23 Dec): menu link = /join (captions-2.txt). Then "all creatives okay. Now you can schedule."
+- 23 Dec 2026 SCHEDULED (owner OK ~4 PM): Thu 24 = Tayb-W9-Thu-lunch-1 / -eve-1 / -night-1.mp4 on FB + IG (Create reel, separate captions, IG location Dubai)
+  + YouTube Shorts (12:30, 17:30, 20:00; English/English/Hindi, location Dubai, AI yes) + 4 stories FB + IG (10 AM welcome, 12:30, 5:30, 8 PM),
+  FB "Add link" and IG link sticker "Menu + register" = https://taybmeals.com/join. Planner shows 14 items on Thu 24. YouTube: FACJYSX0wIc, aDOvT3eEBF0, -txoYvxP_WI.
+  TOOLS: story sticker drag works with JS pointer+mouse events sent to the element, document AND window (y 428 -> 624 = just under "Tap the link").
+  After navigation the reel composer forgets window vars: re-inject captions each time. Business Suite reels have no AI-label toggle.
+  OPEN: pinned FB comments ("Comment MENU..." no link) for Wed 23 and Thu 24 reels once live.
 - 22 Dec 2026 SCHEDULED (owner OK ~1 PM): Wed 23 = Tayb-W9-Wed-lunch-2 / -eve-2 / -night-2.mp4 on FB + IG (Create reel, separate FB/IG captions) +
   YouTube Shorts (12:30, 17:30, 20:00; language + location Dubai + AI yes) + 3 stories FB (Add link menu.html) + IG (link sticker "See this week's menu").
   All 6 reels and 6 stories checked in Content > Scheduled. Comment to message auto-DM now says "3 times plan: AED 450 for 30 days, VAT included" (owner OK).
