@@ -225,13 +225,13 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
   - PUTTU (owner, 22 Dec 2026: "non-performing meal"): don't use puttu as the dish of a reel. Prefer dishes that performed: chapati + chicken curry (best 12:30
     post, 21 Dec, 1,707 views), chicken pulao / biryani, ghee rice + chicken, parotta + chicken curry. The dish must be on this month's menu.
   - END CARD (owner, 22 Dec 2026: "animate the comment menu and let them comment it"): on new reels animate "Comment MENU" (MENU in a pulsing red pill, a comment
-    box that types MENU, taps send, then "Menu sent to your DM"). Sample: wed-lunch-5.mp4 in the social-media channel files, waiting for his OK.
-  - WED 23 DEC STATUS (22 Dec, 10:30 PM): on FB + IG the new 5:30 PM (fridge) and 8 PM (part 2) reels are scheduled; the old ones are in Drafts. The puttu reel is off at
-    12:30 on all 3 platforms; its replacement waits for his OK. YouTube still has the OLD 5:30 and 8 PM Shorts until he answers. Don't schedule these slots again.
+    box that types MENU, taps send, then "Menu sent to your DM"). Sample: wed-lunch-5.mp4 in the social-media channel files (he approved it 23 Dec).
+  - WED 23 DEC STATUS (23 Dec, 8:15 AM): all 3 new reels are scheduled on FB + IG + YouTube: 12:30 PM chapati + chicken curry, 5:30 PM fridge, 8 PM part 2. The
+    old versions are in Drafts (FB + IG) and Private (YouTube). The 12:30 PM puttu story (FB + IG) was moved to 20 Jan 2027, 12:30 PM, to keep it off today; the
+    5:30 and 8 PM stories stay. Don't schedule these slots again.
   - HELD 22 Dec: the Tue 22 Dec 8 PM Tamil reel ("9:30 PM in Chennai", old end card and caption) was taken off the schedule before it went
-    out: Business Suite Drafts (FB + IG), YouTube Private. Don't publish that version. The corrected reel and new versions of the 3 Wed 23
-    Dec reels are in the social-media channel (folder reels-open-registration, files ending -4) and wait for his OK in that channel's price
-    thread. The Tamil reel is offered for Fri 25 Dec, 8 PM: check that thread before filling that slot. Don't use the -3 files, they still say "opens soon".
+    out: Business Suite Drafts (FB + IG), YouTube Private. Don't publish that version. The corrected Tamil reel (tue-night-4.mp4) is in the
+    social-media channel (folder reels-open-registration) and is on hold until he says OK in that channel's price thread. The Tamil reel is offered for Fri 25 Dec, 8 PM: check that thread before filling that slot. Don't use the -3 files, they still say "opens soon".
   - Only social posts and replies change. Website pages are separate: he said only /join and its menu page show the new plans.
 - **WEBSITE LINK = https://taybmeals.com/join (owner, 19 Dec 2026, permanent: "you can use this link everywhere").** In every new
   caption, comment, DM reply, story link, pinned comment, YouTube description, X and Threads post, use /join wherever this file
