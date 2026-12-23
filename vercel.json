@@ -5,6 +5,14 @@
       "destination": "/app.html"
     },
     {
+      "source": "/register-classic",
+      "destination": "/register-classic.html"
+    },
+    {
+      "source": "/menu-classic",
+      "destination": "/menu-classic.html"
+    },
+    {
       "source": "/register-new",
       "destination": "/register-new.html"
     },
