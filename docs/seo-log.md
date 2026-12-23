@@ -4279,3 +4279,8 @@ Ideas for the morning run:
 - **Morning fixes:** none pushed. Every useful fix today would quote a price or plan terms (FAQ/meta), and the site has two price sets right now — left until the owner decides.
 - **Plan for tonight:** if the owner has said which prices are right: evening run plans the site-wide update (all SEO pages, titles/metas, JSON-LD offers, whatsapp-catalog.csv) — likely a PR, as it rewrites many sections. Otherwise only price-free work. Blog post due today (Wed 23 Dec, "helping a lonely friend" — check support lines; use no prices or wait). GSC task: queue from 22 Dec (mess-in-arjan, dubai-healthcare-city first).
 - **Owner to-do:** (1) Decide prices: move all pages to the new 30/15-day plans, or keep 170/290/390 on SEO pages? (2) Add Tayb to addressguru.ae tiffin-services directory. (3) OK the dubaimoneymatters.com email draft (from 22 Dec).
+
+### 2026-12-23 — Owner reply (live chat)
+- Prices: the 170 / 290 / 390 + VAT pages can stay, shown as the old plans **without Sunday**. **No major changes that could affect rankings.** (Whether to delete the Sunday add-on text from the pages: asked, not answered yet — don't change until he says.)
+- dubaimoneymatters.com email: **SENT** 23 Dec from hello@taybmeals.com to contact@dubaimoneymatters.com (owner OK; Sunday add-on line removed first). Check for a reply in later runs.
+- addressguru.ae free listing: owner said yes. **Not added** — needs login / new account (owner must create it); then the listing can be filled in.
