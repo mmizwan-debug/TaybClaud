@@ -4365,3 +4365,8 @@ Google Business Profile reached **10 Google reviews, 4.5 average** (checked toda
 - Live check (Chrome): new post loads, title/H1 right, 2 Register + 3 WhatsApp links (site chrome), Itma'en line visible; blog.html and sitemap.xml live with the new URL.
 - Indexing requested: https://taybmeals.com/blog-help-lonely-friend-dubai.html ✅ ("Indexing requested").
 - Next idea: once the owner decides on prices/Sunday text, plan the site-wide price update (PR). Next eat-together post (Wed 30 Dec) = team/company week (e.g. new joiners and the lunch table).
+
+### 2026-12-23 — Owner reply (live chat): new prices
+- Owner: use the latest price; on pages show only the per-meal cost ("around AED 5 to 6") and send people to WhatsApp for full plan details (leads); must not hurt rankings; **PR first**.
+- **Proposed (PR): https://github.com/mmizwan-debug/TaybClaud/pull/14** — 75 pages: old 170/290/390 + VAT and Sunday add-on → "about AED 5–6 a meal on the 2 and 3 times plans, VAT and delivery included" + "WhatsApp us for full plan details" link; Sunday = breakfast + lunch every day, dinner Mon–Sat; FAQ JSON-LD in sync; Offer JSON-LD = per-meal unit price; titles/H1/URLs unchanged (except price page title + og/twitter "from AED 170"); budget calculator JS → 250/350/450; feeds/whatsapp-catalog.csv = chatgpt-products.csv. Checks: all JSON-LD parses, tag counts unchanged, 214 FAQ answers match visible text, calculator renders (AED 350, 5.83 a meal).
+- Left for the owner: homepage + menu.html old-plan cards and homepage calculator (170/290/390, "closed for new clients"); "Monday to Saturday", "300+ dishes", "weekly menu", "veg options" wording site-wide.
