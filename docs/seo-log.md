@@ -4344,3 +4344,13 @@ Ideas for the morning run:
 - **Changed on the website:** mess-in-al-nahda.html: new FAQ "Is there a tiffin service near me in Al Nahda for office lunch?" (visible + FAQPage JSON-LD; lunch with the morning delivery before about 7:00 AM, dinner before about 7:30 PM as on the page; room/flat/office, Mon–Sat, Kerala/Tamil/North Indian with veg, link to tiffin-service-dubai.html). **No price in it** (owner 23 Dec: no big changes, two price sets on the site). Title, H1, buttons, reviews not changed. Sitemap lastmod 2026-12-23. Checks: JSON-LD parses, details/div balanced, sitemap parses, no "free"/"try"/"restaurant" in the diff.
 - **Request indexing:** https://taybmeals.com/mess-in-al-nahda.html
 - **Next run:** owner's answer on the hold; recheck review list vs count (10); photos count. Website: next page is mess-in-al-qusais.html (price-free addition).
+
+## 2026-12-23 — Google reviews added to the website
+
+Google Business Profile reached **10 Google reviews, 4.5 average** (checked today in Google search panel + Business Profile reviews list).
+- "Review us on Google" badge (Google G + stars, links to https://g.page/r/CUAOwy4aEPlqEAE/review) added to the footer of every page that has a footer (88 pages, incl. checkout).
+- Rating line "★ 4.5 on Google · 10 reviews" in the footer, under the hero on index.html, and in the top bar of register-new.html.
+- register-new.html: badge on the thank-you step, and under the registration-paused notice (paused text not changed).
+- index.html Customer Hub (next to Menu Change / Plan Change): badge added. The Menu Change form is a Google Form and Plan Change is WhatsApp, so the forms themselves were not edited.
+- Rating is a static number. Find `data-g-rating` to update it. Live rating needs a Places API key.
+- No AggregateRating / Review schema added from Google reviews (on purpose).
