@@ -4354,3 +4354,14 @@ Google Business Profile reached **10 Google reviews, 4.5 average** (checked toda
 - index.html Customer Hub (next to Menu Change / Plan Change): badge added. The Menu Change form is a Google Form and Plan Change is WhatsApp, so the forms themselves were not edited.
 - Rating is a static number. Find `data-g-rating` to update it. Live rating needs a Places API key.
 - No AggregateRating / Review schema added from Google reviews (on purpose).
+
+## 2026-12-23 — Evening
+- Changed: price-free only (owner 23 Dec: no major changes; two price sets on the site). blog-feeling-low-lonely-dubai.html now links to the new post; blog.html, eat-together.html "Read more" (top), sitemap.xml (new URL + lastmod for blog, eat-together, feeling-low), llms.txt (Pages list), llms-full.txt.
+- Area pages built/fixed: none (all batches done).
+- Blog post: https://taybmeals.com/blog-help-lonely-friend-dubai.html (2026-12-23) — "How to Help a Lonely Friend in Dubai: Simple Steps and Support Lines" (wellbeing week; signs, 7 steps starting with a shared meal, look after yourself, Bukhari 5373, links to bachelor page + staff page + team-lunch/roommates posts). Mental-health post: NO sales block, NO prices (only site header/footer/sticky bar). 3 FAQs = FAQPage JSON-LD. Support lines checked today: Itma'en 800 506 (Dubai Media Office 13 Mar 2026 + Gulf News: no cost, Arabic/English, daily 9 AM–midnight); Istijaba 800 1717 (Emirates 24|7 helplines list, 30 Sep 2026; u.ae lists it as Abu Dhabi line); 999/998 (u.ae); Indian Consulate counselling booking page loads with "Book Now" (Chrome). Research: WHO 30 Jun 2025 (1 in 6 lonely, ~871,000 deaths/yr linked) read in Chrome; Eisenberg 2004 + Dunbar 2017 reused from eat-together.html. sunnah.com Bukhari 5373 read in Chrome. Web fetch was blocked for who.int / sunnah.com / cgidubai — Chrome used instead.
+- Affordability post: none (last 2026-12-19; next on or after Sat 26 Dec — no prices until the owner settles the price set, or use only "about AED 5 a meal").
+- Proposed (PR): none.
+- Checks: JSON-LD parses (BlogPosting + FAQPage), tags balanced, internal links exist, sitemap parses, retired-wording/old-price/phone scan clean; "free"/"try" not used in the post.
+- Live check (Chrome): new post loads, title/H1 right, 2 Register + 3 WhatsApp links (site chrome), Itma'en line visible; blog.html and sitemap.xml live with the new URL.
+- Indexing requested: https://taybmeals.com/blog-help-lonely-friend-dubai.html ✅ ("Indexing requested").
+- Next idea: once the owner decides on prices/Sunday text, plan the site-wide price update (PR). Next eat-together post (Wed 30 Dec) = team/company week (e.g. new joiners and the lunch table).
