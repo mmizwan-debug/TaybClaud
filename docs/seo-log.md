@@ -4318,3 +4318,29 @@ Ideas for the morning run:
 - Indexing area pages 2026-12-23: https://taybmeals.com/mess-in-al-rashidiya.html ✅ already indexed
 - Indexing area pages 2026-12-23: https://taybmeals.com/mess-in-oud-metha.html ✅ already indexed
 - Indexing area pages 2026-12-23: https://taybmeals.com/mess-in-al-warqa.html ✅ already indexed
+
+## 2026-12-23 — GBP daily
+(Audit ~13:25 Dubai time. Google profile: look only, ON HOLD — no answer from the owner yet on lifting it.)
+- **Status:** Verified ✅ (business.google.com/locations, "Dubai, Deira and 18 other areas"). Not suspended.
+- **Panel:** shows for "Tayb Meals" (google.com, logged in). Public check: incognito not available today (only the normal window reachable with the Chrome tools); last public check 21 Dec = visible.
+- **KPIs (Jul–Dec 2026) vs 22 Dec:** views **27** (18) · interactions **4** (3) · searches "<50" (same) · search terms: not visible ("more searches are needed").
+- **Reviews: panel says 10, rating 4.5** (22 Dec: 6, 4.3). **Goal 10 reached → next goal 30.** Performance tab still says 7 / 4.4 (lags). Manager list shows 7: 2 new + 5 replied.
+  - NEW: **Juraige Rahman, 5★, no text** (~2 h ago, Local Guide). **No reply.** Draft (NOT posted): "Thank you, Juraige, for the 5 stars! We are happy to serve you. – Team Tayb Meals"
+  - NEW: **Faizaan Sayed, 5★, no text** (~11 h ago, Local Guide). **No reply.** Draft (NOT posted): "Thank you, Faizaan, for the 5 stars! Enjoy your meals. – Team Tayb Meals"
+  - Muaaz Shaikh (1★) and Thameena Shazaman (5★): **owner replied** (~21 h ago). lion king, Sujithlal P R, Senthil kumar: replied.
+  - Not in the manager list: Farhan Khan (19 Dec) and 2 more of the 10 — likely still showing only in the count; recheck tomorrow.
+- **Photos:** not counted (photo grid in a frame the tools can't read; no "Not approved" seen on the first screen).
+- **Edit profile (look only):** name Tayb Meals, category Meal Delivery, phone 052 598 0829, hours open to 9 PM. Description unchanged (170/290/390 + VAT, "optional Sunday add-on"). Panel "Menu" now shows taybmeals.com (was menu.html) — check after hold. Social profiles: still empty.
+- **Issues (same as before):** WhatsApp chat link removed · NOT APPROVED: payments, "no-contact delivery" · paused Google Ad still has old text ("Starter Plan: Pay on Day 2", "Pay only for meals received") — fix before anyone resumes it. **New for after the hold:** description still mentions the Sunday add-on (owner 23 Dec: old plans are shown without Sunday) — ask the owner before changing. Search also shows an old WhatsApp catalog result "Tayb Meals on WhatsApp +971 50 948 7880" with wrong text (keto / 20 lunches, Mon–Fri) — owner may want to fix or remove that catalog. AddressGuru UAE now has a Tayb Meals page (shows on page 1 for "Tayb Meals").
+
+| Search (google.ae, Dubai International City) | Mode | Web position | Map top 3 (reviews) | Change vs last time |
+|---|---|---|---|---|
+| mess near me | pws=0 (logged in) | **#1 home** (Instagram "monthly mess" #2) | Deli Bite (217), Divine (155), Erode Amman Mess (5.1K) | web +1 (#2 → #1); not in map |
+| tiffin service near me | pws=0 (logged in) | **#4 home** (tiffinservice.ae #1, tiffinservicedubai.com #2, Instagram tiffin_wala_dubai #3) | Deli Bite (217), Divine (155), Lajawab rasoi (167) | best Tayb page #5 → #4 (+1); not in map |
+| tiffin service dubai | pws=0 (logged in) | #4 home (tiffinservicedubai.com #1 and #3, tiffinservice.ae #2) | no map box | first log for this search in this mode = baseline |
+
+  incognito not available, pws=0. Sponsored map: Mealato (2.3K). tiffin-service-dubai.html not seen on page 1. No CAPTCHA.
+- **Changed on the profile:** nothing (hold).
+- **Changed on the website:** mess-in-al-nahda.html: new FAQ "Is there a tiffin service near me in Al Nahda for office lunch?" (visible + FAQPage JSON-LD; lunch with the morning delivery before about 7:00 AM, dinner before about 7:30 PM as on the page; room/flat/office, Mon–Sat, Kerala/Tamil/North Indian with veg, link to tiffin-service-dubai.html). **No price in it** (owner 23 Dec: no big changes, two price sets on the site). Title, H1, buttons, reviews not changed. Sitemap lastmod 2026-12-23. Checks: JSON-LD parses, details/div balanced, sitemap parses, no "free"/"try"/"restaurant" in the diff.
+- **Request indexing:** https://taybmeals.com/mess-in-al-nahda.html
+- **Next run:** owner's answer on the hold; recheck review list vs count (10); photos count. Website: next page is mess-in-al-qusais.html (price-free addition).
