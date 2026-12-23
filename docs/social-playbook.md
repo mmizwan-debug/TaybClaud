@@ -779,29 +779,54 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
-Decisions from audit 22 Dec 2026 (apply to Wed 23 Dec posts and after, until replaced):
-0. WE HAVE A VIRAL REEL. Mon 21, 8 PM "Dubai-il ippo vere messil aano?" (Malayalam, calendar "Finish your month"): Instagram 30,570 views, 20,143 viewers,
-   99.7% non-followers, 506 shares, 279 saves, 139 comments, 140 follows in 13 h, NOT boosted ("Boost reel" still offered). IG followers 420 -> 582.
-   WHY (our reading): a Dubai-only, very specific question to people already in another mess; no pressure ("No problem. Finish your month."); a
-   calendar with the date circled = month-end timing; "Comment MENU" gave an easy reason to comment. Facebook did not pick it up (206 views).
-1. 8 PM WED 23 = PART 2 OF THE WINNER, SAME FORMAT, MALAYALAM. Keep what worked: same opening style (big question on screen in frame 1, Malayalam voice),
-   the December calendar, now with "8 days left" and 31 circled; "No problem. Finish your month. Then eat together from the 1st." New pictures and new people
-   (People + Logic rule). Caption: same first line style, "Comment MENU", "When does your mess month finish? Comment the date." Title "part 2" is fine.
-   The Hindi "Abhi kisi aur mess mein ho?" moves to Thu 24, 8 PM (drop the "movie night" idea); Tamil version stays Sat 26 8 PM. Do not change the format
-   for these 3 - only language, area and dish. Proof: IG+FB above 1,000 (5x the old baseline) and 10+ shares.
-2. EVERY POST WED-SUN TALKS TO THE NEW VIEWERS: 99.7% of the viral viewers did not know us. In each reel, say in the first line or on screen what we are
-   ("Homestyle mess in Dubai"). "Follow us now, so you don't miss us next month" worked (140 follows) while registration was paused; now use the open-registration lines. Keep "Comment MENU" on every reel.
-3. 12:30 AND 5:30 KEEP THE NEW WINNERS: "Monday. 1 PM. Dubai. Lunch alone at your desk again?" = 1,707 IG+FB, 6 shares, 10 saves, 4 follows (best lunch post ever);
-   "Our Dubai flat's 2026, wrapped" = 638, 7 saves. So: dated Dubai moment + full-screen food at 12:30, flat jokes at 5:30, both as planned.
-   Out-of-industry test (5:30, any day this week): "Giving notice to your old mess like a job resignation." Office-style letter on screen: "Dear Mess,
-   I am serving my notice period until 31 December..." then a full Tayb plate. Joke, no real mess names, no criticism of anyone.
-OWNER, NOT STUDIO: pin the viral reel on Instagram; answer the real questions in its comments (VAT amount, "Al Barsha undo?", "Sharjah Nahda available?").
-STILL VALID: captions = hook, follow line, Comment MENU; /join link on IG + YouTube; no taybmeals.com links on Facebook until 1 Jan; no AED 5 line on
-Tuesday; YouTube location Dubai + language on every upload. The full plate always comes from our real packaging, with non-veg.
-CHECK OF 21 DEC ORDERS: Tue 22 posts are scheduled on YouTube (desk match 12:30, Karama flat leaving behind 5:30, Amma Saaptiya 8 PM). Results tomorrow.
+Decisions from audit 23 Dec 2026 (apply to Thu 24 Dec posts and after, until replaced):
+0. THE VIRAL REEL IS STILL GROWING. Mon 21, 8 PM "Dubai-il ippo vere messil aano?": IG 158,723 views, reach 113,667, 3,447 shares, 1,384 saves, 443 comments,
+   692 follows (36 h). IG followers 582 -> about 1.1K. It also lifted the reels around it (Mon 12:30 went 1,707 -> 3,384; Tue 12:30 = 2,494).
+1. 12:30 THU 24 = A "REPLY REEL" TO A REAL QUESTION. Research: post a reply reel to a popular comment within 24-48 h, keep the same topic. Use the real DM
+   "450 + vat?" (Audience ideas, 22 Dec). Frame 1: the question as a comment bubble on a full-screen Tayb plate; voice: "No. VAT included." Then 3 TIMES PLAN
+   AED 450 for 30 days / AED 250 for 15 days, VAT and delivery included, Comment MENU end card. No names, no screenshot of a real person's comment (type it ourselves).
+   Proof: IG views above 780 (2x the new baseline) and 5+ shares.
+2. 8 PM THU 24 = HINDI VERSION OF THE WINNER, AS PLANNED ("Abhi kisi aur mess mein ho?"), same format, North Indian prices 350 / 200 on the end card. Do NOT
+   change the format. Tamil version stays Sat 26 (only if the owner OKs the Tamil reel in the price thread; else use the Tamil "already in a mess" script).
+   Proof: IG above 1,000 views.
+3. YOUTUBE FIRST FRAME: Tue Shorts held only 14.8% (match/boss) and 15.0% (flat leaving) - people + text in frame 1. For the Thu Shorts, frame 1 = full-screen
+   food or the big question card (as in the viral reel), people only from second 2. Proof: "stayed to watch" above 30%.
+NEW FOLLOWERS (studio adds 1 story on Thu, FB + IG): "Welcome to the 500+ new people this week 👋 We are a homestyle mess in Dubai. Kerala, Tamil and North
+   Indian food, a new menu every month. Registrations are open" + link sticker /join + "Follow us for next month's menu". Research: a welcome story after a viral jump.
+OUT-OF-INDUSTRY (plan for Wed 31 Dec, 5:30): "New Year's Eve from our flat's balcony" - fireworks seen from a flat balcony (Dubai families do this instead of crowds),
+   flatmates with plates, "2027: dinner sorted." AI-made scene labelled, no real building names or logos.
+OWNER, NOT STUDIO: pin the viral reel; answer its real comments (VAT, areas -> /join). Note: someone edited the viral reel caption to "Old prices. See the new
+   plans on taybmeals.com/join" - 170/290/390 posts stay up, so nothing was hidden.
+STILL VALID: Comment MENU on every reel; Registrations are open lines; /join on IG + YouTube; no taybmeals.com links on Facebook until 1 Jan; 3 TIMES PLAN end card
+   both prices; dated Dubai lunch moment at 12:30 and flat jokes at 5:30 keep working. Facebook still shows our reels to about 20 people each - no fix found yet.
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
+
+### 23 Dec 2026 (posts 21-22 Dec; numbers read 9:25-9:45 AM Dubai)
+Tue 22 had only 2 reels: the 8 PM Tamil reel was held (old end card), see STRICT RULES. Views IG+FB from the Business Suite Content table.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | Likes / comments / shares / saves (IG) | Follows (IG) | YouTube | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Tue 22 Dubai, 5:30 PM. Match starts. So does the boss's meeting | 12:30 | reel 13 s | 2,473+21=2,494 | 2,129 / 18 | 5s / 5s (38%) | 8 / 2 / 5 / 8 | 0 | 142 views, 14.8% stayed, 1 like | WIN (6x) - dated Dubai office moment; also lifted by the viral reel |
+| Tue 22 Things our Dubai flat is leaving behind in 2026 | 5:30 | reel 13 s | 1,012+19=1,031 | 869 / 13 | 5s / 7s (38%) | 3 / 0 / 3 / 7 | 2 | 230 views, 15.0% stayed, 59% avg viewed, 2 likes | WIN (2.6x) - flat joke list, saves |
+| Mon 21 Dubai-il ippo vere messil aano? (Malayalam) | 8 PM | reel 14 s | 158,723+225=158,948 | 113,667 / 202 | 8s / 3s (57%) | 898 / 443 / 3,447 / 1,384 | 692 | 136 views | VIRAL, still growing (30K -> 159K in a day) |
+| Mon 21 Our Dubai flat's 2026, wrapped | 5:30 | reel 13 s | 2,162+72=2,234 | 1,846 / 67 | 5s / 3s | 3 / 0 / 8 / 11 | 0 | 58 views | WIN (late lift from profile visits) |
+| Mon 21 Monday. 1 PM. Dubai. Lunch alone at your desk? | 12:30 | reel 13 s | 3,344+40=3,384 | 2,750 / 27 | 6s / - | 20 / 0 / 11 / 17 | 6 | 602 views | WIN (best lunch post) |
+Account (Meta, 30 days to 21 Dec): IG views 69.8K, reach 40.5K (93% non-followers), follows 245 (228 on 21 Dec), unfollows 25. FB views 2.7K, follows 5;
+  FB daily 166, 85, 421 (19-21 Dec). Meta graphs end on 21 Dec, so the 22 Dec account total is not visible.
+Stories: not read today.
+NORTH STAR: followers IG about 1.1K (582 yesterday), FB 117 (same), YouTube 13 (same; +6 in 28 days). YouTube 28 days: 4.6K views.
+Baseline (median of reels 16-22 Dec, IG+FB): 387 (was 317). Viral line: 2x = 780+. Note: posts near the viral reel get extra profile traffic, so Tue numbers are lifted.
+- Working: the "already in another mess" Malayalam question (viral); dated Dubai office lunch moments (3,384 and 2,494); flat joke lists (2,234 and 1,031); saves on every IG reel.
+- Not working: Facebook (13-27 viewers per reel, the viral reel 202); YouTube Shorts hold only 15% when frame 1 shows people + text; comments only on the viral reel.
+- Research found: after a viral reel, post follow-ups within 1-2 days on the same topic, make a reply reel to a popular comment within 24-48 h, welcome new
+  followers in a story, pin top posts once the surge settles; going silent or switching to unrelated content is an error (AdaptlyPost, updated 9 Dec 2026:
+  https://adaptlypost.com/blog/how-to-go-viral-on-instagram - summary of the page's end, wording not confirmed). Repeat with follow-up reels and test hooks;
+  hook in the first 1-2 s (UpGrow, 6 Nov 2026, sells followers, figures unsourced: https://www.upgrow.com/blog/how-reels-go-viral-case-study-breakdown).
+  Out of industry: Dubai families watch New Year fireworks from their own rooftops and balconies instead of crowds (Khaleej Times, 29 Dec 2025:
+  https://www.khaleejtimes.com/uae/dubai-new-years-eve-fireworks-residents-home) -> 31 Dec balcony idea.
+- Old prices: none of 199/359/459/340/440 seen in 21-22 Dec captions; the viral reel's caption now says "Old prices in this video" (170/290/390 era) - stays up by
+  the owner's rule. Nothing hidden today.
 
 ### 22 Dec 2026 (posts 19-21 Dec; numbers read 9:25-9:50 AM Dubai)
 Views IG+FB from the Business Suite Content table (rows up to Mon 21). Watched % = avg play time / length. Older posts rose too: the viral reel sent people to the profile.
