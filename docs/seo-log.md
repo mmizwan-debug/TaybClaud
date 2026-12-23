@@ -4305,3 +4305,8 @@ Ideas for the morning run:
   - "Hi, I'm part of the team at Tayb Meals, a meal subscription in Dubai. / In JBR towers, ask if they leave the food at reception or bring it up to your door. Look at a full week's menu too, so you're not stuck with the same curry every day. / If you're home most evenings, cooking dinner yourself keeps the cost down. / We do homestyle Kerala, South Indian and North Indian food, about AED 5 a meal on the 3 times plan with delivery included. / Register now at taybmeals.com/join – our team calls you to confirm."
 - Live check 23 Dec (Chrome): Quora 19 Dec answer live (4 views, 1 of 1 answer). FB group post of 18 Dec still pending admin approval. The "Tiffin Service Gardens" thread is open and shows the "Answer as Tayb meals" box (the selfie check may be done; not tested).
 - Checked and skipped: FB group new-posts feed (only mess ads, e.g. Barakha Foods Al Satwa); group search "looking for mess" (Hyderabadi mess Al Khail Gate 2 Nov — not our food; cook-wanted ad JVT; Pakistani mess Al Muraqqabat — not our food). Quora not before 26 Dec; expat.com, expatforum.com, ExpatWoman banned; Reddit can't be opened from here.
+
+### 2026-12-23 — Forum reply list: owner reply (live chat)
+- Owner OK ("Yes") for suggestion 1 ("Tiffin Service Gardens"). Typed the exact text and pressed Send once. **FACEBOOK BLOCKED it again:** "Open Facebook on your mobile device to confirm your identity. Certain actions have been restricted due to unusual activity."
+- Reloaded the thread: our comment is NOT there. Not retried. POSTED: none today.
+- **No Facebook comments, posts or group joins from forum runs until the phone identity check is done.** The approved text is ready for after that.
