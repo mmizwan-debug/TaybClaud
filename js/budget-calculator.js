@@ -1,9 +1,8 @@
 /* Tayb Meals — Dubai monthly budget calculator. Runs fully in the browser; nothing is sent anywhere. */
 (function () {
   'use strict';
-  var TAYB = { 1: 178.50, 2: 304.50, 3: 409.50 }; // monthly, Mon–Sat: AED 170 / 290 / 390 + 5% VAT
-  var TAYB_GROUP = { 1: 178.50, 2: 304.50, 3: 409.50 }; // no group prices: same price for everyone
-  var SUNDAY = { 1: 31.50, 2: 52.50, 3: 52.50 }; // + 5% VAT           // Sunday add-on: lunch AED 30, lunch + dinner AED 50
+  var TAYB = { 1: 250, 2: 350, 3: 450 }; // 30-day Kerala / South Indian plans, VAT and delivery included (llms.txt, 22 Dec 2026)
+  var TAYB_GROUP = TAYB; // no group prices: same price for everyone
   var PAGE = 'https://taybmeals.com/dubai-budget-calculator.html';
 
   function $(id) { return document.getElementById(id); }
@@ -26,8 +25,8 @@
     var count = meals * days;
     var cook = count * num('cookMeal');
     var out = count * num('outMeal');
-    var tayb = (group ? TAYB_GROUP[meals] : TAYB[meals]) + (sundays ? SUNDAY[meals] : 0);
-    var taybMeals = meals * 26 + (sundays ? 4 * Math.min(meals, 2) : 0);
+    var tayb = group ? TAYB_GROUP[meals] : TAYB[meals];
+    var taybMeals = meals * 30; // breakfast and lunch every day; no dinner on Sundays
     return { meals: meals, sundays: sundays, group: group, count: count, cook: cook, out: out, tayb: tayb, taybMeals: taybMeals };
   }
 
@@ -41,8 +40,7 @@
     $('foodOutPer').textContent = f.count + ' meals';
     $('foodTayb').textContent = aed(f.tayb);
     $('foodTaybPer').textContent = 'about ' + aed2(f.tayb / f.taybMeals) + ' a meal, delivery included';
-    var note = 'Tayb: ' + 'Monday to Saturday plan' + (f.sundays ? ' + Sunday add-on' : '') + '.';
-    if (f.meals === 3 && f.sundays) note += ' The Sunday add-on covers lunch and dinner; Sunday breakfast is not included.';
+    var note = 'Tayb: 30-day plan, VAT and delivery included. Breakfast and lunch every day, Sundays included; dinner Monday to Saturday. WhatsApp us for full plan details.';
     note += ' Cooking does not include your time (about 1–2 hours a day) or gas.';
     $('foodNote').textContent = note;
 

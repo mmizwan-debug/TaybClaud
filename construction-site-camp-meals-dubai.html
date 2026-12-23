@@ -167,24 +167,17 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "1 time plan",
-          "price": "170",
+          "name": "Monthly meal plan (1, 2 or 3 meals a day)",
+          "description": "About AED 5–6 a meal on the 2 and 3 times plans, VAT and delivery included. Full plan details on WhatsApp.",
           "priceCurrency": "AED",
-          "description": "Per person per month, + 5% VAT (AED 178.50). Mon–Sat, delivery included."
-        },
-        {
-          "@type": "Offer",
-          "name": "2 times plan",
-          "price": "290",
-          "priceCurrency": "AED",
-          "description": "Per person per month, + 5% VAT (AED 304.50). Mon–Sat, delivery included."
-        },
-        {
-          "@type": "Offer",
-          "name": "3 times plan",
-          "price": "390",
-          "priceCurrency": "AED",
-          "description": "Per person per month, + 5% VAT (AED 409.50). Only about AED 5 per meal, delivery included."
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "5.00",
+            "priceCurrency": "AED",
+            "unitText": "meal",
+            "valueAddedTaxIncluded": true
+          },
+          "url": "https://taybmeals.com/join"
         }
       ]
     },
@@ -206,16 +199,31 @@
             "@type": "Answer",
             "text": "Any number. There is no upper limit — we deliver for a small site crew or a full camp. Tell us the number of people and the address on WhatsApp (+971 58 287 1967) and our team will plan the daily delivery with you."
           }
-        }, {"@type": "Question", "name": "Is there a minimum order for labour camp food supply in Dubai?", "acceptedAnswer": {"@type": "Answer", "text": "No. Tayb Meals has no minimum order and no upper limit for labour camps, staff camps and construction sites in Dubai. You can start with a small crew and add workers later at the same price per person. Orders are monthly plans only, not one-day or event orders."}},
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a minimum order for labour camp food supply in Dubai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Tayb Meals has no minimum order and no upper limit for labour camps, staff camps and construction sites in Dubai. You can start with a small crew and add workers later at the same price per person. Orders are monthly plans only, not one-day or event orders."
+          }
+        },
         {
           "@type": "Question",
           "name": "How much does food for workers cost per person?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Per person a month: 1 time plan AED 170 + VAT, 2 times plan AED 290 + VAT, 3 times plan AED 390 + VAT. On the 3 times plan that is only about AED 5 per meal, delivery included. Sunday is an optional add-on: AED 30 + VAT (1 meal) or AED 50 + VAT (2 meals) a month. Same price for everyone — these are already bulk prices."
+            "text": "Plans work out at about AED 5–6 a meal on the 2 and 3 times plans, with VAT and delivery included. WhatsApp us for full plan details. On the 3 times plan that is only about AED 5 per meal, delivery included. Plans work out at about AED 5–6 a meal on the 2 and 3 times plans, with VAT and delivery included. WhatsApp us for full plan details. Same price for everyone — these are already bulk prices."
           }
         },
-        {"@type": "Question", "name": "How much does labour camp food cost a month for 10, 50 or 100 workers in Dubai?", "acceptedAnswer": {"@type": "Answer", "text": "With 3 meals a day for every worker, including VAT and delivery: AED 4,095 a month for 10 workers, AED 20,475 for 50 workers and AED 40,950 for 100 workers. With 2 meals a day: AED 3,045, AED 15,225 and AED 30,450. The price is fixed at AED 390 + VAT (3 meals) or AED 290 + VAT (2 meals) per worker, Monday to Saturday, so you can work out your cost for any number of people. Monthly plans only."}},
+        {
+          "@type": "Question",
+          "name": "How much does labour camp food cost a month for 10, 50 or 100 workers in Dubai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At about AED 5 a meal on the 3 times plan, VAT and delivery included, the cost grows simply with the number of workers. For an exact quote, send us your headcount and meals a day on WhatsApp. Plans work out at about AED 5–6 a meal on the 2 and 3 times plans, with VAT and delivery included. WhatsApp us for full plan details. Monthly plans only."
+          }
+        },
         {
           "@type": "Question",
           "name": "Do you give a discount for big camps?",
@@ -260,7 +268,7 @@
     }
   ]
 }
-    </script>
+</script>
     <style>
       /* /join conversion blocks (trust chips, call strip, food tiles) */
       .jtrust{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:1.1rem;font-size:.9rem;font-weight:600}
@@ -383,10 +391,10 @@
                 <table class="about-facts">
                     <tbody>
                         <tr><th scope="row">Prices valid from</th><td>16 December 2026 (monthly plans only)</td></tr>
-                        <tr><th scope="row">1 time plan</th><td><strong>AED 170 + VAT</strong>/person/month</td></tr>
-                        <tr><th scope="row">2 times plan</th><td><strong>AED 290 + VAT</strong>/person/month</td></tr>
-                        <tr><th scope="row">3 times plan</th><td><strong>AED 390 + VAT</strong>/person/month &middot; only about AED 5 per meal</td></tr>
-                        <tr><th scope="row">Delivery days</th><td>Monday to Saturday. Sunday add-on: +AED 30 (1 meal) or +AED 50 (2 meals) + VAT a month</td></tr>
+                        <tr><th scope="row">1 time plan</th><td>Plans work out at about AED 5&ndash;6 a meal on the 2 and 3 times plans, with VAT and delivery included. <a href="https://wa.me/971582871967?text=Hi%2C%20please%20send%20me%20the%20full%20plan%20details%20and%20prices." target="_blank" rel="noopener noreferrer">WhatsApp us for full plan details</a>.</td></tr>
+                        <tr><th scope="row">2 times plan</th><td>Plans work out at about AED 5&ndash;6 a meal on the 2 and 3 times plans, with VAT and delivery included. <a href="https://wa.me/971582871967?text=Hi%2C%20please%20send%20me%20the%20full%20plan%20details%20and%20prices." target="_blank" rel="noopener noreferrer">WhatsApp us for full plan details</a>.</td></tr>
+                        <tr><th scope="row">3 times plan</th><td>Plans work out at about AED 5&ndash;6 a meal on the 2 and 3 times plans, with VAT and delivery included. <a href="https://wa.me/971582871967?text=Hi%2C%20please%20send%20me%20the%20full%20plan%20details%20and%20prices." target="_blank" rel="noopener noreferrer">WhatsApp us for full plan details</a>.</td></tr>
+                        <tr><th scope="row">Delivery days</th><td>Breakfast and lunch every day, Sundays included. Dinner Monday to Saturday.</td></tr>
                         <tr><th scope="row">Delivery charge</th><td>Included in every plan &mdash; no delivery charge</td></tr>
                         <tr><th scope="row">Quantity</th><td>Any number of workers</td></tr>
                     </tbody>
@@ -435,13 +443,13 @@
                     <details class="faq-item">
                         <summary>How much does food for workers cost per person?</summary>
                         <div class="faq-content">
-                            <p>Per person a month: 1 time plan AED 170 + VAT, 2 times plan AED 290 + VAT, 3 times plan AED 390 + VAT. On the 3 times plan that is only about AED 5 per meal, delivery included. Sunday is an optional add-on: AED 30 + VAT (1 meal) or AED 50 + VAT (2 meals) a month. Same price for everyone &mdash; these are already bulk prices.</p>
+                            <p>Plans work out at about AED 5&ndash;6 a meal on the 2 and 3 times plans, with VAT and delivery included. <a href="https://wa.me/971582871967?text=Hi%2C%20please%20send%20me%20the%20full%20plan%20details%20and%20prices." target="_blank" rel="noopener noreferrer">WhatsApp us for full plan details</a>. On the 3 times plan that is only about AED 5 per meal, delivery included. Plans work out at about AED 5&ndash;6 a meal on the 2 and 3 times plans, with VAT and delivery included. <a href="https://wa.me/971582871967?text=Hi%2C%20please%20send%20me%20the%20full%20plan%20details%20and%20prices." target="_blank" rel="noopener noreferrer">WhatsApp us for full plan details</a>. Same price for everyone &mdash; these are already bulk prices.</p>
                         </div>
                     </details>
                     <details class="faq-item">
                         <summary>How much does labour camp food cost a month for 10, 50 or 100 workers in Dubai?</summary>
                         <div class="faq-content">
-                            <p>With 3 meals a day for every worker, including VAT and delivery: AED 4,095 a month for 10 workers, AED 20,475 for 50 workers and AED 40,950 for 100 workers. With 2 meals a day: AED 3,045, AED 15,225 and AED 30,450. The price is fixed at AED 390 + VAT (3 meals) or AED 290 + VAT (2 meals) per worker, Monday to Saturday, so you can work out your cost for any number of people. Monthly plans only.</p>
+                            <p>At about AED 5 a meal on the 3 times plan, VAT and delivery included, the cost grows simply with the number of workers. For an exact quote, send us your headcount and meals a day on WhatsApp. Plans work out at about AED 5&ndash;6 a meal on the 2 and 3 times plans, with VAT and delivery included. <a href="https://wa.me/971582871967?text=Hi%2C%20please%20send%20me%20the%20full%20plan%20details%20and%20prices." target="_blank" rel="noopener noreferrer">WhatsApp us for full plan details</a>. Monthly plans only.</p>
                         </div>
                     </details>
                     <details class="faq-item">
