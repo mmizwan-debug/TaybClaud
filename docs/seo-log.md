@@ -4287,6 +4287,9 @@ Ideas for the morning run:
 
 ## 2026-12-23 - X + Threads
 - Check: both logged in, no warnings. X: 19, 20, 21 Dec posts live, 0 replies/likes, 0 followers, 5 following (notification: a Community Note on a post our account replied to/liked - not made by this task). Threads: 2 followers, 30-day insights 184 views, 110 viewers, 6 interactions, net +1; post views 41 (19 Dec), 13 (20 Dec), 33 (21 Dec). No new comments to answer (gaandriani reply from 22 Dec still not sent). New follows: 0.
-- Drafts sent to the owner (SendUserMessage + push), status: NOT APPROVED (no OK yet). No price used (new 450 rule).
+- Drafts sent to the owner (SendUserMessage + push), status then changed to POSTED. No price used (new 450 rule).
   - X: "Wednesday in Dubai. / Half the office is already on leave. / The other half is "working from home" with the camera off. 😄 / #Dubai"
   - Threads: "Registrations are open ✅ taybmeals.com/join / A new menu every month, a different menu every day. / Kerala, Tamil or North Indian: which would you pick for your first month? 🍛"
+- Owner OK in chat ("Ok"): both POSTED about 11:41 AM, exact text, opened and confirmed live. Threads added a link preview card for /join (food photo, no price).
+  - X link: https://x.com/Taybmeals/status/2135641973155647819 (X showed its "graduated access" notice after posting, post went live; nothing accepted)
+  - Threads link: https://www.threads.com/@taybmeals/post/DhSHffwjRy0
