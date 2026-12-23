@@ -1037,6 +1037,13 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 23 Dec 2026 STUDIO (building Thu 24, waiting for the owner's OK): Tayb-W9-Thu-lunch-1 / -eve-1 / -night-1.mp4 + -story.jpg + welcome-story.jpg + captions-1 in Downloads.
+  12:30 = reply reel "450 + vat?" (audit decision 1), 5:30 = Secret Santa mugs, Barsha Heights, 8 PM = Hindi "Abhi kisi aur mess mein ho?" Al Qusais (NI 350/200 end card).
+  Used 24 Dec: new ElevenLabs seedream-5.5 pictures (refs food-11/food-05): poratha + chicken curry plate, chapati + rice + egg curry, 3 mugs on an office desk, 3 North Indian
+  flatmates in Al Qusais (in /tmp only - not saved to Downloads); pomelli 1221 (3) office team. Voices: English Chiranth C AScNsLIKkpdQaPVKgArY, English Ratan M clQkv8oNi3XoH2rJC0oc,
+  Hindi Raunak M oHxj8sUpVpscBK7Mmroq. Music: Snack-Time-Groove, Flat-Banter, Premium-Plate. New end card built in Pillow: animated Comment MENU (typing + "Menu sent to your DM"),
+  3 TIMES PLAN with the 30 and 15 day prices, VAT included, dark "Delivering in many areas of Dubai" band, open registration, green WhatsApp button, follow line.
+  Captions use taybmeals.com/meal-plan-menu as the menu link (menu.html still shows 170/290/390) - asked the owner.
 - 22 Dec 2026 SCHEDULED (owner OK ~1 PM): Wed 23 = Tayb-W9-Wed-lunch-2 / -eve-2 / -night-2.mp4 on FB + IG (Create reel, separate FB/IG captions) +
   YouTube Shorts (12:30, 17:30, 20:00; language + location Dubai + AI yes) + 3 stories FB (Add link menu.html) + IG (link sticker "See this week's menu").
   All 6 reels and 6 stories checked in Content > Scheduled. Comment to message auto-DM now says "3 times plan: AED 450 for 30 days, VAT included" (owner OK).
