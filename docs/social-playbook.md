@@ -230,12 +230,14 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     old versions are in Drafts (FB + IG) and Private (YouTube). The 12:30 PM puttu story (FB + IG) was moved to 20 Jan 2027, 12:30 PM, to keep it off today; the
     5:30 and 8 PM stories stay. Don't schedule these slots again.
   - HELD 22 Dec: the Tue 22 Dec 8 PM Tamil reel ("9:30 PM in Chennai", old end card and caption) was taken off the schedule before it went
-    out: Business Suite Drafts (FB + IG), YouTube Private. Don't publish that version. New Tamil version (24 Dec): tamil-dosa-7.mp4 in the
-    social-media channel (folder reels-open-registration), dish = dosa + sambar + chutney (don't use tamil-dosa-6). OWNER, 24 Dec: people in Tamil Nadu don't know idiyappam + stew, so don't use
+    out: Business Suite Drafts (FB + IG), YouTube Private. Don't publish that version. New Tamil version (24 Dec): tamil-parotta-8.mp4 in the
+    social-media channel (folder reels-open-registration), dish = parotta + chicken curry (don't use tamil-dosa-6 or -7). OWNER, 24 Dec: people in Tamil Nadu don't know idiyappam + stew, so don't use
     it in Tamil reels; use dishes Tamil people know (dosa, idly, sambar). It waits for his OK in that channel's price thread; don't use tue-night-4 (mutton biryani, not on the menu). The Tamil reel is offered for Fri 25 Dec, 8 PM: check that thread before filling that slot. Don't use the -3 files, they still say "opens soon".
   - FOOD IN REELS MUST LOOK REAL (owner, 24 Dec, on a dosa reel: "It looks, a high professional photograph because cut of coconut is kept in the cup of chutney, so
     this shows very far from the reality picture"). Show food the way it arrives: normal home-style portions, plain delivery boxes and cups, no garnish, no
     coconut pieces, no studio styling. Go by the approved real food photos.
+    Drawn or pasted food "still looks artificial" (owner, 24 Dec). Put the photos made from the kitchen reels into the scene with Pomelli: add the scene and the clean
+    food photo (both under "Add Images"), ask it to place the same box on the table and keep the rest. Then check at full size.
   - Only social posts and replies change. Website pages are separate: he said only /join and its menu page show the new plans.
 - **WEBSITE LINK = https://taybmeals.com/join (owner, 19 Dec 2026, permanent: "you can use this link everywhere").** In every new
   caption, comment, DM reply, story link, pinned comment, YouTube description, X and Threads post, use /join wherever this file
