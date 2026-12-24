@@ -260,11 +260,13 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
       label. instagram.com (Create > Schedule content) has one. Its edit window always shows the switch OFF, even after it was saved ON: switch it on again before every Save there.
     - Never call an AI picture or scene real, and never present AI people as customers.
   - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-3 or chatti-choru-bubbles-3 (Mon 28 Dec 12:30 PM), north-indian-curry-3 (Tue 29 Dec 12:30 PM),
-    kerala-parotta-3 (Sat 2 Jan 8 PM); keep these suggested slots free. kannur-fish-fry-1.mp4 (first spoken
+    kerala-parotta-3 (Sat 2 Jan 8 PM); keep these suggested slots free. kannur-fish-fry-2.mp4 (first spoken
     reel, Kannur slang, his approved script and voices) also waits for his OK. Files: social-media channel, reels-open-registration/ (older numbers have the badge). The rice/fish/chammanthi
     picture in the black box is Kerala CHATTI CHORU (his words), never call it Tamil.
   - PICTURE POSTS on Instagram with the /join link: schedule on instagram.com (Create > Schedule content, AI label on). Business Suite blocks website links until 1 Jan. They show only in
     instagram.com/scheduled_content: Sat 26 Dec 12:30 PM and 5:30 PM, Tue 29 Dec 8 PM are taken.
+  - PEOPLE IN A REEL MUST LOOK CLEARLY DIFFERENT, AND THE PICTURE NATURAL (owner, 24 Dec, on two flatmates: "the two people looks alike ... and also the picture looks less
+    natural."). Vary age, build, hair, clothes; they look at each other, not posed at the camera; a lived-in room.
   - FOOD IN REELS MUST LOOK REAL (owner, 24 Dec, on a dosa reel: "It looks, a high professional photograph because cut of coconut is kept in the cup of chutney, so
     this shows very far from the reality picture"). Show food the way it arrives: normal home-style portions, plain delivery boxes and cups, no garnish, no
     coconut pieces, no studio styling. Go by the approved real food photos.
