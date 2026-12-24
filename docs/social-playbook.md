@@ -271,6 +271,8 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     in a soft, breathy tone. A young man speaks to an older man with respect in the slang too: "ikka", "kaykkee" (his fixes for the Kannur reel).
   - PICTURE MATCHES THE LINE (owner, 24 Dec: "I need another image matching for the dialogue."). When the words name a new action, show that action, not the same scene again.
     Also show one excellent food picture in the reel (his words, same day). He wants every edit he gives kept, so that new posts follow his style.
+  - THE STORY MUST MAKE SENSE IN THE PICTURE (owner, 24 Dec, on a reel where both men had the fish fry while one asks where it is from: "one major logical mistake"). Give the
+    Tayb Meals food only to the person who has it in the story; the other one eats some other normal food. Check who holds what in every shot.
   - FOOD IN REELS MUST LOOK REAL (owner, 24 Dec, on a dosa reel: "It looks, a high professional photograph because cut of coconut is kept in the cup of chutney, so
     this shows very far from the reality picture"). Show food the way it arrives: normal home-style portions, plain delivery boxes and cups, no garnish, no
     coconut pieces, no studio styling. Go by the approved real food photos.
