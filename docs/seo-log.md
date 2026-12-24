@@ -4468,3 +4468,15 @@ Ideas for the morning run:
 - Still waiting: Facebook "Tiffin Service Gardens" (https://www.facebook.com/groups/476831276841370/posts/1845040093353808), 23 Dec text. No Facebook action until the identity check is done.
 - Other Quora backup (26 Dec+): "Where can you find authentic, home-style South Indian food in Dubai…" (see 19 Dec).
 - Checked and skipped: dubaiforums.com (Expat Help Forum newest = 2024 spam ad; forum mostly dead), expatarrivals.com answers (4000 AED thread is from 2014; front list not Dubai), Quora searches "monthly food cost dubai bachelor", "dubai salary enough food" (no results), other "cost of living Dubai single" questions (5–10 years old, already answered). expat.com, expatforum.com, ExpatWoman banned; Reddit can't be opened from here.
+- Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-motor-city.html ✅ already indexed
+- Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-al-muteena.html ✅ already indexed
+- Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-al-jaddaf.html ✅ already indexed
+- Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-dubai-healthcare-city.html ✅ already indexed
+- Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-al-garhoud.html ✅ already indexed
+- Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-mizhar.html ✅ already indexed
+- Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-nad-al-sheba.html ✅ already indexed
+- Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-al-khawaneej.html ✅ already indexed
+- Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-liwan.html ✅ requested
+- Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-majan.html ✅ requested
+- Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-umm-ramool.html ✅ requested
+- Indexing area pages: all 24 done (Liwan, Majan, Umm Ramool were 'URL is unknown to Google' — requested 24 Dec). Scheduled task disabled.
