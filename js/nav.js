@@ -1,3 +1,6 @@
+/* Registration closed again (owner, 24 Dec 2026 7:42 PM). Set to false to reopen: register buttons read "Get notified when we open"
+   and still go to the form page, which shows "Registrations open soon" with the WhatsApp notify button. Page text in the HTML is unchanged. */
+window.TAYB_REG_CLOSED = true;
 (function () {
   var toggle = document.getElementById("navToggle");
   var nav = document.getElementById("siteNav");
@@ -233,6 +236,7 @@ document.addEventListener('click', function (e) {
 
 /* Floating "Register free" button: appears near the right thumb after the visitor has spent a while on the page (19 Dec 2026) */
 (function () {
+  if (window.TAYB_REG_CLOSED) return;   /* registration closed: no floating register button */
   var WAIT_MS = 20000, SCROLL_SHOW = 0.4, KEY = "tayb-freg-closed";
   if (/register|checkout|app\.html|whatsapp\.html/.test(location.pathname)) return;
   var onJoin = /join/.test(location.pathname);
@@ -279,4 +283,27 @@ document.addEventListener('click', function (e) {
   }
   w.querySelector("button").onclick = function () { w.classList.remove("on"); try { localStorage.setItem(KEY, Date.now()); } catch (e) {} if (typeof gtag === "function") gtag("event", "floating_register_closed"); setTimeout(function () { w.remove(); }, 600); };
   w.querySelector("a").addEventListener("click", function () { if (typeof gtag === "function") gtag("event", "floating_register_click", { page: location.pathname }); if (typeof fbq === "function") fbq("trackCustom", "FloatingRegisterClick"); });
+})();
+
+/* Registration closed: relabel register buttons and the "Register now for free" lines (visible text only, links unchanged) */
+(function () {
+  if (!window.TAYB_REG_CLOSED) return;
+  var BTN = /^(register (free|now)( →| ->)?|register now for free|register free in .*)$/i;
+  var LINE = { "register now for free. one of our agents will connect with you on a call.": "Registrations open soon. Tap below and we will tell you first on WhatsApp when it opens." };
+  function run() {
+    var els = document.querySelectorAll("a, button, p, span, div");
+    for (var i = 0; i < els.length; i++) {
+      var e = els[i]; if (e.children.length > 2) continue;
+      var t = (e.textContent || "").replace(/\s+/g, " ").trim(); if (!t || t.length > 140) continue;
+      var low = t.toLowerCase();
+      if (LINE[low]) { e.textContent = LINE[low]; continue; }
+      if ((e.tagName === "A" || e.tagName === "BUTTON") && BTN.test(t)) {
+        var walker = document.createTreeWalker(e, NodeFilter.SHOW_TEXT, null), n, done = false;
+        while ((n = walker.nextNode())) { if (/register/i.test(n.nodeValue)) { n.nodeValue = n.nodeValue.replace(/register (free|now)( for free)?( in .*)?/i, "Get notified when we open"); done = true; break; } }
+        if (!done) e.textContent = "Get notified when we open";
+      }
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
+  setTimeout(run, 1500);
 })();
