@@ -260,7 +260,7 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
       label. instagram.com (Create > Schedule content) has one. Its edit window always shows the switch OFF, even after it was saved ON: switch it on again before every Save there.
     - Never call an AI picture or scene real, and never present AI people as customers.
   - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-bubbles-6 (Mon 28 Dec 12:30 PM), north-indian-curry-6 (Tue 29 Dec 12:30 PM),
-    kerala-parotta-6 (Sat 2 Jan 8 PM); only the -6 files are cut to the beat, never use -1 to -5; kannur-fish-fry-7 and bedspace-who-is-eating-3 wait for his OK to replace the scheduled ones; keep these suggested slots free. kannur-fish-fry-5.mp4 (first spoken
+    kerala-parotta-6 (Sat 2 Jan 8 PM); only the -6 files are cut to the beat, never use -1 to -5; kannur-fish-fry-7 and bedspace-who-is-eating-4 wait for his OK to replace the scheduled ones; keep these suggested slots free. kannur-fish-fry-5.mp4 (first spoken
     reel, Kannur slang) is APPROVED and SCHEDULED: Sun 27 Dec 2026, 8 PM, Instagram (own site, AI label on) + YouTube (-Qw6YV6gVoc),
     not Facebook. SLOT TAKEN: put no other reel at Sun 27 Dec 8 PM on Instagram or YouTube.
     bedspace-who-is-eating-1.mp4 (Tamil + Malayalam + Hindi, 3 men, one box of parotta and chicken curry) is APPROVED and SCHEDULED: Wed 30 Dec 2026, 8 PM, Instagram (own site, AI label on) + YouTube (FZIVShLXiIk), not Facebook: that slot is TAKEN, don't make or post it again. Files: social-media channel, reels-open-registration/ (older numbers have the badge). The rice/fish/chammanthi
