@@ -234,7 +234,8 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     social-media channel (folder reels-open-registration), dish = parotta + chicken curry (don't use tamil-dosa-6 or -7). OWNER, 24 Dec: people in Tamil Nadu don't know idiyappam + stew, so don't use
     it in Tamil reels; use dishes Tamil people know (dosa, idly, sambar). It waits for his OK in that channel's price thread; don't use tue-night-4 (mutton biryani, not on the menu). The Tamil reel is offered for Fri 25 Dec, 8 PM: check that thread before filling that slot. Don't use the -3 files, they still say "opens soon".
   - CLOTHES MUST FIT THE TIME AND PLACE (owner, 24 Dec, on a mother in a sari at night: "That is illogical."). At home at night = simple home clothes.
-  - Fri 25 Dec 8 PM (IG, FB, YouTube) = tamil-parotta-9.mp4 (approved, scheduled 24 Dec). tamil-parotta-8 is off (Drafts / Private): don't publish it.
+  - Fri 25 Dec 8 PM is TAKEN (checked 24 Dec, 2 PM): Instagram (scheduled on instagram.com) and YouTube = tamil-parotta-10.mp4 (no badge, AI label on); Facebook = tamil-parotta-9.mp4
+    (badge stays there: no AI label switch). Older Tamil copies are in Drafts / Private: don't publish them.
   - POMELLI: monthly picture limit reached on 24 Dec. Until it resets, build from pictures we already have; never buy anything for it.
   - CONVERSATION STYLE FOR ALL NEW REELS (owner, 24 Dec 2026). His words: "why I like the conversation style. The thing is, Meal's logo is a speech bubble, so we should
     more encourage conversations in our reels." So a new reel = a short, funny dialogue between people, words on screen. Reels already made or scheduled stay as they are.
@@ -255,11 +256,12 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     and photos: no badge on screen and no "(AI-made scene)" line in the caption. This beats every older line in this file that asks for one.
     - The AI label in each app's OWN settings stays ON for realistic AI scenes: Instagram "Add AI label", Facebook, YouTube altered content = Yes, TikTok "AI-generated content".
       Instagram says beside its switch that the label is required for realistic photos and videos made with AI.
-    - Seen 24 Dec: Business Suite's Create reel page has NO AI label switch, so a reel scheduled there has no app label. instagram.com (Create > Schedule content) has one.
+    - Seen 24 Dec: Business Suite has NO AI label switch, not in Create reel (all steps, Facebook too) and not in Edit scheduled post, so a reel scheduled there has no app
+      label. instagram.com (Create > Schedule content) has one. Its edit window always shows the switch OFF, even after it was saved ON: switch it on again before every Save there.
     - Never call an AI picture or scene real, and never present AI people as customers.
   - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-3 or chatti-choru-bubbles-3 (Mon 28 Dec 12:30 PM), north-indian-curry-3 (Tue 29 Dec 12:30 PM),
-    kerala-parotta-3 (Sat 2 Jan 8 PM); keep these suggested slots free. tamil-parotta-10 = version 9 without the badge, for Fri 25 Dec 8 PM: version 9 stays scheduled
-    until he says yes to the swap. Files: social-media channel, reels-open-registration/ (older numbers have the badge). The rice/fish/chammanthi
+    kerala-parotta-3 (Sat 2 Jan 8 PM); keep these suggested slots free. kannur-fish-fry-1.mp4 (first spoken
+    reel, Kannur slang, his approved script and voices) also waits for his OK. Files: social-media channel, reels-open-registration/ (older numbers have the badge). The rice/fish/chammanthi
     picture in the black box is Kerala CHATTI CHORU (his words), never call it Tamil.
   - PICTURE POSTS on Instagram with the /join link: schedule on instagram.com (Create > Schedule content, AI label on). Business Suite blocks website links until 1 Jan. They show only in
     instagram.com/scheduled_content: Sat 26 Dec 12:30 PM and 5:30 PM, Tue 29 Dec 8 PM are taken.
