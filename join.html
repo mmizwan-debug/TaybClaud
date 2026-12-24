@@ -583,7 +583,7 @@
   /* partner kitchen areas (22 Dec 2026): other areas get the wait list on the registration form */
   var key=(sub+" "+area).toLowerCase().replace(/\bal[ -]/g,"").replace(/[^a-z ]/g," ");
   var served=["qusais","nahda","khail gate","karama","international city","qiyadha","union","ittihad","rigga","muteena","muraqqabat","mankhool","bur dubai","dafza","sheikh colony","deira","warqa","warsan","muhaisnah","sonapur","barsha","investments park","dip","jebel ali"].some(function(w){return (" "+key+" ").indexOf(" "+w+" ")>=0 || key.indexOf(w)>=0;});
-  if(/barsha heights|tecom/.test(key)) served=true;   /* Meals Waala also delivers to Barsha Heights (TECOM), owner 23 Dec 2026 */
+  if(/barsha heights|tecom/.test(key)) served=true;   /* Barsha Heights (TECOM) is covered, owner 23 Dec 2026 */
   if(/jebel ali (village|gardens)|discovery/.test(key)) served=false;
   var box=document.getElementById("jarea");
   if(box){box.innerHTML="";var b=document.createElement("b");
