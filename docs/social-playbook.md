@@ -259,8 +259,8 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     - Seen 24 Dec: Business Suite has NO AI label switch, not in Create reel (all steps, Facebook too) and not in Edit scheduled post, so a reel scheduled there has no app
       label. instagram.com (Create > Schedule content) has one. Its edit window always shows the switch OFF, even after it was saved ON: switch it on again before every Save there.
     - Never call an AI picture or scene real, and never present AI people as customers.
-  - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-bubbles-5 (Mon 28 Dec 12:30 PM), north-indian-curry-5 (Tue 29 Dec 12:30 PM),
-    kerala-parotta-5 (Sat 2 Jan 8 PM); the -5 files have the high-beat music, never use -1 to -4; keep these suggested slots free. kannur-fish-fry-5.mp4 (first spoken
+  - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-bubbles-6 (Mon 28 Dec 12:30 PM), north-indian-curry-6 (Tue 29 Dec 12:30 PM),
+    kerala-parotta-6 (Sat 2 Jan 8 PM); only the -6 files are cut to the beat, never use -1 to -5; kannur-fish-fry-7 and bedspace-who-is-eating-3 wait for his OK to replace the scheduled ones; keep these suggested slots free. kannur-fish-fry-5.mp4 (first spoken
     reel, Kannur slang) is APPROVED and SCHEDULED: Sun 27 Dec 2026, 8 PM, Instagram (own site, AI label on) + YouTube (-Qw6YV6gVoc),
     not Facebook. SLOT TAKEN: put no other reel at Sun 27 Dec 8 PM on Instagram or YouTube.
     bedspace-who-is-eating-1.mp4 (Tamil + Malayalam + Hindi, 3 men, one box of parotta and chicken curry) is APPROVED and SCHEDULED: Wed 30 Dec 2026, 8 PM, Instagram (own site, AI label on) + YouTube (FZIVShLXiIk), not Facebook: that slot is TAKEN, don't make or post it again. Files: social-media channel, reels-open-registration/ (older numbers have the badge). The rice/fish/chammanthi
@@ -271,6 +271,11 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     natural."). Vary age, build, hair, clothes; they look at each other, not posed at the camera; a lived-in room.
   - VOICES MUST FIT THE PERSON (owner, 24 Dec: "one guy is a young man, and the another guy is a middle-aged man. So the sound should match."). The brand name is said cheerfully, never
     in a soft, breathy tone. A young man speaks to an older man with respect in the slang too: "ikka", "kaykkee" (his fixes for the Kannur reel).
+  - SOUND MUST NEVER BREAK, AND MUSIC MUST FIT THE STORY (owner, 24 Dec: "the sound is breaking in the middle"; "the musics are good, but I think it is not matching with the videos").
+    One beat from start to end, no silent stops. Light while they talk, rises to the reveal, full on the food, brand line and price card. Scene cuts, bubbles and food shots
+    land on the beat. Measure before showing: music alone no 50 ms dip over 12 dB, mix never under -32 dB before the end fade, no clipped samples.
+  - FRIENDS SOUND LIKE FRIENDS (owner, 24 Dec, bed space reel): clear, playful voices, "very husky sound" is wrong, no whispering. Short everyday lines. Brand line short: "Tayb Meals, bro!"
+    ("That's more natural"), never "Tayb Meals ada".
   - PICTURE MATCHES THE LINE (owner, 24 Dec: "I need another image matching for the dialogue."). When the words name a new action, show that action, not the same scene again.
     Also show one excellent food picture in the reel (his words, same day). He wants every edit he gives kept, so that new posts follow his style.
   - THE STORY MUST MAKE SENSE IN THE PICTURE (owner, 24 Dec, on a reel where both men had the fish fry while one asks where it is from: "one major logical mistake"). Give the
