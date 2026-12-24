@@ -260,7 +260,7 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
       label. instagram.com (Create > Schedule content) has one. Its edit window always shows the switch OFF, even after it was saved ON: switch it on again before every Save there.
     - Never call an AI picture or scene real, and never present AI people as customers.
   - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-3 or chatti-choru-bubbles-3 (Mon 28 Dec 12:30 PM), north-indian-curry-3 (Tue 29 Dec 12:30 PM),
-    kerala-parotta-3 (Sat 2 Jan 8 PM); keep these suggested slots free. kannur-fish-fry-4.mp4 (first spoken
+    kerala-parotta-3 (Sat 2 Jan 8 PM); keep these suggested slots free. kannur-fish-fry-5.mp4 (first spoken
     reel, Kannur slang, his approved script and voices) also waits for his OK. Files: social-media channel, reels-open-registration/ (older numbers have the badge). The rice/fish/chammanthi
     picture in the black box is Kerala CHATTI CHORU (his words), never call it Tamil.
   - PICTURE POSTS on Instagram with the /join link: schedule on instagram.com (Create > Schedule content, AI label on). Business Suite blocks website links until 1 Jan. They show only in
@@ -269,6 +269,8 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     natural."). Vary age, build, hair, clothes; they look at each other, not posed at the camera; a lived-in room.
   - VOICES MUST FIT THE PERSON (owner, 24 Dec: "one guy is a young man, and the another guy is a middle-aged man. So the sound should match."). The brand name is said cheerfully, never
     in a soft, breathy tone. A young man speaks to an older man with respect in the slang too: "ikka", "kaykkee" (his fixes for the Kannur reel).
+  - PICTURE MATCHES THE LINE (owner, 24 Dec: "I need another image matching for the dialogue."). When the words name a new action, show that action, not the same scene again.
+    Also show one excellent food picture in the reel (his words, same day). He wants every edit he gives kept, so that new posts follow his style.
   - FOOD IN REELS MUST LOOK REAL (owner, 24 Dec, on a dosa reel: "It looks, a high professional photograph because cut of coconut is kept in the cup of chutney, so
     this shows very far from the reality picture"). Show food the way it arrives: normal home-style portions, plain delivery boxes and cups, no garnish, no
     coconut pieces, no studio styling. Go by the approved real food photos.
