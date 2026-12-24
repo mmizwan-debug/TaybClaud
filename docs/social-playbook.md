@@ -1062,6 +1062,13 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 24 Dec 2026 STUDIO (building Fri 25, waiting for the owner's OK): Fri 12:30 biryani reel was already scheduled (FB + IG + YouTube, 450/250 caption, checked).
+  New: Tayb-W9-Fri-eve-1.mp4 (5:30, English, "25 December, Deira flat: fridge check", 14.7 s) + Tayb-W9-Fri-night-1.mp4 (8 PM, Tamil, "Karama, Dubai. Ippo vera
+  mess-la irukeengala?" + calendar, 17.5 s) + -lunch/-eve/-night-story.jpg + captions-1 in Downloads. End card = last 3.57 s (from 14.1 s) of Tayb-W9-Thu-lunch-1.mp4
+  (animated Comment MENU, 450/250) reused as is. Used 24 Dec (new ElevenLabs seedream-5.5 pictures, ref food-12): open near-empty fridge, 3 Malayali flatmates
+  Deira dinner (matta rice + chicken curry + chapati), Madurai meal plate Karama (rice, sambar, rasam, chicken curry, biryani box), chicken biryani plate (story).
+  Voices: English Ratan M clQkv8oNi3XoH2rJC0oc, Tamil "Suri - Conversational Tamil" dYonefphxHWdJCPapWN0 (Madurai accent, new). Music: Flat-Banter (looped), Premium-Plate.
+  TOOLS: shell can't reach elevenlabsusercontent.com (403) - open each download_url in Chrome (downloads to Downloads), then stage it. VO atempo 1.1 + numpy mix worked, no gaps.
 - 23 Dec 2026 STUDIO (building Thu 24, waiting for the owner's OK): Tayb-W9-Thu-lunch-1 / -eve-1 / -night-1.mp4 + -story.jpg + welcome-story.jpg + captions-1 in Downloads.
   12:30 = reply reel "450 + vat?" (audit decision 1), 5:30 = Secret Santa mugs, Barsha Heights, 8 PM = Hindi "Abhi kisi aur mess mein ho?" Al Qusais (NI 350/200 end card).
   Used 24 Dec: new ElevenLabs seedream-5.5 pictures (refs food-11/food-05): poratha + chicken curry plate, chapati + rice + egg curry, 3 mugs on an office desk, 3 North Indian
