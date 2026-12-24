@@ -462,7 +462,7 @@ $('next').onclick=function(){
     post({action:'k_company',data:{company:s.company,name:s.name,phone:s.phone,email:s.cemail,areaText:s.coarea,place:s.building,landmark:s.landmark,map:s.map,note:s.note,people:+s.people,meals:s.bmeals,food:s.bfood,start:s.bstart,src:s.src,cid:s.cid,attr:s.attr}}).then(function(j){
       busy(false); if(!j||!j.ok){ alert2('Please check the form and try again.'); return; }
       s.done={id:j.id,co:true}; persist(); try{ clearTimeout(saveT); localStorage.removeItem('tayb_kreg'); }catch(e){}
-      render(); window.scrollTo(0,0); track('generate_lead',{lead_type:'company_100_plus',people:+s.people}); try{ fbq('track','Lead',{content_name:'Company order 100+',content_category:'company'},{eventID:'co-'+j.id}); }catch(e){}
+      render(); window.scrollTo(0,0); track('generate_lead',{lead_type:'company_100_plus',people:+s.people}); track('conversion',{send_to:'AW-18529136473/1Q2sCKPv66QdENnesINF',transaction_id:'co-'+j.id}); // Google Ads "Submit lead form", once per 100+ request, no value (price on request) try{ fbq('track','Lead',{content_name:'Company order 100+',content_category:'company'},{eventID:'co-'+j.id}); }catch(e){}
     }).catch(function(){ busy(false); alert2('No connection. Please try again.'); });
     return;
   }
