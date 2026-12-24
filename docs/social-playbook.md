@@ -396,7 +396,7 @@ Reply yourself (no approval) ONLY to:
   link (never 050 948 7880 or +971509487880). Example: "Please register free first and one of our team will connect with you ✅
   https://taybmeals.com/join Questions? WhatsApp us: https://wa.me/971582871967"
 - VIRAL REEL "Dubai-il ippo vere messil aano?" (owner, 22 Dec 2026): do NOT send private messages ("Send message" under a comment) to people who
-  commented there. One separate job messages them on 23 Dec, slowly, because Meta may block the account. Public comment replies are fine. If any
+  commented there. One separate job messages them on 24, 25 and 26 Dec, slowly, because Meta may block the account. Public comment replies are fine. If any
   "Send message" fails or Instagram shows a warning, stop private messages for that run and tell the owner.
 - AUTOMATIC DM TEXTS (Business Suite, live since 22 Dec 2026, 11 PM, owner OK): MENU / price / details comments, every new DM and Location now say
   registrations are open and send only https://taybmeals.com/join. This replaces the older DM text notes below and above in this file.
