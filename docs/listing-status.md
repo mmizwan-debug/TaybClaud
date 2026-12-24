@@ -17,17 +17,21 @@ Note (2026-11-25): owner screenshot shows taybmeals.com ranking first on Google 
 ## /join link updates (checked 2026-12-21)
 - Instagram bio: DONE. Public profile shows taybmeals.com/join?src=ig (checked 21 Dec).
 - Apple Business Connect (?src=apple): waiting. Still under review; owner has not confirmed it is finished.
-- Google Business Profile (?src=gbp): waiting. Profile is ON HOLD; no edit until the owner says so.
+- Google Business Profile (?src=gbp): hold lifted 24 Dec; website link change only after a check that it does not trigger a long review.
 - Bing Places (?src=bing): open. Listing still "pending publish", not signed in, no answer from owner yet.
 - Email signature (?src=email): open. No sent mail found with ?src=email; owner to confirm.
 - MacroDroid missed-call WhatsApp on the 1967 phone: open. Owner to confirm.
 - Next re-check: scheduled task "Listings | Re-check Apple/Google link update", 23 Dec 10:00 Dubai.
 
-## Google profile: ON HOLD (owner, 2026-12-19)
+## Google profile: HOLD LIFTED (owner, 2026-12-24, live chat)
+Owner 24 Dec: "Yes, first check if the changes are possible. If Google wants it will go for another review, cancel it." → Small edits allowed again (max 1–2 a day, order in the GBP daily task). Before saving ANY edit: if Google shows a longer review, re-verification or suspension risk (anything more than "pending, usually up to 10 minutes"), CANCEL, don't save, log it and tell the owner. Prices, plan wording, Sunday text, phone, name and hours: still no change (owner price hold to at least 26 Dec; phone/name/hours need his OK). Owner also OK'd posting the 5 review reply drafts from the 23–24 Dec GBP daily entries.
+
+## (old) Google profile: ON HOLD (owner, 2026-12-19)
 Do NOT change anything in the Google Business Profile for now, including hours and the WhatsApp link. It is verified but not public yet, and earlier edits are waiting for review. Looking is fine; editing is not, until the owner says so. Do not ask the owner about hours or the WhatsApp link during the hold.
 
 ## Reminder to send when the Google review is finished
 The owner paused the scheduled task "Tayb Google reviews: check and reply (daily)" on 2026-12-19. When nothing is pending and the Google profile shows publicly, push the owner once: "Google profile is fully approved. Do you want to resume the Google reviews task and the daily improvements?" Write the date here after sending. Do not resume anything without his OK.
+- Owner answered 2026-12-24: hold lifted (see above).
 - Reminder sent: 2026-12-22 (GBP daily: service-area review no longer shows "under review"; WhatsApp chat, payments and no-contact delivery still "Not approved"). Waiting for the owner's answer; hold stays until then.
 
 ## Questions waiting for the owner
