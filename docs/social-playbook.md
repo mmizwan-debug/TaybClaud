@@ -236,7 +236,23 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
   - CLOTHES MUST FIT THE TIME AND PLACE (owner, 24 Dec, on a mother in a sari at night: "That is illogical."). At home at night = simple home clothes.
   - Fri 25 Dec 8 PM (IG, FB, YouTube) = tamil-parotta-9.mp4 (approved, scheduled 24 Dec). tamil-parotta-8 is off (Drafts / Private): don't publish it.
   - POMELLI: monthly picture limit reached on 24 Dec. Until it resets, build from pictures we already have; never buy anything for it.
-  - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-1, north-indian-curry-1, kerala-parotta-1 (social-media channel, reels-open-registration/). The rice/fish/chammanthi
+  - CONVERSATION STYLE FOR ALL NEW REELS (owner, 24 Dec 2026). His words: "why I like the conversation style. The thing is, Meal's logo is a speech bubble, so we should
+    more encourage conversations in our reels." So a new reel = a short, funny dialogue between people, words on screen. Reels already made or scheduled stay as they are.
+    - EVERY LANGUAGE, EVERYDAY SPEECH: "You can use that style in every language ... So we can use more this colloquial style in our reels in every languages." Write
+      the way friends talk, never like an advert. (He guesses that the everyday Malayalam in the viral reel, "New Year ingeti", helped it spread. It is his guess, not
+      proven. Those words are not on screen or in its caption, so they are probably in the voice.)
+    - ONE LANGUAGE PER REEL: "in a reel we need only one language." English meaning lines, prices and the end card stay as they are.
+    - ONLY EXCEPTION, BED SPACE REELS: "You can use a multi-language happening in a bed space or in a bachelor's room. So that is so many people can connect with that.
+      You can make some fun reels with that." Jokes about food and room life, never about a community.
+    - REGIONAL SLANG: "you can use slang, different Malayalam slangs. For example, in Kochi it's a different slang, in Kannur ... in Trivandrum ... Thrissur ... you can use
+      the same idea with Tamil and Hindi also. In different states, in different districts in a state, use different slangs." One reel = one language + one region. KANNUR
+      is first ("You can start with Kannur"). He checks every slang line himself ("I will check and confirm") BEFORE voices are made. Look up real examples, mark
+      unsure words, never call it authentic, never mock a place.
+    - REAL VOICES: he asked for "a real vocal conversation by the help of 11 Labs". Show him the lines first, then the finished sound. Buy no credits.
+    - LOGO-SHAPED SPEECH BUBBLES: a test on the chatti choru reel only. Don't use them elsewhere until he has chosen.
+    The Kannur reel and the bed space reels are being made in the social-media channel's price thread: don't make them twice.
+  - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-2 or chatti-choru-bubbles-2 (Mon 28 Dec 12:30 PM), north-indian-curry-2 (Tue 29 Dec 12:30 PM),
+    kerala-parotta-2 (Sat 2 Jan 8 PM); keep these suggested slots free. Files: social-media channel, reels-open-registration/ (the -1 files are older). The rice/fish/chammanthi
     picture in the black box is Kerala CHATTI CHORU (his words), never call it Tamil.
   - PICTURE POSTS on Instagram with the /join link: schedule on instagram.com (Create > Schedule content, AI label on). Business Suite blocks website links until 1 Jan. They show only in
     instagram.com/scheduled_content: Sat 26 Dec 12:30 PM and 5:30 PM, Tue 29 Dec 8 PM are taken.
