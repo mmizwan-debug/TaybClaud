@@ -259,8 +259,8 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     - Seen 24 Dec: Business Suite has NO AI label switch, not in Create reel (all steps, Facebook too) and not in Edit scheduled post, so a reel scheduled there has no app
       label. instagram.com (Create > Schedule content) has one. Its edit window always shows the switch OFF, even after it was saved ON: switch it on again before every Save there.
     - Never call an AI picture or scene real, and never present AI people as customers.
-  - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-bubbles-4 (Mon 28 Dec 12:30 PM), north-indian-curry-4 (Tue 29 Dec 12:30 PM),
-    kerala-parotta-4 (Sat 2 Jan 8 PM); the -4 files have new Western music, never use -1 to -3; keep these suggested slots free. kannur-fish-fry-5.mp4 (first spoken
+  - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-bubbles-5 (Mon 28 Dec 12:30 PM), north-indian-curry-5 (Tue 29 Dec 12:30 PM),
+    kerala-parotta-5 (Sat 2 Jan 8 PM); the -5 files have the high-beat music, never use -1 to -4; keep these suggested slots free. kannur-fish-fry-5.mp4 (first spoken
     reel, Kannur slang) is APPROVED and SCHEDULED: Sun 27 Dec 2026, 8 PM, Instagram (own site, AI label on) + YouTube (-Qw6YV6gVoc),
     not Facebook. SLOT TAKEN: put no other reel at Sun 27 Dec 8 PM on Instagram or YouTube.
     bedspace-who-is-eating-1.mp4 (Tamil + Malayalam + Hindi, 3 men, one box of parotta and chicken curry) is APPROVED and SCHEDULED: Wed 30 Dec 2026, 8 PM, Instagram (own site, AI label on) + YouTube (FZIVShLXiIk), not Facebook: that slot is TAKEN, don't make or post it again. Files: social-media channel, reels-open-registration/ (older numbers have the badge). The rice/fish/chammanthi
@@ -610,7 +610,11 @@ and our own design (same safety rules). Each still goes to the owner for a quick
 ## Music — hook music system (owner, 12 Dec 2026: "very important")
 RULE, his words 24 Dec 2026: "Use Western music only. Don't use these types of [tone]." Every reel, every language, North Indian and Kerala too:
 modern pop, pop house, lo-fi or hip-hop, major key. NO flute, sitar, tabla, dhol, hand drums, marimba, bells or ringtone-like plucks. This beats
-the Kerala / Tamil / Bollywood moods listed below. Prompts that worked: name genre, key and "exactly 110 BPM", ask for a clean final chord.
+the Kerala / Tamil / Bollywood moods listed below. HIGH BEAT, his words 24 Dec 2026: "I suggest for a high beat musics that will grab the attention of the viewers." So about 120-130 BPM pop / house / hip-hop, or
+hard trap: hook and beat start in the first half second, no quiet intro, energy up to the price card. He heard and liked: dance pop 125, trap 145, funky house 128, pop rock 126, hip hop 130.
+MUSIC FIRST, his words 24 Dec 2026: "for the future creatives ... you can match the visuals with the music." Pick or make the track first, find its beats, then cut the
+pictures to it: scene changes, bubble pops, food shots and the price card land on beats, the biggest moment lands on the drop.
+Under voices: music at least 11 dB below while someone talks, up between lines and on the price card. Prompt that worked: genre, key, "exactly 125 BPM", "start together at 0:00, no intro and no build-up", "no vocals, no flute, no bells, no hand drums".
 Business Suite can't schedule a reel once music is added in its composer, so music goes INSIDE our file.
 1. HOOK TRACKS WE OWN — ElevenLabs Music (Starter plan includes commercial use): generate 30 s instrumental
    tracks made for our reels — beat drops in the first second, catchy riff, no vocals (or Malayalam/English hook
