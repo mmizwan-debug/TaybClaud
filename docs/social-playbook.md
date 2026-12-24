@@ -233,6 +233,13 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     out: Business Suite Drafts (FB + IG), YouTube Private. Don't publish that version. New Tamil version (24 Dec): tamil-parotta-8.mp4 in the
     social-media channel (folder reels-open-registration), dish = parotta + chicken curry (don't use tamil-dosa-6 or -7). OWNER, 24 Dec: people in Tamil Nadu don't know idiyappam + stew, so don't use
     it in Tamil reels; use dishes Tamil people know (dosa, idly, sambar). It waits for his OK in that channel's price thread; don't use tue-night-4 (mutton biryani, not on the menu). The Tamil reel is offered for Fri 25 Dec, 8 PM: check that thread before filling that slot. Don't use the -3 files, they still say "opens soon".
+  - CLOTHES MUST FIT THE TIME AND PLACE (owner, 24 Dec, on a mother in a sari at night: "That is illogical."). At home at night = simple home clothes.
+  - Fri 25 Dec 8 PM (IG, FB, YouTube) = tamil-parotta-9.mp4 (approved, scheduled 24 Dec). tamil-parotta-8 is off (Drafts / Private): don't publish it.
+  - POMELLI: monthly picture limit reached on 24 Dec. Until it resets, build from pictures we already have; never buy anything for it.
+  - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-1, north-indian-curry-1, kerala-parotta-1 (social-media channel, reels-open-registration/). The rice/fish/chammanthi
+    picture in the black box is Kerala CHATTI CHORU (his words), never call it Tamil.
+  - PICTURE POSTS on Instagram with the /join link: schedule on instagram.com (Create > Schedule content, AI label on). Business Suite blocks website links until 1 Jan. They show only in
+    instagram.com/scheduled_content: Sat 26 Dec 12:30 PM and 5:30 PM, Tue 29 Dec 8 PM are taken.
   - FOOD IN REELS MUST LOOK REAL (owner, 24 Dec, on a dosa reel: "It looks, a high professional photograph because cut of coconut is kept in the cup of chutney, so
     this shows very far from the reality picture"). Show food the way it arrives: normal home-style portions, plain delivery boxes and cups, no garnish, no
     coconut pieces, no studio styling. Go by the approved real food photos.
