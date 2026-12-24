@@ -24,6 +24,7 @@ Note (2026-11-25): owner screenshot shows taybmeals.com ranking first on Google 
 - Next re-check: scheduled task "Listings | Re-check Apple/Google link update", 23 Dec 10:00 Dubai.
 
 ## Google profile: HOLD LIFTED (owner, 2026-12-24, live chat)
+**Owner rule (24 Dec, later, permanent):** Social profiles: add ONLY the Instagram page (https://www.instagram.com/taybmeals/) — no Facebook, no YouTube. If Google shows ANY warning for a change (review, re-verification, suspension, anything), leave it: close without saving, make no change, log it and tell the owner.
 Owner 24 Dec: "Yes, first check if the changes are possible. If Google wants it will go for another review, cancel it." → Small edits allowed again (max 1–2 a day, order in the GBP daily task). Before saving ANY edit: if Google shows a longer review, re-verification or suspension risk (anything more than "pending, usually up to 10 minutes"), CANCEL, don't save, log it and tell the owner. Prices, plan wording, Sunday text, phone, name and hours: still no change (owner price hold to at least 26 Dec; phone/name/hours need his OK). Owner also OK'd posting the 5 review reply drafts from the 23–24 Dec GBP daily entries.
 
 ## (old) Google profile: ON HOLD (owner, 2026-12-19)

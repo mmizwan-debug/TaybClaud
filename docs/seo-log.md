@@ -4511,3 +4511,7 @@ Ideas for the morning run:
 - Owner: lift the hold — "Yes, first check if the changes are possible. If Google wants it will go for another review, cancel it." → small edits allowed again (max 1–2 a day). Before saving any edit: if Google shows a longer review / re-verification / suspension risk (more than "pending, usually up to 10 minutes"), CANCEL and tell the owner. Prices, plan and Sunday wording still frozen (price hold to at least 26 Dec); phone, name, hours need his OK.
 - Owner: "You post my drafts" → POSTED 5 replies (~14:00 Dubai), exact draft text: VMK SEYTHAN, M Shankarshree, Laxman Shrestha (4★, WhatsApp line), Juraige Rahman, Faizaan Sayed. Google: "pending, usually up to 10 minutes" (normal). Unreplied list now empty.
 - Next GBP daily: first small edit = (a) social profile links (Instagram, Facebook, YouTube).
+
+### 2026-12-24 — Owner instruction (permanent): Google profile — Instagram only, leave on any warning
+- Owner: "only show the Instagram page" → social profiles on the Google profile = Instagram only (https://www.instagram.com/taybmeals/). No Facebook, no YouTube.
+- Owner: "if the Google profile again shows warnings for any changes, then leave. Don't make any changes." → if Google shows any warning when editing, close without saving, change nothing, log it and tell the owner.
