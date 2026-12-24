@@ -262,7 +262,8 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
   - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-3 or chatti-choru-bubbles-3 (Mon 28 Dec 12:30 PM), north-indian-curry-3 (Tue 29 Dec 12:30 PM),
     kerala-parotta-3 (Sat 2 Jan 8 PM); keep these suggested slots free. kannur-fish-fry-5.mp4 (first spoken
     reel, Kannur slang) is APPROVED and SCHEDULED: Sun 27 Dec 2026, 8 PM, Instagram (own site, AI label on) + YouTube (-Qw6YV6gVoc),
-    not Facebook. SLOT TAKEN: put no other reel at Sun 27 Dec 8 PM on Instagram or YouTube. Files: social-media channel, reels-open-registration/ (older numbers have the badge). The rice/fish/chammanthi
+    not Facebook. SLOT TAKEN: put no other reel at Sun 27 Dec 8 PM on Instagram or YouTube.
+    bedspace-who-is-eating-1.mp4 (Tamil + Malayalam + Hindi, 3 men, one box of parotta and chicken curry) also waits for his OK, no slot yet; not on a Sunday evening (no Sunday dinner). Files: social-media channel, reels-open-registration/ (older numbers have the badge). The rice/fish/chammanthi
     picture in the black box is Kerala CHATTI CHORU (his words), never call it Tamil.
   - PICTURE POSTS on Instagram with the /join link: schedule on instagram.com (Create > Schedule content, AI label on). Business Suite blocks website links until 1 Jan. They show only in
     instagram.com/scheduled_content: Sat 26 Dec 12:30 PM and 5:30 PM, Tue 29 Dec 8 PM are taken.
