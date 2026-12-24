@@ -779,29 +779,54 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
-Decisions from audit 23 Dec 2026 (apply to Thu 24 Dec posts and after, until replaced):
-0. THE VIRAL REEL IS STILL GROWING. Mon 21, 8 PM "Dubai-il ippo vere messil aano?": IG 158,723 views, reach 113,667, 3,447 shares, 1,384 saves, 443 comments,
-   692 follows (36 h). IG followers 582 -> about 1.1K. It also lifted the reels around it (Mon 12:30 went 1,707 -> 3,384; Tue 12:30 = 2,494).
-1. 12:30 THU 24 = A "REPLY REEL" TO A REAL QUESTION. Research: post a reply reel to a popular comment within 24-48 h, keep the same topic. Use the real DM
-   "450 + vat?" (Audience ideas, 22 Dec). Frame 1: the question as a comment bubble on a full-screen Tayb plate; voice: "No. VAT included." Then 3 TIMES PLAN
-   AED 450 for 30 days / AED 250 for 15 days, VAT and delivery included, Comment MENU end card. No names, no screenshot of a real person's comment (type it ourselves).
-   Proof: IG views above 780 (2x the new baseline) and 5+ shares.
-2. 8 PM THU 24 = HINDI VERSION OF THE WINNER, AS PLANNED ("Abhi kisi aur mess mein ho?"), same format, North Indian prices 350 / 200 on the end card. Do NOT
-   change the format. Tamil version stays Sat 26 (only if the owner OKs the Tamil reel in the price thread; else use the Tamil "already in a mess" script).
-   Proof: IG above 1,000 views.
-3. YOUTUBE FIRST FRAME: Tue Shorts held only 14.8% (match/boss) and 15.0% (flat leaving) - people + text in frame 1. For the Thu Shorts, frame 1 = full-screen
-   food or the big question card (as in the viral reel), people only from second 2. Proof: "stayed to watch" above 30%.
-NEW FOLLOWERS (studio adds 1 story on Thu, FB + IG): "Welcome to the 500+ new people this week 👋 We are a homestyle mess in Dubai. Kerala, Tamil and North
-   Indian food, a new menu every month. Registrations are open" + link sticker /join + "Follow us for next month's menu". Research: a welcome story after a viral jump.
-OUT-OF-INDUSTRY (plan for Wed 31 Dec, 5:30): "New Year's Eve from our flat's balcony" - fireworks seen from a flat balcony (Dubai families do this instead of crowds),
-   flatmates with plates, "2027: dinner sorted." AI-made scene labelled, no real building names or logos.
-OWNER, NOT STUDIO: pin the viral reel; answer its real comments (VAT, areas -> /join). Note: someone edited the viral reel caption to "Old prices. See the new
-   plans on taybmeals.com/join" - 170/290/390 posts stay up, so nothing was hidden.
+Decisions from audit 24 Dec 2026 (apply to Fri 25 Dec posts and after, until replaced):
+0. THE VIRAL WAVE HAS SLOWED. Mon 21, 8 PM reel: IG 167,823 views (+9.1K in 24 h, was +128K the day before), 744 follows, 3,658 shares. IG followers about 1.1K.
+   Its "Part 2" (Wed 23, 8 PM) got only 229 IG + 25 FB views in 13 h = FLOP. New viewers do not know "Part 1".
+1. NO "PART 2" IN TITLES OR FRAME 1. Every follow-up must stand alone: its own Dubai question in frame 1, same calm "question + calendar + Comment MENU" style,
+   a NEW angle (new area, new situation). Example for the next one: "Karama, Dubai. 31 days, same mess food again?" Never write "Part 2", "continued" or
+   "watch part 1". Research: open on the result in frame 1, hook as on-screen text (Nerdbot, 25 Nov 2026); repeat ONE element of a winner at a time (Planoly, 20 Oct 2026).
+   Proof: next follow-up IG above 860 views (2x baseline).
+2. 5:30 PM = DATED DUBAI FLAT JOKE, keep it (3 wins in a row: flat wrapped 2,234+, flat leaving behind 1,258, fridge 23 Dec 1,298). Fri 25 5:30: same style with
+   the date in frame 1, e.g. "25 December, our Dubai flat: Christmas cake? No. Fridge check." Full-screen fridge/plate in frame 1, people from second 2,
+   12-15 s, Comment MENU end card with both prices. Proof: IG above 860 views and 2+ saves.
+3. YOUTUBE FRAME 1 RULE IS WORKING: fridge Short (fridge full-screen in frame 1) held 26.4% "stayed to watch"; metro Short (person + text) 17.2%. Keep: frame 1 =
+   food, fridge or the big question card; people only from second 2. Proof: above 30%.
+FRI 25, 8 PM: still the owner's Tamil reel decision (price thread). If no OK, use a stand-alone Tamil "already in a mess?" reel with a Dubai area in frame 1 (not "Part 2").
+OUT-OF-INDUSTRY (31 Dec, 5:30, as planned): "New Year's Eve from our flat's balcony" - fireworks seen from home + flatmates with plates + "2027: dinner sorted".
+   Research: many UAE families stay home on NYE and cook their own food (Gulf News, 29 Dec 2025: https://gulfnews.com/uae/people/22-years-at-dubai-beach-fireworks-and-family-reunions-uae-residents-reveal-unique-new-years-eve-plans-1.500393400).
+   AI-made scene labelled, no real building names or logos.
 STILL VALID: Comment MENU on every reel; Registrations are open lines; /join on IG + YouTube; no taybmeals.com links on Facebook until 1 Jan; 3 TIMES PLAN end card
-   both prices; dated Dubai lunch moment at 12:30 and flat jokes at 5:30 keep working. Facebook still shows our reels to about 20 people each - no fix found yet.
+   both prices; dated Dubai moments at 12:30 and flat jokes at 5:30. Facebook still shows our reels to 20-80 people each - no fix found yet.
+OWNER, NOT STUDIO: pin the viral reel now (surge has settled); answer its real comments.
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
+
+### 24 Dec 2026 (posts 22-23 Dec; numbers read 9:30-9:50 AM Dubai)
+Views IG+FB from the Business Suite Content table. Watched % = IG avg play / length. Wed 8 PM was only 13 h old.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | Likes / comments / shares / saves (IG) | Follows (IG) | YouTube | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Wed 23 Dubai-il ippozhum vere messil aano? Part 2 | 8 PM | reel 16 s | 229+25=254 | 185 / 20 | 5s / 5s (31%) | 0 / 0 / 2 / 1 | 1 | 42 views, stayed not visible | FLOP (0.6x) - "Part 2" means nothing to new viewers; follow-up did not stand alone |
+| Wed 23 Our Dubai fridge, 23 December | 5:30 | reel 15 s | 1,265+33=1,298 | 1,098 / 30 | 4s / 4s (27%) | 2 / 0 / 1 / 1 | 0 | 422 views, 26.4% stayed, 1 like | WIN (3x) - dated flat joke, fridge full-screen in frame 1 |
+| Wed 23 7 AM, Al Nahda. Metro at 7:40 | 12:30 | reel 10 s | 366+81=447 | 269 / 77 | 5s / 2s (50%) | 1 / 0 / 1 / 2 | 1 | 365 views, 17.2% stayed, 2 likes | OK (1.0x) - good hold on IG, person + text frame 1 weak on YouTube |
+| Tue 22 Match starts. So does the boss's meeting | 12:30 | reel 13 s | 2,618+24=2,642 | 2,239 / 21 | 5s / 4s | 9 / 2 / 7 / 8 | 1 | 150 views | WIN (still growing) |
+| Tue 22 Things our Dubai flat is leaving behind | 5:30 | reel 13 s | 1,236+22=1,258 | 1,059 / 16 | 5s / 6s | 3 / 0 / 3 / 7 | 2 | 230 views | WIN |
+| Mon 21 Dubai-il ippo vere messil aano? | 8 PM | reel 14 s | 167,823+228=168,051 | 119,552 / 205 | 8s / 3s | 955 / 465 / 3,658 / 1,448 | 744 | 149 views | VIRAL, slowing (+9.1K in 24 h) |
+Account (Meta, 30 days to 22 Dec): IG views 193.0K, reach 121.7K, follows 703, profile visits 4.4K, link clicks 124. IG on 22 Dec alone: 123,207 views, reach 80,000,
+  458 follows, 86 link clicks, 2,660 profile visits. FB 30 days: views 2.8K, follows 5; FB daily 421 (21 Dec), 103 (22 Dec). 23 Dec account totals not visible yet.
+Stories: not read today.
+NORTH STAR: followers IG about 1.1K (Business Suite rounds it), FB 117 (same), YouTube 13 (same). YouTube 48-hour views 1,376.
+UAE share (YouTube): no country data on the 23 Dec Shorts yet ("Not enough data").
+Scheduled check: Thu 24 12:30 "450 + VAT?" reply reel, 5:30 Secret Santa, 8 PM Al Qusais Hindi - all scheduled as decided. Fri 25 has only 12:30 (biryani); 5:30 and 8 PM open.
+Baseline (median of reels 17-23 Dec, IG+FB): 427 (was 387). Viral line: 2x = 860+.
+- Working: dated Dubai flat jokes at 5:30 (3 wins in a row); dated Dubai office moments at 12:30 (match/boss 2,642); fridge/food in frame 1 holds best on YouTube (26.4%).
+- Not working: "Part 2" follow-up (254); Facebook (20-80 viewers per reel); comments are still near 0 outside the viral reel.
+- Research found: open on the result, put the hook as on-screen text, sends matter most for reaching strangers, reels often stall at 200-500 if the first test slice scrolls
+  (Nerdbot, 25 Nov 2026: https://nerdbot.com/2026/11/25/why-a-reel-stalls-at-a-few-hundred-views/ - the page also sells paid likes, ignore that part). Repeat one element of a
+  winner at a time, don't judge from fewer than 3 reels (Planoly, 20 Oct 2026: https://www.planoly.com/blog/why-one-reel-took-off-and-how-to-repeat-it). Out of industry: UAE
+  families stay home on NYE and cook their own food (Gulf News, 29 Dec 2025, link in Decisions).
+- Old prices: none of 199/359/459/340/440 seen in the titles/captions of 22-23 Dec posts or the scheduled list (FB drafts still hold two old-price drafts from 15 Dec and
+  27 Oct - not published, left alone). Nothing hidden today.
 
 ### 23 Dec 2026 (posts 21-22 Dec; numbers read 9:25-9:45 AM Dubai)
 Tue 22 had only 2 reels: the 8 PM Tamil reel was held (old end card), see STRICT RULES. Views IG+FB from the Business Suite Content table.
