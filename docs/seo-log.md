@@ -4480,3 +4480,29 @@ Ideas for the morning run:
 - Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-majan.html ✅ requested
 - Indexing area pages 2026-12-24: https://taybmeals.com/mess-in-umm-ramool.html ✅ requested
 - Indexing area pages: all 24 done (Liwan, Majan, Umm Ramool were 'URL is unknown to Google' — requested 24 Dec). Scheduled task disabled.
+
+## 2026-12-24 — GBP daily
+(Audit ~13:25 Dubai time. Google profile: look only, ON HOLD — no answer from the owner yet on lifting it; asked 22 Dec.)
+- **Status:** Verified ✅ (business.google.com/locations, "Dubai, Deira and 18 other areas"). Not suspended.
+- **Panel:** shows for "Tayb Meals" (google.com, logged in). Public check: incognito not available (only the normal window reachable); last public check 21 Dec = visible.
+- **KPIs (Jul–Dec 2026) vs 23 Dec:** views 27 (27) · interactions **5** (4) · Performance tab now matches the panel: 11 reviews, 4.5.
+- **Reviews: 11, rating 4.5** (23 Dec: 10, 4.5). Goal 30 next. Manager list now shows 10 (5 replied + 5 unreplied); all 5 unreplied have stars only, no text.
+  - NEW: **VMK SEYTHAN, 5★** (~18 h ago). No reply. Draft (NOT posted): "Thank you for the 5 stars! We are happy to serve you. – Team Tayb Meals"
+  - Now visible in the list (counted in the 10 yesterday): **M Shankarshree, 5★** — draft: "Thank you, Shankarshree, for the 5 stars! Enjoy your meals. – Team Tayb Meals" · **Laxman Shrestha, 4★** — draft: "Thank you, Laxman, for the 4 stars! If anything can be better, please tell us on WhatsApp at +971 58 287 1967. – Team Tayb Meals"
+  - Still unreplied from 23 Dec: Juraige Rahman 5★, Faizaan Sayed 5★ (drafts in the 23 Dec entry).
+  - Replied: Muaaz Shaikh, Thameena Shazaman, lion king, Sujithlal P R, Senthil kumar. Missing from the list: 1 of 11 (Farhan Khan, 19 Dec) — count only.
+- **Photos:** not counted (grid in a frame). No "Not approved" seen on the first screen.
+- **Edit profile (look only):** name Tayb Meals, category Meal Delivery, description unchanged (170/290/390 + VAT, Sunday add-on), phone 052 598 0829, hours to 9 PM, panel Menu = taybmeals.com. Social profiles: still empty.
+- **Issues (same as before):** WhatsApp chat link removed · NOT APPROVED: payments, "no-contact delivery" · paused Google Ad "Tayb - Near me" still shows "From AED 170 + VAT" and "register free" (registration paused) — fix before anyone resumes it · description still has the Sunday add-on + plan prices (owner price hold to at least 26 Dec — change nothing) · old WhatsApp catalog result (+971 50 948 7880, keto / 20 lunches) still on page 1 for "Tayb Meals".
+
+| Search (google.ae, Dubai International City) | Mode | Web position | Map top 3 (reviews) | Change vs last time |
+|---|---|---|---|---|
+| mess near me | pws=0 (logged in) | #2 home (Instagram "monthly mess" page #1 — it quotes Tayb prices) | Divine (155), Amma's Restaurant (1.4K), Deli Bite (217) | web −1 (#1 → #2); not in map |
+| tiffin service near me | pws=0 (logged in) | #4 home (tiffinservice.ae #1, tiffinservicedubai.com #2, Instagram tiffin_wala_dubai #3) | Deli Bite (217), Lajawab rasoi (167), Divine (155) | same; not in map |
+| mess food near me | pws=0 (logged in) | **#1 home** (Instagram #2, Mealswaala #3) | Food City Restaurant (176), Divine (155), Lajawab rasoi (167) | first log in this mode = baseline; not in map |
+
+  incognito not available, pws=0. Sponsored map: Mealato (2.3K) on all three. tiffin-service-dubai.html not seen on page 1. No CAPTCHA. GSC box on the results (last 7 days): "mess near me" 13 clicks / 174 impr / pos 3.8; "mess food near me" 7 / 102 / 4.1.
+- **Changed on the profile:** nothing (hold).
+- **Changed on the website:** mess-in-al-qusais.html: new FAQ "Is there a tiffin service near me in Al Qusais?" (visible + FAQPage JSON-LD; Al Qusais 1, 2, 3 + Industrial Area; lunch with the morning delivery before about 7:00 AM, dinner before about 7:30 PM as on the page; room/flat/office, Mon–Sat, Kerala/Tamil/North Indian with veg; link to tiffin-service-dubai.html). **No price, no rating** (owner price hold; rating badges hidden today). Title, H1, buttons, reviews not changed. Sitemap lastmod 2026-12-24. Checks: JSON-LD parses, details/div balanced, sitemap parses, no "free"/"try"/"restaurant"/AED in the diff.
+- **Request indexing:** https://taybmeals.com/mess-in-al-qusais.html
+- **Next run:** owner's answer on the hold; 5 unreplied reviews (owner can reply himself with the drafts). Website: next page is mess-in-deira.html (price-free; Deira test to 2 Jan — add only a FAQ, no link changes).
