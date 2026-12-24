@@ -251,8 +251,15 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     - REAL VOICES: he asked for "a real vocal conversation by the help of 11 Labs". Show him the lines first, then the finished sound. Buy no credits.
     - LOGO-SHAPED SPEECH BUBBLES: a test on the chatti choru reel only. Don't use them elsewhere until he has chosen.
     The Kannur reel and the bed space reels are being made in the social-media channel's price thread: don't make them twice.
-  - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-2 or chatti-choru-bubbles-2 (Mon 28 Dec 12:30 PM), north-indian-curry-2 (Tue 29 Dec 12:30 PM),
-    kerala-parotta-2 (Sat 2 Jan 8 PM); keep these suggested slots free. Files: social-media channel, reels-open-registration/ (the -1 files are older). The rice/fish/chammanthi
+  - NO "AI-made scene" BADGE (owner, 24 Dec 2026, 1:28 PM: "in the picture I saw that AI made scene badge is there. Remove it. I think we don't want that."). New reels, stories
+    and photos: no badge on screen and no "(AI-made scene)" line in the caption. This beats every older line in this file that asks for one.
+    - The AI label in each app's OWN settings stays ON for realistic AI scenes: Instagram "Add AI label", Facebook, YouTube altered content = Yes, TikTok "AI-generated content".
+      Instagram says beside its switch that the label is required for realistic photos and videos made with AI.
+    - Seen 24 Dec: Business Suite's Create reel page has NO AI label switch, so a reel scheduled there has no app label. instagram.com (Create > Schedule content) has one.
+    - Never call an AI picture or scene real, and never present AI people as customers.
+  - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-3 or chatti-choru-bubbles-3 (Mon 28 Dec 12:30 PM), north-indian-curry-3 (Tue 29 Dec 12:30 PM),
+    kerala-parotta-3 (Sat 2 Jan 8 PM); keep these suggested slots free. tamil-parotta-10 = version 9 without the badge, for Fri 25 Dec 8 PM: version 9 stays scheduled
+    until he says yes to the swap. Files: social-media channel, reels-open-registration/ (older numbers have the badge). The rice/fish/chammanthi
     picture in the black box is Kerala CHATTI CHORU (his words), never call it Tamil.
   - PICTURE POSTS on Instagram with the /join link: schedule on instagram.com (Create > Schedule content, AI label on). Business Suite blocks website links until 1 Jan. They show only in
     instagram.com/scheduled_content: Sat 26 Dec 12:30 PM and 5:30 PM, Tue 29 Dec 8 PM are taken.
@@ -823,7 +830,7 @@ Decisions from audit 24 Dec 2026 (apply to Fri 25 Dec posts and after, until rep
 FRI 25, 8 PM: still the owner's Tamil reel decision (price thread). If no OK, use a stand-alone Tamil "already in a mess?" reel with a Dubai area in frame 1 (not "Part 2").
 OUT-OF-INDUSTRY (31 Dec, 5:30, as planned): "New Year's Eve from our flat's balcony" - fireworks seen from home + flatmates with plates + "2027: dinner sorted".
    Research: many UAE families stay home on NYE and cook their own food (Gulf News, 29 Dec 2025: https://gulfnews.com/uae/people/22-years-at-dubai-beach-fireworks-and-family-reunions-uae-residents-reveal-unique-new-years-eve-plans-1.500393400).
-   AI-made scene labelled, no real building names or logos.
+   AI label on in the app's settings (no badge on screen), no real building names or logos.
 STILL VALID: Comment MENU on every reel; Registrations are open lines; /join on IG + YouTube; no taybmeals.com links on Facebook until 1 Jan; 3 TIMES PLAN end card
    both prices; dated Dubai moments at 12:30 and flat jokes at 5:30. Facebook still shows our reels to 20-80 people each - no fix found yet.
 OWNER, NOT STUDIO: pin the viral reel now (surge has settled); answer its real comments.
