@@ -289,7 +289,7 @@ document.addEventListener('click', function (e) {
 (function () {
   if (!window.TAYB_REG_CLOSED) return;
   var BTN = /^(register (free|now)( →| ->)?|register now for free|register free in .*)$/i;
-  var LINE = { "register now for free. one of our agents will connect with you on a call.": "Registrations open soon. Tap below and we will tell you first on WhatsApp when it opens." };
+  var LINE = { "register now for free. one of our agents will connect with you on a call.": "Registrations open soon. Tap below and we will tell you first on WhatsApp when it opens.", "no fee to register. one of our agents will call you back.": "We will tell you first on WhatsApp when registration opens." };
   function run() {
     var els = document.querySelectorAll("a, button, p, span, div");
     for (var i = 0; i < els.length; i++) {
