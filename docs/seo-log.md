@@ -4454,6 +4454,8 @@ Ideas for the morning run:
 
 ## 2026-12-24 - X + Threads
 - Check: both logged in, no warnings. X: 19, 20, 21, 23 Dec posts live (23 Dec post 3 views; profile Posts tab shows 19-21 only, the 23 Dec post opens fine by link), 0 replies, 0 followers, 5 following; notifications: only the old 22 Dec Community Note item. Threads: 2 followers, 30-day insights 199 views, 122 viewers, 8 interactions, net +1. No new comments on our posts (Activity shows itsbyrenee replies on a Pad Thai thread, not our post, not made by this task - left alone). New follows: 0.
-- Drafts sent to the owner (SendUserMessage + push). Status: NOT APPROVED (waiting for his OK). No price used (22 Dec NEW PRICE rule). DSF dates checked: 4 Dec 2026 - 17 Jan 2027 (What's On, 15 Oct 2026: https://whatson.ae/2026/10/dubai-shopping-festival-announces-2026-2027-dates/).
+- Drafts sent to the owner (SendUserMessage + push). Owner OK in chat ("Ok"): both POSTED about 11:43 AM, exact text, text only, opened and confirmed live.
+  - X link: https://x.com/Taybmeals/status/2136004727494394133 (first press of Post did not send; pressed again, one copy only)
+  - Threads link: https://www.threads.com/@taybmeals/post/DhUsdo0FtmO No price used (22 Dec NEW PRICE rule). DSF dates checked: 4 Dec 2026 - 17 Jan 2027 (What's On, 15 Oct 2026: https://whatson.ae/2026/10/dubai-shopping-festival-announces-2026-2027-dates/).
   - X: "DSF is on in Dubai. / Me: "Just going to look." / Me, 3 bags later: "Rice and dal till salary day." 😅 / #DSF #Dubai"
   - Threads: "Family video call from Dubai: / 1 phone, 8 faces, everyone talking at once. 😄 / And Amma still says, "You look thin." / What's the first thing your mum says on the call?"
