@@ -173,7 +173,17 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
 
 ### All other social rules
 (Prices, 15 days, area and menu wording: the NEW PRICE rule of 22 Dec just below wins over everything else.)
-- **REGISTRATIONS ARE OPEN - POSTS TOO (owner, 22 Dec 2026, evening: he opened the form and clients are registering). For every new reel, end
+- **REGISTRATION OPENS SOON - POSTS TOO (owner, 24 Dec 2026, 7:42 PM: "immediately close the registration page and tell the old thing and collect the wait list what we did
+  previously. Tell the registration will open soon."). For every NEW reel, end card, picture, story, caption, pinned comment, YouTube text and X/Threads post. It beats the
+  "REGISTRATIONS ARE OPEN" block just below, and every "register free" line in this file and in any task prompt, until he says it is open again.**
+  - Instagram / YouTube: "Registration opens soon ✅ Join the wait list: https://taybmeals.com/join". Facebook until 1 Jan: "Registration opens soon ✅ WhatsApp us to join the wait
+    list: https://wa.me/971582871967". Story link button: "Menu + wait list".
+  - Never "register free", "registrations are open", an opening date, a start date, "from 1 January" or "finish your month, then join us".
+  - NO PRICES in new posts for now: he is agreeing new prices with the kitchen (his message in the main chat, 24 Dec, 7:45 PM) and will give the exact ones. Until then no 450/250 or 350/200 on
+    screen or in captions. "Comment MENU" stays. (Replies in comments and DMs: REPLIES ONLY at the top.)
+  - End card = endcard-opens-soon.png in the social-media channel's files, folder reels-opens-soon. Ready copies of Fri 25 to Tue 29 Dec posts and the 5 waiting reels are in the same
+    folder, WAITING FOR HIS OK: don't upload, swap or remake them.
+- **(OLD since 24 Dec 7:42 PM, use again only when he reopens) REGISTRATIONS ARE OPEN - POSTS TOO (owner, 22 Dec 2026, evening: he opened the form and clients are registering). For every new reel, end
   card, image, story, caption, pinned comment, YouTube text and X/Threads post. It beats every "registration paused" / "opens soon" line in
   this file and in any task prompt.**
   - Never write or say: "opens soon", "registration paused", "we'll tell you first", "we'll message you first", "so you don't miss us next month".
@@ -261,8 +271,8 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     - Seen 24 Dec: Business Suite has NO AI label switch, not in Create reel (all steps, Facebook too) and not in Edit scheduled post, so a reel scheduled there has no app
       label. instagram.com (Create > Schedule content) has one. Its edit window always shows the switch OFF, even after it was saved ON: switch it on again before every Save there.
     - Never call an AI picture or scene real, and never present AI people as customers.
-  - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-bubbles-6 (Mon 28 Dec 12:30 PM), north-indian-curry-6 (Tue 29 Dec 12:30 PM),
-    kerala-parotta-6 (Sat 2 Jan 8 PM); only the -6 files are cut to the beat, never use -1 to -5; kannur-fish-fry-7 and bedspace-who-is-eating-4 wait for his OK to replace the scheduled ones; keep these suggested slots free. kannur-fish-fry-5.mp4 (first spoken
+  - WAITING FOR HIS OK (24 Dec), don't upload or remake: chatti-choru-bubbles-7 (Mon 28 Dec 12:30 PM), north-indian-curry-7 (Tue 29 Dec 12:30 PM),
+    kerala-parotta-7 (Sat 2 Jan 8 PM), all in folder reels-opens-soon; never use -1 to -6 (they say registration is open); kannur-fish-fry-8 and bedspace-who-is-eating-5 wait for his OK to replace the scheduled ones; keep these suggested slots free. kannur-fish-fry-5.mp4 (first spoken
     reel, Kannur slang) is APPROVED and SCHEDULED: Sun 27 Dec 2026, 8 PM, Instagram (own site, AI label on) + YouTube (-Qw6YV6gVoc),
     not Facebook. SLOT TAKEN: put no other reel at Sun 27 Dec 8 PM on Instagram or YouTube.
     bedspace-who-is-eating-1.mp4 (Tamil + Malayalam + Hindi, 3 men, one box of parotta and chicken curry) is APPROVED and SCHEDULED: Wed 30 Dec 2026, 8 PM, Instagram (own site, AI label on) + YouTube (FZIVShLXiIk), not Facebook: that slot is TAKEN, don't make or post it again. Files: social-media channel, reels-open-registration/ (older numbers have the badge). The rice/fish/chammanthi
