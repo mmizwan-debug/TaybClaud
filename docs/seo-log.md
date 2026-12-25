@@ -4661,3 +4661,13 @@ Ideas for the morning run:
 - Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
 - Never restore old wording, never hide, archive or delete a page or post because it shows 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
 - What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.
+
+## 2026-12-25 - Threads light activity
+- Likes: 6 (glydelc___ Merry Christmas UAE, ruby__woo0 desert sunset, izzzi.life_mint ideal Dubai day, explore.with.sehar moving to Dubai advice, tojinomoto Dubai Creek photo, like.bricks birthday surprise)
+- Comments (2):
+  1. https://www.threads.com/@izzzi.life_mint/post/DhX-rlPANuo - "Karak, skyline, traffic, laughs, repeat"
+  2. https://www.threads.com/@tojinomoto/post/DhYFeKLin8H - "Old Dubai at dusk hits different, the abra ride is underrated"
+- Activity: nothing new to reply to (earlier replies from emil23x and itsbyrenee were already answered).
+- Follows: 0
+- Followers: 2
+- Warnings: none
