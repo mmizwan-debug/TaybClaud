@@ -4638,5 +4638,5 @@ Left for tomorrow: staff-meals-bulk-mess-dubai (re-request after the price chang
 
 Ideas for the morning run:
 1. Price scan rule in the task prompt still treats 359 / 459 as old prices — they are now the owner's live prices; only flag 170/290/390 + VAT, 199/340/440, 250/350/450, 200/300/350.
-2. Sync both CSV product feeds (chatgpt-products.csv etc.) with 249/359/459 if the owner's session did not.
+2. chatgpt-products.csv is still on the old December plans (AED 450 30-day 3 times, 15-day plans, 125–350) — rebuild it with 249/359/459 monthly + Sunday 30/50 (not done tonight: owner was editing live).
 3. Ask Google AI Overview / ChatGPT again in 2–3 days to see if 249/359/459 show up.
