@@ -1162,6 +1162,16 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 25 Dec 2026 STUDIO (run started late, 5:45 PM; building Sat 26, waiting for the owner's OK): HELD because of prices + "Registrations are open" + "(AI-made scene)":
+  Sat 26 8 PM poratha reel FB + IG -> Business Suite Drafts, YouTube "Poratha and chicken curry" -> Private; IG 5:30 chatti choru picture (instagram.com) -> moved to
+  Sat 2 Jan 2027, 5:30 PM (instagram.com edit allows only ~7 days ahead; caption had prices, dish includes fish fry). IG 12:30 North Indian chicken curry picture = OK, left.
+  STILL SCHEDULED WITH OLD LINES: Sun 27 12:30 "30 days, 30 different menus" and Mon 28 8 PM roti + egg curry (FB + IG + YouTube) - next run holds them unless the owner says no.
+  New (no prices, opens-soon end card): Tayb-W9-Sat-lunch-1.mp4 (12:30, FB + YouTube only, JLT "best lunch day", pic 1221 (6) + clips 1221_1, _3), -eve-1.mp4 (5:30, DSF
+  12-hour sale 26 Dec - Gulf Business 23 Dec 2026, Deira flat, NEW seedream_1225_deira_flat.png = 3 clearly different men), -night-1.mp4 (8 PM, Hindi, Al Quoz site crew,
+  pic 1221 (4)) + -lunch/-eve/-night-story.jpg (WhatsApp link sticker space) + captions-1. All 14.3 s, chat bubbles, no voice. Music: Snack-Time-Groove, Premium-Plate, Snack-Table.
+  NOT USED: pic 1221 (5) bed space - the 3 men look alike and have small shirt logos. Used 25 Dec: 1221 (6), (4), clips 1221_1, 1221_3, seedream_1225_deira_flat.
+  TOOLS: ElevenLabs fallback_download_url (storage.googleapis.com) downloads fine from the shell. Business Suite "Manage post" submenu opens with ArrowRight; Move to Drafts
+  shows as "Failed to publish" in Scheduled until reload, then sits in Drafts. Builder: scratchpad mk.py/build.py (frames in Pillow -> ffmpeg, end card in make_endcard()).
 - 24 Dec 2026 STUDIO (building Fri 25, waiting for the owner's OK): Fri 12:30 biryani reel was already scheduled (FB + IG + YouTube, 450/250 caption, checked).
   New: Tayb-W9-Fri-eve-1.mp4 (5:30, English, "25 December, Deira flat: fridge check", 14.7 s) + Tayb-W9-Fri-night-1.mp4 (8 PM, Tamil, "Karama, Dubai. Ippo vera
   mess-la irukeengala?" + calendar, 17.5 s) + -lunch/-eve/-night-story.jpg + captions-1 in Downloads. End card = last 3.57 s (from 14.1 s) of Tayb-W9-Thu-lunch-1.mp4
