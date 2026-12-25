@@ -106,7 +106,7 @@
     var p = pushState(), rows = '';
     if (!saved()) rows += '<button data-do="install">' + icon('home') + '<span><b>Save to home screen</b><small>Open your order with one tap</small></span><span class="go">Save</span></button>';
     if (p !== 'on' && p !== 'none') rows += '<button data-do="push">' + icon('bell') + '<span><b>Turn on notifications</b><small>Know when your order moves forward</small></span><span class="go">Turn on</span></button>';
-    return rows ? '<section class="setup"><h2>Never miss an update</h2>' + rows + '</section>' : '';
+    return rows ? '<section class="setup"><h2>Get updates on this phone</h2>' + rows + '</section>' : '';
   }
   function sheet(html) { closeSheet(); var d = document.createElement('div'); d.className = 'sheet'; d.id = 'sheet'; d.innerHTML = '<div role="dialog" aria-modal="true" aria-label="Help">' + html + '</div>'; document.body.appendChild(d); d.addEventListener('click', function (e) { if (e.target === d) closeSheet(); }); var b = d.querySelector('button'); if (b) b.focus(); }
   function closeSheet() { var d = document.getElementById('sheet'); if (d) d.remove(); }
@@ -174,7 +174,7 @@
     },
     menu: function () {
       return '<h1 class="page-h">Menu</h1>' + (S.me.menu && S.me.menu.ready && /^https:\/\/taybmeals\.com\//.test(S.me.menu.url) ? '<p class="sub">See what we cook this month.</p><br><a class="btn" href="' + esc(S.me.menu.url) + '">Open the menu</a>'
-        : '<section class="soon"><img src="/images/meal-spread-white.jpg" alt="Rice, curries and breads served on a table"><div><h2 style="font-size:21px">The new menu is coming soon</h2><p class="sub">It will show here' + (pushState() === 'on' ? ', and we’ll send you a notification.' : '. Turn on notifications and we’ll tell you when it’s ready.') + '</p></div></section>' + (pushState() === 'on' || pushState() === 'none' ? '' : '<br><button class="btn line" data-do="push">Turn on notifications</button>'));
+        : '<section class="soon"><img src="/images/real-meals/m10.webp" alt="Rice and chicken packed in meal boxes"><div><h2 style="font-size:21px">The new menu is coming soon</h2><p class="sub">It will show here' + (pushState() === 'on' ? ', and we’ll send you a notification.' : '. Turn on notifications and we’ll tell you when it’s ready.') + '</p></div></section>' + (pushState() === 'on' || pushState() === 'none' ? '' : '<br><button class="btn line" data-do="push">Turn on notifications</button>'));
     },
     you: function () {
       var p = pushState(), o = order();
