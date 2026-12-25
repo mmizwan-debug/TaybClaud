@@ -1172,6 +1172,15 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   NOT USED: pic 1221 (5) bed space - the 3 men look alike and have small shirt logos. Used 25 Dec: 1221 (6), (4), clips 1221_1, 1221_3, seedream_1225_deira_flat.
   TOOLS: ElevenLabs fallback_download_url (storage.googleapis.com) downloads fine from the shell. Business Suite "Manage post" submenu opens with ArrowRight; Move to Drafts
   shows as "Failed to publish" in Scheduled until reload, then sits in Drafts. Builder: scratchpad mk.py/build.py (frames in Pillow -> ffmpeg, end card in make_endcard()).
+- 25 Dec 2026 SCHEDULED (owner OK ~7 PM: "all creatives are okay ... remove JLT and give Barsha"): 12:30 = Tayb-W9-Sat-lunch-2.mp4 (Al Barsha) FB (Business Suite) + YouTube
+  VousiRkXcSk; 5:30 = eve-1 FB + IG (instagram.com, AI label on, location Deira) + YouTube bU4lKEVncBY; 8 PM = night-1 FB + YouTube uwyDsDR21sE (Hindi, location Dubai).
+  Stories FB + IG 12:30 / 5:30 / 8 PM (lunch-story-2, eve-story, night-story): FB "Add link" + IG link sticker "WhatsApp us" = wa.me/971582871967, sticker in the bottom space.
+  All checked in Content > Scheduled and Stories > Scheduled. IG chatti choru picture is now really on Sat 2 Jan 5:30 PM (first move had not saved - always reopen and check).
+  OPEN: Instagram 8 PM - a poratha reel ("Registration opens soon" caption, 12 s, scheduled on instagram.com from another chat) already sits at Sat 26 8 PM; asked the
+  owner: Al Quoz at 8 PM (poratha to Sun 3 Jan 8 PM) or keep poratha (Al Quoz on IG at 9 PM). Al Quoz is NOT on Instagram yet.
+  TOOLS: Business Suite reel composer: "Post to" menu - untick taybmeals for FB-only. Story link sticker: JS pointer+mouse events on document.elementFromPoint(1120,425),
+  document and window, drag to y=672 (below the visible preview) lands it in the bottom empty space. YouTube Studio: setBox() with execCommand insertText on
+  #title-textarea/#description-textarea #textbox, radios by name VIDEO_MADE_FOR_KIDS_NOT_MFK / VIDEO_HAS_ALTERED_CONTENT_YES, language via tp-yt-paper-item text.
 - 24 Dec 2026 STUDIO (building Fri 25, waiting for the owner's OK): Fri 12:30 biryani reel was already scheduled (FB + IG + YouTube, 450/250 caption, checked).
   New: Tayb-W9-Fri-eve-1.mp4 (5:30, English, "25 December, Deira flat: fridge check", 14.7 s) + Tayb-W9-Fri-night-1.mp4 (8 PM, Tamil, "Karama, Dubai. Ippo vera
   mess-la irukeengala?" + calendar, 17.5 s) + -lunch/-eve/-night-story.jpg + captions-1 in Downloads. End card = last 3.57 s (from 14.1 s) of Tayb-W9-Thu-lunch-1.mp4
