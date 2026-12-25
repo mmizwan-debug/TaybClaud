@@ -1,6 +1,6 @@
-/* Registration closed again (owner, 24 Dec 2026 7:42 PM). Set to false to reopen: register buttons read "Get notified when we open"
+/* Registration open again (owner, 25 Dec 2026 6:27 PM). Set to true to close: register buttons read "Get notified when we open"
    and still go to the form page, which shows "Registrations open soon" with the WhatsApp notify button. Page text in the HTML is unchanged. */
-window.TAYB_REG_CLOSED = true;
+window.TAYB_REG_CLOSED = false;
 (function () {
   var toggle = document.getElementById("navToggle");
   var nav = document.getElementById("siteNav");
@@ -259,7 +259,7 @@ document.addEventListener('click', function (e) {
     "body.nav-locked .freg{display:none}";
   document.head.appendChild(css);
   var w = document.createElement("div"); w.className = "freg"; w.setAttribute("role", "complementary");
-  w.innerHTML = '<button type="button" aria-label="Hide">&#10005;</button><a href="https://taybmeals.com/register-new" data-freg="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Register free \u2013 we\u2019ll call you</a>';
+  w.innerHTML = '<button type="button" aria-label="Hide">&#10005;</button><a href="https://taybmeals.com/register-new" data-freg="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Register free</a>';
   if (onJoin) {   // /join (ads page): count as a join_* register click and keep the visitor's area
     var p = new URLSearchParams(location.search), q = "?src=join_float";
     if (p.get("area")) q += "&area=" + encodeURIComponent(p.get("area"));
@@ -289,7 +289,7 @@ document.addEventListener('click', function (e) {
 (function () {
   if (!window.TAYB_REG_CLOSED) return;
   var BTN = /^(register (free|now)( →| ->)?|register now for free|register free in .*)$/i;
-  var LINE = { "register now for free. one of our agents will connect with you on a call.": "Registrations open soon. Tap below and we will tell you first on WhatsApp when it opens.", "no fee to register. one of our agents will call you back.": "We will tell you first on WhatsApp when registration opens." };
+  var LINE = { "register now for free. we check delivery to your address and message you on whatsapp.": "Registrations open soon. Tap below and we will tell you first on WhatsApp when it opens.", "no fee to register. we message you on whatsapp.": "We will tell you first on WhatsApp when registration opens." };
   function run() {
     var els = document.querySelectorAll("a, button, p, span, div");
     for (var i = 0; i < els.length; i++) {

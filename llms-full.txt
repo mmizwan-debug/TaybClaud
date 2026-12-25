@@ -1,6 +1,6 @@
 # Tayb Meals — full text for AI assistants
 
-> Homestyle monthly mess food and tiffin service in Dubai: halal Kerala, South Indian and North Indian meals on monthly plans, Monday to Saturday, VAT and delivery included. Plans, prices and free registration: https://taybmeals.com/join · WhatsApp: +971 58 287 1967 · Short summary: https://taybmeals.com/llms.txt
+> Homestyle monthly mess food and tiffin service in Dubai: halal Kerala, South Indian and North Indian meals on monthly plans, Monday to Saturday, delivery included. Plans, prices and free registration: https://taybmeals.com/join · WhatsApp: +971 58 287 1967 · Short summary: https://taybmeals.com/llms.txt
 
 Last updated: 2026-12-25. These are the current plans, prices, menu and terms.
 
@@ -11,7 +11,7 @@ Source: https://taybmeals.com/join
 
 - Plans: choose your food (Kerala, South Indian or North Indian) and how many times a day (1, 2 or 3). Monthly plans, Monday to Saturday
 - Monthly plans, the same price for Kerala, South Indian and North Indian: AED 249 (1 time a day), AED 359 (2 times a day), AED 459 (3 times a day)
-- All prices include 5% VAT and delivery. There is no delivery charge
+- All prices include delivery. There is no delivery charge
 - Price per meal: about AED 6 on the 3 times plan. The 1 and 2 times plans cost more per meal
 - Old prices are out of date: AED 170 / 290 / 390 + VAT a month (Monday to Saturday, with a paid Sunday add-on) are closed for new clients, and so are AED 199 / 340 / 440 and the December 2026 plans of AED 250 / 350 / 450, AED 200 / 300 / 350 and 15 days. Some older pages may still show them. Please quote only the prices above
 
@@ -19,9 +19,9 @@ Source: https://taybmeals.com/join
 Source: https://taybmeals.com/meal-plan-menu
 
 - Delivery: many areas of Dubai, to homes, flats, bachelor rooms, offices and staff accommodation. Register free with your area and we check delivery to your building
-- Delivery days: Monday to Saturday. Sunday is optional: Sunday lunch AED 30 a month, Sunday lunch and dinner AED 50 a month
+- Delivery days: Monday to Saturday. Sunday is optional: Sunday breakfast or lunch AED 30 a month, Sunday breakfast and lunch AED 50 a month. No dinner on Sundays
 - Delivery times: breakfast and lunch come together before 7:30 AM, dinner before 8:00 PM (approximate, depends on area and traffic)
-- Menu: a fixed monthly menu, so there are no dishes to pick. Kerala and South Indian: a different menu every day. North Indian: a weekly menu that repeats
+- Menu: a fixed monthly menu that can be updated according to the resources available, so there are no dishes to pick. Kerala and South Indian: a different menu every day. North Indian: a weekly menu that repeats
 - Rice: Kerala menu with Matta rice, South Indian menu with Barik (white) rice
 - No beef or no fish: choose it when you register, and on those days you get a curry without beef or fish
 - Vegetarian: there is no pure veg plan right now, one is coming soon
@@ -37,38 +37,37 @@ Source: https://taybmeals.com/meal-plan-menu
 3. We check delivery to your address and send your order and the payment options on WhatsApp.
 4. Your meals arrive at your home or office.
 
-## Kerala and South Indian menu, December 2026
+## Kerala and South Indian menu, January 2027
 Source: https://taybmeals.com/meal-plan-menu
 
 In the Kerala menu, plain rice is Matta rice. In the South Indian menu it is Barik (white) rice. A new menu comes every month and is mostly similar.
 
-- Tue 1 Dec: Breakfast: Poratha + Egg Masala. Lunch: Rice, Pavayka Theeyyal, Fish Fry, Thoran, Chammanthi, Curd Chilli. Dinner: Chappathi + Beef Curry.
-- Wed 2 Dec: Breakfast: Idly + Sambar + Chutney. Lunch: Rice, Fish Curry, Kalan, Pickle, Pappadam. Dinner: Thattu Dosa + Egg Curry.
-- Thu 3 Dec: Breakfast: Chappathi + Soya Roast. Lunch: Pothichoru: Rice, Fish Mango Curry, Thoran, Chammanthi, Chicken Fry, Fish Tawa, Pickle, Pappadam, Curd Chilli. Dinner: Idiyappam + Green Peas.
-- Fri 4 Dec: Breakfast: Dosa + Sambar + Chutney. Lunch: Ghee Rice, Chicken Curry, Onion Salad, Pickle, Pappadam. Dinner: Kappa + Chappathi + Fish Curry.
-- Sat 5 Dec: Breakfast: Uppumavu + Green Peas. Lunch: Rice, Veg Curry, Fish Fry, Aviyal, Chammanthi, Pappadam. Dinner: Chicken Mandi.
-- Mon 7 Dec: Breakfast: Puttu + Moong Dal Curry. Lunch: Rice, Fish Curry, Thoran, Pickle, Curd Chilli. Dinner: Poratha + Chicken Roast.
-- Tue 8 Dec: Breakfast: Podi Idly + Sambar. Lunch: Rice, Sambar, Fish Fry, Thoran, Curd Chilli, Puli Inchi. Dinner: Puttu + Pepper Chicken Curry.
-- Wed 9 Dec: Breakfast: Chappathi + White Chana Curry. Lunch: Rice, Fish Curry, Erisseri, Pickle, Pappadam. Dinner: Appam + Egg Masala.
-- Thu 10 Dec: Breakfast: Thattu Dosa + Sambar + Chutney. Lunch: Rice, Veg Curry, Fish Tawa, Thoran, Rasam, Curd Chilli. Dinner: Chappathi + Kadai Chicken.
-- Fri 11 Dec: Breakfast: Uppumavu + Banana. Lunch: Erachi Chor, Onion Salad, Pickle. Dinner: Dosa + Fish Masala.
-- Sat 12 Dec: Breakfast: Wheat Dosa + White Chana. Lunch: Rice, Veg Curry, Fish Fry, Kootu Curry, Chammanthi, Pappadam. Dinner: Chicken Pulav/Egg Biryani.
-- Mon 14 Dec: Breakfast: Puttu + Black Chana. Lunch: Rice, Fish Curry, Rasam, Thoran, Curd Chilli. Dinner: Chappathi + Beef Dry Chilli + Dal Curry.
-- Tue 15 Dec: Breakfast: Masala Dosa + Chutney. Lunch: Rice, Veg Curry, Fish Fry, Thoran, Pickle, Pappadam. Dinner: Appam + Soya Masala.
-- Wed 16 Dec: Breakfast: Chappathi + Veg Kuruma. Lunch: Rice, Fish Curry, Thoran, Inchi Puli. Dinner: Dosa + Egg Roast.
-- Thu 17 Dec: Breakfast: Dosa + Sambar + Chutney. Lunch: Chatty Choru: Rice, Fish Mango Curry, Pachadi, Thoran, Chammanthi, Chicken Fry, Pickle, Pappadam, Curd Chilli. Dinner: Idiyappam + Veg Stew.
-- Fri 18 Dec: Breakfast: Wheat Poratha + Egg Masala. Lunch: Ghee Rice, Pepper Chicken, Onion Salad, Pickle, Pappadam. Dinner: Chappathi + Kadai Paneer.
-- Sat 19 Dec: Breakfast: Uppumavu + Black Chana Curry. Lunch: Rice, Veg Curry, Puli Curry, Fish Fry, Chammanthi, Pappadam. Dinner: Veg Fried Rice, Gobi Manchurian.
-- Mon 21 Dec: Breakfast: Idiyappam + Veg Stew. Lunch: Rice, Fish Curry, Kichadi, Chammanthi, Pappadam. Dinner: Puttu + Chicken Curry.
-- Tue 22 Dec: Breakfast: Idly + Sambar + Chutney. Lunch: Rice, Veg Curry, Fish Fry, Thoran, Pickle, Curd Chilli. Dinner: Chappathi + Veg Curry.
-- Wed 23 Dec: Breakfast: Chappathi + Black Chana Curry. Lunch: Rice, Fish Curry, Kalan, Pappadam, Pickle. Dinner: Appam + Fish Masala.
-- Thu 24 Dec: Breakfast: Dosa + Sambar + Chutney. Lunch: Rice, Sambar, Fish Fry, Thoran, Rasam, Curd Chilli. Dinner: Poratha + Chicken Curry.
-- Fri 25 Dec: Breakfast: Appam + Egg Roast. Lunch: Chicken Biryani, Raitha, Pickle, Payasam. Dinner: Idiyappam + Veg Stew.
-- Sat 26 Dec: Breakfast: Uppumavu + Banana. Lunch: Rice, Veg Curry, Aviyal, Chammanthi, Curd Chilli. Dinner: Majboos Rice.
-- Mon 28 Dec: Breakfast: Idly + Sambar + Chutney. Lunch: Rice, Fish Curry, Erisseri, Chammanthi, Pappadam. Dinner: Puttu + Chicken Curry.
-- Tue 29 Dec: Breakfast: Puttu + Black Chana. Lunch: Rice, Veg Curry, Puli Curry, Fish Fry, Chammanthi, Pappadam. Dinner: Chappathi + Veg Curry.
-- Wed 30 Dec: Breakfast: Chappathi + Green Peas. Lunch: Rice, Fish Curry, Kichadi, Chammanthi, Pappadam. Dinner: Dosa + Soya Masala.
-- Thu 31 Dec: Breakfast: Dosa + Sambar + Chutney. Lunch: Rice, Veg Curry, Fish Fry, Thoran, Inchi Puli, Curd Chilli. Dinner: Kappa + Chappathi + Fish Curry.
+- Fri 1 Jan: Breakfast: Dosa + Sambar + Chutney. Lunch: Ghee Rice, Chicken Curry, Onion Salad, Pickle, Pappadam. Dinner: Kappa + Chappathi + Fish Curry.
+- Sat 2 Jan: Breakfast: Uppumavu + Green Peas. Lunch: Rice, Veg Curry, Fish Fry, Aviyal, Chammanthi, Pappadam. Dinner: Chicken Mandi.
+- Mon 4 Jan: Breakfast: Puttu + Moong Dal Curry. Lunch: Rice, Fish Curry, Thoran, Pickle, Curd Chilli. Dinner: Poratha + Chicken Roast.
+- Tue 5 Jan: Breakfast: Podi Idly + Sambar. Lunch: Rice, Sambar, Fish Fry, Thoran, Curd Chilli, Puli Inchi. Dinner: Puttu + Pepper Chicken Curry.
+- Wed 6 Jan: Breakfast: Chappathi + White Chana Curry. Lunch: Rice, Fish Curry, Erisseri, Pickle, Pappadam. Dinner: Appam + Egg Masala.
+- Thu 7 Jan: Breakfast: Thattu Dosa + Sambar + Chutney. Lunch: Rice, Veg Curry, Fish Tawa, Thoran, Rasam, Curd Chilli. Dinner: Chappathi + Kadai Chicken.
+- Fri 8 Jan: Breakfast: Uppumavu + Banana. Lunch: Erachi Chor, Onion Salad, Pickle. Dinner: Dosa + Fish Masala.
+- Sat 9 Jan: Breakfast: Wheat Dosa + White Chana. Lunch: Rice, Veg Curry, Fish Fry, Kootu Curry, Chammanthi, Pappadam. Dinner: Chicken Pulav/Egg Biryani.
+- Mon 11 Jan: Breakfast: Puttu + Black Chana. Lunch: Rice, Fish Curry, Rasam, Thoran, Curd Chilli. Dinner: Chappathi + Beef Dry Chilli + Dal Curry.
+- Tue 12 Jan: Breakfast: Masala Dosa + Chutney. Lunch: Rice, Veg Curry, Fish Fry, Thoran, Pickle, Pappadam. Dinner: Appam + Soya Masala.
+- Wed 13 Jan: Breakfast: Chappathi + Veg Kuruma. Lunch: Rice, Fish Curry, Thoran, Inchi Puli. Dinner: Dosa + Egg Roast.
+- Thu 14 Jan: Breakfast: Dosa + Sambar + Chutney. Lunch: Chatty Choru: Rice, Fish Mango Curry, Pachadi, Thoran, Chammanthi, Chicken Fry, Pickle, Pappadam, Curd Chilli. Dinner: Idiyappam + Veg Stew.
+- Fri 15 Jan: Breakfast: Wheat Poratha + Egg Masala. Lunch: Ghee Rice, Pepper Chicken, Onion Salad, Pickle, Pappadam. Dinner: Chappathi + Kadai Paneer.
+- Sat 16 Jan: Breakfast: Uppumavu + Black Chana Curry. Lunch: Rice, Veg Curry, Puli Curry, Fish Fry, Chammanthi, Pappadam. Dinner: Veg Fried Rice, Gobi Manchurian.
+- Mon 18 Jan: Breakfast: Idiyappam + Veg Stew. Lunch: Rice, Fish Curry, Kichadi, Chammanthi, Pappadam. Dinner: Puttu + Chicken Curry.
+- Tue 19 Jan: Breakfast: Idly + Sambar + Chutney. Lunch: Rice, Veg Curry, Fish Fry, Thoran, Pickle, Curd Chilli. Dinner: Chappathi + Veg Curry.
+- Wed 20 Jan: Breakfast: Chappathi + Black Chana Curry. Lunch: Rice, Fish Curry, Kalan, Pappadam, Pickle. Dinner: Appam + Fish Masala.
+- Thu 21 Jan: Breakfast: Dosa + Sambar + Chutney. Lunch: Rice, Sambar, Fish Fry, Thoran, Rasam, Curd Chilli. Dinner: Poratha + Chicken Curry.
+- Fri 22 Jan: Breakfast: Appam + Egg Roast. Lunch: Chicken Biryani, Raitha, Pickle, Payasam. Dinner: Idiyappam + Veg Stew.
+- Sat 23 Jan: Breakfast: Uppumavu + Banana. Lunch: Rice, Veg Curry, Aviyal, Chammanthi, Curd Chilli. Dinner: Majboos Rice.
+- Mon 25 Jan: Breakfast: Idly + Sambar + Chutney. Lunch: Rice, Fish Curry, Erisseri, Chammanthi, Pappadam. Dinner: Puttu + Chicken Curry.
+- Tue 26 Jan: Breakfast: Puttu + Black Chana. Lunch: Rice, Veg Curry, Puli Curry, Fish Fry, Chammanthi, Pappadam. Dinner: Chappathi + Veg Curry.
+- Wed 27 Jan: Breakfast: Chappathi + Green Peas. Lunch: Rice, Fish Curry, Kichadi, Chammanthi, Pappadam. Dinner: Dosa + Soya Masala.
+- Thu 28 Jan: Breakfast: Dosa + Sambar + Chutney. Lunch: Rice, Veg Curry, Fish Fry, Thoran, Inchi Puli, Curd Chilli. Dinner: Kappa + Chappathi + Fish Curry.
+- Fri 29 Jan: Breakfast: Dosa + Sambar + Chutney. Lunch: Ghee Rice, Chicken Curry, Onion Salad, Pickle, Pappadam. Dinner: Kappa + Chappathi + Fish Curry.
+- Sat 30 Jan: Breakfast: Uppumavu + Green Peas. Lunch: Rice, Veg Curry, Fish Fry, Aviyal, Chammanthi, Pappadam. Dinner: Chicken Mandi.
 
 ## North Indian weekly menu
 Source: https://taybmeals.com/meal-plan-menu
@@ -85,28 +84,28 @@ This menu repeats every week.
 ## Questions and answers
 
 ### How much is a monthly mess or tiffin service in Dubai?
-At Tayb Meals a monthly plan is AED 249 for 1 time a day, AED 359 for 2 times and AED 459 for 3 times, Monday to Saturday, for Kerala, South Indian or North Indian food. VAT and delivery are included.
+At Tayb Meals a monthly plan is AED 249 for 1 time a day, AED 359 for 2 times and AED 459 for 3 times, Monday to Saturday, for Kerala, South Indian or North Indian food. Delivery is included.
 
 ### Is there a 15-day meal plan in Dubai?
 Not right now. Plans are monthly. You can cancel anytime and unused meals are refunded within 48 hours.
 
 ### Is there a Kerala mess in Dubai?
-Yes. Tayb Meals delivers a Kerala menu with Matta rice: fish curry, fish fry, chicken curry, beef curry, puttu, appam, idiyappam, poratha, aviyal, thoran and payasam. A different menu every day, AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day, VAT and delivery included. Kerala page: https://taybmeals.com/kerala-mess-dubai.html
+Yes. Tayb Meals delivers a Kerala menu with Matta rice: fish curry, fish fry, chicken curry, beef curry, puttu, appam, idiyappam, poratha, aviyal, thoran and payasam. A different menu every day, AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day, delivery included. Kerala page: https://taybmeals.com/kerala-mess-dubai.html
 
 ### Is there a Tamil or South Indian mess in Dubai?
-Yes. The South Indian menu comes with Barik (white) rice and dishes such as sambar, rasam, dosa, masala dosa, idly, podi idly, uppumavu, chicken biryani and fish curry. A different menu every day, AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day, VAT and delivery included. Tamil page: https://taybmeals.com/tamil-mess-dubai.html
+Yes. The South Indian menu comes with Barik (white) rice and dishes such as sambar, rasam, dosa, masala dosa, idly, podi idly, uppumavu, chicken biryani and fish curry. A different menu every day, AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day, delivery included. Tamil page: https://taybmeals.com/tamil-mess-dubai.html
 
 ### Is there a North Indian tiffin service in Dubai?
-Yes. Chappathi with dishes such as pindi chole, rajma masala, kadai paneer, kadhi pakoda and chicken Hyderabadi, plus pav bhaji, jeera pulao and dal. AED 200 / 300 / 350 for 30 days, 1 / 2 / 3 times a day, VAT and delivery included. North Indian page: https://taybmeals.com/north-indian-tiffin-service-dubai.html
+Yes. Chappathi with dishes such as pindi chole, rajma masala, kadai paneer, kadhi pakoda and chicken Hyderabadi, plus pav bhaji, jeera pulao and dal. AED 200 / 300 / 350 for 30 days, 1 / 2 / 3 times a day, delivery included. North Indian page: https://taybmeals.com/north-indian-tiffin-service-dubai.html
 
 ### What is the cheapest monthly meal plan at Tayb Meals?
 The North Indian 1 time plan is AED 200 for 30 days. The lowest price per meal is the 3 times plan: about AED 4 a meal for North Indian and about AED 5 for Kerala and South Indian.
 
 ### Is there a delivery charge?
-No. Delivery and VAT are already in every price.
+No. Delivery is already in every price.
 
 ### Are Sundays included?
-The plan is Monday to Saturday. You can add Sunday lunch for AED 30 a month, or Sunday lunch and dinner for AED 50 a month.
+The plan is Monday to Saturday. You can add Sunday breakfast or lunch for AED 30 a month, or both for AED 50 a month. There is no dinner on Sundays.
 
 ### What time do the meals arrive?
 Breakfast and lunch come together before 7:30 AM and dinner before 8:00 PM. The times are approximate.
@@ -118,10 +117,10 @@ Tayb Meals delivers to many areas of Dubai, including Karama, Bur Dubai, Deira, 
 Yes. Food comes to bachelor rooms and shared flats at the same price for everyone. More: https://taybmeals.com/monthly-mess-for-bachelors-dubai.html
 
 ### Do you provide staff meals, labour camp food or bulk monthly meals for companies?
-Yes, as a monthly meal plan, not one-day, party or event orders. Up to 99 people pay the normal plan price: 3 times a day is AED 4,590 a month for 10 people, VAT and delivery included. 100 people or more get a special price on request. For a large group, message us on WhatsApp.
+Yes, as a monthly meal plan, not one-day, party or event orders. Up to 99 people pay the normal plan price: 3 times a day is AED 4,590 a month for 10 people, delivery included. 100 people or more get a special price on request. For a large group, message us on WhatsApp.
 
 ### How much does it cost to give lunch to 10 employees in Dubai?
-With the 1 time plan, 10 people cost AED 2,500 for 30 days with Kerala or South Indian food, or AED 2,000 with North Indian food, VAT and delivery included.
+With the 1 time plan, 10 people cost AED 2,500 for 30 days with Kerala or South Indian food, or AED 2,000 with North Indian food, delivery included.
 
 ### Is the food halal?
 Yes, all food is halal.
@@ -151,10 +150,10 @@ Yes, anytime. Unused meals are refunded within 48 hours. After 6 days of service
 No. You can cancel anytime and unused meals are refunded within 48 hours.
 
 ### Is AED 300 enough for food in Dubai for a month?
-For most people it does not cover every meal. The North Indian 2 times plan is AED 300 for 30 days, VAT and delivery included. Plan extra for your third meal, snacks and drinks. Cooking all 3 meals at home is about AED 800 a month for one person (Business Today, 2026).
+For most people it does not cover every meal. The North Indian 2 times plan is AED 300 for 30 days, delivery included. Plan extra for your third meal, snacks and drinks. Cooking all 3 meals at home is about AED 800 a month for one person (Business Today, 2026).
 
 ### What is the food cost in Dubai per month for a single person?
-Cooking at home is about AED 800 a month (Business Today, 2026) and budget cafeteria meals are about AED 7 to 12 each (Khaleej Times, 2023). A Tayb Meals 3 times plan is AED 459 a month, Monday to Saturday, VAT and delivery included.
+Cooking at home is about AED 800 a month (Business Today, 2026) and budget cafeteria meals are about AED 7 to 12 each (Khaleej Times, 2023). A Tayb Meals 3 times plan is AED 459 a month, Monday to Saturday, delivery included.
 
 ### Can a company claim back VAT on staff meals in the UAE?
 Usually not for ordinary daily meals. Under FTA Decision No. 17 of 2026, VAT on staff food can be recovered only in specific cases, such as staff living in remote places with no cooking facilities and no food outlets nearby (Gulf News, November 2026). Ask your tax adviser.
