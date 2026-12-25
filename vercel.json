@@ -31,9 +31,23 @@
     {
       "source": "/meal-plan-menu",
       "destination": "/meal-plan-menu.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html"
     }
   ],
   "redirects": [
+    {
+      "source": "/terms-preview",
+      "destination": "/terms.html",
+      "permanent": false
+    },
+    {
+      "source": "/terms-preview.html",
+      "destination": "/terms.html",
+      "permanent": false
+    },
     {
       "source": "/mess-in-dubailand",
       "destination": "/mess-in-dubailand.html",
