@@ -1,0 +1,114 @@
+/* Tayb Meals client app. The status speaks from a speech bubble, like the Tayb logo; everything around it stays quiet. */
+:root{--red:#E11936;--red-deep:#B80F29;--pink:#F6B6C1;--blush:#FDEDF0;--dark:#2D2D2D;--mute:#66625F;--line:#E8E6E3;--wash:#F4F4F2;--wa:#128C4B;
+--t:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#fff}
+body{font:400 16px/1.5 Inter,system-ui,sans-serif;color:var(--dark);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;font-weight:600;margin:0;line-height:1.2;text-wrap:balance}
+p{margin:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--dark);outline-offset:2px;border-radius:6px}
+.app{max-width:480px;min-height:100%;margin:0 auto;display:flex;flex-direction:column;position:relative}
+@media(min-width:560px){body{background:var(--wash)}.app{background:#fff}}
+
+.top{position:sticky;top:0;z-index:5;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(12px + var(--t)) 20px 12px}
+.top img{height:26px;width:auto;display:block}
+.wa{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 13px 0 10px;border-radius:20px;background:#E7F5EC;color:#0B6B38;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.wa svg{width:20px;height:20px;fill:var(--wa)}
+main{flex:1;padding:12px 20px 32px}
+.has-nav main{padding-bottom:calc(96px + var(--b))}
+
+/* the bubble */
+.bubble{position:relative;margin:4px 0 0;padding:36px 28px 62px 26px;color:#fff;isolation:isolate}
+.bubble svg.shape{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible}
+.bubble h1{font-size:29px;font-weight:700;letter-spacing:-.01em}
+.bubble p{margin-top:10px;font-size:16px;line-height:1.45;max-width:32ch}
+.bubble.quiet{color:var(--dark)}
+
+.who{display:flex;gap:8px;margin:2px 0 12px;overflow-x:auto}
+.who button{padding:8px 16px;border-radius:18px;background:var(--wash);font-weight:500;font-size:15px;white-space:nowrap}
+.who button[aria-pressed=true]{background:var(--dark);color:#fff}
+
+/* the four steps */
+.track{list-style:none;margin:22px 0 0;padding:0}
+.track li{position:relative;padding:0 0 20px 40px;min-height:46px}
+.track li::before{content:"";position:absolute;left:10px;top:24px;bottom:-2px;width:3px;background:var(--line)}
+.track li:last-child::before{display:none}
+.track li.done::before{background:var(--red)}
+.track .dot{position:absolute;left:0;top:1px;width:23px;height:23px;border-radius:50%;border:3px solid var(--line);background:#fff;display:grid;place-items:center}
+.track .done .dot{background:var(--red);border-color:var(--red)}
+.track .dot svg{width:13px;height:13px;stroke:#fff;stroke-width:3.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.track .now .dot{border-color:var(--red);box-shadow:0 0 0 5px var(--blush)}
+.track b{display:block;font-weight:600;line-height:1.55}
+.track span.s{display:block;color:var(--mute);font-size:15px;line-height:1.4}
+.track li:not(.done):not(.now) b{color:var(--mute);font-weight:500}
+
+.h{font-size:19px;margin:30px 0 10px}
+.facts{margin:0;border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--mute);flex:none}
+.facts dd{margin:0;text-align:right;font-weight:500;overflow-wrap:anywhere}
+
+/* set up the phone */
+.setup{margin-top:24px;background:var(--blush);border-radius:18px;padding:18px 18px 6px}
+.setup h2{font-size:18px}
+.setup button{display:flex;align-items:center;gap:14px;width:100%;padding:14px 0;border-top:1px solid #F5D3DA}
+.setup button:first-of-type{margin-top:12px}
+.setup svg.i{width:26px;height:26px;flex:none;stroke:var(--red);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.setup b{display:block;font-weight:600}
+.setup small{display:block;font-size:14px;color:var(--mute);line-height:1.35}
+.setup .go{margin-left:auto;color:var(--red-deep);font-weight:600;font-size:15px}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;padding:12px 20px;border-radius:14px;background:var(--red);color:#fff;font-weight:600;font-size:17px;text-align:center;text-decoration:none}
+.btn:active{background:var(--red-deep)}
+.btn.line{background:#fff;color:var(--dark);box-shadow:inset 0 0 0 1.5px #BFBBB7}
+.btn.line:active{background:var(--wash)}
+.btn[disabled]{opacity:.55}
+.btn svg{width:22px;height:22px;flex:none}
+.text{color:var(--red-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.sub{color:var(--mute);margin-top:10px}
+.err{color:var(--red-deep);font-weight:500;margin-top:12px}
+
+/* sign-in */
+.door{display:flex;flex-direction:column;min-height:calc(100dvh - 78px - var(--t));padding-bottom:calc(24px + var(--b))}
+.door .bubble h1{font-size:33px}
+.door .end{margin-top:auto;padding-top:32px}
+.door ol{padding-left:22px;margin:22px 0 0}
+.door li{padding:5px 0 5px 4px}
+.code{display:flex;gap:12px;margin:26px 0 0}
+.code input{width:100%;height:68px;text-align:center;letter-spacing:.42em;padding-left:.42em;font:600 30px Poppins,sans-serif;border:2px solid #BFBBB7;border-radius:14px;color:var(--dark);background:#fff}
+.code input:focus{outline:none;border-color:var(--red)}
+
+.page-h{font-size:27px;font-weight:700;margin:8px 0 6px}
+.news{list-style:none;margin:12px 0 0;padding:0}
+.news li{padding:16px 0;border-top:1px solid var(--line)}
+.news li:first-child{border-top:0}
+.news b{display:block;font-weight:600}
+.news p{color:#4a4643;margin-top:3px;white-space:pre-line}
+.news time{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.news .own b::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:9px;vertical-align:1px}
+.soon{margin-top:18px;border-radius:18px;overflow:hidden;background:var(--wash)}
+.soon img{display:block;width:100%;height:210px;object-fit:cover}
+.soon div{padding:18px 20px 22px}
+
+.nav{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:480px;display:flex;background:#fff;border-top:1px solid var(--line);padding:6px 6px calc(6px + var(--b));z-index:6}
+.nav button{flex:1;min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:13px;font-weight:500;color:var(--mute);position:relative}
+.nav svg{width:25px;height:25px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.nav [aria-current]{color:var(--red-deep);font-weight:600}
+.nav [aria-current] svg{fill:var(--blush)}
+.nav i{position:absolute;top:6px;left:calc(50% + 9px);width:10px;height:10px;border-radius:50%;background:var(--red);border:2px solid #fff}
+
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(45,45,45,.45);display:flex;align-items:flex-end;justify-content:center}
+.sheet>div{width:100%;max-width:480px;background:#fff;border-radius:22px 22px 0 0;padding:26px 22px calc(22px + var(--b));animation:up .22s ease-out}
+.sheet h2{font-size:22px}
+.sheet ol{margin:14px 0 22px;padding:0;list-style:none;counter-reset:n}
+.sheet li{counter-increment:n;display:flex;gap:14px;align-items:flex-start;padding:10px 0}
+.sheet li::before{content:counter(n);flex:none;width:26px;height:26px;border-radius:50%;background:var(--blush);color:var(--red-deep);font-weight:600;font-size:14px;display:grid;place-items:center}
+.sheet li svg{width:21px;height:21px;vertical-align:-5px;stroke:var(--dark);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.load{padding:90px 0;text-align:center;color:var(--mute)}
+.off{background:var(--dark);color:#fff;font-size:14px;padding:8px 20px}
+.demo{display:flex;align-items:center;gap:10px;background:var(--dark);color:#fff;padding:8px 14px;font-size:14px}
+.demo select{flex:1;font:inherit;min-height:36px;border-radius:8px;border:0;padding:0 8px;background:#fff;color:var(--dark)}
+@media(prefers-reduced-motion:reduce){.sheet>div{animation:none}}

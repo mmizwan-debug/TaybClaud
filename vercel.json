@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/__/auth/:path*",
+      "destination": "https://tayb-app.firebaseapp.com/__/auth/:path*"
+    },
+    {
+      "source": "/__/firebase/init.json",
+      "destination": "https://tayb-app.firebaseapp.com/__/firebase/init.json"
+    },
+    {
       "source": "/app",
       "destination": "/app.html"
     },

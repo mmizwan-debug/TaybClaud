@@ -1,0 +1,17 @@
+{
+  "id": "/my/",
+  "name": "Tayb Meals",
+  "short_name": "Tayb Meals",
+  "description": "Your order, start date, updates and menu",
+  "start_url": "/my/",
+  "scope": "/my/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    { "src": "/images/app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/images/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/images/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
