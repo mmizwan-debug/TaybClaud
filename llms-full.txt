@@ -25,7 +25,7 @@ Source: https://taybmeals.com/meal-plan-menu
 - No beef or no fish: choose it when you register, and on those days you get a curry without beef or fish
 - Vegetarian: there is no pure veg plan right now, one is coming soon
 - Payment: pay upfront, 2 days before the start date. The plan starts once payment is confirmed. It is free to register. We check delivery to the address first, then send the order and the payment options on WhatsApp: bank transfer, AANI, cash deposit (CDM), Botim, card payment link, Tabby or Tamara
-- Cancel anytime: unused meals are refunded within 48 hours. After 6 days of service, a AED 50 cancellation fee applies
+- Cancel anytime: unused meals are refunded within 48 hours. Full terms: https://taybmeals.com/tayb-meals-terms.pdf
 - Tell us before 10:00 AM to cancel, stop or hold. After 10:00 AM tomorrow's meal is already being prepared
 - Trial: no trial meals
 
@@ -143,7 +143,7 @@ Register free. We check delivery to your address, then send your order and the p
 Yes, for at least 4 days at a time, with no maximum. Tell us on WhatsApp before 10:00 AM.
 
 ### Can I cancel?
-Yes, anytime. Unused meals are refunded within 48 hours. After 6 days of service, a AED 50 cancellation fee applies.
+Yes, anytime. Unused meals are refunded within 48 hours. Full terms: https://taybmeals.com/tayb-meals-terms.pdf
 
 ### Is there a trial meal?
 No. You can cancel anytime and unused meals are refunded within 48 hours.

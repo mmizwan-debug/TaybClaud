@@ -203,7 +203,7 @@ var COVERED = {'barsha-heights':'Barsha Heights (TECOM)','dubai-internet-city':'
 /* Monthly plan, Monday to Saturday (owner, 25 Dec 2026 6:27 PM). One price for every food, delivery included.
    SUNDAY_ADDON = false hides the Sunday add-on. MIN_START = first possible day. LEAD_DAYS = days between registering and starting. */
 var PRICES = {1:249, 2:359, 3:459}, SUNDAY_ADDON = true, SUNDAY = {'Breakfast':30, 'Lunch':30, 'Breakfast and lunch':50}, MIN_START = '2027-01-02', LEAD_DAYS = 2;
-var TERMS_URL = '';
+var TERMS_URL='/tayb-meals-terms.pdf';
 var q = new URLSearchParams(location.search);
 var s = {otherArea:'', sunday:'', company:'', cemail:'', coarea:'', people:'', bmeals:[], bfood:'', bstart:'', attr:null, started:0, leadSent:false, step:0, area:'', meals:[], days:30, cuisine:'', food:'All', group:'Just me', cid:'', rice:'', start:'', name:'', phone:'', whatsapp:'', building:'', room:'', access:'', landmark:'', map:'', note:'', pay:'', email:'', terms:false, lang:'English', src:(q.get('src')||q.get('utm_source')||'').slice(0,80), wait:false, done:null};
 var errors = {}, busyNow = false, qf = '';
@@ -337,10 +337,10 @@ function render(){
     h='<div class="step"><div class="eyebrow">Step 5 of 5</div><h2>Check and submit</h2><div class="card sum">'+rows.map(function(r){ return '<div class="r"><span>'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></div>'; }).join('')+
       '<div class="fee" style="margin:12px 0 0"><div><small>Plan fee</small><br><b>AED '+fee()+'</b></div><small>Delivery included</small></div></div>'+
       '<div class="card"><h3>Plan terms</h3><ul class="terms" style="margin:6px 0 0 18px;padding:0;font-size:14px">'+
-        '<li>Pay upfront, 2 days before your start date. Your plan starts once payment is confirmed.</li><li>Monday to Saturday. Breakfast and lunch before 7:30 AM, dinner before 8 PM.</li><li>One plan is delivered to one address.</li><li>Cancel anytime. Unused meals are refunded within 48 hours. After 6 days of service, a AED 50 cancellation fee applies.</li>'+
+        '<li>Pay upfront, 2 days before your start date. Your plan starts once payment is confirmed.</li><li>Monday to Saturday. Breakfast and lunch before 7:30 AM, dinner before 8 PM.</li><li>One plan is delivered to one address.</li><li>Cancel anytime. Unused meals are refunded within 48 hours.</li>'+
         '<li>The menu can be changed or updated anytime according to the resources available.</li>'+
         (TERMS_URL?'<li><a href="'+TERMS_URL+'" target="_blank" rel="noopener">Read full terms</a></li>':'')+'</ul>'+
-      '<label style="display:flex;gap:10px;align-items:flex-start;margin-top:12px;cursor:pointer"><input type="checkbox" id="terms" '+(s.terms?'checked':'')+' style="width:20px;height:20px;margin-top:2px"><span>I agree to these terms.</span></label>'+(errors.terms?'<div class="err">'+errors.terms+'</div>':'')+'</div>'+
+      '<label style="display:flex;gap:10px;align-items:flex-start;margin-top:12px;cursor:pointer"><input type="checkbox" id="terms" '+(s.terms?'checked':'')+' style="width:20px;height:20px;margin-top:2px"><span>I agree to these terms and the <a href="'+TERMS_URL+'" target="_blank" rel="noopener">full terms</a>.</span></label>'+(errors.terms?'<div class="err">'+errors.terms+'</div>':'')+'</div>'+
       '<div class="info">After you submit, we check delivery to your address. Then you get your order and the payment options on WhatsApp.</div></div>';
   }
   $('app').innerHTML=h;
