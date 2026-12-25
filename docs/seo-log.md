@@ -4527,3 +4527,11 @@ Ideas for the morning run:
 - Live check (Chrome): blog-make-friends-dubai.html loads, 7 Register + 7 WhatsApp links; new links live on all 3 pages (fresh fetch).
 - Indexing requested: none (no new pages).
 - Next idea: once prices + registration are settled, merge/redo PR #14 and the Kerala/Tamil "Malayali food delivery" / "Tamil mess room delivery" FAQ pair.
+
+## 2026-12-25 - Threads light activity
+- Likes: 3 (oday.abudhabi UAE jacket post, engr.jonavarro first Christmas in UAE, explore.with.sehar https://www.threads.com/@explore.with.sehar/post/DhW-kDWDr2k)
+- Comments: 0 (thread reply pages and Activity stayed on loading skeleton; no warning shown, so stopped instead of retrying)
+- Follows: 0
+- Activity replies: not checked (page did not load)
+- Followers count: not captured
+- Warnings: none shown
