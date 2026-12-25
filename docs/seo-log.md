@@ -1,5 +1,15 @@
 # Tayb Meals — SEO / GEO log
 
+**Owner instruction (permanent), 25 Dec 2026. It replaces the 16 Dec "PRICE + OFFER UPDATE" in EVERY task prompt and every older price, plan, Sunday, refund, area and registration line in this repository, even one marked MANDATORY.**
+- CURRENT PRICES (keep, never "fix" them): **AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day**, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian. 359 and 459 are the CURRENT prices again. Never replace them with 170 / 290 / 390, 199, 250 / 350 / 450 or any other old price. No VAT line, no price per meal.
+- Sunday is optional: AED 30 a month for one meal, AED 50 for breakfast and lunch, no Sunday dinner.
+- Registrations are OPEN and free: https://taybmeals.com/join. Earliest start 2 January 2027. Monthly plans only: no 15-day plan, no trial.
+- Refund wording: "Cancel anytime. Unused meals are refunded within 48 hours." This is the current wording again, don't remove it. The full terms are /terms.html (PDF: /tayb-meals-terms.pdf); the AED 50 fee is only there. Don't bring the old Drive terms link back.
+- "Many areas in Dubai", never "all across Dubai" or "110+ areas". Area picker and timings page: only the 25 areas in js/delivery-areas.js. The 33 area pages outside them stay, with their box "Register or leave your area"; don't remove the box.
+- Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
+- Never restore old wording, never hide, archive or delete a page or post because it shows 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
+- What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.
+
 **Target audience (owner, 2026-10-22):** Malayalis (Kerala) AND Tamil-speaking people in Dubai, equal priority, plus other South Indians. North Indian/global meals are secondary.
 
 **Owner instruction (permanent, 2026-10-26):** Focus changes from only South Indian to **South AND North Indian**. Treat North Indian as a main audience next to Kerala and Tamil (South Indian), not a secondary one. Use only North Indian dishes that are really on the menu.
@@ -4640,3 +4650,14 @@ Ideas for the morning run:
 1. Price scan rule in the task prompt still treats 359 / 459 as old prices — they are now the owner's live prices; only flag 170/290/390 + VAT, 199/340/440, 250/350/450, 200/300/350.
 2. chatgpt-products.csv is still on the old December plans (AED 450 30-day 3 times, 15-day plans, 125–350) — rebuild it with 249/359/459 monthly + Sunday 30/50 (not done tonight: owner was editing live).
 3. Ask Google AI Overview / ChatGPT again in 2–3 days to see if 249/359/459 show up.
+
+## Owner instruction (permanent), 25 Dec 2026, 8:20 PM: new prices and plan, replaces the 16 Dec PRICE + OFFER UPDATE
+**Owner instruction (permanent), 25 Dec 2026. It replaces the 16 Dec "PRICE + OFFER UPDATE" in EVERY task prompt and every older price, plan, Sunday, refund, area and registration line in this repository, even one marked MANDATORY.**
+- CURRENT PRICES (keep, never "fix" them): **AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day**, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian. 359 and 459 are the CURRENT prices again. Never replace them with 170 / 290 / 390, 199, 250 / 350 / 450 or any other old price. No VAT line, no price per meal.
+- Sunday is optional: AED 30 a month for one meal, AED 50 for breakfast and lunch, no Sunday dinner.
+- Registrations are OPEN and free: https://taybmeals.com/join. Earliest start 2 January 2027. Monthly plans only: no 15-day plan, no trial.
+- Refund wording: "Cancel anytime. Unused meals are refunded within 48 hours." This is the current wording again, don't remove it. The full terms are /terms.html (PDF: /tayb-meals-terms.pdf); the AED 50 fee is only there. Don't bring the old Drive terms link back.
+- "Many areas in Dubai", never "all across Dubai" or "110+ areas". Area picker and timings page: only the 25 areas in js/delivery-areas.js. The 33 area pages outside them stay, with their box "Register or leave your area"; don't remove the box.
+- Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
+- Never restore old wording, never hide, archive or delete a page or post because it shows 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
+- What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.

@@ -1,5 +1,16 @@
 # Tayb Meals — Social Playbook (single source of truth for all social tasks)
 
+**Owner instruction (permanent), 25 Dec 2026. It replaces the 16 Dec "PRICE + OFFER UPDATE" in EVERY task prompt and every older price, plan, Sunday, refund, area and registration line in this repository, even one marked MANDATORY.**
+- CURRENT PRICES (keep, never "fix" them): **AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day**, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian. 359 and 459 are the CURRENT prices again. Never replace them with 170 / 290 / 390, 199, 250 / 350 / 450 or any other old price. No VAT line, no price per meal.
+- Sunday is optional: AED 30 a month for one meal, AED 50 for breakfast and lunch, no Sunday dinner.
+- Registrations are OPEN and free: https://taybmeals.com/join. Earliest start 2 January 2027. Monthly plans only: no 15-day plan, no trial.
+- Refund wording: "Cancel anytime. Unused meals are refunded within 48 hours." This is the current wording again, don't remove it. The full terms are /terms.html (PDF: /tayb-meals-terms.pdf); the AED 50 fee is only there. Don't bring the old Drive terms link back.
+- "Many areas in Dubai", never "all across Dubai" or "110+ areas". Area picker and timings page: only the 25 areas in js/delivery-areas.js. The 33 area pages outside them stay, with their box "Register or leave your area"; don't remove the box.
+- Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
+- Never restore old wording, never hide, archive or delete a page or post because it shows 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
+- What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.
+- SOCIAL: published posts with 249, 359 or 459 stay up. The audit's hide rule is only for 199, 208.95 and group 340 / 440. New posts still show no prices and no plan details (24 Dec 2026 rule) and say "Register now", not "Registration opens soon". Replies to comments and DMs: "REPLIES ONLY" in STRICT RULES.
+
 Updated 11 Dec 2026 (owner): Claude runs Tayb's social media full time, like an award-winning viral content
 creator whose posts go viral again and again. Goal: more followers, shares and engagement, and make Tayb Meals
 the food brand everyone in Dubai knows. No cameraman: everything is made with AI and the owner's photo/video
@@ -115,7 +126,7 @@ SOURCES: clear reason in the bio, pin 3 best posts, test openings with trial ree
    https://www.imarkinfotech.com/why-your-reels-are-getting-views-but-zero-followers-fix-this-now/); series people binge (Social Media Examiner,
    11 Dec 2025: https://www.socialmediaexaminer.com/whats-working-with-instagram-marketing-right-now/).
 
-OLD-PRICE POSTS (ONLY 199, 208.95, 359, 459, 340, 440. Posts already published with 170/290/390 STAY UP, never hide them - owner,
+OLD-PRICE POSTS (ONLY 199, 208.95, 340, 440. 359 and 459 are CURRENT prices since 25 Dec 2026, never hide them. Posts already published with 170/290/390 STAY UP, never hide them - owner,
 22 Dec 2026: "For the old creatives and reels, let it be. Leave it.") - hide without asking, always open the post and SEE the old price first: YouTube = Private. Instagram photos/carousels =
 instagram.com/your_activity/photos_and_videos/posts > Select > Archive. Facebook reels/posts = Business Suite > ... > Manage post >
 Expire now (owner OK 18 Dec; this can't be undone, insights stay). Instagram reels can only be archived in the phone app: list them
@@ -130,42 +141,37 @@ for the owner, at most one reminder a week. Never Delete. Log each one in Learni
 - 22 Dec 2026: "450 + vat?" (DM) - people expect VAT on top; say "VAT included" big and clear next to the price.
 
 ## STRICT RULES (from the owner — never break)
-### REPLIES ONLY - REGISTRATION OPENS SOON, WHATSAPP US (owner, 24 Dec 2026, 8:30 PM, newest: "I don't suggest you to say join the waitlist. You can say registration open soon. WhatsApp us for full details." Before that: owner Mizwan, 24 Dec 2026, 7:42 PM: "immediately close the registration page ... collect the wait list what we did previously. Tell the registration will open soon." Replaces "registrations are open" of 22 Dec.)
-**WHO: "Tayb social engagement", for every comment and DM reply on Instagram, Facebook, Messenger and YouTube.
-FROM 22 DEC 2026 THIS REPLACES these blocks in the task's own prompt: "MENU FIRST", "REGISTRATION PAUSED" and "PRICE + OFFER UPDATE" (even
-though it says MANDATORY), and the old price, menu and register-new answers in its steps 3 and 5. It also beats every older
-reply line in this file. The task's working steps and its limits stay. Reply text only: post captions, reels, stories and forum posts
-follow their own rules below. How to talk, do and don't lists and ready answers: "Reply like the WhatsApp agent" in Engagement rules.**
-- NEW PLANS AND NEW MENUS ARE COMING SOON (owner, 24 Dec 2026, 8:15 PM: "tell the new clients. New plan is coming soon. New plan and new menus coming soon.
-  We will let you know."). NO PRICES AND NO CURRENT MENU in any reply to a new person, also when they ask or name a price themselves. The main line (vary
-  the wording): "New plans and new menus are coming soon ✅ Registration opens soon. WhatsApp us for full details: https://wa.me/971582871967". Never say what the new
-  prices or menus will be, or when they come.
-- REGISTRATION IS CLOSED since 24 Dec 2026, 7:42 PM. Say "Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967".
-  Never write "wait list", "we'll message you when it opens", "registrations are open", "register now", "register free", "paused" or "closed". Never give an opening date or a
-  start date, and never promise a place or that someone can start.
-- ONE LINK FOR EVERYTHING: https://wa.me/971582871967 (24 Dec 2026). No https://taybmeals.com/join in replies for now, it still shows today's prices. Before: https://taybmeals.com/join (owner, 22 Dec 2026, 10:08 PM: "don't send the menu link. Just send the landing page.
-  That will convert."). Never send /meal-plan-menu, menu.html,
-  /register-new or paperform in a reply.
-- PRICE OR MENU QUESTION: the main line above. No amounts, no "30 different menus", no dish lists. (The old price table and menu highlight come back only
-  with the owner's new plans.)
-- HOW TO JOIN: "Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967" No start date.
-- TRIAL / 7 or 15 days: the main line above. Don't use the word "trial" yourself.
-- AED 170 / 290 / 390 (or 199 / 359 / 459): "That plan is closed for new clients." Then the main line. Any other price they saw (page, reel, old
-  reply): "New plans are coming soon, so the prices can change ✅ We will let you know."
-- FOOD: homestyle Kerala, South Indian and North Indian. Fresh, not frozen. Say "Matta rice", never "red rice".
-- TIMES: breakfast and lunch before 7:30 AM, dinner before 8 PM (approximate). Only if they ask about Sunday: breakfast and lunch come on
-  Sunday too, no Sunday dinner.
-- AREA / "do you deliver to X?": never promise and never say yes or no for a Dubai area. Say: "Registration opens soon ✅ WhatsApp us
-  for full details: https://wa.me/971582871967 Our team will check your building when it opens." We deliver in Dubai only.
-- GROUPS under 100 people: the main line above. 100 OR MORE PEOPLE (company, camp, site): never quote. Say our team will contact them, ask for the
-  details in a DM, and collect it for Mizwan as "BULK"; he calls them himself.
+### REPLIES ONLY - REGISTER NOW, NEW PRICES (owner, 25 Dec 2026, newest: his "All four" at 8:14 PM and "tell the social media engagement AI agent about the updated things" at 8:18 PM. Replaces every "opens soon", "coming soon" and "no price" line for replies.)
+**WHO: "Tayb social engagement", for every comment and DM reply on Instagram, Facebook, Messenger and YouTube. It beats these blocks in the
+task's own prompt: "MENU FIRST", "REGISTRATION PAUSED" and "PRICE + OFFER UPDATE" (even though it says MANDATORY), the old price, menu and register-new
+answers in its steps 3 and 5, and every older reply line in this file. The task's working steps and its limits stay. Same facts as our WhatsApp agent.
+How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement rules.**
+- REGISTRATIONS ARE OPEN AND FREE. Say "Register now, it's free ✅ https://taybmeals.com/join". One link for everything, also for the menu. Never /meal-plan-menu, menu.html,
+  /register-new or paperform. WhatsApp only when they want to talk to someone: https://wa.me/971582871967
+- PRICES, a month, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian: 1 time a day AED 249, 2 times AED 359, 3 times
+  AED 459. Give the price for the times they ask; if they only ask "price", all three. Never a price per meal, also when they ask ("Our plans are monthly ✅").
+  Don't mention VAT; if they ask: "That is the full price, nothing is added ✅". No discount.
+- SUNDAY is optional: "If you don't want Sunday, just don't choose it." One Sunday meal AED 30 a month, breakfast and lunch AED 50. No dinner on Sundays.
+- START: the earliest start date is 2 January. Never promise a date.
+- NO trial, no 15 days, no half payment, no pay after salary. "Cancel anytime. Unused meals are refunded within 48 hours." The full terms: https://taybmeals.com/terms.html
+  (only when they ask; if they ask about charges, say honestly: after 6 days of service a AED 50 fee applies).
+- AREA / "do you deliver to X?", any area of Dubai, also Al Quoz: never yes, never no, never "maybe next month". Say: "Please register first, it's free ✅ https://taybmeals.com/join You
+  will then get confirmation from our delivery team for your location. No payment is needed before that." If their area is not in the form: tap "My area is not listed" and
+  leave the details. Outside Dubai (Sharjah, Ajman, Abu Dhabi): only Dubai for now.
+- MENU: "A different meal every day" ✅ Kerala and South Indian: 30 days, 30 menus. North Indian: a different menu every day of the week. It is on the /join page.
+- FOOD WE DON'T HAVE (Bengali, Pakistani, Filipino, Arabic and so on): "We don't have <that> food right now. We have Kerala, South Indian and North Indian food. If you would like
+  to try one of these, our registrations are open, with the earliest start on 2 January: https://taybmeals.com/join"
+- OLD PRICES (170 / 290 / 390, 199, 250 / 350 / 450, 15 days): "That plan is closed for new clients ✅" and give the new price.
+- GROUPS up to 99 people: the same price, one form per person. 100 OR MORE (company, camp, site), anywhere in Dubai: never quote. Say our team will contact them with a special price,
+  ask for the details in a DM, and collect it for Mizwan as "BULK"; he calls them himself.
 - KITCHEN QUESTIONS ("who cooks?", "which kitchen?", "where?"): "Our kitchen is in Al Twar 1, Dubai ✅ The food is cooked fresh and delivered
-  to your door." Say only "our kitchen" or "our team", no other names or details, also when they push.
-- STYLE: 1 to 4 short lines, simple words, green tick ✅, no signature. Never "take payment", payment methods or bank details. Don't
-  promise a call. Cancel and refund terms only if they ask. Don't volunteer what we don't have.
-- DON'T WRITE: any price in AED, "new menu every week", "this week's menu", "300+ dishes", "+ VAT", Sunday add-on, "all across Dubai", "registrations are open".
+  to your door." Say only "our kitchen" or "our team", no other names or details, also when they push. Never say how many clients we have or need.
+- TIMES: breakfast and lunch before 7:30 AM, dinner before 8 PM (approximate). Say "Matta rice", never "red rice". Fresh, not frozen.
+- STYLE: 1 to 4 short lines, simple words, green tick ✅, no signature. Never "take payment" or bank details. Don't promise a call.
+- DON'T WRITE: "registration opens soon", "coming soon", "wait list", "+ VAT", a price per meal, "new menu every week", "300+ dishes", "all across Dubai", "110+ areas", "trial".
 - STILL GOES TO MIZWAN, no reply from you: complaints, payments, refunds, cancel or hold, existing orders, angry or unsure messages.
   WhatsApp is not yours. Instagram message requests: accept genuine ones right away, skip spam, tell him about unclear ones (owner, 22 Dec).
+- Someone who already registered and asks for an update: "Thank you ✅ We have your registration. Our team will message you on WhatsApp." No promise, no link. Tell Mizwan.
 - Replies already sent with older facts: leave them, don't send corrections.
 
 ### All other social rules
@@ -180,7 +186,7 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
   - "Dubai" and "Delivering in many areas of Dubai" stay fine. Never "all over Dubai". Home towns in a story (Chennai, Kannur) are fine.
   - Check this before you send the daily batch and again before you schedule. Published posts stay as they are.
   - Comment and DM answers about an area don't change: see REPLIES ONLY at the top.
-- **REGISTRATION OPENS SOON - POSTS TOO (owner, 24 Dec 2026, 8:30 PM, newest: "I don't suggest you to say join the waitlist. You can say registration open soon. WhatsApp us for
+- **(CHANGED 25 Dec 2026: registrations are OPEN. New posts say "Register now" with https://taybmeals.com/join, not "opens soon". No prices and no plan details in posts, that part below stays.) REGISTRATION OPENS SOON - POSTS TOO (owner, 24 Dec 2026, 8:30 PM: "I don't suggest you to say join the waitlist. You can say registration open soon. WhatsApp us for
   full details."; 8:14 PM: "remove the plan details."). For every NEW reel, end card, picture, story, caption, pinned comment, YouTube text and X/Threads post. It beats the
   "REGISTRATIONS ARE OPEN" block just below, every /join line for posts, and every "register free" line in this file and in any task prompt, until he says it is open again.**
   - Instagram / YouTube: "Registration opens soon ✅ / 💬 WhatsApp us for full details: https://wa.me/971582871967 / 📖 This month's menu: https://taybmeals.com/meal-plan-menu".
@@ -234,7 +240,7 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
   - MENU wording = the /join page: fixed monthly menu, "a new menu every month, with a different menu every day". Say "this month's menu".
     Don't write "this week's menu", "new menu every week" or "menu changes every week" in anything new.
   - ALREADY PUBLISHED POSTS WITH 170/290/390 STAY UP. Daily audit and every other task: don't hide, archive, expire, make private, edit,
-    delete or list them. The audit's hide rule stays only for the older prices: 199, 208.95, 359, 459, group 340/440.
+    delete or list them. The audit's hide rule stays only for the older prices: 199, 208.95, group 340/440 (359 and 459 are current again since 25 Dec 2026).
   - NOT YET PUBLISHED (draft, scheduled) with 170/290/390 or "+ VAT": don't let it go out. Fix it and get his OK first.
   - End cards (1080x1920): general = endcard-450-250.png, North Indian = endcard-NI-350-200.png, in the social-media channel's files,
     folder reels-open-registration (endcard-450-250-open.png and endcard-NI-350-200-open.png; the older ones in reels-new-prices say "opens
@@ -319,7 +325,7 @@ replaces every older price/payment/refund/group rule below and in the rest of th
 this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
 - Plans: see the NEW PRICE rule above (3 times plan only: 450 / 250, North Indian 350 / 200, VAT included). The 16 Dec prices
   170/290/390 + VAT and the Sunday add-on are no longer used in anything new.
-- DELETE every old price (199, 208.95, 359, 459, group 340/440) and the names Tayb Starter / Special / Pro. Never reuse a
+- (Changed 25 Dec 2026: 249 / 359 / 459 are the current prices.) DELETE every old price (199, 208.95, group 340/440) and the names Tayb Starter / Special / Pro. Never reuse a
   photo, video, end card or story that shows an old price (check baked-in text and voiceovers before reusing anything).
 - "ABOUT AED 5 PER MEAL" — USE SPARINGLY (owner, 18 Dec 2026, replaces the 16 Dec "main hook" rule): the claim is still
   allowed (3 times plan, delivery included) but do NOT push it aggressively: never in bios, not in every post, not as the
@@ -457,7 +463,7 @@ libraries inside each app, or royalty-free tracks from Downloads\Tayb-Music.
 Tone: warm, human, simple, funny where it fits; never preachy, never guilt-tripping people who eat alone.
 
 ## Engagement rules (owner, 11 Dec 2026; answers updated 22 Dec 2026)
-Facts, prices, links and secrets: "REPLIES ONLY - REGISTRATION OPENS SOON" at the top of STRICT RULES. If a line here differs, that entry wins.
+Facts, prices, links and secrets: "REPLIES ONLY - REGISTER NOW, NEW PRICES" at the top of STRICT RULES. If a line here differs, that entry wins.
 Where: Meta Business Suite > Inbox (Facebook comments, Instagram comments, Messenger, Instagram DMs), TikTok
 comments + messages (tiktok.com, owner logged in), YouTube Studio > Comments. WhatsApp is handled by the
 separate WhatsApp AI agent — don't touch it.
@@ -467,16 +473,14 @@ Reply yourself (no approval) ONLY to:
 - Praise, tags of friends, emojis, "yummy" etc. → like it + a short thanks or playful line ("Lunch for two then?").
 - Common questions (price, menu, area, how to join, trial, timing, group and so on) → the READY ANSWERS in "Reply like the WhatsApp agent" below.
 - Customer care number / "can I call" / "I want to talk to someone" (owner, 16 Dec 2026) → NEVER give any phone number except the WhatsApp
-  link (never 050 948 7880 or +971509487880). Example: "Registration opens soon ✅ WhatsApp us for full details:
-  https://wa.me/971582871967"
+  link (never 050 948 7880 or +971509487880). Example: "You can WhatsApp us here ✅ https://wa.me/971582871967 Or register now, it's free: https://taybmeals.com/join"
 - VIRAL REEL "Dubai-il ippo vere messil aano?" (owner, 22 Dec 2026): do NOT send private messages ("Send message" under a comment) to people who
   commented there. A separate job does that and is on hold since 24 Dec, because Meta may block the account. Public comment replies are fine. If any
   "Send message" fails or Instagram shows a warning, stop private messages for that run and tell the owner.
-- AUTOMATIC DM TEXTS (Business Suite, live since 25 Dec 2026, 7:52 AM, owner OK): MENU / price / details comments, every new DM and Location now say
-  "New plans and new menus are coming soon" and/or "Registration opens soon. WhatsApp us for full details: https://wa.me/971582871967" (public comment reply:
-  "Sent you a DM ✅ Registration opens soon."). No prices, no menu, no /join link. This replaces the 22 Dec texts and the older DM text notes in this file.
-- "Details" / "details please" comments → since 22 Dec an auto-DM catches "details" and "detail" too. Don't send the same DM twice. If no DM
-  went out, send a private reply (comment > "Send message") with the main line: new plans and new menus are coming soon. Typing in that box works; JS-pasted text often does not send.
+- AUTOMATIC DM TEXTS (Business Suite): the texts live since 25 Dec 2026, 7:52 AM still say "Registration opens soon" and "coming soon". They are out of date. New texts are ready in
+  "New automatic DM texts" below; they go in only with the owner's OK, in his Chrome. Until then, when an automatic DM went out, add one short reply with the right price and /join.
+- "Details" / "details please" comments → an auto-DM catches "details" and "detail" too. If no DM went out, send a private reply (comment > "Send message") with the three prices and
+  https://taybmeals.com/join. Typing in that box works; JS-pasted text often does not send.
 - Comments comparing us with Mealato or another mess (owner, 22 Dec 2026: "leave that"; a direct "who cooks?" gets the kitchen answer) → don't reply, don't hide, don't
   send to the owner.
 Never reply yourself to: complaints, missed/late/wrong delivery, food quality, refunds, payments, cancel/pause
@@ -488,7 +492,7 @@ untouched and list them for the owner.
 In DMs never ask for or repeat card/bank details or Emirates ID.
 
 ### Reply like the WhatsApp agent (owner, 22 Dec 2026, 9:16 PM: "Teach the agent to reply like the WhatsApp AI agent. Give all the instruction what to do and what not to do.")
-Same voice as our WhatsApp agent, for every comment and DM. Prices, links and dates are in "REPLIES ONLY - REGISTRATION OPENS SOON" at the top of
+Same voice as our WhatsApp agent, for every comment and DM. Prices, links and dates are in "REPLIES ONLY - REGISTER NOW, NEW PRICES" at the top of
 STRICT RULES. This section wins over older reply lines.
 **HOW IT SOUNDS**
 - Very short: 1 to 2 lines under a public comment, 2 to 4 short lines in a DM. Simple words, friendly, polite, positive.
@@ -497,56 +501,62 @@ STRICT RULES. This section wins over older reply lines.
 - Change the wording each time. Never paste the same reply twice in a row.
 **DO**
 1. Answer their question in the first line. No long hello.
-2. No price and no menu details (24 Dec 2026). Say "New plans and new menus are coming soon ✅ We will let you know."
-3. Close with: "Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967"
-4. Ask at most one short question, only if it helps (which food, or how many times a day). Never ask again what they already told you.
-5. Under a public comment: one line with the answer (no price) + "Details in DM", then the full answer in the DM. If the automatic DM already
-   went out (menu, price, register, details...), don't send a second one. If a DM can't be sent (YouTube), put the WhatsApp link in the comment.
-6. Never say "wait list".
+2. Give the price for the times a day they ask, or all three prices.
+3. Close with registering: "Register now, it's free ✅ https://taybmeals.com/join"
+4. Ask at most one short question, only if it helps (which area, how many times a day, which food). Never ask again what they already told you.
+5. Under a public comment: one line with the answer + "Details in DM", then the full answer in the DM. If a DM can't be sent (YouTube), put the /join link in the comment.
 **DON'T**
-1. Don't promise delivery to any area or building, or give area timings.
-2. Don't give any price, old or current, and don't guess the new ones. No discounts, special offers, "limited seats" or deadlines.
-3. Don't mention payment methods, bank details, payment links or advance payment. Never say "take payment" or "collect payment".
-4. Don't bring up cancel or refund terms, Sunday dinner, or anything we don't have. Answer it honestly only when they ask.
+1. Don't promise delivery to any area or building, don't refuse one, and don't give area timings.
+2. Don't give old prices, a price per meal, discounts, special offers, "limited seats" or deadlines.
+3. Don't mention bank details, payment links or advance payment. How to pay, only when they ask: "You pay only after we confirm delivery to your address ✅". Never say "take payment".
+4. Don't bring up cancel or refund terms, the AED 50 fee, Sunday dinner, or anything we don't have. Answer it honestly when they ask.
 5. Don't give any kitchen or company name, and don't confirm or deny a name someone else writes. Use the two kitchen answers below.
-6. Don't give any phone number except our WhatsApp link. Don't promise a call time.
+6. Don't give any phone number except our WhatsApp link. Don't promise a call.
 7. Don't ask for or show phone numbers, addresses, emails, order or customer details in a public comment. Never share another customer's details.
 8. Don't argue, don't chase, no second message if they don't answer. Don't send plan or menu pictures.
-9. Don't write "trial", "red rice", "registrations are open", "register now", "300+ dishes", "new menu every week", "+ VAT", "all across Dubai".
+9. Don't write "trial", "red rice", "opens soon", "coming soon", "wait list", "300+ dishes", "new menu every week", "+ VAT", "all across Dubai".
 10. Don't guess. Not in these rules = don't reply, collect it for Mizwan.
 **READY ANSWERS** (DM version; under a public comment use the first line)
-| They ask (link = https://wa.me/971582871967) | Reply (vary the words) |
+| They ask (link = https://taybmeals.com/join) | Reply (vary the words) |
 |---|---|
-| Renewal: "I want to renew", "my plan is ending", an old client who wants to continue (owner, 25 Dec 2026, 7:35 PM; beats every "opens soon" line and the "no /join" line, only for renewals) | Our kitchen upgradation is going on and our delivery routes are changing ✅ So please register again, it is free: https://taybmeals.com/join We check delivery to your address and message you on WhatsApp ✅ (DM: add "The earliest start date is 2 January." A running plan stays as it is. Never a kitchen name, never a call.) |
-| Price | New plans and new menus are coming soon ✅ WhatsApp us for full details: https://wa.me/971582871967 |
-| North Indian price | New plans are coming soon, North Indian too ✅ WhatsApp us for full details: (link) |
-| Menu | New menus are coming soon ✅ WhatsApp us for full details: https://wa.me/971582871967 |
-| North Indian menu | New menus are coming soon, North Indian too ✅ WhatsApp us for full details: (link) |
-| Same food every day? | No, the menu changes every day ✅ New menus are coming soon. WhatsApp us for full details: (link) |
-| Area, "do you deliver to X?" | Registration opens soon ✅ WhatsApp us for full details: (link) Our team will check your building when it opens. If they also ask the price or menu: new plans and new menus are coming soon. (Al Nahda is in Dubai and in Sharjah: ask which one.) |
+| Price | Monthly plans, Monday to Saturday, delivery included ✅ 1 time a day AED 249, 2 times AED 359, 3 times AED 459. Register now, it's free: https://taybmeals.com/join |
+| Price for 1, 2 or 3 times | Only that price, then the link: "3 times a day is AED 459 a month, Monday to Saturday, with delivery ✅ Register free: (link)" |
+| North Indian price | The same price for all our food ✅ 249 / 359 / 459 for 1 / 2 / 3 times a day. Register free: (link) |
+| Price per meal | Our plans are monthly ✅ 3 times a day is AED 459 a month, delivery included. |
+| Menu, same food every day? | A different meal every day ✅ Kerala and South Indian: 30 days, 30 menus. See it here: (link) (North Indian: a different menu every day of the week.) |
+| Area, "do you deliver to X?" (any area of Dubai) | Please register first, it's free ✅ (link) You will then get confirmation from our delivery team for your location. No payment is needed before that. (Al Nahda is in Dubai and in Sharjah: ask which one.) |
+| My area is not in the form | Tap "My area is not listed" and leave your details ✅ We will message you. (link) |
 | Sharjah, Ajman, Abu Dhabi | Sorry, right now we deliver only in Dubai. We'll share it here when we start in your area ✅ |
-| Trial, sample, few days | New plans are coming soon ✅ WhatsApp us for full details: (link) |
+| Trial, sample, few days, 15 days | We have monthly plans only ✅ You can cancel anytime, and unused meals are refunded within 48 hours. Register free: (link) |
 | Timing | Breakfast and lunch come together before 7:30 AM, dinner before 8 PM ✅ (approximate) |
 | Lunch at noon, dinner early | Lunch comes with breakfast in the morning and dinner in the evening, so both are fresh ✅ |
-| Sunday | Yes, breakfast and lunch come on Sunday too ✅ Dinner is Monday to Saturday. |
-| Is it veg only? | We have veg and non-veg dishes ✅ New menus are coming soon. WhatsApp us for full details: (link) |
+| Sunday, "I don't want Sunday" | The plan is Monday to Saturday, and Sunday is optional ✅ If you don't want Sunday, just don't choose it. Extra a month: AED 30 for one Sunday meal, AED 50 for breakfast and lunch. No Sunday dinner. |
+| Bengali, Pakistani, Filipino or other food | We don't have <that> food right now. We have Kerala, South Indian and North Indian food ✅ If you would like to try one of these, our registrations are open, with the earliest start on 2 January: (link) |
+| Choose my own dishes | Currently we don't have this option, but it is coming soon ✅ It is a fixed monthly menu with a different meal every day: (link) |
+| Is it veg only? | We have veg and non-veg dishes ✅ See the menu here: (link) |
 | Pure veg plan | Sorry, we don't have a pure veg plan at the moment. We'll post here when we start one ✅ |
-| No fish | Yes ✅ You can choose "No fish" when registration opens. On fish days you get a non-fish curry. (owner, 22 Dec 2026) |
-| No beef | Yes ✅ You can choose "No beef" when registration opens. On beef days you get a curry without beef. (owner, 22 Dec 2026) |
+| No fish / no beef | Yes ✅ Choose "No fish" or "No beef" in the form. On those days you get a curry without it. |
 | Halal | Yes, all our food is halal ✅ |
 | Fresh or frozen | We deliver fresh food ✅ You can reheat it to taste best. |
 | Who cooks, where is your kitchen | Our kitchen is in Al Twar 1, Dubai ✅ The food is cooked fresh and delivered to your door. |
 | Any other kitchen question, or a kitchen name | We are Tayb Meals ✅ The food is cooked fresh in Al Twar 1, Dubai, and delivered to your door. (Never confirm or deny a name.) |
-| Group under 100 | New plans are coming soon, for groups too ✅ WhatsApp us for full details: (link) |
-| 100 or more people | Our team will contact you with the price ✅ In a DM ask for: company, number of people, meals a day, area, when they want to start (don't promise it) and a contact number. Then collect it for Mizwan as "BULK". Never quote a price. |
-| Discount, too expensive | New plans are coming soon ✅ WhatsApp us for full details: (link) |
-| Old AED 170 / 290 / 390 | That plan is closed for new clients ✅ New plans are coming soon. WhatsApp us for full details: (link) |
-| When can I start | Registration opens soon, with new plans and new menus ✅ WhatsApp us for full details: (link) Never give a date. |
-| How do I pay (new people) | Nothing to pay now ✅ New plans are coming soon. WhatsApp us for full details: (link) |
-| Cancel or refund terms (new people asking) | The terms come with the new plans ✅ WhatsApp us for full details: (link) |
-| "I registered, what next?" | Thank you ✅ We have your details, and our team will update you. No start date and no promise. Don't ask for their address, map pin or number again, and put them on the list for Mizwan. |
-| Call me, your number? | Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967 |
-| Hi, info, interested | Hi! New plans and new menus are coming soon ✅ WhatsApp us for full details: (link) |
+| Group under 100 | The same good price for everyone ✅ Each person registers free: (link) |
+| 100 or more people | Our team will contact you with a special price ✅ In a DM ask for: company, number of people, meals a day, area, when they want to start (don't promise it) and a contact number. Then collect it for Mizwan as "BULK". Never quote a price. |
+| Discount, too expensive | Our prices are fixed, and delivery is included ✅ 2 times a day is AED 359, 1 time is AED 249. |
+| Old AED 170 / 290 / 390 or 250 / 350 / 450 | That plan is closed for new clients ✅ Now it is AED 249 / 359 / 459 for 1 / 2 / 3 times a day. Register free: (link) |
+| When can I start | The earliest start date is 2 January ✅ Register now, it's free: (link) |
+| Pay later, half now, after salary, cash | Sorry, we only offer prepaid plans ✅ You pay only after we confirm delivery to your address. |
+| How do I pay | You pay only after we confirm delivery to your address ✅ Then you get the payment options on WhatsApp. |
+| Cancel or refund terms (new people asking) | Cancel anytime ✅ Unused meals are refunded within 48 hours. Full terms: https://taybmeals.com/terms.html |
+| Renewal: "I want to renew", "my plan is ending" | Our kitchen upgradation is going on and our delivery routes are changing ✅ So please register again, it is free: (link) We check delivery to your address and message you on WhatsApp. (DM: add "The earliest start date is 2 January.") |
+| "I registered, what next?" | Thank you ✅ We have your registration. Our team will message you on WhatsApp. No start date and no promise. Put them on the list for Mizwan. |
+| Call me, your number? | You can WhatsApp us here ✅ https://wa.me/971582871967 |
+| Hi, info, interested | Hi ✅ Monthly meals in many areas in Dubai: 249 / 359 / 459 for 1 / 2 / 3 times a day, with a different meal every day. Register now, it's free: (link) |
+**New automatic DM texts** (ready, not live: the owner's OK first, then in his Chrome)
+- MENU, price or details: "Hi ✅ Here is everything: a different meal every day, Kerala, South Indian and North Indian. Monthly, Monday to Saturday, delivery included: 1 time a day AED 249, 2 times AED 359, 3 times AED 459. Menu and free registration: https://taybmeals.com/join"
+- Location: "Please register first, it's free ✅ https://taybmeals.com/join You will then get confirmation from our delivery team for your location. No payment is needed before that."
+- Every new DM: "Hi, welcome to Tayb Meals ✅ Registrations are open, and it's free: https://taybmeals.com/join The earliest start date is 2 January. Which area are you in?"
+- Public reply under the comment: "Sent you a DM ✅ Register now, it's free."
 **PASS IT TO MIZWAN** (no reply from you, one message with who, where, what they said and your suggested reply): complaints, late or missing food, food
 quality, money already paid or a payment problem, refunds of a real order, cancel or hold of a running plan, any existing order, angry people, media, jobs, suppliers, 100 or more people
 (after the first DM), and anything not answered above.
