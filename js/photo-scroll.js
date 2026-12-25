@@ -5,7 +5,7 @@
   "use strict";
   if (!window.requestAnimationFrame || !document.querySelectorAll) return;
   var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
-  var SPEED = 28, REST = 1800;           // pixels a second; rest after a touch, in ms
+  var SPEED = 42, REST = 1800;           // pixels a second; rest after a touch, in ms
   var keep = {};                         // the form draws itself again on every tap: go on from the same picture
 
   function start(el) {
