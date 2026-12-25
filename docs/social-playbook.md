@@ -464,8 +464,9 @@ Reply yourself (no approval) ONLY to:
 - VIRAL REEL "Dubai-il ippo vere messil aano?" (owner, 22 Dec 2026): do NOT send private messages ("Send message" under a comment) to people who
   commented there. A separate job does that and is on hold since 24 Dec, because Meta may block the account. Public comment replies are fine. If any
   "Send message" fails or Instagram shows a warning, stop private messages for that run and tell the owner.
-- AUTOMATIC DM TEXTS (Business Suite): the texts live since 25 Dec 2026, 7:52 AM still say "Registration opens soon" and "coming soon". They are out of date. New texts are ready in
-  "New automatic DM texts" below; they go in only with the owner's OK, in his Chrome. Until then, when an automatic DM went out, add one short reply with the right price and /join.
+- AUTOMATIC DM TEXTS (Business Suite): LIVE since 25 Dec 2026, about 8:35 PM (owner: "Yes to both"). The exact texts are in "New automatic DM texts" below: price or menu DM and public reply
+  (both "Comment to message" automations), the away message for every new DM, and the location reply. Contact information is unchanged. If the automatic DM already answered, don't repeat it. Change them only
+  with the owner's OK.
 - "Details" / "details please" comments → an auto-DM catches "details" and "detail" too. If no DM went out, send a private reply (comment > "Send message") with the three prices and
   https://taybmeals.com/join. Typing in that box works; JS-pasted text often does not send.
 - Comments comparing us with Mealato or another mess (owner, 22 Dec 2026: "leave that"; a direct "who cooks?" gets the kitchen answer) → don't reply, don't hide, don't
@@ -539,7 +540,7 @@ STRICT RULES. This section wins over older reply lines.
 | "I registered, what next?" | Thank you ✅ We have your registration. Our team will message you on WhatsApp. No start date and no promise. Put them on the list for Mizwan. |
 | Call me, your number? | You can WhatsApp us here ✅ https://wa.me/971582871967 |
 | Hi, info, interested | Hi ✅ Monthly meals in many areas in Dubai: 249 / 359 / 459 for 1 / 2 / 3 times a day, with a different meal every day. Register now, it's free: (link) |
-**New automatic DM texts** (ready, not live: the owner's OK first, then in his Chrome)
+**New automatic DM texts** (LIVE since 25 Dec 2026 with the owner's OK)
 - MENU, price or details: "Hi ✅ Here is everything: a different meal every day, Kerala, South Indian and North Indian. Monthly, Monday to Saturday, delivery included: 1 time a day AED 249, 2 times AED 359, 3 times AED 459. Menu and free registration: https://taybmeals.com/join"
 - Location: "Please register first, it's free ✅ https://taybmeals.com/join You will then get confirmation from our delivery team for your location. No payment is needed before that."
 - Every new DM: "Hi, welcome to Tayb Meals ✅ Registrations are open, and it's free: https://taybmeals.com/join The earliest start date is 2 January. Which area are you in?"
