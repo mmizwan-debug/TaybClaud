@@ -4515,3 +4515,15 @@ Ideas for the morning run:
 ### 2026-12-24 — Owner instruction (permanent): Google profile — Instagram only, leave on any warning
 - Owner: "only show the Instagram page" → social profiles on the Google profile = Instagram only (https://www.instagram.com/taybmeals/). No Facebook, no YouTube.
 - Owner: "if the Google profile again shows warnings for any changes, then leave. Don't make any changes." → if Google shows any warning when editing, close without saving, change nothing, log it and tell the owner.
+
+## 2026-12-25 — Evening
+(Run scheduled 24 Dec, fired 25 Dec 13:45 UTC. No 25 Dec morning plan in the log.)
+- Changed: price-free only — owner price hold (24 Dec: no price/plan/Sunday change until he says, at least 26 Dec) and registration closed (js/nav.js TAYB_REG_CLOSED) — so no CTA/"Register free" sentence added, PR #14 not touched. Internal links between weakly linked eat-together posts (files not in PR #14): blog-live-peacefully-happily-dubai.html → make-friends + roommates-shared-table; blog-make-friends-dubai.html → live-peacefully; blog-video-call-dinner-family-back-home.html → festival-table (Christmas, Diwali, Eid). Sitemap lastmod 2026-12-25 for these 3. Commit 83cdf8c.
+- Area pages built/fixed: none (all batches done).
+- Blog post: none (last 2026-12-23; next on or after Wed 30 Dec — team/company week, e.g. new joiners and the lunch table).
+- Affordability post: none (last 2026-12-19; due on or after Sat 26 Dec — only if the price hold is lifted, or use only "about AED 5 a meal"; registration is closed, so CTA wording needs the owner's current line).
+- Proposed (PR): none (PR #14 still open, on hold by owner).
+- Checks: sitemap parses; all JSON-LD on the site parses; all images have alt (only the Meta Pixel 1x1 has none — correct); diff scan clean (no try/free/AED/old prices/old number). Repo still has two price sets on purpose (hold).
+- Live check (Chrome): blog-make-friends-dubai.html loads, 7 Register + 7 WhatsApp links; new links live on all 3 pages (fresh fetch).
+- Indexing requested: none (no new pages).
+- Next idea: once prices + registration are settled, merge/redo PR #14 and the Kerala/Tamil "Malayali food delivery" / "Tamil mess room delivery" FAQ pair.
