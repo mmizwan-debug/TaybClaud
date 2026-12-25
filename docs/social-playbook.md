@@ -170,6 +170,16 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
 
 ### All other social rules
 (Prices, 15 days, area and menu wording: the NEW PRICE rule of 22 Dec just below wins over everything else.)
+- **AREAS - ONLY PLACES WE DELIVER TO (owner, 25 Dec 2026, 7:21 PM: "tell the social media team to use only the locations we are delivering. Don't use
+  the outside areas until I say."). It beats every older area name, plan row, idea or audit decision in this file and in any task prompt.**
+  Name ONLY these areas in anything new (reel, voice, on-screen text, image, story, caption, title, hashtag, location tag, X, Threads):
+  Al Qusais, Al Qusais Industrial Area, Al Nahda 1 and 2 (Dubai), Al Khail Gate, Karama, International City, Al Qiyadha, Union (Al Ittihad), Al Rigga,
+  Al Muteena, Al Muraqqabat, Mankhool, Bur Dubai, DAFZA, Sheikh Colony, Deira, Al Warqa, Warsan, Muhaisnah, Sonapur, Al Barsha,
+  Barsha Heights (TECOM), Dubai Internet City, DIP, Jebel Ali.
+  - Every other area is OUTSIDE, for example Al Quoz, JLT, Dubai Marina, Business Bay, Discovery Gardens. Don't use it until the owner says so.
+  - "Dubai" and "Delivering in many areas of Dubai" stay fine. Never "all over Dubai". Home towns in a story (Chennai, Kannur) are fine.
+  - Check this before you send the daily batch and again before you schedule. Published posts stay as they are.
+  - Comment and DM answers about an area don't change: see REPLIES ONLY at the top.
 - **REGISTRATION OPENS SOON - POSTS TOO (owner, 24 Dec 2026, 8:30 PM, newest: "I don't suggest you to say join the waitlist. You can say registration open soon. WhatsApp us for
   full details."; 8:14 PM: "remove the plan details."). For every NEW reel, end card, picture, story, caption, pinned comment, YouTube text and X/Threads post. It beats the
   "REGISTRATIONS ARE OPEN" block just below, every /join line for posts, and every "register free" line in this file and in any task prompt, until he says it is open again.**
@@ -420,8 +430,8 @@ area we deliver to. Don't name days in posts. Delivers on public holidays. A new
 halal. Referral: only if the owner OKs a referral post.
 Cancel/stop/pause before 10:00 AM for the next day, menu changes take 1 working day (DM facts only, never in posts).
 Terms: https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view
-Areas: Dubai only. Never Abu Dhabi/Sharjah, Expo City, Dubai Creek Harbour (Creek Harbour metro area in Al
-Jaddaf is fine), Arabian Ranches, Palm Jumeirah, Remraam, Emirates Hills, Media City, Jumeirah Islands, The
+Areas: Dubai only, and only the list in the AREAS rule (owner, 25 Dec 2026) in STRICT RULES. Never Abu Dhabi/Sharjah, Expo City, Dubai Creek Harbour,
+Al Jaddaf, Arabian Ranches, Palm Jumeirah, Remraam, Emirates Hills, Media City, Jumeirah Islands, The
 Greens, The Lakes, The Meadows, The Springs, The Views, Bluewaters Island, Al Sufouh, Living Legends, Mudon,
 Tilal Al Ghaf, Town Square, d3, Umm Suqeim, Queue Point.
 Claims: kitchen is NOT DFA-certified — no hygiene grade or certification claims. Tayb doesn't run its own
@@ -785,9 +795,9 @@ RULES THIS WEEK
 | Wed 23 | Malayalam. "7 AM, Al Nahda. Bathroom queue: 4 people. Puttu: ready." Clip 5 + pic (8). Ask: "Puttu or parotta?" | English. "Our Dubai fridge, 23 December: one onion, half a lemon, hope." Pics (9), (10), end on a full plate. "Send this to the one who said he'll buy groceries." | Hindi, A. "Abhi kisi aur mess mein ho? Finish your month." Calendar to 31 Dec, then chapati plate. Ask: "When does your mess month finish?" |
 | Thu 24 | Cricket, Hindi + English. "Dubai flat, 5:30 PM: enemies. 8 PM: one table." Clip 2 + pics (1), (2). No teams, scores or predictions | English, office. "Secret Santa in every Dubai office: a mug. A mug. Another mug." Barsha Heights. Pic (3). "Order with your team. Eat together." | Hindi. "Movie tonight? Dinner first." Al Qusais. Clip 3 (chapati + chicken aloo curry, on Thursday's dinner menu). No film titles, posters or actors |
 | Fri 25 | Malayalam. "Friday in Bur Dubai. Nobody is cooking." Clip 1 (chicken curry + choru, like Friday's Kasargod dinner). | NEW SERIES "Dubai-il oru divasam" part 1: "Bed space tour, Deira. 12 seconds." Pic (5): bunk, suitcase, ID card, dinner on the mat. Warm, proud, never pity. "Follow for part 2" | Construction site no. 1. "They build Dubai. Lunch should feel like home." Pic (4). "Any quantity, delivered to site." Tag a site supervisor |
-| Sat 26 | New menu. "4 flatmates. 4 plates. No fight." Pic (6). AED 5 line no. 1 (3 times plan, delivery included) | "Flat group chat" part 3: "Who's coming to DSF?" Everyone "5 minutes" - then dinner arrives and all are home. ONLY if part 2 passed 174 views; if not, repeat Wed's fridge format with a new list | Tamil, A. "Ippo vera mess-la irukeengala? Maasam mudiyattum." JLT. New Ambur-style biryani picture (Saturday's dinner menu) |
-| Sun 27 | Cricket, Tamil + English. "The flatmate who 'doesn't watch cricket'. 5:29 PM: front seat." Clip 2 (0-2.5 s) + pic (2). 3rd T20I at 5:30 PM Dubai | "Our flat's 2026 wins." One paper flag per win in a big biryani box: "Rice not burned since March", "Nobody lost the key", "We ate together". Discovery Gardens | English. "First week in Dubai? Nobody tells you this about dinner." Al Barsha. 3 beats: shop, cook, wash = 10 PM. Then the open box |
-| Mon 28 | Office / company. "Monday, Internet City. 12 colleagues, 12 desks, 0 table." Then the shared table. Pic (3) other crop + new team picture | "2027 resolutions of our flat. Expiry date: 3 January." Gym, cooking, waking up early. Last one: "Eat together" - no expiry | Construction site no. 2, Hindi, for camp bosses and HR: "50 log ya 500? Ek WhatsApp." Al Quoz. Pic (4) + food clip |
+| Sat 26 | New menu. "4 flatmates. 4 plates. No fight." Pic (6). AED 5 line no. 1 (3 times plan, delivery included) | "Flat group chat" part 3: "Who's coming to DSF?" Everyone "5 minutes" - then dinner arrives and all are home. ONLY if part 2 passed 174 views; if not, repeat Wed's fridge format with a new list | Tamil, A. "Ippo vera mess-la irukeengala? Maasam mudiyattum." (Area from the AREAS list, not JLT.) New Ambur-style biryani picture (Saturday's dinner menu) |
+| Sun 27 | Cricket, Tamil + English. "The flatmate who 'doesn't watch cricket'. 5:29 PM: front seat." Clip 2 (0-2.5 s) + pic (2). 3rd T20I at 5:30 PM Dubai | "Our flat's 2026 wins." One paper flag per win in a big biryani box: "Rice not burned since March", "Nobody lost the key", "We ate together". (Area from the AREAS list, not Discovery Gardens) | English. "First week in Dubai? Nobody tells you this about dinner." Al Barsha. 3 beats: shop, cook, wash = 10 PM. Then the open box |
+| Mon 28 | Office / company. "Monday, Internet City. 12 colleagues, 12 desks, 0 table." Then the shared table. Pic (3) other crop + new team picture | "2027 resolutions of our flat. Expiry date: 3 January." Gym, cooking, waking up early. Last one: "Eat together" - no expiry | Construction site no. 2, Hindi, for camp bosses and HR: "50 log ya 500? Ek WhatsApp." (Area from the AREAS list, not Al Quoz.) Pic (4) + food clip |
 | Tue 29 | Tamil. "Metro full. Vayiru empty." International City. Biryani plate waiting at home (white mutton biryani is Tuesday's dinner) | BEST BET: "New Year comes twice in our Dubai flat. 10:30 PM: India. 12:00: Dubai." Clip 4 + pic (7). "Who will you call at 10:30?" Send to your family group | A, English. "Your mess month ends on the 31st? Follow now, thank yourself on the 1st." AED 5 line no. 2 (in the body) |
 HEADS-UP Wed 30 - Fri 1 Jan: remake the 10:30 PM call in Malayalam for Wed 30, 8 PM and Tamil for Thu 31, 12:30. Thu 31 = month end, salary mood. Fri 1 Jan =
 "First meal of 2027: together." RTA Metro and road plan for New Year's Eve was not out yet on 21 Dec: use only the official RTA news when it comes.
@@ -831,7 +841,7 @@ RULES FOR EVERY STUDIO RUN
 1. Instagram + Facebook come first (Dubai followers). YouTube is an extra copy: never make a reel just for YouTube, never call a post a WIN on
    YouTube views alone.
 2. Topic test before building: "Would someone in Chennai or Kochi care as much as someone in Deira?" If yes, change the topic. Use Dubai-only life:
-   metro, Deira / Karama / Al Quoz / Al Nahda / JLT (only areas we deliver to), bed space, salary day, rent, DSF, Friday off, calls home from Dubai.
+   metro, Deira / Karama / Al Qusais / Al Nahda / Al Barsha (only the AREAS list in STRICT RULES), bed space, salary day, rent, DSF, Friday off, calls home from Dubai.
    Own language stays, the SITUATION must be Dubai.
 3. First 2 seconds: say and show "Dubai" or an area name. Name one area in the title, e.g. "Deira roommates, who's cooking tonight?"
    Rotate areas; same area not twice in a week.
@@ -1178,6 +1188,8 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   All checked in Content > Scheduled and Stories > Scheduled. IG chatti choru picture is now really on Sat 2 Jan 5:30 PM (first move had not saved - always reopen and check).
   OPEN: Instagram 8 PM - a poratha reel ("Registration opens soon" caption, 12 s, scheduled on instagram.com from another chat) already sits at Sat 26 8 PM; asked the
   owner: Al Quoz at 8 PM (poratha to Sun 3 Jan 8 PM) or keep poratha (Al Quoz on IG at 9 PM). Al Quoz is NOT on Instagram yet.
+  CLOSED 25 Dec, 7:40 PM (owner's AREAS rule): Al Quoz is outside. The reel is off: Facebook draft, YouTube uwyDsDR21sE Private, don't put it on Instagram. Its 8 PM story
+  (FB + IG) moved to 20 Jan 2027. Sat 26, 8 PM is the poratha reel on IG, FB and YouTube. Don't reuse night-1 or night-story while Al Quoz is outside.
   TOOLS: Business Suite reel composer: "Post to" menu - untick taybmeals for FB-only. Story link sticker: JS pointer+mouse events on document.elementFromPoint(1120,425),
   document and window, drag to y=672 (below the visible preview) lands it in the bottom empty space. YouTube Studio: setBox() with execCommand insertText on
   #title-textarea/#description-textarea #textbox, radios by name VIDEO_MADE_FOR_KIDS_NOT_MFK / VIDEO_HAS_ALTERED_CONTENT_YES, language via tp-yt-paper-item text.
