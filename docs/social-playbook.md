@@ -9,7 +9,7 @@
 - Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
 - Never restore old wording, never hide, archive or delete a page or post because it shows 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
 - What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.
-- SOCIAL: published posts with 249, 359 or 459 stay up. The audit's hide rule is only for 199, 208.95 and group 340 / 440. New posts still show no prices and no plan details (24 Dec 2026 rule) and say "Register now", not "Registration opens soon". Replies to comments and DMs: "REPLIES ONLY" in STRICT RULES.
+- SOCIAL: published posts with 249, 359 or 459 stay up. The audit's hide rule is only for 199, 208.95 and group 340 / 440. New posts say "Register now", not "Registration opens soon", and new end cards show these three prices (owner, 25 Dec 2026, 8:20 PM; this ends the 24 Dec "no prices" rule). Replies to comments and DMs: "REPLIES ONLY" in STRICT RULES.
 
 Updated 11 Dec 2026 (owner): Claude runs Tayb's social media full time, like an award-winning viral content
 creator whose posts go viral again and again. Goal: more followers, shares and engagement, and make Tayb Meals
@@ -191,12 +191,15 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   - Instagram / YouTube: "Register now, it's free ✅ https://taybmeals.com/join". Facebook until 1 Jan (no taybmeals.com links): "Register now ✅ WhatsApp us and we'll send you the link:
     https://wa.me/971582871967".
   - Never in posts: "wait list", "opens soon", "we'll message you when it opens", /meal-plan-menu, menu.html, /register-new.
-  - NO PRICES and NO PLAN DETAILS in new posts (no AED, 30 or 15 days, 3 times plan) until he gives the new ones. "Comment MENU" stays.
-    (Replies in comments and DMs: REPLIES ONLY at the top.)
-  - End card = moving words (24 Dec, 8:16 PM: "you can use some fun animating texts"): "Register" drops in, "now" bounces, the green button "WhatsApp us for full details
-    +971 58 287 1967" pops and wiggles, Comment MENU types. No flashing; each word stays 2 s or more.
-  - Ready copies of the Fri 25 to Wed 30 Dec posts and the waiting reels: social-media channel's files, reels-opens-soon/final-check/ (list.txt = slot and what each replaces).
-    WAITING FOR HIS OK: don't upload, swap or remake them. Older files outside final-check/ are out of date.
+  - PRICES ON THE END CARD (owner, 25 Dec 2026, 8:20 PM: "Change it to register now for the upcoming creatives. And the prices also changed." It ends the 24 Dec "no prices"
+    rule): "1 time a day AED 249", "2 times a day AED 359", "3 times a day AED 459", "a month, Monday to Saturday". The same for Kerala, South Indian and North Indian.
+    3 times a day stands out (yellow box). No VAT line, no price per meal, no 15-day plan, no Sunday add-on on the card.
+  - Captions need no price. If one shows a price, only these three. Never 170 / 290 / 390 or 450 / 250 / 350 / 200. (Replies in comments and DMs: REPLIES ONLY at the top.)
+  - End card = moving words on the beat (24 Dec, 8:16 PM: "you can use some fun animating texts"): "Register" drops in, "now" bounces, the three price boxes pop one after the
+    other, the green button "WhatsApp us for full details +971 58 287 1967" pops and wiggles, Comment MENU types. "Delivering in many areas of Dubai" and "Follow us for next
+    month's menu" stay. No flashing; all prices stay up about 2 s or more. Picture to copy: social-media channel's files, reels-register-now/endcard-register-now.png.
+  - 25 Dec 2026, evening: every scheduled caption (Instagram, Facebook, YouTube, 26 Dec to 2 Jan) now says "Register now ✅". The videos inside still end with "Registration opens
+    soon". New versions with "Register now" and the prices: social-media channel's files, reels-register-now/. WAITING FOR HIS OK: don't upload, swap or remake them.
 - **(More detail for open registrations; REGISTER NOW above wins where they differ) REGISTRATIONS ARE OPEN - POSTS TOO (owner, 22 Dec 2026, evening: he opened the form and clients are registering). For every new reel, end
   card, image, story, caption, pinned comment, YouTube text and X/Threads post. It beats every "registration paused" / "opens soon" line in
   this file and in any task prompt.**
@@ -215,7 +218,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   HOW (22 Dec): facebook.com/profile.php?id=61590433252817&sk=reels_tab > open reel > "Comment as Tayb meals" > type > Enter. Facebook web offers no
   "Pin" for reels (only Edit/Delete); our author comment shows first anyway. Done 22 Dec on Mon 21 (3 reels) and Tue 22 12:30 + 5:30.
 - **OUT OF DATE SINCE 25 DEC 2026: THE 22 DEC PRICES. Never use 450 / 250 / 350 / 200 or 15 days in anything new, post or reply. Current: AED 249 / 359 / 459, monthly, Monday to Saturday (top of this
-  file), and new posts show no prices at all. The style notes below (end card animation, dishes, people, voices, sound, food) still count.**
+  file), and new end cards show those three (REGISTER NOW - POSTS TOO above). The style notes below (end card animation, dishes, people, voices, sound, food) still count.**
   His words: "just 450 only. And 250 for 15 days for 3 time plan ... The North Indian reels and creatives show the North Indian prices.
   350 for 3 times for 30 days, 200 for 3 times for 15 days." / "and highlight 3 time plan." / "For the old creatives and reels, let it be. Leave it."
   | Creative | 3 times plan, 30 days | 3 times plan, 15 days |
@@ -223,7 +226,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   | Kerala, South Indian, Tamil, mixed or general | AED 450 | AED 250 |
   | North Indian | AED 350 | AED 200 |
   - VAT included. Write "VAT included", never "+ VAT". Delivery included, 3 meals a day.
-  - Show ONLY the 3 times plan. No 1 time or 2 times price, never 170/290/390, in anything new: reel, end card, image, story, caption,
+  - (Old, 22 Dec: now all three prices show, 3 times a day stands out.) Show ONLY the 3 times plan. No 1 time or 2 times price, never 170/290/390, in anything new: reel, end card, image, story, caption,
     voiceover, YouTube text or X/Threads post. (Comment and DM replies: REPLIES ONLY at the top; 1 and 2 times prices when asked.)
   - HIGHLIGHT "3 TIMES PLAN": big and clear right beside the price every time a price shows (own red pill on screen, capitals in captions).
     Caption line: "🍽️ 3 TIMES PLAN: AED 450 for 30 days, or AED 250 for 15 days. VAT and delivery included." (North Indian: 350 / 200.)
@@ -233,7 +236,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
     frame before sending. This beats any older end card line below. Old published reels stay as they are.
   - The 15-day plan is now a normal plan to show. Call it "15 days", never "trial". No upfront-payment wording. 7-day requests: no 7-day
     plan, offer the 15 days.
-  - Don't name days (no "Mon-Sat", no Sunday add-on): say "30 days" / "15 days". Owner also said (22 Dec): no bathroom jokes.
+  - (Old, 22 Dec: now say "a month, Monday to Saturday".) Don't name days (no "Mon-Sat", no Sunday add-on): say "30 days" / "15 days". Owner also said (22 Dec): no bathroom jokes.
   - AREA wording = the /join page: "Delivering in many areas of Dubai" (screen, caption and voiceover). Don't write or say "all over Dubai",
     "all across Dubai" or "anywhere in Dubai" in anything new. Asked about an area in a comment or DM: see REPLIES ONLY at the top.
   - MENU wording = the /join page: fixed monthly menu, "a new menu every month, with a different menu every day". Say "this month's menu".
@@ -321,7 +324,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   AED 50 from day 1 and 20 working days: also old.)
 PRICE + OFFER UPDATE (owner, 16 Dec 2026 — REPLACED on 25 Dec 2026 by the owner instruction at the top of this file for prices, plans, VAT, refund, trial, Sunday,
 registration and links. Not for replies at all. What is left here is for posts):
-- Plans: AED 249 / 359 / 459 a month (top of this file). New posts show no prices.
+- Plans: AED 249 / 359 / 459 a month (top of this file). New end cards show them: REGISTER NOW - POSTS TOO in STRICT RULES.
 - (Changed 25 Dec 2026: 249 / 359 / 459 are the current prices.) DELETE every old price (199, 208.95, group 340/440) and the names Tayb Starter / Special / Pro. Never reuse a
   photo, video, end card or story that shows an old price (check baked-in text and voiceovers before reusing anything).
 - NO PRICE PER MEAL anywhere in new posts or replies (owner, 25 Dec 2026; replaces "about AED 5 per meal"). Lead with taste, variety ("a different meal every day"), togetherness and
@@ -720,8 +723,8 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
 6. TEXT STYLE (owner 13 Dec: old stroke/outline text looks "old style" — don't use it). Use modern pill labels:
    Inter Display ExtraBold/Black, rounded pills (white pill + dark text, brand-red pill + white text for the key
    words/prices, pink pill + red text for "Delivery included"), soft shadow, pop-in slide-up 0.18 s.
-   End card (22 Dec 2026): endcard-450-250.png or, for North Indian, endcard-NI-350-200.png (see NEW PRICE rule) - big "3 TIMES PLAN" pill beside
-   the 30-day and 15-day prices, VAT included. The old "Pick your plan" 1/2/3 times card (170/290/390 + VAT) is retired.
+   End card (25 Dec 2026): "Register now" with AED 249 / 359 / 459, one card for all food (REGISTER NOW - POSTS TOO in STRICT RULES; picture:
+   reels-register-now/endcard-register-now.png). The 450/250, 350/200 and 170/290/390 cards are retired.
    Script: scratchpad d13c/mk.py pattern (pills()). End card always has a GREEN WhatsApp button with the WhatsApp
    icon + number and "Message us on WhatsApp" (owner 13 Dec). Icon: outputs/Tayb-WhatsApp-icon-white.png.
    HIGHLIGHT "Delivering in many areas of Dubai" (wording changed 22 Dec to match /join) in EVERY creative (owner 13 Dec: "highlight" it) — make it a hero line, not small:
@@ -859,13 +862,13 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
-Decisions from audit 25 Dec 2026 (apply to Sat 26 Dec posts and after, until replaced). STRICT RULES first: since 24 Dec NO prices, NO plan details,
-"Registration opens soon ✅ WhatsApp us for full details" lines, Comment MENU stays.
+Decisions from audit 25 Dec 2026 (apply to Sat 26 Dec posts and after, until replaced). STRICT RULES first: since 25 Dec, 8:20 PM
+"Register now ✅" + "WhatsApp us for full details" lines and the new prices on the end card, Comment MENU stays.
 0. FRIDAY 25 HAD NO POST at 5:45 PM Dubai (FB, IG and YouTube; the Fri 25 YouTube Shorts sit as Private uploads). The scheduled Sat 26 8 PM, Sun 27 12:30 and Mon 28 8 PM
    reels (FB + IG) and the YouTube Shorts for 26-30 Dec still carry AED prices and "Registrations are open". The replacements wait for the owner's OK (final-check/):
    put both points at the TOP of today's batch so he decides before Sat 26, 8 PM. Never upload or swap without his OK.
-1. ANSWER A REAL QUESTION IN A REEL = OUR BEST FORMAT NOW. Thu 24 "450 + VAT?" reply reel: 1,542 views (3.6x baseline), 5 shares, 2 saves, 428 YouTube views. But prices are
-   banned now, so answer NON-PRICE questions from real comments/DMs: "Fresh or frozen?" -> "Fresh, cooked in our kitchen in Al Twar 1, Dubai ✅"; "Matta rice?"; "Sunday food?"
+1. ANSWER A REAL QUESTION IN A REEL = OUR BEST FORMAT NOW. Thu 24 "450 + VAT?" reply reel: 1,542 views (3.6x baseline), 5 shares, 2 saves, 428 YouTube views. (25 Dec, 8:20 PM: the new prices may show
+   again, 249 / 359 / 459.) Also answer NON-PRICE questions from real comments/DMs: "Fresh or frozen?" -> "Fresh, cooked in our kitchen in Al Twar 1, Dubai ✅"; "Matta rice?"; "Sunday food?"
    (breakfast + lunch yes, no dinner). Frame 1 = the comment as a bubble over full-screen food, "Dubai, you asked." 10-13 s. One a day at 12:30 this week.
    Proof: above 860 views (2x).
 2. PAUSE THE "ALREADY IN ANOTHER MESS?" SERIES. After the viral Mon 21 reel it flopped twice: Wed 23 (329) and Thu 24 Al Qusais Hindi (216, 0.5x). It also leans on "finish your
