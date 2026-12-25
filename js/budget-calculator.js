@@ -40,7 +40,7 @@
     $('foodOut').textContent = aed(f.out);
     $('foodOutPer').textContent = f.count + ' meals';
     $('foodTayb').textContent = aed(f.tayb);
-    $('foodTaybPer').textContent = 'about ' + aed2(f.tayb / f.taybMeals) + ' a meal, delivery included';
+    $('foodTaybPer').textContent = 'delivery included';
     var note = 'Tayb: ' + 'Monday to Saturday plan' + (f.sundays ? ' + Sunday add-on' : '') + '.';
     if (f.meals === 3 && f.sundays) note += ' The Sunday add-on covers breakfast and lunch; Sunday dinner is not included.';
     note += ' Cooking does not include your time (about 1–2 hours a day) or gas.';
