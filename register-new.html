@@ -131,6 +131,9 @@ textarea{min-height:84px;resize:vertical}
 .mtools{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
 .mtools button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;font:500 13px Inter,sans-serif;cursor:pointer;color:inherit}
 .mtools button:hover{border-color:var(--red)}
+#maplink{margin-top:8px}
+.toast{position:fixed;left:16px;right:16px;bottom:calc(86px + env(safe-area-inset-bottom));z-index:40;max-width:460px;margin:0 auto;background:#2D2D2D;color:#fff;border-radius:14px;padding:13px 16px;font:500 14.5px/1.45 Inter,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.28);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}
+.toast.on{opacity:1;transform:none}
 .mset{font-size:13px;color:#1a7f37;margin:4px 0 0}.mset a{color:var(--red)}
 .mapbox{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:12px}
 .mapcard{background:#fff;color:#2D2D2D;border-radius:18px;width:100%;max-width:560px;overflow:hidden;display:flex;flex-direction:column;max-height:92vh}
@@ -239,12 +242,17 @@ function track(ev,params){ params=params||{}; try{ gtag('event',ev,params); }cat
 
 /* map location (same tools as the old form) */
 function gmaps(lat,lng){ return 'https://www.google.com/maps?q='+(+lat).toFixed(6)+','+(+lng).toFixed(6); }
-function mapTools(){ var v=s.map||''; return '<div class="mtools"><button type="button" data-mact="paste">📋 Paste link</button><button type="button" data-mact="gps">📍 Use my current location</button><button type="button" data-mact="pick">🗺️ Pick on map</button></div>'+(/^https?:\/\//.test(v)?'<div class="mset">✅ Location added · <a href="'+esc(v)+'" target="_blank" rel="noopener">check it on Google Maps</a></div>':''); }
+function mapTools(){ var v=s.map||''; return '<div class="mtools"><button type="button" data-mact="paste">📋 Paste link</button><button type="button" data-mact="gps">📍 Use my current location</button><button type="button" data-mact="pick">🗺️ Pick on map</button></div><input id="maplink" type="text" inputmode="url" autocomplete="off" placeholder="Or paste your Google Maps link here" aria-label="Google Maps link" value="'+esc(v)+'">'+(/^https?:\/\//.test(v)?'<div class="mset">✅ Location added · <a href="'+esc(v)+'" target="_blank" rel="noopener">check it on Google Maps</a></div>':''); }
 function setMap(v){ s.map=v; delete errors.map; persist(); render(); track('map_location',{}); }
-function alert2(t){ var el=$('saveState'); if(el) el.textContent=t; }
+/* messages show in a clear box above the buttons (they were only a tiny line in the top bar, not seen on a phone) */
+var toastT=null;
+function alert2(t){ var el=$('toast'); if(!el){ el=document.createElement('div'); el.id='toast'; el.className='toast'; el.setAttribute('role','status'); document.body.appendChild(el); } el.textContent=t; el.classList.add('on'); clearTimeout(toastT); toastT=setTimeout(function(){ el.classList.remove('on'); },6000); }
+/* a link or "25.20, 55.27" typed or pasted in the box; many phones and in-app browsers block the Paste button */
+function mapFrom(t){ t=String(t||'').trim(); var m=t.match(/https?:\/\/\S+/), p=t.match(/^(-?\d+\.\d+)\s*,\s*(-?\d+\.\d+)$/); if(!m&&/^(maps\.app\.goo\.gl|goo\.gl|(www\.|maps\.)?google\.[a-z.]+)\/\S+$/i.test(t)) m=['https://'+t]; return m?m[0]:p?gmaps(p[1],p[2]):''; }
 function mapAct(a){
-  if(a==='paste'){ if(!navigator.clipboard||!navigator.clipboard.readText){ alert2('Long-press the box and choose Paste.'); return; }
-    navigator.clipboard.readText().then(function(t){ t=(t||'').trim(); var m=t.match(/https?:\/\/\S+/); if(m) setMap(m[0]); else if(/^-?\d+\.\d+\s*,\s*-?\d+\.\d+$/.test(t)){ var p=t.split(','); setMap(gmaps(p[0],p[1])); } else alert2('No map link found. In Google Maps tap Share, then Copy link.'); }).catch(function(){ alert2('Long-press the box and choose Paste.'); }); }
+  if(a==='paste'){ var hint=function(){ var b=$('maplink'); if(b) b.focus(); alert2('Press and hold the box, then tap Paste.'); }; if(!navigator.clipboard||!navigator.clipboard.readText){ hint(); return; }
+    if($('maplink')) $('maplink').focus();
+    navigator.clipboard.readText().then(function(t){ var l=mapFrom(t); if(l) setMap(l); else alert2('No map link found. In Google Maps tap Share, then Copy link.'); }).catch(hint); }
   if(a==='gps'){ if(!navigator.geolocation){ alert2('Use "Pick on map".'); return; } alert2('Getting your location… use this only if you are at the delivery address now.');
     navigator.geolocation.getCurrentPosition(function(p){ setMap(gmaps(p.coords.latitude,p.coords.longitude)); }, function(){ alert2('Location not allowed. Use "Pick on map" instead.'); }, {enableHighAccuracy:true,timeout:15000,maximumAge:0}); }
   if(a==='pick') openMap();
@@ -437,6 +445,7 @@ function bind(){
   document.querySelectorAll('.tiles[data-g="meals"] .tile').forEach(function(t){ t.onclick=function(){ var v=t.getAttribute('data-v'), i=s.meals.indexOf(v); if(i>=0) s.meals.splice(i,1); else s.meals.push(v); s.meals.sort(function(a,b){ return ['Breakfast','Lunch','Dinner'].indexOf(a)-['Breakfast','Lunch','Dinner'].indexOf(b); }); delete errors.meals; persist(); render(); }; });
   document.querySelectorAll('[data-k]').forEach(function(el){ el.oninput=function(){ s[el.getAttribute('data-k')]=el.value; persist(); }; el.onchange=el.oninput; });
   document.querySelectorAll('[data-mact]').forEach(function(b){ b.onclick=function(){ mapAct(b.getAttribute('data-mact')); }; });
+  var ml=$('maplink'); if(ml){ ml.oninput=function(){ s.map=mapFrom(ml.value); persist(); }; ml.onpaste=function(){ setTimeout(function(){ var l=mapFrom(ml.value); if(l) setMap(l); else alert2('No map link found. In Google Maps tap Share, then Copy link.'); },60); }; ml.onchange=function(){ var l=mapFrom(ml.value); if(l) setMap(l); }; }
   var tc=$('terms'); if(tc) tc.onchange=function(){ s.terms=tc.checked; delete errors.terms; persist(); };
 }
 function check(st){
