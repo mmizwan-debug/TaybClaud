@@ -36,7 +36,7 @@
           { label: "Dinner", dish: "Nadan Chicken Curry with Neychoru", vnv: "Non-Veg", code: "D11-SA", sub: "Kerala-style country chicken curry served with flavorful Neychoru" }
         ]}
       ],
-      addon: "Sunday (optional add-on): <strong>Lunch only \u2014 AED 30/month</strong> \u2014 Chicken Biriyani, Thalassery-style (LD02-SU). <strong>Lunch + Dinner \u2014 AED 50/month</strong> \u2014 also adds Beef Biriyani (LD03-SU)."
+      addon: "Sunday (optional add-on): <strong>Lunch only \u2014 AED 30/month</strong> \u2014 Chicken Biriyani, Thalassery-style (LD02-SU). <strong>Breakfast + Lunch \u2014 AED 50/month</strong> \u2014 also adds Beef Biriyani (LD03-SU)."
     },
 
     southindian: {
@@ -73,7 +73,7 @@
           { label: "Dinner", dish: "Chicken Biryani (Ambur Style)", vnv: "Non-Veg", code: "D05-SA", sub: "Fragrant Seeraga Samba rice cooked with tender chicken and aromatic spices" }
         ]}
       ],
-      addon: "Sunday (optional add-on): <strong>Lunch only \u2014 AED 30/month</strong> \u2014 Chicken Biriyani (LD01-SU). <strong>Lunch + Dinner \u2014 AED 50/month</strong> \u2014 also adds Beef Biriyani (LD03-SU)."
+      addon: "Sunday (optional add-on): <strong>Lunch only \u2014 AED 30/month</strong> \u2014 Chicken Biriyani (LD01-SU). <strong>Breakfast + Lunch \u2014 AED 50/month</strong> \u2014 also adds Beef Biriyani (LD03-SU)."
     },
 
     northindian: {
