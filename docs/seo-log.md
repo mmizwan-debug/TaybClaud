@@ -4612,3 +4612,31 @@ Ideas for the morning run:
 - Live check (Chrome): llms.txt loads with the Blog and guides section live.
 - Indexing requested: none (no new pages).
 - Next idea: once the owner confirms the new price set, close or redo PR #14 to match it, and sync both CSV feeds + ChatGPT Business Hub.
+
+## 2026-12-25 — GSC + GA daily (second run, fired 19:51 Dubai)
+Full audit already done today (18:07 entry above, same data weeks) — this run only checked for changes and synced the owner's new prices (his commits 86e338d…73fd5d6, 15:02–15:43 UTC).
+
+### Search Console (19–25 Dec vs 12–18 Dec; 25 Dec partial)
+- Clicks 751 (773, −3%) · impressions 14.4k (13.2k, +9%) · CTR 5.2% (5.9%) · position 5.4 (5.6). Top: tayb meals 99 · taybmeals 26 · monthly mess near me 11 | 130 · monthly mess dubai 9 | 35 · mess near me 8 | 160 · tayb meals review 8 · tiffin service dubai 6 | 68. No new flags.
+- Indexed 74 · not indexed 47 (same as the 18:07 entry).
+
+### Google Analytics (19–25 Dec)
+- 3,386 total users, session_start 4,492, first_visit 3,130. whatsapp_click 1,007 | 858 users (18:07 entry: 1,050 for 18–24 Dec) · contact_whatsapp 238 · whatsapp_auto_open 123 · form_step 1,469 | 327 users. No change worth acting on.
+
+### Market gaps
+- Biggest gap tonight: AI listings out of date after the owner's price change (ChatGPT Business Hub still said 170/290/390 + VAT, "about AED 5 a meal", "110+ areas", "registration opens soon"). Other gaps: see 18:07 entry.
+
+### AI answers
+- No new ChatGPT question (18:07 run used today's). Business Hub: About description + agent Business info updated to the site's current facts (249/359/459, Sunday 30/50, monthly bulk only, 100+ special price on request, 48-hour refund of unused meals, register at /join); published, Live. Details in docs/listing-status.md.
+
+### Gaps used
+- No website file changed (owner was editing the site live in his own session; nothing to fix that he had not just changed). Business Hub sync as above.
+
+Indexing requested (3 ✅, 9 today in total): construction-site-camp-meals-dubai, monthly-mess-price-dubai, home page (/) — all changed by the new prices.
+Already indexed: all 3 ("URL is on Google").
+Left for tomorrow: staff-meals-bulk-mess-dubai (re-request after the price change; requested earlier today before it), join is noindex, kerala-mess-dubai, tamil-mess-dubai, north-indian-tiffin-service-dubai, mess-in-al-quoz, mess-in-al-qusais, save-money-in-dubai.
+
+Ideas for the morning run:
+1. Price scan rule in the task prompt still treats 359 / 459 as old prices — they are now the owner's live prices; only flag 170/290/390 + VAT, 199/340/440, 250/350/450, 200/300/350.
+2. Sync both CSV product feeds (chatgpt-products.csv etc.) with 249/359/459 if the owner's session did not.
+3. Ask Google AI Overview / ChatGPT again in 2–3 days to see if 249/359/459 show up.
