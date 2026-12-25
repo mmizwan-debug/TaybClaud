@@ -517,6 +517,7 @@ STRICT RULES. This section wins over older reply lines.
 **READY ANSWERS** (DM version; under a public comment use the first line)
 | They ask (link = https://wa.me/971582871967) | Reply (vary the words) |
 |---|---|
+| Renewal: "I want to renew", "my plan is ending", an old client who wants to continue (owner, 25 Dec 2026, 7:35 PM; beats every "opens soon" line and the "no /join" line, only for renewals) | Our kitchen upgradation is going on and our delivery routes are changing ✅ So please register again, it is free: https://taybmeals.com/join We check delivery to your address and message you on WhatsApp ✅ (DM: add "The earliest start date is 2 January." A running plan stays as it is. Never a kitchen name, never a call.) |
 | Price | New plans and new menus are coming soon ✅ WhatsApp us for full details: https://wa.me/971582871967 |
 | North Indian price | New plans are coming soon, North Indian too ✅ WhatsApp us for full details: (link) |
 | Menu | New menus are coming soon ✅ WhatsApp us for full details: https://wa.me/971582871967 |
