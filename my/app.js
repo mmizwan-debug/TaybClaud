@@ -154,7 +154,7 @@
         (b === 'Chrome' ? '<button class="btn" data-do="chrome">Open in Chrome</button><br>' : '') + '<button class="btn line" data-do="copy">Copy the link</button>');
     },
     digits: function () {
-      return door(bubble('One quick check', 'Type the last 4 digits of the mobile number you registered with.') + '<form class="code" id="f"><label for="d" style="position:absolute;clip-path:inset(50%)">Last 4 digits</label><input id="d" inputmode="numeric" autocomplete="off" maxlength="4" pattern="[0-9]{4}" placeholder="0000"></form><p class="sub">This keeps your order private.</p>',
+      return door(bubble('One quick check', 'Type the last 4 digits of the mobile number you registered with.') + '<form class="code" id="f"><label for="d" style="position:absolute;clip-path:inset(50%)">Last 4 digits</label><input id="d" inputmode="numeric" autocomplete="off" maxlength="4" pattern="[0-9]{4}"></form><p class="sub">This keeps your order private.</p>',
         '<button class="btn" data-do="digits"' + (S.busy ? ' disabled' : '') + '>Show my order</button>');
     },
     link: function () {
@@ -170,7 +170,7 @@
     },
     updates: function () {
       var l = feed();
-      return '<h1 class="page-h">Updates</h1>' + (l.length ? '<ul class="news">' + l.map(function (n) { return '<li class="' + (n.own ? 'own' : '') + '"><b>' + esc(n.title) + '</b>' + (n.body ? '<p>' + esc(n.body) + '</p>' : '') + '<time>' + when(n.at) + '</time></li>'; }).join('') + '</ul>' : '<p class="sub">News about your order will show here.</p>');
+      return '<h1 class="page-h">Updates</h1>' + (l.length ? '<ul class="news">' + l.map(function (n) { return '<li><b>' + esc(n.title) + '</b>' + (n.body ? '<p>' + esc(n.body) + '</p>' : '') + '<time>' + when(n.at) + '</time></li>'; }).join('') + '</ul>' : '<p class="sub">News about your order will show here.</p>');
     },
     menu: function () {
       return '<h1 class="page-h">Menu</h1>' + (S.me.menu && S.me.menu.ready && /^https:\/\/taybmeals\.com\//.test(S.me.menu.url) ? '<p class="sub">See what we cook this month.</p><br><a class="btn" href="' + esc(S.me.menu.url) + '">Open the menu</a>'
@@ -184,7 +184,7 @@
   };
   function feed() {
     var o = order(), l = [];
-    (o.log || []).forEach(function (x) { l.push({ title: x.t, at: x.at, own: 1 }); });
+    (o.log || []).forEach(function (x) { l.push({ title: x.t, at: x.at }); });
     (S.me.news || []).forEach(function (x) { l.push(x); });
     return l.sort(function (a, b) { return b.at - a.at; });
   }
@@ -283,7 +283,7 @@
     S.me = null;
     if (/^(signin|inapp|digits|link|closed)$/.test(s)) { S.screen = s; S.why = 'none'; return render(); }
     var stage = s === 'family' ? 'on' : s, start = { checking: 9, pay: 9, paid: 6, on: -7, hold: -12, ended: -34, cancelled: 5 }[stage];
-    var mk = function (first, name, st, a) { var l = [{ t: 'Registration received', at: now - 3 * D }]; if (!/checking|cancelled/.test(st)) l.push({ t: 'Delivery is possible and your order is confirmed', at: now - 2 * D }); if (/paid|on|hold|ended/.test(st)) l.push({ t: 'Payment received', at: now - 1.2 * D }); return { id: name, stage: st, name: name, first: first, start: iso(a), end: iso(a + 29), resume: st === 'hold' ? iso(3) : '', days: 30, meals: ['Lunch', 'Dinner'], cuisine: 'Kerala', food: 'No beef', place: 'Demo Building, Al Karama', log: l }; };
+    var mk = function (first, name, st, a) { var now = Date.now() + Math.min(0, a - 3) * D, l = [{ t: 'Registration received', at: now - 3 * D }]; if (!/checking|cancelled/.test(st)) l.push({ t: 'Delivery is possible and your order is confirmed', at: now - 2 * D }); if (/paid|on|hold|ended/.test(st)) l.push({ t: 'Payment received', at: now - 1.2 * D }); return { id: name, stage: st, name: name, first: first, start: iso(a), end: iso(a + 29), resume: st === 'hold' ? iso(3) : '', days: 30, meals: ['Lunch', 'Dinner'], cuisine: 'Kerala', food: 'No beef', place: 'Demo Building, Al Karama', log: l }; };
     S.me = { email: S.email, name: 'Arun', push: false, orders: [mk('Arun', 'Arun Demo', stage, start)].concat(s === 'family' ? [mk('Meera', 'Meera Demo', 'pay', 8)] : []), news: [{ title: 'The new menu is coming soon', body: 'We’ll show it here first.', at: now - 0.4 * D }], menu: { ready: false } };
     S.screen = 'app'; render();
   }
