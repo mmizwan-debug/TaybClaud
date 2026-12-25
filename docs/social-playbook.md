@@ -462,10 +462,9 @@ Reply yourself (no approval) ONLY to:
 - VIRAL REEL "Dubai-il ippo vere messil aano?" (owner, 22 Dec 2026): do NOT send private messages ("Send message" under a comment) to people who
   commented there. A separate job does that and is on hold since 24 Dec, because Meta may block the account. Public comment replies are fine. If any
   "Send message" fails or Instagram shows a warning, stop private messages for that run and tell the owner.
-- AUTOMATIC DM TEXTS (Business Suite, live since 22 Dec 2026, 11 PM, owner OK): MENU / price / details comments, every new DM and Location now say
-  registrations are open and send only https://taybmeals.com/join. This replaces the older DM text notes below and above in this file. (24 Dec: registration
-  is closed again. Until the owner has these texts changed, your own replies still say "new plans and new menus are coming soon", no prices, and "WhatsApp us
-  for full details", also after an automatic DM.)
+- AUTOMATIC DM TEXTS (Business Suite, live since 25 Dec 2026, 7:52 AM, owner OK): MENU / price / details comments, every new DM and Location now say
+  "New plans and new menus are coming soon" and/or "Registration opens soon. WhatsApp us for full details: https://wa.me/971582871967" (public comment reply:
+  "Sent you a DM ✅ Registration opens soon."). No prices, no menu, no /join link. This replaces the 22 Dec texts and the older DM text notes in this file.
 - "Details" / "details please" comments → since 22 Dec an auto-DM catches "details" and "detail" too. Don't send the same DM twice. If no DM
   went out, send a private reply (comment > "Send message") with the main line: new plans and new menus are coming soon. Typing in that box works; JS-pasted text often does not send.
 - Comments comparing us with Mealato or another mess (owner, 22 Dec 2026: "leave that"; a direct "who cooks?" gets the kitchen answer) → don't reply, don't hide, don't
