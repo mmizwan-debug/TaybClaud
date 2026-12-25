@@ -282,7 +282,7 @@ function menuPreview(){
   var M=window.TAYB_MENU, A=window.TaybArt; if(!M||!s.cuisine) return '';
   var t=new Date(Date.now()+4*36e5).toISOString().slice(0,10), north=s.cuisine==='North Indian', days=[];
   if(north){ var W=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'], i0=new Date(t+'T00:00:00Z').getUTCDay(); for(var i=0;i<7&&days.length<5;i++){ var w=W[(i0+i)%7]; if(w==='Sunday') continue; var r=M.north.filter(function(x){ return x[0]===w; })[0]; if(r) days.push([w,r[1],r[2],r[3]]); } }
-  else { days=M.south.filter(function(r){ return r[0]>=t&&!isSunday(r[0]); }).slice(0,5).map(function(r){ return [new Date(r[0]+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short',timeZone:'UTC'}),r[1],r[2],r[3]]; }); }
+  else { days=M.south.filter(function(r){ return r[0]>=t&&r[0]>=minStart()&&!isSunday(r[0]); }).slice(0,5).map(function(r){ return [new Date(r[0]+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short',timeZone:'UTC'}),r[1],r[2],r[3]]; }); }
   var full='/meal-plan-menu'+(north?'?north':s.cuisine==='South Indian'?'?south':''), fx=function(x){ return window.TAYB_RICE?window.TAYB_RICE(x,s.cuisine):x; }, btn='<a href="'+full+'" target="_blank" rel="noopener" style="display:inline-block;font-size:13px;font-weight:600;color:var(--red);border:1.5px solid var(--red);border-radius:999px;padding:6px 12px;text-decoration:none">See full menu</a>';
   if(!days.length) return '<p class="hint" style="margin-top:10px">Fixed monthly menu. '+btn+'</p>';
   if(A) setTimeout(function(){ A.observe($('app')); },0);
