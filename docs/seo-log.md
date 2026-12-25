@@ -4547,3 +4547,59 @@ Ideas for the morning run:
 - **Morning fixes (pushed, 3f38eb5):** llms.txt "Common questions" + 1 Q&A "Can a company order daily office lunch for its employees in Dubai?" (packed lunch to the office, monthly or 15-day plan, any team size, same price, delivery included, staff page link) — targets "office lunch for employees dubai" (not in top 8). No price. "Last updated" → 2026-12-25. Diff scan clean. Live check (Chrome): line + date live ✅. Indexing: none needed (llms.txt only).
 - **Plan for tonight:** watch staff page for "staff meals dubai" (#2 → #4; flag if it falls further). After the hold ends: PR #14 decision, then Kerala/Tamil FAQ pair. GSC task: write the daily entry (24 Dec one missing).
 - **Owner to-do:** (1) Prices / PR #14 when the 2-day hold ends. (2) Free listing on messmeals.com Dubai mess directory. (3) addressguru.ae listing (needs your login).
+
+## 2026-12-25 — GSC + GA daily
+
+Data: Search Console 18–24 Dec vs 11–17 Dec (custom dates) + GA4 same dates (each week read on its own). (No 24 Dec GSC daily entry in the log.)
+
+### Search Console KPIs
+- Clicks **822** (prev 771, **+7%**). Impressions **16.1k** (12.5k, +29%). CTR 5.1% (6.2%). Avg position 5.4 (5.6).
+- Non-brand (query not containing "tayb"): **130** clicks (142, −8%) · 4.98k impr (3.65k) · CTR 2.6% (3.9%) · pos 7.6 (7.9).
+
+### Indexing
+- Indexed **74** (23 Dec: 63, +11). Not indexed **47**: noindex 26 (register-new with URL parameters, join, meal-plan-menu — all intentional noindex pages), Crawled – not indexed 10, Alternative canonical 6, Discovered 5.
+
+### Top 10 queries (clicks | impr; prev clicks)
+tayb meals 103 | 155 (107) · taybmeals 25 | 30 (6) · monthly mess near me 12 | 131 (11) · mess near me 9 | 173 (14) · tayb meals review 9 | 44 (10) · monthly mess dubai 8 | 36 (5) · tiffin service dubai 6 | 74 (9) · monthly mess 5 | 30 (2) · tayb 5 | 9 (7) · mess food near me 4 | 82 (5).
+
+### Top pages (clicks | impr | pos; prev clicks / pos)
+/ 431 | 5,721 | 6.1 (436 / 5.3) · menu 34 (19) · **tamil 25 (11), pos 6.6 (10.6)** · dip 24 (25), pos 8.0 (3.8) · north-indian 23 | 795 | 10.6 · discovery-gardens 21 (31) · international-city 21 (15) · al-barsha 17, **pos 13.3 (4.4)** · kerala 15 (23), pos 7.9 (10.5) · silicon-oasis 15 · al-quoz 13 · jvc 13 · academic-city 13 · al-qusais 12, **pos 15.3 (7.1)** · jebel-ali 11 · satwa 9 · **deira 8 (25)**, pos 8.5 (6.6) · al-nahda 8.
+- Down: Deira 25 → 8 clicks (Deira test running to 2 Jan — not touched), Al Barsha and Al Qusais positions fell ~8–9 places, DIP position 3.8 → 8.0. Up: Tamil and Kerala pages.
+
+### Flagged (28 days; clicks | impr | pos)
+- Low CTR: mess 0 | 556 | 7.9 · dubai mess menu 0 | 159 | 7.5 · food mess near me 4 | 149 | 10.6 · tiffin 0 | 116 | 8.9 · **monthly mess in karama 0 | 24 | 4.8**, mess karama 0 | 23 | 8.9, mess food in karama 0 | 20 | 4.4 (ranking page: mess-in-karama.html).
+- Weak positions: indian food delivery dubai 0 | 96 | 25 · home cooked indian food delivery dubai 0 | 84+73 | 18 · malayali delivery dubai 0 | 84 | 14 · indian meal delivery near me 0 | 81 | 23 · indian lunch delivery near me 0 | 60 | 21 · north indian takeout dubai 0 | 33 | 30 · punjabi food delivery near motor city 0 | 29 | 25 · home made food delivery (in) dubai 0 | 26+22 | 23–31 · mess service in dubai 2 | 23 | 19.6 · mess price in dubai 1 | 15 | 19.5.
+- No new office / bulk / camp queries.
+
+### Google Analytics (18–24 Dec vs 11–17 Dec)
+- Users **~3,400** (events report: 3,456 total users vs 1,396, **+148%**); new users (first_visit) 3,185 (1,163). Sessions **4,506** (2,001, **+125%**). Engagement rate 75.3%.
+- Channels (sessions; prev): **Direct 1,777 (562, +216%)** · **Organic Social 1,214 (27)** — reels · Organic Search 1,155 (1,079, **+7%**) · AI Assistant 285 (237, +20%) · Referral 94 (48) · Unassigned 25 · Paid Search 10 · Paid Social 8 (19). Key events: Direct 315, Organic Search 93, Organic Social 22.
+- Events: **whatsapp_click 1,050 | 889 users (450 | 360, +133%)** · contact_whatsapp 258 (45) · whatsapp_auto_open 123 · form_choice 2,274 | 334 users · form_step 1,469 | 327 users (97 | 5) · menu_tab 1,211 · floating_register_shown 4,227.
+- Landing pages (sessions): **menu.html 1,363** · /join 745 · / 711 · /meal-plan-menu 451 · /register-new 247 · /whatsapp 175 · app 53 · north-indian 49 · mess-in-dip 37.
+- UAE 2,991 users (88%), India 201, US 47, China 33 (bots, 21% engaged). GA4 needed a second tab to load (first tab stuck on "Loading…").
+
+### Market gaps (today: Karama area, home made food, Punjabi/North Indian, bulk)
+1. **"monthly mess in karama"** (autocomplete also: "tamil mess in karama", "best mess in karama", "mess service in karama") — google.ae: Instagram "Monthly Mess In Karama" #1, **Tayb Karama page #2** (title started "Kerala & Tamil Mess…"), then magicpin, Arsh Mess, FB, MGN, Mess Masters, messmeals, Mealswaala. → title/meta used.
+2. **"home made food delivery dubai"** (autocomplete: home cooked food delivery dubai, homemade meals dubai, home food dubai) — logged-in google.ae: Tayb home **#1** and AI Overview "Tayb Meals standing out…"; GSC (real users) pos 23–31 → GEO line used.
+3. **"punjabi tiffin service dubai"** — Tayb home #3, North Indian page #9; AI Overview names Singh Saab (restaurant), TIFFIN WALA DUBAI. Site does not say "Punjabi" — not used (no invented menu claims).
+4. **"bulk food order dubai"** (bulk term) — grocery/wholesale intent (EmiratesBulk, Kibsons, Union Coop, Public Kitchen charity meals, Alot Kitchen Instagram). Tayb not visible; poor fit (not monthly staff meals) — not used.
+5. "staff food supply dubai" → no autocomplete suggestions.
+
+### AI answers
+- **Google AI Overview:** monthly mess in karama → **names Tayb** ("Tayb Meals Karama plans starting at AED 170 + VAT/month… delivery included, Mon–Sat"), market range "AED 170–600/month". home made food delivery dubai → **names Tayb first** (Kerala, South & North Indian, 300+ dishes, delivery included). Punjabi tiffin → not Tayb. Bulk food order → not Tayb (grocery suppliers).
+- **ChatGPT (web search, 1 question: monthly meals for company staff accommodation in Dubai, names + prices):** personalised (calls it research for Tayb Meals) — **Tayb not listed as a supplier**. Published prices: Al Attar Public Kitchen AED 6.99/meal, Public Kitchen AED 7.99, Deli Bite AED 10, Pinoy Tambayan AED 14; quote-only: ProCat, Al Mazroui, Taste of Home, Southern Food, National Catering, LIMS, Quadrant, Tasty Eats, Daily Mess Dubai; also Abela, Servhub, Mealato, Messify.
+- ChatGPT Business Hub: **not changed** (owner price hold to at least 26 Dec).
+
+### Gaps used (pushed to main, 478ff9e)
+- mess-in-karama.html: title → "Monthly Mess in Karama, Dubai – Kerala & Tamil, from AED 5 a Meal | Tayb Meals"; meta description now starts "Monthly mess in Karama for Kerala & Tamil food… bachelor rooms, flats and offices…" (same "from about AED 5 a meal" wording, no price change; og/twitter tags, H1, FAQ, buttons untouched). Sitemap lastmod 2026-12-25.
+- llms.txt "Common questions": + "Is there a monthly mess or Tamil mess in Karama, Dubai?" (zone times 7:00 AM / 7:30 PM, page link) and "Is there home made food delivery in Dubai?" (home page link). No prices. Last updated → 2026-12-25.
+- Checks: tags balanced, sitemap parses, diff scan clean (no old prices / old numbers / try / free). Live check: Karama page shows the new title, H1 unchanged, 10 WhatsApp links; llms.txt shows both lines.
+
+Indexing requested (6 ✅): mess-in-karama, kerala-mess-dubai, north-indian-tiffin-service-dubai, staff-meals-bulk-mess-dubai, monthly-mess-price-dubai, mess-in-al-barsha (position fell 4.4 → 13.3).
+Already indexed: all 6 above ("URL is on Google").
+Left for tomorrow: mess-in-al-quoz, save-money-in-dubai, mess-in-al-qusais (if not requested by GBP run), construction-site-camp-meals-dubai (when prices settle). Deira skipped (test to 2 Jan).
+
+Ideas for the morning run:
+1. Al Barsha (pos 4.4 → 13.3) and Al Qusais (7.1 → 15.3) fell this week — compare their 7-day queries before any change.
+2. menu.html is now the top landing page (1,363 sessions, mostly social) — check the mobile WhatsApp button is above the fold.
+3. When the owner ends the price hold: update ChatGPT Business Hub + Google AI-quoted pages (Karama AI Overview still says "AED 170 + VAT").
