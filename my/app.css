@@ -112,3 +112,4 @@ main{flex:1;padding:12px 20px 32px}
 .demo{display:flex;align-items:center;gap:10px;background:var(--dark);color:#fff;padding:8px 14px;font-size:14px}
 .demo select{flex:1;font:inherit;min-height:36px;border-radius:8px;border:0;padding:0 8px;background:#fff;color:var(--dark)}
 @media(prefers-reduced-motion:reduce){.sheet>div{animation:none}}
+vercel-live-feedback{display:none!important}   /* the black tool button on preview links */
