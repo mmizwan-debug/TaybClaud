@@ -130,7 +130,7 @@ for the owner, at most one reminder a week. Never Delete. Log each one in Learni
 - 22 Dec 2026: "450 + vat?" (DM) - people expect VAT on top; say "VAT included" big and clear next to the price.
 
 ## STRICT RULES (from the owner — never break)
-### REPLIES ONLY - REGISTRATION OPENS SOON, JOIN THE WAIT LIST (owner Mizwan, 24 Dec 2026, 7:42 PM: "immediately close the registration page ... collect the wait list what we did previously. Tell the registration will open soon." Replaces "registrations are open" of 22 Dec.)
+### REPLIES ONLY - REGISTRATION OPENS SOON, WHATSAPP US (owner, 24 Dec 2026, 8:30 PM, newest: "I don't suggest you to say join the waitlist. You can say registration open soon. WhatsApp us for full details." Before that: owner Mizwan, 24 Dec 2026, 7:42 PM: "immediately close the registration page ... collect the wait list what we did previously. Tell the registration will open soon." Replaces "registrations are open" of 22 Dec.)
 **WHO: "Tayb social engagement", for every comment and DM reply on Instagram, Facebook, Messenger and YouTube.
 FROM 22 DEC 2026 THIS REPLACES these blocks in the task's own prompt: "MENU FIRST", "REGISTRATION PAUSED" and "PRICE + OFFER UPDATE" (even
 though it says MANDATORY), and the old price, menu and register-new answers in its steps 3 and 5. It also beats every older
@@ -138,25 +138,25 @@ reply line in this file. The task's working steps and its limits stay. Reply tex
 follow their own rules below. How to talk, do and don't lists and ready answers: "Reply like the WhatsApp agent" in Engagement rules.**
 - NEW PLANS AND NEW MENUS ARE COMING SOON (owner, 24 Dec 2026, 8:15 PM: "tell the new clients. New plan is coming soon. New plan and new menus coming soon.
   We will let you know."). NO PRICES AND NO CURRENT MENU in any reply to a new person, also when they ask or name a price themselves. The main line (vary
-  the wording): "New plans and new menus are coming soon ✅ Join the wait list and we will let you know: https://taybmeals.com/join". Never say what the new
+  the wording): "New plans and new menus are coming soon ✅ Registration opens soon. WhatsApp us for full details: https://wa.me/971582871967". Never say what the new
   prices or menus will be, or when they come.
-- REGISTRATION IS CLOSED since 24 Dec 2026, 7:42 PM. Say "Registration opens soon ✅ Join the wait list and we'll message you when it opens: https://taybmeals.com/join". The
-  wait list is free. Never write "registrations are open", "register now", "register free", "paused" or "closed". Never give an opening date or a
+- REGISTRATION IS CLOSED since 24 Dec 2026, 7:42 PM. Say "Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967".
+  Never write "wait list", "we'll message you when it opens", "registrations are open", "register now", "register free", "paused" or "closed". Never give an opening date or a
   start date, and never promise a place or that someone can start.
-- ONE LINK FOR EVERYTHING: https://taybmeals.com/join (owner, 22 Dec 2026, 10:08 PM: "don't send the menu link. Just send the landing page.
+- ONE LINK FOR EVERYTHING: https://wa.me/971582871967 (24 Dec 2026). No https://taybmeals.com/join in replies for now, it still shows today's prices. Before: https://taybmeals.com/join (owner, 22 Dec 2026, 10:08 PM: "don't send the menu link. Just send the landing page.
   That will convert."). Never send /meal-plan-menu, menu.html,
-  /register-new or paperform in a reply. For questions: WhatsApp https://wa.me/971582871967
+  /register-new or paperform in a reply.
 - PRICE OR MENU QUESTION: the main line above. No amounts, no "30 different menus", no dish lists. (The old price table and menu highlight come back only
   with the owner's new plans.)
-- HOW TO JOIN: "Registration opens soon ✅ Join the wait list here: https://taybmeals.com/join" No start date.
+- HOW TO JOIN: "Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967" No start date.
 - TRIAL / 7 or 15 days: the main line above. Don't use the word "trial" yourself.
 - AED 170 / 290 / 390 (or 199 / 359 / 459): "That plan is closed for new clients." Then the main line. Any other price they saw (page, reel, old
   reply): "New plans are coming soon, so the prices can change ✅ We will let you know."
 - FOOD: homestyle Kerala, South Indian and North Indian. Fresh, not frozen. Say "Matta rice", never "red rice".
 - TIMES: breakfast and lunch before 7:30 AM, dinner before 8 PM (approximate). Only if they ask about Sunday: breakfast and lunch come on
   Sunday too, no Sunday dinner.
-- AREA / "do you deliver to X?": never promise and never say yes or no for a Dubai area. Say: "Registration opens soon ✅ Please
-  join the wait list: https://taybmeals.com/join Our team will check your building when it opens." We deliver in Dubai only.
+- AREA / "do you deliver to X?": never promise and never say yes or no for a Dubai area. Say: "Registration opens soon ✅ WhatsApp us
+  for full details: https://wa.me/971582871967 Our team will check your building when it opens." We deliver in Dubai only.
 - GROUPS under 100 people: the main line above. 100 OR MORE PEOPLE (company, camp, site): never quote. Say our team will contact them, ask for the
   details in a DM, and collect it for Mizwan as "BULK"; he calls them himself.
 - KITCHEN QUESTIONS ("who cooks?", "which kitchen?", "where?"): "Our kitchen is in Al Twar 1, Dubai ✅ The food is cooked fresh and delivered
@@ -457,15 +457,15 @@ Reply yourself (no approval) ONLY to:
 - Praise, tags of friends, emojis, "yummy" etc. → like it + a short thanks or playful line ("Lunch for two then?").
 - Common questions (price, menu, area, how to join, trial, timing, group and so on) → the READY ANSWERS in "Reply like the WhatsApp agent" below.
 - Customer care number / "can I call" / "I want to talk to someone" (owner, 16 Dec 2026) → NEVER give any phone number except the WhatsApp
-  link (never 050 948 7880 or +971509487880). Example: "Registration opens soon ✅ Please join the wait list:
-  https://taybmeals.com/join Questions? WhatsApp us: https://wa.me/971582871967"
+  link (never 050 948 7880 or +971509487880). Example: "Registration opens soon ✅ WhatsApp us for full details:
+  https://wa.me/971582871967"
 - VIRAL REEL "Dubai-il ippo vere messil aano?" (owner, 22 Dec 2026): do NOT send private messages ("Send message" under a comment) to people who
   commented there. A separate job does that and is on hold since 24 Dec, because Meta may block the account. Public comment replies are fine. If any
   "Send message" fails or Instagram shows a warning, stop private messages for that run and tell the owner.
 - AUTOMATIC DM TEXTS (Business Suite, live since 22 Dec 2026, 11 PM, owner OK): MENU / price / details comments, every new DM and Location now say
   registrations are open and send only https://taybmeals.com/join. This replaces the older DM text notes below and above in this file. (24 Dec: registration
-  is closed again. Until the owner has these texts changed, your own replies still say "new plans and new menus are coming soon", no prices, and the wait
-  list, also after an automatic DM.)
+  is closed again. Until the owner has these texts changed, your own replies still say "new plans and new menus are coming soon", no prices, and "WhatsApp us
+  for full details", also after an automatic DM.)
 - "Details" / "details please" comments → since 22 Dec an auto-DM catches "details" and "detail" too. Don't send the same DM twice. If no DM
   went out, send a private reply (comment > "Send message") with the main line: new plans and new menus are coming soon. Typing in that box works; JS-pasted text often does not send.
 - Comments comparing us with Mealato or another mess (owner, 22 Dec 2026: "leave that"; a direct "who cooks?" gets the kitchen answer) → don't reply, don't hide, don't
@@ -489,11 +489,11 @@ STRICT RULES. This section wins over older reply lines.
 **DO**
 1. Answer their question in the first line. No long hello.
 2. No price and no menu details (24 Dec 2026). Say "New plans and new menus are coming soon ✅ We will let you know."
-3. Close with the wait list: "Registration opens soon ✅ Join the wait list: https://taybmeals.com/join" and say that we'll message them when it opens.
+3. Close with: "Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967"
 4. Ask at most one short question, only if it helps (which food, or how many times a day). Never ask again what they already told you.
 5. Under a public comment: one line with the answer (no price) + "Details in DM", then the full answer in the DM. If the automatic DM already
-   went out (menu, price, register, details...), don't send a second one. If a DM can't be sent (YouTube), put the /join link in the comment.
-6. Joining the wait list is free. Say so when it helps.
+   went out (menu, price, register, details...), don't send a second one. If a DM can't be sent (YouTube), put the WhatsApp link in the comment.
+6. Never say "wait list".
 **DON'T**
 1. Don't promise delivery to any area or building, or give area timings.
 2. Don't give any price, old or current, and don't guess the new ones. No discounts, special offers, "limited seats" or deadlines.
@@ -506,20 +506,20 @@ STRICT RULES. This section wins over older reply lines.
 9. Don't write "trial", "red rice", "registrations are open", "register now", "300+ dishes", "new menu every week", "+ VAT", "all across Dubai".
 10. Don't guess. Not in these rules = don't reply, collect it for Mizwan.
 **READY ANSWERS** (DM version; under a public comment use the first line)
-| They ask | Reply (vary the words) |
+| They ask (link = https://wa.me/971582871967) | Reply (vary the words) |
 |---|---|
-| Price | New plans and new menus are coming soon ✅ Join the wait list and we will let you know: https://taybmeals.com/join |
-| North Indian price | New plans are coming soon, North Indian too ✅ Join the wait list and we will let you know: (link) |
-| Menu | New menus are coming soon ✅ Join the wait list and we will let you know: https://taybmeals.com/join |
-| North Indian menu | New menus are coming soon, North Indian too ✅ Join the wait list and we will let you know: (link) |
-| Same food every day? | No, the menu changes every day ✅ New menus are coming soon, and we will let you know: (link) |
-| Area, "do you deliver to X?" | Registration opens soon ✅ Please join the wait list: (link) Our team will check your building when it opens. If they also ask the price or menu: new plans and new menus are coming soon. (Al Nahda is in Dubai and in Sharjah: ask which one.) |
+| Price | New plans and new menus are coming soon ✅ WhatsApp us for full details: https://wa.me/971582871967 |
+| North Indian price | New plans are coming soon, North Indian too ✅ WhatsApp us for full details: (link) |
+| Menu | New menus are coming soon ✅ WhatsApp us for full details: https://wa.me/971582871967 |
+| North Indian menu | New menus are coming soon, North Indian too ✅ WhatsApp us for full details: (link) |
+| Same food every day? | No, the menu changes every day ✅ New menus are coming soon. WhatsApp us for full details: (link) |
+| Area, "do you deliver to X?" | Registration opens soon ✅ WhatsApp us for full details: (link) Our team will check your building when it opens. If they also ask the price or menu: new plans and new menus are coming soon. (Al Nahda is in Dubai and in Sharjah: ask which one.) |
 | Sharjah, Ajman, Abu Dhabi | Sorry, right now we deliver only in Dubai. We'll share it here when we start in your area ✅ |
-| Trial, sample, few days | New plans are coming soon ✅ Join the wait list and we will let you know: (link) |
+| Trial, sample, few days | New plans are coming soon ✅ WhatsApp us for full details: (link) |
 | Timing | Breakfast and lunch come together before 7:30 AM, dinner before 8 PM ✅ (approximate) |
 | Lunch at noon, dinner early | Lunch comes with breakfast in the morning and dinner in the evening, so both are fresh ✅ |
 | Sunday | Yes, breakfast and lunch come on Sunday too ✅ Dinner is Monday to Saturday. |
-| Is it veg only? | We have veg and non-veg dishes ✅ New menus are coming soon, and we will let you know: (link) |
+| Is it veg only? | We have veg and non-veg dishes ✅ New menus are coming soon. WhatsApp us for full details: (link) |
 | Pure veg plan | Sorry, we don't have a pure veg plan at the moment. We'll post here when we start one ✅ |
 | No fish | Yes ✅ You can choose "No fish" when registration opens. On fish days you get a non-fish curry. (owner, 22 Dec 2026) |
 | No beef | Yes ✅ You can choose "No beef" when registration opens. On beef days you get a curry without beef. (owner, 22 Dec 2026) |
@@ -527,16 +527,16 @@ STRICT RULES. This section wins over older reply lines.
 | Fresh or frozen | We deliver fresh food ✅ You can reheat it to taste best. |
 | Who cooks, where is your kitchen | Our kitchen is in Al Twar 1, Dubai ✅ The food is cooked fresh and delivered to your door. |
 | Any other kitchen question, or a kitchen name | We are Tayb Meals ✅ The food is cooked fresh in Al Twar 1, Dubai, and delivered to your door. (Never confirm or deny a name.) |
-| Group under 100 | New plans are coming soon, for groups too ✅ Join the wait list and we will let you know: (link) |
+| Group under 100 | New plans are coming soon, for groups too ✅ WhatsApp us for full details: (link) |
 | 100 or more people | Our team will contact you with the price ✅ In a DM ask for: company, number of people, meals a day, area, when they want to start (don't promise it) and a contact number. Then collect it for Mizwan as "BULK". Never quote a price. |
-| Discount, too expensive | New plans are coming soon ✅ Join the wait list and we will let you know: (link) |
-| Old AED 170 / 290 / 390 | That plan is closed for new clients ✅ New plans are coming soon. Join the wait list and we will let you know: (link) |
-| When can I start | Registration opens soon, with new plans and new menus ✅ Join the wait list and we will let you know: (link) Never give a date. |
-| How do I pay (new people) | Nothing to pay now ✅ New plans are coming soon. Join the wait list and we will let you know: (link) |
-| Cancel or refund terms (new people asking) | The terms come with the new plans ✅ We will let you know. Join the wait list: (link) |
+| Discount, too expensive | New plans are coming soon ✅ WhatsApp us for full details: (link) |
+| Old AED 170 / 290 / 390 | That plan is closed for new clients ✅ New plans are coming soon. WhatsApp us for full details: (link) |
+| When can I start | Registration opens soon, with new plans and new menus ✅ WhatsApp us for full details: (link) Never give a date. |
+| How do I pay (new people) | Nothing to pay now ✅ New plans are coming soon. WhatsApp us for full details: (link) |
+| Cancel or refund terms (new people asking) | The terms come with the new plans ✅ WhatsApp us for full details: (link) |
 | "I registered, what next?" | Thank you ✅ We have your details, and our team will update you. No start date and no promise. Don't ask for their address, map pin or number again, and put them on the list for Mizwan. |
-| Call me, your number? | Registration opens soon ✅ Please join the wait list: (link) Questions? WhatsApp us: https://wa.me/971582871967 |
-| Hi, info, interested | Hi! New plans and new menus are coming soon ✅ Join the wait list and we will let you know: (link) |
+| Call me, your number? | Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967 |
+| Hi, info, interested | Hi! New plans and new menus are coming soon ✅ WhatsApp us for full details: (link) |
 **PASS IT TO MIZWAN** (no reply from you, one message with who, where, what they said and your suggested reply): complaints, late or missing food, food
 quality, money already paid or a payment problem, refunds of a real order, cancel or hold of a running plan, any existing order, angry people, media, jobs, suppliers, 100 or more people
 (after the first DM), and anything not answered above.
