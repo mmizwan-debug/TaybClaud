@@ -108,7 +108,7 @@ A. Already in another mess (MAIN SERIES, at least 2 reels a week):
      (owner checks the wording in the batch).
 B. Registrations are open (since 22 Dec 2026; the old "opening soon" lines are retired):
    - "Registrations are open. Register free today."
-   - "Your mess ends on the 31st? Register free now, eat with us from the 1st."
+   - "Your mess ends on the 31st? Register free now, eat with us from the 2nd of January."
 C. Menu: "A new menu every month. Follow to see the next one." / "A different menu every day. Follow to see it."
 D. Moments: "New year, new mess? Follow us before January." / "Salary day is coming. Follow now, plan your food once." /
    "New to Dubai? Follow. You'll need this after week one."
@@ -135,10 +135,10 @@ for the owner, at most one reminder a week. Never Delete. Log each one in Learni
 ### Audience ideas (from comments and DMs; engagement task fills this, studio uses it)
 - 18 Dec 2026: "Three time meals rate and menu pls" (DM) - people ask for price and menu together, in one line.
 - 18 Dec 2026: "Please share the menu" / "Menu" (several DMs) - the menu is the first thing people want to see.
-- 21 Dec 2026: "Do u deliver in Barsha? Pls send menu and cost" (DM) - area comes first, then menu and price: hook "Do you deliver to Barsha? Yes." and name one area per reel.
+- 21 Dec 2026: "Do u deliver in Barsha? Pls send menu and cost" (DM) - area comes first, then menu and price: name one of the 25 areas per reel (no yes or no to "do you deliver" in replies).
 - 22 Dec 2026: "Sharjah available?" / "Sharja undoo" (3 DMs in one evening) + DIP, Jebel Ali, DIC, Sonapur, Qusais, Majan - many ask "is my area covered?" before anything else.
 - 22 Dec 2026: "Can I get it morning 4:00 am?" (comment) - early shift workers care about breakfast time; a "breakfast before your shift" angle.
-- 22 Dec 2026: "450 + vat?" (DM) - people expect VAT on top; say "VAT included" big and clear next to the price.
+- 22 Dec 2026: "450 + vat?" (DM) - people expect VAT on top. Since 25 Dec 2026 don't mention VAT; if they ask: "That is the full price, nothing is added ✅".
 
 ## STRICT RULES (from the owner — never break)
 ### REPLIES ONLY - REGISTER NOW, NEW PRICES (owner, 25 Dec 2026, newest: his "All four" at 8:14 PM and "tell the social media engagement AI agent about the updated things" at 8:18 PM. Replaces every "opens soon", "coming soon" and "no price" line for replies.)
@@ -175,7 +175,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
 - Replies already sent with older facts: leave them, don't send corrections.
 
 ### All other social rules
-(Prices, 15 days, area and menu wording: the NEW PRICE rule of 22 Dec just below wins over everything else.)
+(Prices, plan, refund, area and registration facts: the 25 Dec 2026 owner instruction at the very top of this file wins over everything below. The rules here are for POSTS; for comments and DMs only REPLIES ONLY counts.)
 - **AREAS - ONLY PLACES WE DELIVER TO (owner, 25 Dec 2026, 7:21 PM: "tell the social media team to use only the locations we are delivering. Don't use
   the outside areas until I say."). It beats every older area name, plan row, idea or audit decision in this file and in any task prompt.**
   Name ONLY these areas in anything new (reel, voice, on-screen text, image, story, caption, title, hashtag, location tag, X, Threads):
@@ -186,19 +186,18 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   - "Dubai" and "Delivering in many areas of Dubai" stay fine. Never "all over Dubai". Home towns in a story (Chennai, Kannur) are fine.
   - Check this before you send the daily batch and again before you schedule. Published posts stay as they are.
   - Comment and DM answers about an area don't change: see REPLIES ONLY at the top.
-- **(CHANGED 25 Dec 2026: registrations are OPEN. New posts say "Register now" with https://taybmeals.com/join, not "opens soon". No prices and no plan details in posts, that part below stays.) REGISTRATION OPENS SOON - POSTS TOO (owner, 24 Dec 2026, 8:30 PM: "I don't suggest you to say join the waitlist. You can say registration open soon. WhatsApp us for
-  full details."; 8:14 PM: "remove the plan details."). For every NEW reel, end card, picture, story, caption, pinned comment, YouTube text and X/Threads post. It beats the
-  "REGISTRATIONS ARE OPEN" block just below, every /join line for posts, and every "register free" line in this file and in any task prompt, until he says it is open again.**
-  - Instagram / YouTube: "Registration opens soon ✅ / 💬 WhatsApp us for full details: https://wa.me/971582871967 / 📖 This month's menu: https://taybmeals.com/meal-plan-menu".
-    Facebook until 1 Jan: the first two lines only (no taybmeals.com links). Story link button: "WhatsApp us" = https://wa.me/971582871967.
-  - Never in posts: "wait list", "we'll message you when it opens", "full plan details", /join, "register free", "registrations are open", an opening or start date.
+- **REGISTER NOW - POSTS TOO (owner, 25 Dec 2026: from the next new content say "Register now", not "Registration opens soon"). For every NEW reel, end card, picture, story, caption,
+  pinned comment, YouTube text and X/Threads post. It beats every "opens soon" and "registration paused" line in this file and in any task prompt.**
+  - Instagram / YouTube: "Register now, it's free ✅ https://taybmeals.com/join". Facebook until 1 Jan (no taybmeals.com links): "Register now ✅ WhatsApp us and we'll send you the link:
+    https://wa.me/971582871967".
+  - Never in posts: "wait list", "opens soon", "we'll message you when it opens", /meal-plan-menu, menu.html, /register-new.
   - NO PRICES and NO PLAN DETAILS in new posts (no AED, 30 or 15 days, 3 times plan) until he gives the new ones. "Comment MENU" stays.
     (Replies in comments and DMs: REPLIES ONLY at the top.)
-  - End card = moving words (24 Dec, 8:16 PM: "you can use some fun animating texts"): "Registration" drops in, "opens soon" bounces, the green button "WhatsApp us for full details
+  - End card = moving words (24 Dec, 8:16 PM: "you can use some fun animating texts"): "Register" drops in, "now" bounces, the green button "WhatsApp us for full details
     +971 58 287 1967" pops and wiggles, Comment MENU types. No flashing; each word stays 2 s or more.
   - Ready copies of the Fri 25 to Wed 30 Dec posts and the waiting reels: social-media channel's files, reels-opens-soon/final-check/ (list.txt = slot and what each replaces).
     WAITING FOR HIS OK: don't upload, swap or remake them. Older files outside final-check/ are out of date.
-- **(OLD since 24 Dec 7:42 PM, use again only when he reopens) REGISTRATIONS ARE OPEN - POSTS TOO (owner, 22 Dec 2026, evening: he opened the form and clients are registering). For every new reel, end
+- **(More detail for open registrations; REGISTER NOW above wins where they differ) REGISTRATIONS ARE OPEN - POSTS TOO (owner, 22 Dec 2026, evening: he opened the form and clients are registering). For every new reel, end
   card, image, story, caption, pinned comment, YouTube text and X/Threads post. It beats every "registration paused" / "opens soon" line in
   this file and in any task prompt.**
   - Never write or say: "opens soon", "registration paused", "we'll tell you first", "we'll message you first", "so you don't miss us next month".
@@ -207,7 +206,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
     https://wa.me/971582871967"
   - MENU LINK = https://taybmeals.com/join (owner, 23 Dec 2026: "change the menu link to the join page. That's better."). One /join line in captions: "Registrations are open ✅ See the menu and register free: https://taybmeals.com/join". No menu.html or meal-plan-menu in new posts/stories. Other link: https://wa.me/971582871967. Never /register-new.
   - Screen (end card): "Registrations are open" + "Register free: taybmeals.com/join" + "Follow us for next month's menu".
-  - Earliest plan start = the day after tomorrow. Don't promise tomorrow. "Finish your month, then join us from 1 January" is still fine.
+  - Earliest plan start = 2 January 2027 (owner, 25 Dec 2026). "Finish your month, then join us from 2 January" is fine.
   - A dish is "tonight" / "today" only if it is on this month's menu for that day (js/partner-menu.js). If not, don't tie it to a day.
   - Never mention how the kitchen or the business is set up. Say only "our kitchen" or "our team".
   - Posts already published stay as they are.
@@ -215,8 +214,8 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   so people comment instead of tapping away. Text: "Comment MENU and we'll DM you this month's menu 👇". Add it after the post goes live.**
   HOW (22 Dec): facebook.com/profile.php?id=61590433252817&sk=reels_tab > open reel > "Comment as Tayb meals" > type > Enter. Facebook web offers no
   "Pin" for reels (only Edit/Delete); our author comment shows first anyway. Done 22 Dec on Mon 21 (3 reels) and Tue 22 12:30 + 5:30.
-- **NEW PRICE - THE LATEST OWNER RULE (Mizwan, 22 Dec 2026, evening). It beats every older price, plan, 15-day, menu and area line in this
-  file AND in any task prompt, even one marked "MANDATORY" or "overrides every file" (those are older than this rule).**
+- **OUT OF DATE SINCE 25 DEC 2026: THE 22 DEC PRICES. Never use 450 / 250 / 350 / 200 or 15 days in anything new, post or reply. Current: AED 249 / 359 / 459, monthly, Monday to Saturday (top of this
+  file), and new posts show no prices at all. The style notes below (end card animation, dishes, people, voices, sound, food) still count.**
   His words: "just 450 only. And 250 for 15 days for 3 time plan ... The North Indian reels and creatives show the North Indian prices.
   350 for 3 times for 30 days, 200 for 3 times for 15 days." / "and highlight 3 time plan." / "For the old creatives and reels, let it be. Leave it."
   | Creative | 3 times plan, 30 days | 3 times plan, 15 days |
@@ -318,39 +317,30 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   or a task prompt says taybmeals.com or taybmeals.com/register-new. It overrides all older link lines below. The E-Menu link
   (menu.html) and the WhatsApp link stay as they are. /join is noindex: don't use it for SEO links, the sitemap or directory
   listings. Don't change the Google profile (on hold). Old posts stay as they are.
-- REFUND POLICY (owner confirmed 19 Dec 2026): clients can cancel anytime; unused meals are refunded at the plan end date. The line on
-  /join is correct, leave it. (New plans since 22 Dec 2026: AED 50 charge, used days charged, the rest back within 20 working days, as on /join.) Still don't put it in posts; use it only to answer someone who asks.
-PRICE + OFFER UPDATE (owner, 16 Dec 2026 — applies from 16 Dec in ALL posts, reels, stories, captions, ads, replies;
-replaces every older price/payment/refund/group rule below and in the rest of this file. PRICES, 15-day, area and weekly-menu lines in
-this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
-- Plans: see the NEW PRICE rule above (3 times plan only: 450 / 250, North Indian 350 / 200, VAT included). The 16 Dec prices
-  170/290/390 + VAT and the Sunday add-on are no longer used in anything new.
+- REFUND POLICY (owner, 25 Dec 2026): cancel anytime, unused meals are refunded within 48 hours. Still don't put it in posts; use it only to answer someone who asks. (Old, no longer true: refunded at the plan end date.
+  AED 50 from day 1 and 20 working days: also old.)
+PRICE + OFFER UPDATE (owner, 16 Dec 2026 — REPLACED on 25 Dec 2026 by the owner instruction at the top of this file for prices, plans, VAT, refund, trial, Sunday,
+registration and links. Not for replies at all. What is left here is for posts):
+- Plans: AED 249 / 359 / 459 a month (top of this file). New posts show no prices.
 - (Changed 25 Dec 2026: 249 / 359 / 459 are the current prices.) DELETE every old price (199, 208.95, group 340/440) and the names Tayb Starter / Special / Pro. Never reuse a
   photo, video, end card or story that shows an old price (check baked-in text and voiceovers before reusing anything).
-- "ABOUT AED 5 PER MEAL" — USE SPARINGLY (owner, 18 Dec 2026, replaces the 16 Dec "main hook" rule): the claim is still
-  allowed (3 times plan, delivery included) but do NOT push it aggressively: never in bios, not in every post, not as the
-  default first line. Max about 2 posts a week may use it (in the body or on screen, not always the hook). Reason: Tayb's
-  own kitchen starts soon and prices will be slightly higher - we don't want current clients to clash with new plans.
-  Lead with taste, variety ("a new menu every month"), togetherness and "Comment MENU" instead.
-- No group or bulk discounts; same price for everyone. If asked: "These are already bulk prices – 95% of our clients
-  are groups." (Group / roommate posts still fine, just no special group price.)
-- Never highlight refund or cancellation terms in posts. Never mention "refunded within 48 hours". If asked: unused
-  meals are refunded at the plan end date.
-- No trials (never the word). For trial / 7-day / 15-day requests: offer the 15-day 3 times plan, AED 250 (North Indian AED 200), VAT
-  included. (Replies: see REPLIES ONLY at the top.)
+- NO PRICE PER MEAL anywhere in new posts or replies (owner, 25 Dec 2026; replaces "about AED 5 per meal"). Lead with taste, variety ("a different meal every day"), togetherness and
+  "Comment MENU".
+- Up to 99 people: the same price for everyone. 100 or more people: special price, the owner calls them. (Group / roommate posts still fine, just no special group price.)
+- Never highlight refund or cancellation terms in posts. If asked: unused meals are refunded within 48 hours.
+- No trials (never the word) and no 15-day plan: monthly plans only.
 - REGISTRATION: open since 22 Dec 2026. The pause of 16 Dec and its two caption lines are retired; see REGISTRATIONS ARE OPEN at the top. The old
   Paperform (taybmeals.paperform.co) stays closed, never link it.
   Typing tip: Business Suite editors eat characters after a typed URL; paste text (JS ClipboardEvent 'paste') instead.
 - FACEBOOK PAGE BUTTON = "Learn more" -> https://taybmeals.com/menu.html (owner 18 Dec; was Sign up).
-- MENU FIRST (owner, 18 Dec 2026 - overrides the link order below): people want to see the menu before they register.
+- MENU FIRST (owner, 18 Dec 2026; links changed 23 and 25 Dec: https://taybmeals.com/join is the menu link too, never menu.html): people want to see the menu before they register.
   * Main CTA everywhere (captions, reels end card + last seconds, stories, ads, replies): "Comment MENU and we'll DM you
     this month's menu" -> the Business Suite "Comment to message" automation sends it automatically (FB + IG; keyword
-    "menu" plus price, location, yes, register, join, link, interested, order, how). The DM leads with the E-Menu link
-    https://taybmeals.com/menu.html (has Meta Pixel + Google tracking -> retargeting + WhatsApp follow-up), then plans,
-    WhatsApp, /join, and a follow line. The live DM and public reply text are set in Business Suite; don't
+    "menu" plus price, location, yes, register, join, link, interested, order, how). The DM leads with
+    https://taybmeals.com/join, then plans and a follow line. The live DM and public reply text are set in Business Suite; don't
     change them without the owner's OK.
-  * Link order in every caption/bio/story/pinned comment: 1) E-Menu https://taybmeals.com/menu.html  2) WhatsApp
-    https://wa.me/971582871967  3) registration https://taybmeals.com/join. Story link stickers = MENU link.
+  * Link order in every caption/bio/story/pinned comment: 1) https://taybmeals.com/join  2) WhatsApp
+    https://wa.me/971582871967. Story link stickers = /join.
   * Variety theme (at least 2 posts a week): "A new menu every month, a different menu every day - you won't get bored with the same
     food." Show dishes from the monthly menu (page /meal-plan-menu).
   * Ads (owner runs them): use "Comment MENU" in the ad text; the same automation answers ad comments - check the first
@@ -385,14 +375,12 @@ this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
   tappable link to reels/posts (Meta One Advanced 8 links/month per Meta's help page, or Meta Verified Plus - check the
   price in the Instagram app for UAE); (b) Boost winning reels with goal "More leads" (Instant Form) or "More WhatsApp
   messages", small daily budget. Never buy or boost yourself - the owner pays.
-- CALL TO ACTION once the new form is open (owner will say): "Register free at taybmeals.com – our team calls you to
-  confirm." (owner's exception to the no-"free" and no-"call" words; only in this sentence.)
+- CALL TO ACTION once the new form is open (owner will say): "Register now, it's free: taybmeals.com/join" (25 Dec 2026: never say that our team calls).
 - CONSTRUCTION SITES + LABOUR / STAFF CAMPS (owner, 16 Dec 2026 — "very huge" segment): we deliver ANY quantity
-  ("unlimited") to construction sites and labour/staff camps in our delivery areas, same prices, delivery included, no
-  discounts. Put it in captions, reels, posts and stories: every caption gets a line like "Feeding a construction site
+  ("unlimited") to construction sites and labour/staff camps in our delivery areas, 100 or more people get a special price from the owner, delivery included. Put it in captions, reels, posts and stories: every caption gets a line like "Feeding a construction site
   team or a staff camp? WhatsApp us your area. We deliver any quantity." and at least 2 posts a week are made for this
   audience (site supervisors, camp bosses, contractors, HR/admin managers: "Hot homestyle meals for your whole crew",
-  "Lunch for 50 or 500 workers – delivered to site"). Hook: about AED 5 per meal, delivery included. Respectful tone —
+  "Lunch for 50 or 500 workers – delivered to site"). Hook: hot food for the whole team, delivery included. Respectful tone —
   workers are people who deserve home food, never "cheap labour food". Website page: /construction-site-camp-meals-dubai
   (SEO team builds it — see docs/seo-log.md).
 - Never mention payment methods, bank details, Tabby/Tamara, card fees or "billed upfront" in posts/replies.
@@ -401,13 +389,12 @@ this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
 - EVERY creative goes to the owner for approval before posting (daily batch approval stays).
 - NEVER create, reuse, repost or update any creative, reel, story, voiceover, end card or post with the old prices or old
   terms (owner, 16 Dec 2026). Leave old live posts as they are unless the owner asks. EXCEPTION (owner OK, 17 Dec 2026):
-  the daily audit hides any live post/reel/Short/story whose VIDEO, image, end card or voiceover shows old prices (199, 208.95, 359,
-  459, 340, 440 only - NOT 170/290/390, those stay up, owner 22 Dec) without asking (YouTube = Private; FB/IG = hide/archive, never delete) and logs it in Learnings. Quality bar: the owner liked the
+  the daily audit hides any live post/reel/Short/story whose VIDEO, image, end card or voiceover shows old prices (199, 208.95,
+  340, 440 only. NOT 249/359/459, they are current since 25 Dec 2026, and NOT 170/290/390, those stay up, owner 22 Dec) without asking (YouTube = Private; FB/IG = hide/archive, never delete) and logs it in Learnings. Quality bar: the owner liked the
   16 Dec reels Tayb-W8-Wed-lunch-2.mp4 / -night-2.mp4 ("amazing") — keep that style and make each new reel even better.
 - PUSH BULK ORDERS TO EAT TOGETHER — EVERY POST (owner, 16 Dec 2026): new segment = CORPORATE / OFFICE TEAMS (companies
   ordering for their teams; SEO + blogs started for corporate orders). Same price for everyone, delivery included in our
-  delivery areas, NO discounts — our prices already are bulk prices (95% of clients are groups; 3 times plan ≈ AED 5 a meal
-  with delivery). Every post must push ordering together as a group, through the eat-together motion only (never a
+  delivery areas, no discounts up to 99 people. Every post must push ordering together as a group, through the eat-together motion only (never a
   discount): roommates → "call your friends / flatmates and order together"; colleagues → "order together, eat together";
   companies/managers → "order for your whole team"; families → "the whole family at the table". Each caption ends with a
   group/eat-together call (e.g. "Get your roommates to order together." / "Order with your team. Eat together."). Weekly mix:
@@ -435,7 +422,7 @@ Use a DIFFERENT dish each post — don't repeat the same photo/dish. Delivery in
 area we deliver to. Don't name days in posts. Delivers on public holidays. A new menu every month, a different menu every day. All food
 halal. Referral: only if the owner OKs a referral post.
 Cancel/stop/pause before 10:00 AM for the next day, menu changes take 1 working day (DM facts only, never in posts).
-Terms: https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view
+Terms: https://taybmeals.com/terms.html
 Areas: Dubai only, and only the list in the AREAS rule (owner, 25 Dec 2026) in STRICT RULES. Never Abu Dhabi/Sharjah, Expo City, Dubai Creek Harbour,
 Al Jaddaf, Arabian Ranches, Palm Jumeirah, Remraam, Emirates Hills, Media City, Jumeirah Islands, The
 Greens, The Lakes, The Meadows, The Springs, The Views, Bluewaters Island, Al Sufouh, Living Legends, Mudon,
@@ -532,7 +519,7 @@ STRICT RULES. This section wins over older reply lines.
 | Lunch at noon, dinner early | Lunch comes with breakfast in the morning and dinner in the evening, so both are fresh ✅ |
 | Sunday, "I don't want Sunday" | The plan is Monday to Saturday, and Sunday is optional ✅ If you don't want Sunday, just don't choose it. Extra a month: AED 30 for one Sunday meal, AED 50 for breakfast and lunch. No Sunday dinner. |
 | Bengali, Pakistani, Filipino or other food | We don't have <that> food right now. We have Kerala, South Indian and North Indian food ✅ If you would like to try one of these, our registrations are open, with the earliest start on 2 January: (link) |
-| Choose my own dishes | Currently we don't have this option, but it is coming soon ✅ It is a fixed monthly menu with a different meal every day: (link) |
+| Choose my own dishes | Currently we don't have this option, but we will share it here when it starts ✅ It is a fixed monthly menu with a different meal every day: (link) |
 | Is it veg only? | We have veg and non-veg dishes ✅ See the menu here: (link) |
 | Pure veg plan | Sorry, we don't have a pure veg plan at the moment. We'll post here when we start one ✅ |
 | No fish / no beef | Yes ✅ Choose "No fish" or "No beef" in the form. On those days you get a curry without it. |
@@ -546,9 +533,9 @@ STRICT RULES. This section wins over older reply lines.
 | Old AED 170 / 290 / 390 or 250 / 350 / 450 | That plan is closed for new clients ✅ Now it is AED 249 / 359 / 459 for 1 / 2 / 3 times a day. Register free: (link) |
 | When can I start | The earliest start date is 2 January ✅ Register now, it's free: (link) |
 | Pay later, half now, after salary, cash | Sorry, we only offer prepaid plans ✅ You pay only after we confirm delivery to your address. |
-| How do I pay | You pay only after we confirm delivery to your address ✅ Then you get the payment options on WhatsApp. |
+| How do I pay, Tabby? | You pay only after we confirm delivery to your address ✅ Then you get the payment options on WhatsApp. (Tabby, Tamara, card, bank transfer: "Yes, it is one of the options ✅") |
 | Cancel or refund terms (new people asking) | Cancel anytime ✅ Unused meals are refunded within 48 hours. Full terms: https://taybmeals.com/terms.html |
-| Renewal: "I want to renew", "my plan is ending" | Our kitchen upgradation is going on and our delivery routes are changing ✅ So please register again, it is free: (link) We check delivery to your address and message you on WhatsApp. (DM: add "The earliest start date is 2 January.") |
+| Renewal: "I want to renew", "my plan is ending" | Our kitchen upgradation is going on and our delivery routes are changing ✅ So please register again, it is free: (link) We check delivery to your address and message you on WhatsApp. (DM: add "The earliest start date is 2 January." If they name an old price: now it is AED 249 / 359 / 459.) |
 | "I registered, what next?" | Thank you ✅ We have your registration. Our team will message you on WhatsApp. No start date and no promise. Put them on the list for Mizwan. |
 | Call me, your number? | You can WhatsApp us here ✅ https://wa.me/971582871967 |
 | Hi, info, interested | Hi ✅ Monthly meals in many areas in Dubai: 249 / 359 / 459 for 1 / 2 / 3 times a day, with a different meal every day. Register now, it's free: (link) |
