@@ -4603,3 +4603,12 @@ Ideas for the morning run:
 1. Al Barsha (pos 4.4 → 13.3) and Al Qusais (7.1 → 15.3) fell this week — compare their 7-day queries before any change.
 2. menu.html is now the top landing page (1,363 sessions, mostly social) — check the mobile WhatsApp button is above the fold.
 3. When the owner ends the price hold: update ChatGPT Business Hub + Google AI-quoted pages (Karama AI Overview still says "AED 170 + VAT").
+
+## 2026-12-25 — Evening (second run, fired 18:55 Dubai)
+- Changed (ad49903, price-free): llms.txt new "## Blog and guides" section — blog.html, eat-together.html and 16 blog posts (only the lonely-friend post was listed before, so AI crawlers could not see the rest). llms-full.txt "Read more on our blog" + the 2 missing posts (site crew, staff meals cost); its "Last updated" → 2026-12-25. All links checked against repo files; diff scan clean (no try/free/old number/old prices).
+- Area pages built/fixed: none (all batches done). Blog post: none (last 2026-12-23; next on or after Wed 30 Dec, team/company week). Affordability post: none (due on or after Sat 26 Dec).
+- Proposed (PR): none. PR #14 still open.
+- Owner's own session pushed during this run (2f211b1, 623607d, 14:34–14:53 UTC): monthly plans 249 / 359 / 459 Mon–Sat, Sunday options, registration open again from 1 January for listed areas. Not touched by this run. Note: the new live llms.txt says "unused meals are refunded within 48 hours" and quotes North Indian 200/300/350 for 30 days next to 249/359/459 — owner to confirm both are right.
+- Live check (Chrome): llms.txt loads with the Blog and guides section live.
+- Indexing requested: none (no new pages).
+- Next idea: once the owner confirms the new price set, close or redo PR #14 to match it, and sync both CSV feeds + ChatGPT Business Hub.
