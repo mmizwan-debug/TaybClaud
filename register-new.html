@@ -225,6 +225,7 @@ function fee(){ var p=PRICES[n()]||0; if(!p) return 0; return p+(SUNDAY_ADDON&&S
 function isSunday(iso){ return new Date(iso+'T00:00:00Z').getUTCDay()===0; }
 function iso(d){ return new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10); }
 function minStart(){ var d=new Date(Date.now()+4*36e5), add=function(k){ return new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()+k)).toISOString().slice(0,10); }, k=LEAD_DAYS, m=add(k); while(m<MIN_START||isSunday(m)) m=add(++k); return m; }
+function shortDate(v){ return new Date(v+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long'}); }
 function niceDate(v){ return v ? new Date(v+'T00:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'}) : ''; }
 function phoneOk(v){ var d=String(v||'').replace(/\D/g,''); return d.length>=9; }
 function persist(){ try{ s.at=Date.now(); localStorage.setItem('tayb_kreg',JSON.stringify(s)); }catch(e){} saveServer(); }
@@ -293,6 +294,7 @@ function render(){
   if(s.done){ if(s.done.co) renderCoDone(); else renderDone(); return; }
   if(s.wait){ renderWait(); return; }
   if(big() && st>0){ renderCo(st); return; }
+  if(st>=2&&(!s.start||s.start<minStart())){ s.start=minStart(); delete errors.start; try{persist();}catch(e){} } /* comes filled with the earliest day (owner, 25 Dec 2026) */
   if(st===0){
     var list=Object.keys(COVERED).map(function(id){ return [id,COVERED[id],1]; }).sort(function(a,b){ return a[1].localeCompare(b[1]); });
     var f=qf.toLowerCase();
@@ -322,7 +324,7 @@ function render(){
     var southy = s.cuisine!=='North Indian';
     h='<div class="step"><div class="eyebrow">Step 3 of 5</div><h2>Your preferences</h2><p class="lead">The menu is a fixed monthly menu, so you don\'t need to pick dishes.</p>'+
       '<div class="card"><h3>Beef and fish</h3><div class="hint">On beef or fish days you get a curry without beef or fish.</div>'+chips('food',[['All','I eat everything'],['No beef','No beef'],['No fish','No fish'],['No beef, no fish','No beef, no fish']],s.food)+'</div>'+
-      '<div class="card"><h3>Start date</h3><div class="hint">The earliest start is '+esc(niceDate(minStart()))+'. Plans start Monday to Saturday, not on a Sunday. Your month runs from your first delivery.</div>'+field('start','First delivery day',true,'date')+'</div></div>';
+      '<div class="card"><h3>Start date</h3><div class="hint">Plans start Monday to Saturday, not on a Sunday. Your month runs from your first delivery.</div>'+field('start','First delivery day',true,'date')+'<div class="hint" id="startHint" style="margin:6px 0 0">Earliest start date: '+esc(shortDate(minStart()))+'</div></div></div>';
   }
   if(st===3){
     h='<div class="step"><div class="eyebrow">Step 4 of 5</div><h2>Your address</h2><p class="lead">Delivery in '+esc(areaLabel())+'.</p><div class="card">'+
