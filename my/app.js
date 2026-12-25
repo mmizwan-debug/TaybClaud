@@ -61,7 +61,7 @@
     var n = o.start ? Math.round((Date.parse(today()) - Date.parse(o.start)) / 864e5) + 1 : 0;
     return {
       checking: ['We’re checking your location', 'It’s not confirmed yet. We’ll let you know soon.'],
-      pay: ['Your order is confirmed', 'We can deliver to your building. The next step is payment, with the details we send on WhatsApp.'],
+      pay: o.checkingPay ? ['We’re checking your payment', 'We got your receipt. We’ll tell you here when it’s confirmed.'] : ['Your order is confirmed', 'We can deliver to your building. The next step is payment, with the details we send on WhatsApp.'],
       paid: ['Payment received', o.start ? 'Your meals start on ' + day(o.start) + '.' : 'We’ll show your start date here.'],
       on: ['Your meal plan is on', n > 0 && n <= o.days ? 'Today is day ' + n + ' of ' + o.days + '.' : 'Your plan ends on ' + day(o.end) + '.'],
       hold: ['Your meals are on hold', o.resume ? 'They start again on ' + day(o.resume) + '.' : 'Message us when you want to start again.'],
@@ -77,7 +77,7 @@
     var steps = [
       ['Registration received', reg ? short(reg) : ''],
       [at > 1 ? 'Order confirmed' : 'Location check', at > 1 ? (ok ? short(ok) : '') : 'We’re checking if we can deliver to your building'],
-      [at > 2 ? 'Payment received' : 'Payment', at > 2 ? (paid ? short(paid) : '') : at === 2 ? 'Waiting for your payment' : 'After your order is confirmed'],
+      [at > 2 ? 'Payment received' : 'Payment', at > 2 ? (paid ? short(paid) : '') : at === 2 ? (o.checkingPay ? 'We’re checking your receipt' : 'Waiting for your payment') : 'After your order is confirmed'],
       [at > 3 ? 'Meals started' : 'Meals start', o.start ? (at < 3 ? 'You asked for ' + day(o.start) : day(o.start)) : '']
     ];
     return '<ol class="track">' + steps.map(function (s, i) {
@@ -274,7 +274,7 @@
   /* ---------- preview with invented clients ---------- */
   function demoBar() {
     if (!DEMO || q.get('bar') === '0') return '';
-    var o = [['signin', 'Sign in'], ['inapp', 'Opened inside another app'], ['digits', 'Last 4 digits'], ['checking', 'Checking location'], ['pay', 'Order confirmed'], ['paid', 'Payment received'], ['on', 'Meals started'], ['hold', 'On hold'], ['ended', 'Plan ended'], ['cancelled', 'Cancelled'], ['family', 'Two orders'], ['link', 'Order not found'], ['closed', 'App not open yet']];
+    var o = [['signin', 'Sign in'], ['inapp', 'Opened inside another app'], ['digits', 'Last 4 digits'], ['checking', 'Checking location'], ['pay', 'Order confirmed'], ['receipt', 'Receipt sent'], ['paid', 'Payment received'], ['on', 'Meals started'], ['hold', 'On hold'], ['ended', 'Plan ended'], ['cancelled', 'Cancelled'], ['family', 'Two orders'], ['link', 'Order not found'], ['closed', 'App not open yet']];
     return '<div class="demo"><label for="demo">Preview</label><select id="demo">' + o.map(function (x) { return '<option value="' + x[0] + '">' + x[1] + '</option>'; }).join('') + '</select></div>';
   }
   function demo(s) {
@@ -282,8 +282,8 @@
     S.demo = s; S.err = ''; S.busy = false; S.tab = q.get('tab') && !S.demoOnce ? q.get('tab') : 'order'; S.pick = 0; S.demoOnce = 1; S.email = 'arun.demo@gmail.com';
     S.me = null;
     if (/^(signin|inapp|digits|link|closed)$/.test(s)) { S.screen = s; S.why = 'none'; return render(); }
-    var stage = s === 'family' ? 'on' : s, start = { checking: 9, pay: 9, paid: 6, on: -7, hold: -12, ended: -34, cancelled: 5 }[stage];
-    var mk = function (first, name, st, a) { var now = Date.now() + Math.min(0, a - 3) * D, l = [{ t: 'Registration received', at: now - 3 * D }]; if (!/checking|cancelled/.test(st)) l.push({ t: 'Delivery is possible and your order is confirmed', at: now - 2 * D }); if (/paid|on|hold|ended/.test(st)) l.push({ t: 'Payment received', at: now - 1.2 * D }); return { id: name, stage: st, name: name, first: first, start: iso(a), end: iso(a + 29), resume: st === 'hold' ? iso(3) : '', days: 30, meals: ['Lunch', 'Dinner'], cuisine: 'Kerala', food: 'No beef', place: 'Demo Building, Al Karama', log: l }; };
+    var stage = s === 'family' ? 'on' : s === 'receipt' ? 'pay' : s, start = { checking: 9, pay: 9, paid: 6, on: -7, hold: -12, ended: -34, cancelled: 5 }[stage];
+    var mk = function (first, name, st, a) { var now = Date.now() + Math.min(0, a - 3) * D, l = [{ t: 'Registration received', at: now - 3 * D }]; if (!/checking|cancelled/.test(st)) l.push({ t: 'Delivery is possible and your order is confirmed', at: now - 2 * D }); if (/paid|on|hold|ended/.test(st)) l.push({ t: 'Payment received', at: now - 1.2 * D }); return { id: name, stage: st, name: name, first: first, start: iso(a), end: iso(a + 29), resume: st === 'hold' ? iso(3) : '', days: 30, meals: ['Lunch', 'Dinner'], cuisine: 'Kerala', food: 'No beef', checkingPay: s === 'receipt', place: 'Demo Building, Al Karama', log: l }; };
     S.me = { email: S.email, name: 'Arun', push: false, orders: [mk('Arun', 'Arun Demo', stage, start)].concat(s === 'family' ? [mk('Meera', 'Meera Demo', 'pay', 8)] : []), news: [{ title: 'The new menu is coming soon', body: 'We’ll show it here first.', at: now - 0.4 * D }], menu: { ready: false } };
     S.screen = 'app'; render();
   }
