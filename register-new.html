@@ -288,7 +288,7 @@ function field(k,label,req,type,ph){ return '<label class="f" for="'+k+'">'+esc(
 /* Owner, 25 Dec 2026: show the variety strongly. South and Kerala: 31 different days in the January menu. North repeats weekly. */
 function variety(){
   var c=s.cuisine, north=c==='North Indian';
-  return '<div class="vary" aria-live="polite"><span class="n">'+(north?'<b>Mon</b>to Sat':'<b>30</b>menus')+'</span><div><strong>'+(north?'A different meal every day of the week':'A different meal every day')+'</strong><small>'+(north?'The North Indian menu repeats weekly.':(c||'Kerala and South Indian')+': 30 days, 30 menus. Delivered Monday to Saturday.')+'</small></div></div>';
+  return '<div class="vary" aria-live="polite"><span class="n">'+(north?'<b>Mon</b>to Sat':'<b>30</b>varieties')+'</span><div><strong>'+(north?'A different meal every day of the week':'A different meal every day')+'</strong><small>'+(north?'The North Indian menu repeats weekly.':(c||'Kerala and South Indian')+': 30 days, 30 varieties. Delivered Monday to Saturday.')+'</small></div></div>';
 }
 function menuPreview(){
   var M=window.TAYB_MENU, A=window.TaybArt; if(!M||!s.cuisine) return '';
