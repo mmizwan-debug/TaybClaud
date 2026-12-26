@@ -896,6 +896,10 @@ OWNER, NOT STUDIO: pin the viral reel; answer its real comments. The audit task'
 (newest first, last 14 days; filled by the daily audit task)
 
 ### 26 Dec 2026 (posts 23-24 Dec again; numbers read 9:25-9:45 AM Dubai)
+RE-CHECK 10:45 AM (owner asked for the audit again): Meta Insights still end on 24 Dec - same numbers as below (Thu 8 PM IG 208 / FB 27, 5:30 IG 177 / FB 10; IG stories 52 / 57). No change to the
+  decisions. YouTube Studio: Thu 24 Al Qusais 87 views, Secret Santa 52. PROBLEM: the 3 Sat 26 Shorts (Al Barsha 12:30, Deira DSF 5:30, Poratha 8 PM) are PRIVATE, not scheduled
+  ("Uploaded 25 Dec"), so YouTube gets 0 posts today unless the owner says to publish them; the 25 Dec log said Al Barsha and Deira were scheduled. Sun 27 Shorts (12:30 menu, 8 PM Kannur)
+  and 28-30 Dec are scheduled. No new or scheduled post shows an old price in its caption; the Sun 27 12:30 video still ends with "Registration opens soon" (owner decision open).
 No new post since Thu 24, 8:01 PM: Fri 25 had 0 posts on FB, IG and YouTube. Sat 26 posts are scheduled (Planner: 12:30, 5:30 and more; YouTube: 3 Shorts on 26 Dec).
 Meta tables and graphs still end on 24 Dec, so the account totals equal yesterday's log.
 | Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | Likes / comments / shares / saves (IG) | Follows (IG) | YouTube | Verdict |
