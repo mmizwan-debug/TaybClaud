@@ -402,7 +402,7 @@ function renderCoDone(){
 }
 function renderWait(){
   $('bar').style.width='100%'; $('back').style.display=''; $('next').style.display=s.wait==='sent'?'none':''; $('next').textContent='Send my details'; $('next').disabled=busyNow;
-  if(s.wait==='sent'){ $('back').style.display='none'; $('app').innerHTML='<div class="step"><h2>Thank you ✅</h2><p class="lead">We\'ve noted '+esc(areaLabel())+'. We\'ll message you when we start delivering there.</p></div>'; return; }
+  if(s.wait==='sent'){ $('back').style.display='none'; $('app').innerHTML='<div class="step"><h2>Thank you ✅</h2><p class="lead">We\'ve noted '+esc(areaLabel())+'. We\'ll message you when we start delivering there.</p><p style="margin-top:18px"><a href="#" id="otherAddr" style="color:var(--red);font-weight:600;text-decoration:underline">Have another address in Dubai? Register here</a></p></div>'; $('otherAddr').onclick=function(e){ e.preventDefault(); s.wait=false; s.area=''; s.otherArea=''; s.cid=''; s.step=0; persist(); location.replace('/register-new'); }; return; }
   $('app').innerHTML='<div class="step"><div class="eyebrow">Area not listed</div><h2>Tell us your area</h2><p class="lead">We\'re adding new areas. Leave your details and we\'ll message you when we start there.</p><div class="card">'+
     field('otherArea','Your area in Dubai',true,'text','e.g. Al Quoz 3')+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div></div>';
   bind();
