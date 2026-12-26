@@ -1203,6 +1203,13 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 26 Dec 2026 STUDIO (building Sun 27, waiting for the owner's OK): already scheduled = 12:30 FB + IG "Some days biryani, some days poratha" (caption Register now, video still ends
+  "Registration opens soon", FB caption has "(AI-made scene)" - left, owner's swap decision is open) and 8 PM IG + YouTube Kannur fish fry. No Sun stories were scheduled.
+  New: Tayb-W9-Sun-eve-1.mp4 (5:30 FB + IG + YT, Karama cricket night timed to the 3rd T20I start, chat bubbles, no voice, 17.4 s, Snack-Time-Groove) and
+  Tayb-W9-Sun-night-1.mp4 (8 PM FB only, audit decision 1 "Dubai, you asked: How much now?" with 249/359/459, 13.3 s, Premium-Plate; doubles as the spare) + -lunch/-eve/-night-story.jpg
+  + captions-1. Used 26 Dec: pomelli 1221 (1), (2), a frame of tayb_video_1221_2 (story), NEW Downloads\seedream_1226_chapati.png (seedream-5.5 9:16, ref food-11, chapati +
+  chicken curry cup + rice box, 212 credits full price). Builder: scratchpad build.py (pill/bubble/endcard in Pillow -> ffmpeg; end card = new Register now card with the 3 prices,
+  animated WhatsApp button and Comment MENU, red lockup on a white tag bottom-left). Wrong first draft line "Nobody eats till the first six" while plates were already being eaten -> fixed.
 - 25 Dec 2026 STUDIO (run started late, 5:45 PM; building Sat 26, waiting for the owner's OK): HELD because of prices + "Registrations are open" + "(AI-made scene)":
   Sat 26 8 PM poratha reel FB + IG -> Business Suite Drafts, YouTube "Poratha and chicken curry" -> Private; IG 5:30 chatti choru picture (instagram.com) -> moved to
   Sat 2 Jan 2027, 5:30 PM (instagram.com edit allows only ~7 days ahead; caption had prices, dish includes fish fry). IG 12:30 North Indian chicken curry picture = OK, left.
