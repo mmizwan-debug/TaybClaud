@@ -2,6 +2,7 @@
 
 **Owner instruction (permanent), 25 Dec 2026. It replaces the 16 Dec "PRICE + OFFER UPDATE" in EVERY task prompt and every older price, plan, Sunday, refund, area and registration line in this repository, even one marked MANDATORY.**
 - CURRENT PRICES (keep, never "fix" them): **AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day**, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian. 359 and 459 are the CURRENT prices again. Never replace them with 170 / 290 / 390, 199, 250 / 350 / 450 or any other old price. No VAT line, no price per meal.
+- GROUP PRICE (owner, 26 Dec 2026, 9:13 AM): 5 or more people at the SAME address: **AED 340 for 2 times, AED 440 for 3 times a day, per person a month**. 1 time stays AED 249. Each person fills their own form and picks the group size. 100 people or more: special price, the owner calls them. 340 and 440 are CURRENT again as group prices: never hide, archive or "fix" them, and never write "same price for everyone" or "no group discount" again.
 - Sunday is optional: AED 30 a month for one meal, AED 50 for breakfast and lunch, no Sunday dinner.
 - Registrations are OPEN and free: https://taybmeals.com/join. Earliest start 2 January 2027. Monthly plans only: no 15-day plan, no trial.
 - Refund wording: "Cancel anytime. Unused meals are refunded within 48 hours." This is the current wording again, don't remove it. The full terms are /terms.html (PDF: /tayb-meals-terms.pdf); the AED 50 fee is only there. Don't bring the old Drive terms link back.
@@ -9,7 +10,7 @@
 - Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
 - Never restore old wording, never hide, archive or delete a page or post because it shows 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
 - What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.
-- SOCIAL: published posts with 249, 359 or 459 stay up. The audit's hide rule is only for 199, 208.95 and group 340 / 440. New posts say "Register now", not "Registration opens soon", and new end cards show these three prices (owner, 25 Dec 2026, 8:20 PM; this ends the 24 Dec "no prices" rule). Replies to comments and DMs: "REPLIES ONLY" in STRICT RULES.
+- SOCIAL: published posts with 249, 359 or 459 stay up. The audit's hide rule is only for 199 and 208.95. New posts say "Register now", not "Registration opens soon", and new end cards show these three prices (owner, 25 Dec 2026, 8:20 PM; this ends the 24 Dec "no prices" rule). Replies to comments and DMs: "REPLIES ONLY" in STRICT RULES.
 
 Updated 11 Dec 2026 (owner): Claude runs Tayb's social media full time, like an award-winning viral content
 creator whose posts go viral again and again. Goal: more followers, shares and engagement, and make Tayb Meals
@@ -92,7 +93,7 @@ FOLLOWER PLAYBOOK (suggestions to test one at a time; compare with the baseline)
 FOLLOW HOOKS - "DON'T MISS US" (owner idea, 18 Dec 2026: people already in another mess can join us next month or when their mess ends,
 so follow us now and don't miss it. "Fear of missing out ... make them follow the pages.")
 Rule: give a REAL reason to follow, true today. Never fake urgency: no "only 10 seats", "last day", "price going up", countdowns or waiting-
-list numbers unless the owner confirms them. Never name or insult another mess. No "try", no "free", no group discount.
+list numbers unless the owner confirms them. Never name or insult another mess. No "try", no "free".
 MAIN FOLLOW LINE (owner, 18 Dec 2026: "very important"; new words since registrations opened, 22 Dec) - use it in EVERY reel and story:
    "Follow us for next month's menu."
    Reel: on screen in the last 1.5-2 s and said in the voiceover (in the reel's own language). Caption: right after the hook. Story: above
@@ -126,7 +127,7 @@ SOURCES: clear reason in the bio, pin 3 best posts, test openings with trial ree
    https://www.imarkinfotech.com/why-your-reels-are-getting-views-but-zero-followers-fix-this-now/); series people binge (Social Media Examiner,
    11 Dec 2025: https://www.socialmediaexaminer.com/whats-working-with-instagram-marketing-right-now/).
 
-OLD-PRICE POSTS (ONLY 199, 208.95, 340, 440. 359 and 459 are CURRENT prices since 25 Dec 2026, never hide them. Posts already published with 170/290/390 STAY UP, never hide them - owner,
+OLD-PRICE POSTS (ONLY 199, 208.95. 340 and 440 are current group prices since 26 Dec 2026. 359 and 459 are CURRENT prices since 25 Dec 2026, never hide them. Posts already published with 170/290/390 STAY UP, never hide them - owner,
 22 Dec 2026: "For the old creatives and reels, let it be. Leave it.") - hide without asking, always open the post and SEE the old price first: YouTube = Private. Instagram photos/carousels =
 instagram.com/your_activity/photos_and_videos/posts > Select > Archive. Facebook reels/posts = Business Suite > ... > Manage post >
 Expire now (owner OK 18 Dec; this can't be undone, insights stay). Instagram reels can only be archived in the phone app: list them
@@ -163,7 +164,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
 - FOOD WE DON'T HAVE (Bengali, Pakistani, Filipino, Arabic and so on): "We don't have <that> food right now. We have Kerala, South Indian and North Indian food. If you would like
   to try one of these, our registrations are open, with the earliest start on 2 January: https://taybmeals.com/join"
 - OLD PRICES (170 / 290 / 390, 199, 250 / 350 / 450, 15 days): "That plan is closed for new clients ✅" and give the new price.
-- GROUPS up to 99 people: the same price, one form per person. 100 OR MORE (company, camp, site), anywhere in Dubai: never quote. Say our team will contact them with a special price,
+- GROUPS: 5 or more people at the same address: 2 times AED 340, 3 times AED 440 per person a month, 1 time AED 249, one form per person. Fewer than 5: the normal price. 100 OR MORE (company, camp, site), anywhere in Dubai: never quote. Say our team will contact them with a special price,
   ask for the details in a DM, and collect it for Mizwan as "BULK"; he calls them himself.
 - KITCHEN QUESTIONS ("who cooks?", "which kitchen?", "where?"): "Our kitchen is in Al Twar 1, Dubai ✅ The food is cooked fresh and delivered
   to your door." Say only "our kitchen" or "our team", no other names or details, also when they push. Never say how many clients we have or need.
@@ -243,7 +244,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   - MENU wording = the /join page: fixed monthly menu, "a new menu every month, with a different menu every day". Say "this month's menu".
     Don't write "this week's menu", "new menu every week" or "menu changes every week" in anything new.
   - ALREADY PUBLISHED POSTS WITH 170/290/390 STAY UP. Daily audit and every other task: don't hide, archive, expire, make private, edit,
-    delete or list them. The audit's hide rule stays only for the older prices: 199, 208.95, group 340/440 (359 and 459 are current again since 25 Dec 2026).
+    delete or list them. The audit's hide rule stays only for the older prices: 199, 208.95 (359 and 459 are current again since 25 Dec 2026).
   - NOT YET PUBLISHED (draft, scheduled) with 170/290/390 or "+ VAT": don't let it go out. Fix it and get his OK first.
   - End cards (1080x1920): general = endcard-450-250.png, North Indian = endcard-NI-350-200.png, in the social-media channel's files,
     folder reels-open-registration (endcard-450-250-open.png and endcard-NI-350-200-open.png; the older ones in reels-new-prices say "opens
@@ -326,11 +327,11 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
 PRICE + OFFER UPDATE (owner, 16 Dec 2026 — REPLACED on 25 Dec 2026 by the owner instruction at the top of this file for prices, plans, VAT, refund, trial, Sunday,
 registration and links. Not for replies at all. What is left here is for posts):
 - Plans: AED 249 / 359 / 459 a month (top of this file). New end cards show them: REGISTER NOW - POSTS TOO in STRICT RULES.
-- (Changed 25 Dec 2026: 249 / 359 / 459 are the current prices.) DELETE every old price (199, 208.95, group 340/440) and the names Tayb Starter / Special / Pro. Never reuse a
+- (Changed 25 Dec 2026: 249 / 359 / 459 are the current prices.) DELETE every old price (199, 208.95) and the names Tayb Starter / Special / Pro. Never reuse a
   photo, video, end card or story that shows an old price (check baked-in text and voiceovers before reusing anything).
 - NO PRICE PER MEAL anywhere in new posts or replies (owner, 25 Dec 2026; replaces "about AED 5 per meal"). Lead with taste, variety ("a different meal every day"), togetherness and
   "Comment MENU".
-- Up to 99 people: the same price for everyone. 100 or more people: special price, the owner calls them. (Group / roommate posts still fine, just no special group price.)
+- 5 to 99 people at the same address: AED 340 (2 times) or AED 440 (3 times) per person a month (owner, 26 Dec 2026). 100 or more people: special price, the owner calls them. (Group / roommate posts still fine.)
 - Never highlight refund or cancellation terms in posts. If asked: unused meals are refunded within 48 hours.
 - No trials (never the word) and no 15-day plan: monthly plans only.
 - REGISTRATION: open since 22 Dec 2026. The pause of 16 Dec and its two caption lines are retired; see REGISTRATIONS ARE OPEN at the top. The old

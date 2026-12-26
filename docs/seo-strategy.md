@@ -2,6 +2,7 @@
 
 **Owner instruction (permanent), 25 Dec 2026. It replaces the 16 Dec "PRICE + OFFER UPDATE" in EVERY task prompt and every older price, plan, Sunday, refund, area and registration line in this repository, even one marked MANDATORY.**
 - CURRENT PRICES (keep, never "fix" them): **AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day**, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian. 359 and 459 are the CURRENT prices again. Never replace them with 170 / 290 / 390, 199, 250 / 350 / 450 or any other old price. No VAT line, no price per meal.
+- GROUP PRICE (owner, 26 Dec 2026, 9:13 AM): 5 or more people at the SAME address: **AED 340 for 2 times, AED 440 for 3 times a day, per person a month**. 1 time stays AED 249. Each person fills their own form and picks the group size. 100 people or more: special price, the owner calls them. 340 and 440 are CURRENT again as group prices: never hide, archive or "fix" them, and never write "same price for everyone" or "no group discount" again.
 - Sunday is optional: AED 30 a month for one meal, AED 50 for breakfast and lunch, no Sunday dinner.
 - Registrations are OPEN and free: https://taybmeals.com/join. Earliest start 2 January 2027. Monthly plans only: no 15-day plan, no trial.
 - Refund wording: "Cancel anytime. Unused meals are refunded within 48 hours." This is the current wording again, don't remove it. The full terms are /terms.html (PDF: /tayb-meals-terms.pdf); the AED 50 fee is only there. Don't bring the old Drive terms link back.
@@ -54,7 +55,7 @@ topic (AED 1,500–5,000 earners, new arrivals, bachelors, Malayalis, Tamils, No
 - 4 launch posts (5 Dec): food cost cooking vs eating out vs mess; is AED 3,000 enough; first month budget checklist;
   room-mates split costs. Then 1 affordability post a week (in addition to the weekly eat-together post).
 - Only use prices from sources we link (RTA, Ministry of Economy price platform via Gulf News / Khaleej Times, operators).
-  Tayb per-meal: say only "about AED 5 a meal" (3 times plan, delivery included). No group prices. Be honest: cooking can be cheaper.
+  Tayb per-meal: say only "about AED 5 a meal" (3 times plan, delivery included). Be honest: cooking can be cheaper.
 - Backlog ideas: salary-day plan; 10 hidden expenses; emergency fund on a small salary; cheap healthy eating; things to do
   on your day off without spending; sending money home smartly; Malayalam/Tamil/Hindi versions of the best posts.
 - Distribution: Malayali/Tamil/bachelor Facebook + WhatsApp groups, Reddit r/dubai, expat.com forum threads on saving

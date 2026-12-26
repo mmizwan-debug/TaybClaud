@@ -219,7 +219,7 @@ document.addEventListener('click', function (e) {
     var out = document.getElementById("calcTotal"), cta = document.getElementById("calcCta");
     function upd() {
       var base = meals + sun, shown = base; out.textContent = base;
-      var note = c.querySelector(".calc-note"); if (note) note.textContent = "Delivery is included. Same price for everyone, also for groups.";
+      var note = c.querySelector(".calc-note"); if (note) note.textContent = "Delivery is included. 5 or more people at the same address pay less.";
       var msg = "Hi Tayb Meals, I'd like to start the " + labels[meals] + " plan" + (sun ? " with the Sunday add-on (AED " + sun + ")" : "") + " - AED " + shown + "/month.";
       cta.href = "https://wa.me/971582871967?text=" + encodeURIComponent(msg);
     }
