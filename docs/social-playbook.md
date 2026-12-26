@@ -165,7 +165,10 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
 - MENU: "A different meal every day" ✅ Kerala and South Indian: 30 days, 30 menus. North Indian: a different menu every day of the week. It is on the /join page.
 - FOOD WE DON'T HAVE (Bengali, Pakistani, Filipino, Arabic and so on): "We don't have <that> food right now. We have Kerala, South Indian and North Indian food. If you would like
   to try one of these, our registrations are open, with the earliest start on 2 January: https://taybmeals.com/join"
-- OLD PRICES (170 / 290 / 390, 199, 250 / 350 / 450, 15 days): "That plan is closed for new clients ✅" and give the new price.
+- OLD PRICES (170 / 290 / 390, 199, 250 / 350 / 450, 15 days), also when they saw them in an old reel, post or ad (owner, 26 Dec 2026, 10:21 AM: "tell them it was December plan, now changed"):
+  say it was our December plan and it has changed, then the current January price for the times they ask (all three if they don't say) and the register link. Short and confident, no "sorry",
+  no long reason. Never say the reel is wrong, and never hide or delete a reel, post or ad because of such a comment: old reels stay up. Someone who already registered or has a running plan: not
+  this answer, that goes to Mizwan.
 - GROUPS (owner, 26 Dec 2026, 9:13 AM): 5 to 99 people at the same address, which means the same room and building: 2 times AED 340, 3 times AED 440 per person a month, 1 time AED 249, one form
   per person. Say it when someone asks about a group, friends, roommates or staff (ready answer below). Fewer than 5, or different addresses: the normal price. 100 OR MORE (company, camp, site), anywhere in Dubai: never quote. Say our team will contact them with a special price,
   ask for the details in a DM, and collect it for Mizwan as "BULK"; he calls them himself.
@@ -542,7 +545,7 @@ STRICT RULES. This section wins over older reply lines.
 | Group, but they don't say how many | How many people are you, and all at the same address? ✅ |
 | 100 or more people | Our team will contact you with a special price ✅ In a DM ask for: company, number of people, meals a day, area, when they want to start (don't promise it) and a contact number. Then collect it for Mizwan as "BULK". Never quote a price. |
 | Discount, too expensive | Our prices are fixed, and delivery is included ✅ 2 times a day is AED 359, 1 time is AED 249. |
-| Old AED 170 / 290 / 390 or 250 / 350 / 450 | That plan is closed for new clients ✅ Now it is AED 249 / 359 / 459 for 1 / 2 / 3 times a day. Register free: (link) |
+| An old price, or "your reel / ad says 170, 290, 390, 250, 350, 450" | That was our December plan, and it has changed now ✅ From January it is AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day, delivery included. Register now, it's free: (link) |
 | When can I start | The earliest start date is 2 January ✅ Register now, it's free: (link) |
 | Pay later, half now, after salary, cash | Sorry, we only offer prepaid plans ✅ You pay only after we confirm delivery to your address. |
 | How do I pay, Tabby? | You pay only after we confirm delivery to your address ✅ Then you get the payment options on WhatsApp. (Tabby, Tamara, card, bank transfer: "Yes, it is one of the options ✅") |
