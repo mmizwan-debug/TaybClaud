@@ -310,7 +310,7 @@
                     <p class="nm-title" id="ttl">Our menus<span id="ttlMonth"></span></p>
                     <p class="nm-pick" id="nmPick">Choose your menu</p>
                     <div class="tabs" role="tablist" aria-labelledby="nmPick"><button type="button" role="tab" aria-selected="true" class="tab on" data-t="kerala">Kerala</button><button type="button" role="tab" aria-selected="false" class="tab" data-t="south">South Indian</button><button type="button" role="tab" aria-selected="false" class="tab" data-t="north">North Indian</button></div>
-                    <div class="v30"><div><div class="big" id="v30t">A different menu every day</div><div class="sub" id="v30s">Fixed monthly menu, Monday to Saturday.</div></div><div class="ics" id="v30i"></div></div>
+                    <div class="v30"><div><div class="big" id="v30t">A different menu every day</div><div class="sub" id="v30s">Fixed monthly menu, Monday to Saturday. Sundays are optional.</div></div><div class="ics" id="v30i"></div></div>
                     <div class="mnote">✅ Kerala menu comes with Matta rice. South Indian menu comes with Barik (white) rice.<br>✅ No beef or no fish? On those days you get a curry without beef or fish.<br>✅ Delivery Monday to Saturday.</div>
                     <p class="nm-name" id="nmName" aria-live="polite">Kerala menu</p>
             <p class="menu-note" style="margin:-6px 0 12px;text-align:center;font-size:13px;line-height:1.45;color:#737373">Menu can change without notice, depending on market resources and available ingredients.</p>
@@ -695,7 +695,7 @@
   var today=new Date(Date.now()+4*36e5).toISOString().slice(0,10), dow=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date(today+'T00:00:00Z').getUTCDay()];
   var A=window.TaybArt;
   function meal(lbl,t,lunch){ return '<div class="meal'+(t?'':' off')+'">'+(A?A.art(t,52):'')+'<div><div class="lbl">'+lbl+'</div><div class="txt">'+(t?esc(t):'No dinner')+'</div>'+(lunch&&A?A.pills(t,4):'')+'</div></div>'; }
-  function row(title,isToday,b,l,d){ return '<div class="day'+(isToday?' today':'')+'"><h3>'+esc(title)+(isToday?'<small>Today</small>':'')+'</h3>'+meal('Breakfast',b)+meal('Lunch',l,1)+meal('Dinner',d)+'</div>'; }
+  function row(title,isToday,b,l,d,opt){ return '<div class="day'+(isToday?' today':'')+'"><h3>'+esc(title)+(isToday?'<small>Today</small>':'')+(opt?'<small class="opt" style="background:#fff3d6;color:#8a5a00;border-radius:999px;padding:2px 9px;margin-left:8px;font-size:12px;font-weight:600">Optional</small>':'')+'</h3>'+meal('Breakfast',b)+meal('Lunch',l,1)+meal('Dinner',d)+'</div>'; }
   document.getElementById('ttlMonth').innerHTML=', <span class="text-accent">'+esc(M.month)+'</span>';
   function render(){
     document.querySelectorAll('#newMenu .tab').forEach(function(t){ var on=t.getAttribute('data-t')===tab; t.classList.toggle('on',on); t.setAttribute('aria-selected',on); });
@@ -703,18 +703,18 @@
     if(tab!=='north'){
       var cz=tab==='kerala'?'Kerala':'South Indian', fx=function(x){ return window.TAYB_RICE?window.TAYB_RICE(x,cz):x; };
       document.getElementById('nmName').textContent=cz+' menu, '+M.month;
-      var noSun=M.south.filter(function(r){ return new Date(r[0]+'T00:00:00Z').getUTCDay()!==0; }), rest=noSun.filter(function(r){ return r[0]>=today; }); if(!rest.length) rest=noSun;
-      h=rest.map(function(r){ var d=new Date(r[0]+'T00:00:00Z'); return row(d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}),r[0]===today,fx(r[1]),fx(r[2]),fx(r[3])); }).join('');
+      /* Sundays show with an Optional tag (owner, 26 Dec 2026, 12:16 PM); no dinner on Sundays */ var rest=M.south.filter(function(r){ return r[0]>=today; }); if(!rest.length) rest=M.south;
+      h=rest.map(function(r){ var d=new Date(r[0]+'T00:00:00Z'); return row(d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}),r[0]===today,fx(r[1]),fx(r[2]),fx(r[3]),d.getUTCDay()===0); }).join('');
       var last=new Date(M.south[M.south.length-1][0]+'T00:00:00Z'); last.setUTCDate(last.getUTCDate()+1);
       var nm=last.toLocaleDateString('en-GB',{month:'long',timeZone:'UTC'});
     } else {
       document.getElementById('nmName').textContent='North Indian weekly menu';
-      h=M.north.filter(function(r){ return r[0]!=='Sunday'; }).map(function(r){ return row(r[0],r[0]===dow,r[1],r[2],r[3]); }).join('');
+      var sun=function(r){ return r[0]==='Sunday'; }; h=M.north.filter(function(r){ return !sun(r); }).concat(M.north.filter(sun)).map(function(r){ return row(r[0],r[0]===dow,r[1],r[2],r[3],sun(r)); }).join('');
     }
     h+='<div class="mnote" style="margin-top:14px">🍽️ Your plan runs for one month from your start date.</div><p class="menu-note" style="margin:10px 0 0;text-align:center;font-size:13px;line-height:1.45;color:#737373">Menu can change without notice, depending on market resources and available ingredients.</p>';
     document.getElementById('list').innerHTML=h;
     document.getElementById('v30t').textContent='A different menu every day';
-    document.getElementById('v30s').textContent=tab!=='north'?'Fixed monthly menu, Monday to Saturday.':'Monday to Saturday, repeating weekly.';
+    document.getElementById('v30s').textContent=tab!=='north'?'Fixed monthly menu, Monday to Saturday. Sundays are optional.':'Monday to Saturday, repeating weekly. Sundays are optional.';
     if(A){ document.getElementById('v30i').innerHTML=(tab!=='north'?['Fish Fry','Chicken Fry','Biryani']:['Chicken Masala','Kadai Paneer','Pav Bhaji']).map(function(x){ return A.art(x,44); }).join(''); A.observe(document.getElementById('newMenu')); }
   }
   document.querySelectorAll('#newMenu .tab').forEach(function(t){ t.onclick=function(){ tab=t.getAttribute('data-t'); render(); try{ gtag('event','menu_tab',{tab:tab}); }catch(e){} }; });
