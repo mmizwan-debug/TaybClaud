@@ -6,7 +6,7 @@
 - Sunday is optional: AED 30 a month for one meal, AED 50 for breakfast and lunch, no Sunday dinner.
 - Registrations are OPEN and free: https://taybmeals.com/join. Earliest start 2 January 2027. Monthly plans only: no 15-day plan, no trial.
 - Refund wording: "Cancel anytime. Unused meals are refunded within 48 hours." This is the current wording again, don't remove it. The full terms are /terms.html (PDF: /tayb-meals-terms.pdf); the AED 50 fee is only there. Don't bring the old Drive terms link back.
-- "Many areas in Dubai", never "all across Dubai" or "110+ areas". Area picker and timings page: only the 25 areas in js/delivery-areas.js. The 33 area pages outside them stay, with their box "Register or leave your area"; don't remove the box.
+- "Many areas in Dubai", never "all across Dubai" or "110+ areas". Area picker and timings page: only the 26 areas in js/delivery-areas.js (26 Dec 2026, owner: all of Barsha is covered: Al Barsha 1, 2, 3, 4, Al Barsha South and Barsha Heights). The 33 area pages outside them stay, with their box "Register or leave your area"; don't remove the box.
 - Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
 - Never restore old wording, never hide, archive or delete a page or post because it shows 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
 - What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.

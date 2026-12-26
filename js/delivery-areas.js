@@ -1,5 +1,5 @@
 (function () {
-  // The 25 areas of the registration form (COVERED in register-new.html). Change both together. Times: the monthly plan's own times.
+  // The 26 areas of the registration form (COVERED in register-new.html). Change both together. Times: the monthly plan's own times.
   // All 110+ areas with their old times are still in js/delivery-zones.js, which the WhatsApp agent reads for running plans.
   var ZONES = {
     "NOW": {
@@ -7,7 +7,8 @@
       "bf": "Before 7:30 AM",
       "dinner": "Before 8:00 PM",
       "areas": [
-        "Al Barsha",
+        "Al Barsha 1, 2, 3 & 4",
+        "Al Barsha South",
         "Al Khail Gate",
         "Al Mankhool",
         "Al Muraqqabat",
