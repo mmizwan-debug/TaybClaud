@@ -224,7 +224,11 @@ function n(){ return s.meals.length; }
 function big(){ return s.group==='100+ people'; }
 var CO_STEPS=['Company','Order','Review'];
 var GROUPS=['Just me','2-4 people','5-9 people','10-19 people','20+ people','100+ people'];
-function fee(){ var p=PRICES[n()]||0; if(!p) return 0; return p+(SUNDAY_ADDON&&SUNDAY[s.sunday]||0); }
+/* Group price (owner, 26 Dec 2026): 5 or more people at the same address, per person. 1 time is the same for everyone. The server checks it too. */
+var GROUP_PRICES={2:340, 3:440};
+function grp(){ return /^(5-9|10-19|20\+) people$/.test(s.group); }
+function price(k){ return grp()&&GROUP_PRICES[k]||PRICES[k]||0; }
+function fee(){ var p=price(n()); if(!p) return 0; return p+(SUNDAY_ADDON&&SUNDAY[s.sunday]||0); }
 function isSunday(iso){ return new Date(iso+'T00:00:00Z').getUTCDay()===0; }
 function iso(d){ return new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10); }
 function minStart(){ var d=new Date(Date.now()+4*36e5), add=function(k){ return new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()+k)).toISOString().slice(0,10); }, k=LEAD_DAYS, m=add(k); while(m<MIN_START||isSunday(m)) m=add(++k); return m; }
@@ -300,7 +304,7 @@ function menuPreview(){
     '<p class="menu-note" style="margin:8px 0 0;text-align:center;font-size:13px;line-height:1.45;color:#737373">Menu can change without notice, depending on market resources and available ingredients.</p></div>';
 }
 function priceTable(){ var L=function(k){ return '<div class="r"><span>'+k[0]+'</span><span>'+k[1]+'</span></div>'; };
-  return '<div class="card sum"><h3>Monthly prices</h3><div class="hint">Monday to Saturday. Delivery included. Same price for Kerala, South Indian and North Indian.</div>'+[['1 time a day','AED '+PRICES[1]],['2 times a day','AED '+PRICES[2]],['3 times a day','AED '+PRICES[3]]].map(L).join('')+'</div>'; }
+  return '<div class="card sum"><h3>'+(grp()?'Group prices, per person a month':'Monthly prices')+'</h3><div class="hint">'+(grp()?'For 5 or more people at the same address. ':'')+'Monday to Saturday. Delivery included. Same price for Kerala, South Indian and North Indian.</div>'+[['1 time a day','AED '+price(1)],['2 times a day','AED '+price(2)],['3 times a day','AED '+price(3)]].map(L).join('')+'</div>'; }
 
 function render(){
   var h='', st=s.step;
@@ -313,7 +317,7 @@ function render(){
     var f=qf.toLowerCase();
     h='<div class="media"><video autoplay muted loop playsinline preload="metadata" poster="images/register/plan-hot.jpg"><source src="images/register/plan-hot.mp4" type="video/mp4"></video><div class="cap">Hot homestyle meals, delivered daily. Breakfast &amp; lunch in the morning, dinner in the evening.</div></div>'+
       '<div class="step"><div class="eyebrow">Step 1 of '+(big()?3:5)+'</div><h2>Let\'s get started</h2><p class="lead">Your answers are saved as you go, so you can come back any time and continue.</p>'+
-      '<div class="card"><h3>How many people are you ordering for?</h3><div class="hint">'+(big()?'Company order: special price and a separate staff menu, anywhere in Dubai.':'Ordering for friends or family too? Tell us, so we can message you once for everyone. Please fill one form per person.')+'</div>'+chips('group',GROUPS.map(function(g){ return [g, g==='100+ people'?'100+ people (company)':g]; }),s.group)+'</div>'+
+      '<div class="card"><h3>How many people are you ordering for?</h3><div class="hint">'+(big()?'Company order: special price and a separate staff menu, anywhere in Dubai.':'Ordering for friends or family too? Tell us, so we can message you once for everyone. Please fill one form per person. 5 or more people at the same address get the group price: 2 times AED '+GROUP_PRICES[2]+', 3 times AED '+GROUP_PRICES[3]+' per person.')+'</div>'+chips('group',GROUPS.map(function(g){ return [g, g==='100+ people'?'100+ people (company)':g]; }),s.group)+'</div>'+
       (big()?'<div class="card"><h3>Your company</h3>'+field('company','Company name',true,'text','e.g. ABC Contracting LLC')+field('name','Your name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('cemail','Company email',true,'email','you@company.com')+'</div>'
         :'<div class="card"><h3>Your contact</h3><div class="hint">So we can save your progress and help you if you get stuck.</div>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div>')+
       (big()?'<div class="card"><h3>Where should we deliver?</h3><div class="hint">We deliver staff meals anywhere in Dubai.</div>'+field('coarea','Area in Dubai',true,'text','e.g. Jebel Ali Industrial Area 1')+'<label class="f">Map location (optional)</label>'+mapTools()+'</div></div>':
@@ -331,7 +335,7 @@ function render(){
         [['Breakfast','🍳'],['Lunch','🍛'],['Dinner','🍲']].map(function(t){ return '<div class="tile'+(s.meals.indexOf(t[0])>=0?' on':'')+'" data-v="'+t[0]+'" role="button" tabindex="0"><div class="ic">'+t[1]+'</div><div class="t">'+t[0]+'</div></div>'; }).join('')+'</div>'+(errors.meals?'<div class="err">'+errors.meals+'</div>':'')+'</div>'+
       (SUNDAY_ADDON?'<div class="card"><h3>Sunday meals (optional)</h3><div class="hint">Your plan is Monday to Saturday. You can add Sundays for the whole month. No dinner on Sundays.</div>'+chips('sunday',[['','No, Monday to Saturday'],['Breakfast','Sunday breakfast +AED '+SUNDAY['Breakfast']],['Lunch','Sunday lunch +AED '+SUNDAY['Lunch']],['Breakfast and lunch','Sunday breakfast and lunch +AED '+SUNDAY['Breakfast and lunch']]],s.sunday)+'</div>':'')+
       '<div class="card"><h3>Preferred language</h3><div class="hint">Pick Malayalam, Tamil, Telugu, Hindi or Arabic to read the key points in your language.</div>'+chips('lang',LANGS,s.lang)+(LANG_INFO[s.lang]?'<div class="info lang-info" style="margin-top:12px" dir="'+(s.lang==='Arabic'?'rtl':'ltr')+'">'+esc(LANG_INFO[s.lang])+'</div>':'')+'</div>'+
-      '<div class="fee"><div><small>Your plan fee</small><br><b>AED '+(fee()||'–')+'</b><br><small>Delivery included · 1 month</small></div><small>'+(n()?n()+' time'+(n()>1?'s':'')+' a day':'Pick your meals')+'</small></div>'+priceTable()+'</div>';
+      '<div class="fee"><div><small>'+(grp()?'Your plan fee, group price per person':'Your plan fee')+'</small><br><b>AED '+(fee()||'–')+'</b><br><small>Delivery included · 1 month</small></div><small>'+(n()?n()+' time'+(n()>1?'s':'')+' a day':'Pick your meals')+'</small></div>'+priceTable()+'</div>';
   }
   if(st===2){
     var southy = s.cuisine!=='North Indian';
@@ -349,7 +353,7 @@ function render(){
   if(st===4){
     var rows=[['Area',areaLabel()],['Plan',s.cuisine+' · '+s.meals.join(' + ')],['Days','Monday to Saturday, 1 month'+(s.sunday?' + Sunday '+s.sunday.toLowerCase():'')],['Ordering for',s.group],['Food',s.food+(s.rice?' · '+s.rice+' rice':'')],['Start',niceDate(s.start)],['Name',s.name],['Mobile',s.phone],['Email',s.email],['Language',s.lang||'English'],['Address',s.building+', '+s.room+(s.landmark?', near '+s.landmark:'')]];
     h='<div class="step"><div class="eyebrow">Step 5 of 5</div><h2>Check and submit</h2><div class="card sum">'+rows.map(function(r){ return '<div class="r"><span>'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></div>'; }).join('')+
-      '<div class="fee" style="margin:12px 0 0"><div><small>Plan fee</small><br><b>AED '+fee()+'</b></div><small>Delivery included</small></div></div>'+
+      '<div class="fee" style="margin:12px 0 0"><div><small>'+(grp()?'Plan fee, group price per person':'Plan fee')+'</small><br><b>AED '+fee()+'</b></div><small>Delivery included</small></div></div>'+
       '<div class="card"><h3>Plan terms</h3><ul class="terms" style="margin:6px 0 0 18px;padding:0;font-size:14px">'+
         '<li>Pay upfront, 2 days before your start date. Your plan starts once payment is confirmed.</li><li>Monday to Saturday. Breakfast and lunch before 7:30 AM, dinner before 8 PM.</li><li>One plan is delivered to one address.</li><li>Cancel anytime. Unused meals are refunded within 48 hours.</li>'+
         '<li>The menu can be changed or updated anytime according to the resources available.</li>'+
