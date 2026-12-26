@@ -116,7 +116,7 @@
             <div class="text-center mb-4"><h1 id="ttl">Our menus<span id="ttlMonth"></span></h1><p>Fixed menu for every plan. Breakfast and lunch come together in the morning. Dinner comes in the evening, Monday to Saturday.</p></div>
             <p class="nm-pick" id="nmPick">Choose your menu</p>
             <div class="tabs" role="tablist" aria-labelledby="nmPick"><button type="button" role="tab" aria-selected="true" class="tab on" data-t="kerala">Kerala</button><button type="button" role="tab" aria-selected="false" class="tab" data-t="south">South Indian</button><button type="button" role="tab" aria-selected="false" class="tab" data-t="north">North Indian</button></div>
-            <div class="v30"><div><div class="big" id="v30t">A different menu every day</div><div class="sub" id="v30s">Fixed monthly menu, Monday to Saturday. Sundays are optional.</div></div><div class="ics" id="v30i"></div></div>
+            <div class="v30"><div><div class="big" id="v30t">30 days, 30 varieties</div><div class="sub" id="v30s">A different meal every day, Monday to Saturday. Sundays are optional.</div></div><div class="ics" id="v30i"></div></div>
             <div class="mnote">✅ Kerala menu comes with Matta rice. South Indian menu comes with Barik (white) rice.<br>✅ No beef or no fish? On those days you get a curry without beef or fish.<br>✅ Delivery Monday to Saturday.</div>
             <p class="nm-name" id="nmName" aria-live="polite">Kerala menu</p>
             <p class="menu-note" style="margin:-6px 0 12px;text-align:center;font-size:13px;line-height:1.45;color:#737373">Menu can change without notice, depending on market resources and available ingredients.</p>
@@ -507,13 +507,14 @@
       var last=new Date(M.south[M.south.length-1][0]+'T00:00:00Z'); last.setUTCDate(last.getUTCDate()+1);
       var nm=last.toLocaleDateString('en-GB',{month:'long',timeZone:'UTC'});
     } else {
-      document.getElementById('nmName').textContent='North Indian weekly menu';
+      /* North Indian repeats weekly: plain heading, no variety line (owner, 26 Dec 2026, 1:50 PM) */ document.getElementById('nmName').innerHTML='North Indian menu<small style="display:block;font-size:12.5px;font-weight:400;color:#8a8a8a;margin-top:2px">'+esc(M.month.split(' ')[0])+' menu</small>';
       var sun=function(r){ return r[0]==='Sunday'; }; h=M.north.filter(function(r){ return !sun(r); }).concat(M.north.filter(sun)).map(function(r){ return row(r[0],r[0]===dow,r[1],r[2],r[3],sun(r)); }).join('');
     }
     h+='<div class="mnote" style="margin-top:14px">🍽️ Your plan runs for one month from your start date.</div><p class="menu-note" style="margin:10px 0 0;text-align:center;font-size:13px;line-height:1.45;color:#737373">Menu can change without notice, depending on market resources and available ingredients.</p>';
     document.getElementById('list').innerHTML=h;
-    document.getElementById('v30t').textContent='A different menu every day';
-    document.getElementById('v30s').textContent=tab!=='north'?'Fixed monthly menu, Monday to Saturday. Sundays are optional.':'Monday to Saturday, repeating weekly. Sundays are optional.';
+    document.querySelectorAll('.v30,[data-v30]').forEach(function(x){ x.style.display=tab==='north'?'none':''; });
+    document.getElementById('v30t').textContent='30 days, 30 varieties';
+    document.getElementById('v30s').textContent='A different meal every day, Monday to Saturday. Sundays are optional.';
     if(A){ document.getElementById('v30i').innerHTML=(tab!=='north'?['Fish Fry','Chicken Fry','Biryani']:['Chicken Masala','Kadai Paneer','Pav Bhaji']).map(function(x){ return A.art(x,44); }).join(''); A.observe(document.querySelector('main')); }
   }
   document.querySelectorAll('.tab').forEach(function(t){ t.onclick=function(){ tab=t.getAttribute('data-t'); render(); try{ gtag('event','menu_tab',{tab:tab}); }catch(e){} }; });

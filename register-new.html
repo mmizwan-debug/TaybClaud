@@ -287,8 +287,8 @@ function field(k,label,req,type,ph){ return '<label class="f" for="'+k+'">'+esc(
 /* fixed menu preview: the next 5 days of the chosen food, with cartoon meal icons (js/partner-menu.js, js/menu-art.js) */
 /* Owner, 25 Dec 2026: show the variety strongly. South and Kerala: 31 different days in the January menu. North repeats weekly. */
 function variety(){
-  var c=s.cuisine, north=c==='North Indian';
-  return '<div class="vary" aria-live="polite"><span class="n">'+(north?'<b>Mon</b>to Sat':'<b>30</b>varieties')+'</span><div><strong>'+(north?'A different meal every day of the week':'A different meal every day')+'</strong><small>'+(north?'The North Indian menu repeats weekly.':(c||'Kerala and South Indian')+': 30 days, 30 varieties. Delivered Monday to Saturday.')+'</small></div></div>';
+  var c=s.cuisine; if(c==='North Indian') return ''; /* North Indian repeats weekly: no variety line (owner, 26 Dec 2026, 1:50 PM) */
+  return '<div class="vary" aria-live="polite"><span class="n"><b>30</b>varieties</span><div><strong>A different meal every day</strong><small>'+(c||'Kerala and South Indian')+': 30 days, 30 varieties. Delivered Monday to Saturday.</small></div></div>';
 }
 function menuPreview(){
   var M=window.TAYB_MENU, A=window.TaybArt; if(!M||!s.cuisine) return '';
@@ -299,7 +299,7 @@ function menuPreview(){
   if(!days.length) return '<p class="hint" style="margin-top:10px">Fixed monthly menu. '+btn+'</p>';
   if(A) setTimeout(function(){ A.observe($('app')); },0);
   var meal=function(lbl,txt,lunch){ return '<div style="display:flex;gap:9px;align-items:flex-start;padding:5px 0">'+(A?A.art(txt,40):'')+'<div style="font-size:13px;line-height:1.35"><div style="font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600">'+lbl+'</div>'+(txt?esc(txt):'<span style="color:var(--muted)">No dinner</span>')+(lunch&&A?A.pills(txt,3):'')+'</div></div>'; };
-  return '<div style="margin-top:12px;border-top:1px dashed var(--line);padding-top:10px"><div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px"><div style="font-weight:600;font-size:14px">January menu: 5 sample days</div>'+btn+'</div>'+
+  return '<div style="margin-top:12px;border-top:1px dashed var(--line);padding-top:10px"><div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px"><div style="font-weight:600;font-size:14px">'+(north?'North Indian menu<small style="display:block;font-size:12px;font-weight:400;color:#8a8a8a">January menu, 5 sample days</small>':'January menu: 5 sample days')+'</div>'+btn+'</div>'+
     days.map(function(d){ return '<div style="border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-bottom:8px;background:#fff"><b style="font-size:13.5px">'+esc(d[0])+'</b>'+(d[4]?'<span style="background:#fff3d6;color:#8a5a00;border-radius:999px;padding:2px 8px;margin-left:8px;font-size:11.5px;font-weight:600">Optional</span>':'')+meal('Breakfast',fx(d[1]))+meal('Lunch',fx(d[2]),1)+meal('Dinner',fx(d[3]))+'</div>'; }).join('')+
     '<p class="menu-note" style="margin:8px 0 0;text-align:center;font-size:13px;line-height:1.45;color:#737373">Menu can change without notice, depending on market resources and available ingredients.</p></div>';
 }
