@@ -1207,6 +1207,12 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 26 Dec 2026 SCHEDULED (owner OK ~11 AM: "ok, approved" = Sun 27 batch + Sat 26 YouTube Shorts): Sat 26 YouTube Shorts were Private, now scheduled 12:30 VousiRkXcSk, 17:30
+  bU4lKEVncBY, 20:00 h894zM83t5Q (GMT+4). Sun 27: 5:30 Tayb-W9-Sun-eve-1 = Facebook (Business Suite, FB only, story share off) + Instagram (instagram.com, AI label ON, location
+  Karama, Dubai, U.A.E., caption with /join); 8 PM Tayb-W9-Sun-night-1 = Facebook only. Stories FB + IG 12:30 / 5:30 / 8 PM: FB "Add link" wa.me, IG link sticker "Register now"
+  = /join in the bottom space. All checked in Content > Scheduled (posts + stories). YOUTUBE: the Sun 5:30 Short could NOT upload - "Daily upload limit reached" (needs the owner's
+  one-time phone verification, or 24 h). Retry set for Sun 27, 11:45 AM. TOOLS: YouTube visibility edit = Details > Visibility > Schedule (date picker + time + GMT+4) > Done > Save.
+  instagram.com time = spinbuttons Hours / Minutes / AM PM (click each, type). Story composer: dates jump layout after the first picker - re-screenshot before clicking.
 - 26 Dec 2026 STUDIO (building Sun 27, waiting for the owner's OK): already scheduled = 12:30 FB + IG "Some days biryani, some days poratha" (caption Register now, video still ends
   "Registration opens soon", FB caption has "(AI-made scene)" - left, owner's swap decision is open) and 8 PM IG + YouTube Kannur fish fry. No Sun stories were scheduled.
   New: Tayb-W9-Sun-eve-1.mp4 (5:30 FB + IG + YT, Karama cricket night timed to the 3rd T20I start, chat bubbles, no voice, 17.4 s, Snack-Time-Groove) and
