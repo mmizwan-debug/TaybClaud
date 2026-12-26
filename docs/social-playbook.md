@@ -140,6 +140,7 @@ answer questions with the December plan answer. (Until 26 Dec this said to hide 
 - 22 Dec 2026: "Can I get it morning 4:00 am?" (comment) - early shift workers care about breakfast time; a "breakfast before your shift" angle.
 - 22 Dec 2026: "450 + vat?" (DM) - people expect VAT on top. Since 25 Dec 2026 don't mention VAT; if they ask: "That is the full price, nothing is added ✅".
 - 25 Dec 2026: "Uaq available aano" (DM) + "Silicon oasis undo" (comment) - outside-area asks keep coming; a reel naming our real areas ("Qusais to Jebel Ali") answers it before they ask.
+- 26 Dec 2026: "details pls" / "Menu" (comments on the old-price reel, still coming 5 days later) - one-word asks dominate; end every reel on a frame with the three prices + /join so "details" is answered on screen.
 
 ## STRICT RULES (from the owner — never break)
 ### REPLIES ONLY - REGISTER NOW, NEW PRICES (owner, 25 Dec 2026, newest: his "All four" at 8:14 PM and "tell the social media engagement AI agent about the updated things" at 8:18 PM. Replaces every "opens soon", "coming soon" and "no price" line for replies.)
