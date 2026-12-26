@@ -10,7 +10,7 @@
 - Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
 - Never restore old wording, never hide, archive or delete a page or post because it shows 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
 - What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.
-- SOCIAL: published posts with 249, 359 or 459 stay up. The audit's hide rule is only for 199 and 208.95. New posts say "Register now", not "Registration opens soon", and new end cards show these three prices (owner, 25 Dec 2026, 8:20 PM; this ends the 24 Dec "no prices" rule). Replies to comments and DMs: "REPLIES ONLY" in STRICT RULES.
+- SOCIAL: published posts with 249, 359 or 459 stay up. NO POST IS HIDDEN FOR ITS PRICE ANY MORE (owner, 26 Dec 2026, 10:21 AM: "So you can keep the reels"): every task, the daily audit too, leaves every published reel, post, Short, story and ad up, also with 199, 208.95, 170 / 290 / 390 or 250 / 350 / 450. This beats every hide, archive, expire or "set to private" line in this file and in any task's own prompt. Questions about an old price get the December plan answer (REPLIES ONLY). New posts say "Register now", not "Registration opens soon", and new end cards show these three prices (owner, 25 Dec 2026, 8:20 PM; this ends the 24 Dec "no prices" rule). Replies to comments and DMs: "REPLIES ONLY" in STRICT RULES.
 
 Updated 11 Dec 2026 (owner): Claude runs Tayb's social media full time, like an award-winning viral content
 creator whose posts go viral again and again. Goal: more followers, shares and engagement, and make Tayb Meals
@@ -127,11 +127,9 @@ SOURCES: clear reason in the bio, pin 3 best posts, test openings with trial ree
    https://www.imarkinfotech.com/why-your-reels-are-getting-views-but-zero-followers-fix-this-now/); series people binge (Social Media Examiner,
    11 Dec 2025: https://www.socialmediaexaminer.com/whats-working-with-instagram-marketing-right-now/).
 
-OLD-PRICE POSTS (ONLY 199, 208.95. 340 and 440 are current group prices since 26 Dec 2026. 359 and 459 are CURRENT prices since 25 Dec 2026, never hide them. Posts already published with 170/290/390 STAY UP, never hide them - owner,
-22 Dec 2026: "For the old creatives and reels, let it be. Leave it.") - hide without asking, always open the post and SEE the old price first: YouTube = Private. Instagram photos/carousels =
-instagram.com/your_activity/photos_and_videos/posts > Select > Archive. Facebook reels/posts = Business Suite > ... > Manage post >
-Expire now (owner OK 18 Dec; this can't be undone, insights stay). Instagram reels can only be archived in the phone app: list them
-for the owner, at most one reminder a week. Never Delete. Log each one in Learnings.
+OLD-PRICE POSTS: LEAVE THEM ALL UP (owner, 26 Dec 2026, 10:21 AM: "So you can keep the reels"; 22 Dec 2026: "For the old creatives and reels, let it be. Leave it."). Don't hide, archive,
+expire, make private, edit or delete a published post, reel, Short or story because of an old price, 199 and 208.95 included, and don't ask the owner to archive one. If you find one: leave it, and
+answer questions with the December plan answer. (Until 26 Dec this said to hide 199 and 208.95.)
 
 ### Audience ideas (from comments and DMs; engagement task fills this, studio uses it)
 - 18 Dec 2026: "Three time meals rate and menu pls" (DM) - people ask for price and menu together, in one line.
@@ -250,7 +248,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   - MENU wording = the /join page: fixed monthly menu, "a new menu every month, with a different menu every day". Say "this month's menu".
     Don't write "this week's menu", "new menu every week" or "menu changes every week" in anything new.
   - ALREADY PUBLISHED POSTS WITH 170/290/390 STAY UP. Daily audit and every other task: don't hide, archive, expire, make private, edit,
-    delete or list them. The audit's hide rule stays only for the older prices: 199, 208.95 (359 and 459 are current again since 25 Dec 2026).
+    delete or list them. Since 26 Dec 2026 the same goes for 199 and 208.95: nothing is hidden for its price.
   - NOT YET PUBLISHED (draft, scheduled) with 170/290/390 or "+ VAT": don't let it go out. Fix it and get his OK first.
   - End cards (1080x1920): general = endcard-450-250.png, North Indian = endcard-NI-350-200.png, in the social-media channel's files,
     folder reels-open-registration (endcard-450-250-open.png and endcard-NI-350-200-open.png; the older ones in reels-new-prices say "opens
@@ -399,9 +397,8 @@ registration and links. Not for replies at all. What is left here is for posts):
   in many areas of Dubai, "Food is better when it's shared."
 - EVERY creative goes to the owner for approval before posting (daily batch approval stays).
 - NEVER create, reuse, repost or update any creative, reel, story, voiceover, end card or post with the old prices or old
-  terms (owner, 16 Dec 2026). Leave old live posts as they are unless the owner asks. EXCEPTION (owner OK, 17 Dec 2026):
-  the daily audit hides any live post/reel/Short/story whose VIDEO, image, end card or voiceover shows old prices (199, 208.95
-  only. NOT 340/440 (group prices, current since 26 Dec 2026) and NOT 249/359/459, they are current since 25 Dec 2026, and NOT 170/290/390, those stay up, owner 22 Dec) without asking (YouTube = Private; FB/IG = hide/archive, never delete) and logs it in Learnings. Quality bar: the owner liked the
+  terms (owner, 16 Dec 2026). Leave old live posts as they are unless the owner asks. The 17 Dec exception (the daily audit hides 199 / 208.95)
+  has ended: the owner keeps the old reels (26 Dec 2026), so the audit hides nothing for its price. Quality bar: the owner liked the
   16 Dec reels Tayb-W8-Wed-lunch-2.mp4 / -night-2.mp4 ("amazing") — keep that style and make each new reel even better.
 - PUSH BULK ORDERS TO EAT TOGETHER — EVERY POST (owner, 16 Dec 2026): new segment = CORPORATE / OFFICE TEAMS (companies
   ordering for their teams; SEO + blogs started for corporate orders). 5 or more people at the same address: AED 340 (2 times) or AED 440 (3 times) each, delivery included in our
