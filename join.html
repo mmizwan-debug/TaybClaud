@@ -573,9 +573,11 @@
   var served=["qusais","nahda","khail gate","karama","international city","qiyadha","union","ittihad","rigga","muteena","muraqqabat","mankhool","bur dubai","dafza","sheikh colony","deira","warqa","warsan","muhaisnah","sonapur","barsha","investments park","dip","jebel ali"].some(function(w){return (" "+key+" ").indexOf(" "+w+" ")>=0 || key.indexOf(w)>=0;});
   if(/barsha heights|tecom/.test(key)) served=true;   /* Barsha Heights (TECOM) is covered, owner 23 Dec 2026 */
   if(/jebel ali (village|gardens)|discovery/.test(key)) served=false;
+  var far=/barsha south/.test(key);   /* owner, 26 Dec 2026: far, register first and we check */
   var box=document.getElementById("jarea");
   if(box){box.innerHTML="";var b=document.createElement("b");
-    if(served){b.textContent="\u2713 Yes, we deliver to "+label;box.appendChild(b);box.appendChild(document.createTextNode("Breakfast & lunch before 7:30 AM  \u00b7  Dinner before 8 PM (approx.)"));}
+    if(far){b.textContent="Register free, we check your building in "+label;box.appendChild(b);box.appendChild(document.createTextNode("In the form choose Al Barsha. We message you if delivery is possible."));}
+    else if(served){b.textContent="\u2713 Yes, we deliver to "+label;box.appendChild(b);box.appendChild(document.createTextNode("Breakfast & lunch before 7:30 AM  \u00b7  Dinner before 8 PM (approx.)"));}
     else{b.textContent="We are not in "+label+" yet";box.appendChild(b);box.appendChild(document.createTextNode("Leave your details in the form and we'll message you when we start there."));}
     box.style.display="block";}
   var chip=document.querySelector(".jtrust span"); if(chip) chip.textContent=served?"Delivering in "+(sub||area):"Many areas of Dubai";

@@ -6,7 +6,7 @@
 - Sunday is optional: AED 30 a month for one meal, AED 50 for breakfast and lunch, no Sunday dinner.
 - Registrations are OPEN and free: https://taybmeals.com/join. Earliest start 2 January 2027. Monthly plans only: no 15-day plan, no trial.
 - Refund wording: "Cancel anytime. Unused meals are refunded within 48 hours." This is the current wording again, don't remove it. The full terms are /terms.html (PDF: /tayb-meals-terms.pdf); the AED 50 fee is only there. Don't bring the old Drive terms link back.
-- "Many areas in Dubai", never "all across Dubai" or "110+ areas". Area picker and timings page: only the 26 areas in js/delivery-areas.js (26 Dec 2026, owner: all of Barsha is covered: Al Barsha 1, 2, 3, 4, Al Barsha South and Barsha Heights). The 33 area pages outside them stay, with their box "Register or leave your area"; don't remove the box.
+- "Many areas in Dubai", never "all across Dubai" or "110+ areas". Area picker and timings page: only the 25 areas in js/delivery-areas.js. AL BARSHA SOUTH (owner, 26 Dec 2026, 10:08 AM): it is far, so it is not a sure area. Show and promote only "Al Barsha" and Barsha Heights, never Al Barsha South, in pages, posts, replies and ads. People there register as Al Barsha and we check if delivery to the building is possible. The 33 area pages outside them stay, with their box "Register or leave your area"; don't remove the box.
 - Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
 - Never restore old wording, never hide, archive or delete a page or post because it shows 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
 - What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.
@@ -136,7 +136,7 @@ for the owner, at most one reminder a week. Never Delete. Log each one in Learni
 ### Audience ideas (from comments and DMs; engagement task fills this, studio uses it)
 - 18 Dec 2026: "Three time meals rate and menu pls" (DM) - people ask for price and menu together, in one line.
 - 18 Dec 2026: "Please share the menu" / "Menu" (several DMs) - the menu is the first thing people want to see.
-- 21 Dec 2026: "Do u deliver in Barsha? Pls send menu and cost" (DM) - area comes first, then menu and price: name one of the 26 areas per reel (no yes or no to "do you deliver" in replies).
+- 21 Dec 2026: "Do u deliver in Barsha? Pls send menu and cost" (DM) - area comes first, then menu and price: name one of the 25 areas per reel (no yes or no to "do you deliver" in replies).
 - 22 Dec 2026: "Sharjah available?" / "Sharja undoo" (3 DMs in one evening) + DIP, Jebel Ali, DIC, Sonapur, Qusais, Majan - many ask "is my area covered?" before anything else.
 - 22 Dec 2026: "Can I get it morning 4:00 am?" (comment) - early shift workers care about breakfast time; a "breakfast before your shift" angle.
 - 22 Dec 2026: "450 + vat?" (DM) - people expect VAT on top. Since 25 Dec 2026 don't mention VAT; if they ask: "That is the full price, nothing is added ✅".
@@ -185,7 +185,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   the outside areas until I say."). It beats every older area name, plan row, idea or audit decision in this file and in any task prompt.**
   Name ONLY these areas in anything new (reel, voice, on-screen text, image, story, caption, title, hashtag, location tag, X, Threads):
   Al Qusais, Al Qusais Industrial Area, Al Nahda 1 and 2 (Dubai), Al Khail Gate, Karama, International City, Al Qiyadha, Union (Al Ittihad), Al Rigga,
-  Al Muteena, Al Muraqqabat, Mankhool, Bur Dubai, DAFZA, Sheikh Colony, Deira, Al Warqa, Warsan, Muhaisnah, Sonapur, Al Barsha 1 to 4, Al Barsha South,
+  Al Muteena, Al Muraqqabat, Mankhool, Bur Dubai, DAFZA, Sheikh Colony, Deira, Al Warqa, Warsan, Muhaisnah, Sonapur, Al Barsha,
   Barsha Heights (TECOM), Dubai Internet City, DIP, Jebel Ali.
   - Every other area is OUTSIDE, for example Al Quoz, JLT, Dubai Marina, Business Bay, Discovery Gardens. Don't use it until the owner says so.
   - "Dubai" and "Delivering in many areas of Dubai" stay fine. Never "all over Dubai". Home towns in a story (Chennai, Kannur) are fine.
