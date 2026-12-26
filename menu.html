@@ -313,6 +313,7 @@
                     <div class="v30"><div><div class="big" id="v30t">A different menu every day</div><div class="sub" id="v30s">Fixed monthly menu, Monday to Saturday.</div></div><div class="ics" id="v30i"></div></div>
                     <div class="mnote">✅ Kerala menu comes with Matta rice. South Indian menu comes with Barik (white) rice.<br>✅ No beef or no fish? On those days you get a curry without beef or fish.<br>✅ Delivery Monday to Saturday.</div>
                     <p class="nm-name" id="nmName" aria-live="polite">Kerala menu</p>
+            <p class="menu-note" style="margin:-6px 0 12px;text-align:center;font-size:13px;line-height:1.45;color:#737373">Menu can change without notice, depending on market resources and available ingredients.</p>
                     <div id="list"></div>
                 </div>
 
@@ -663,7 +664,7 @@
                     </div>
                     <div class="footer-col">
                         <h4>Contact</h4>
-                        <p>Want a call? <a href="https://docs.google.com/forms/d/e/1FAIpQLScLvLsPXU_Xq3B9sbLuWa2wtPT9fxg5oYSDLVkwYjhiCbOFjw/viewform" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">Request a call back</a></p>
+                        <p>New here? <a href="https://taybmeals.com/register-new" style="text-decoration:underline;">Register free</a></p>
                         <p>Email: <a href="mailto:hello@taybmeals.com">hello@taybmeals.com</a></p>
                         <p>Warsan 1st, France Cluster, Dubai, AE</p>
                         <div style="margin-top: 1.25rem;">
@@ -710,7 +711,7 @@
       document.getElementById('nmName').textContent='North Indian weekly menu';
       h=M.north.filter(function(r){ return r[0]!=='Sunday'; }).map(function(r){ return row(r[0],r[0]===dow,r[1],r[2],r[3]); }).join('');
     }
-    h+='<div class="mnote" style="margin-top:14px">🍽️ Your plan runs for one month from your start date.</div><div style="text-align:right;font-size:11.5px;color:#8a8a8a;margin-top:8px">* Menu can be updated according to the resources available.</div>';
+    h+='<div class="mnote" style="margin-top:14px">🍽️ Your plan runs for one month from your start date.</div><p class="menu-note" style="margin:10px 0 0;text-align:center;font-size:13px;line-height:1.45;color:#737373">Menu can change without notice, depending on market resources and available ingredients.</p>';
     document.getElementById('list').innerHTML=h;
     document.getElementById('v30t').textContent='A different menu every day';
     document.getElementById('v30s').textContent=tab!=='north'?'Fixed monthly menu, Monday to Saturday.':'Monday to Saturday, repeating weekly.';
