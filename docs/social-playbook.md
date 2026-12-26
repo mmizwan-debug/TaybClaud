@@ -394,12 +394,12 @@ registration and links. Not for replies at all. What is left here is for posts):
 - EVERY creative goes to the owner for approval before posting (daily batch approval stays).
 - NEVER create, reuse, repost or update any creative, reel, story, voiceover, end card or post with the old prices or old
   terms (owner, 16 Dec 2026). Leave old live posts as they are unless the owner asks. EXCEPTION (owner OK, 17 Dec 2026):
-  the daily audit hides any live post/reel/Short/story whose VIDEO, image, end card or voiceover shows old prices (199, 208.95,
-  340, 440 only. NOT 249/359/459, they are current since 25 Dec 2026, and NOT 170/290/390, those stay up, owner 22 Dec) without asking (YouTube = Private; FB/IG = hide/archive, never delete) and logs it in Learnings. Quality bar: the owner liked the
+  the daily audit hides any live post/reel/Short/story whose VIDEO, image, end card or voiceover shows old prices (199, 208.95
+  only. NOT 340/440 (group prices, current since 26 Dec 2026) and NOT 249/359/459, they are current since 25 Dec 2026, and NOT 170/290/390, those stay up, owner 22 Dec) without asking (YouTube = Private; FB/IG = hide/archive, never delete) and logs it in Learnings. Quality bar: the owner liked the
   16 Dec reels Tayb-W8-Wed-lunch-2.mp4 / -night-2.mp4 ("amazing") — keep that style and make each new reel even better.
 - PUSH BULK ORDERS TO EAT TOGETHER — EVERY POST (owner, 16 Dec 2026): new segment = CORPORATE / OFFICE TEAMS (companies
-  ordering for their teams; SEO + blogs started for corporate orders). Same price for everyone, delivery included in our
-  delivery areas, no discounts up to 99 people. Every post must push ordering together as a group, through the eat-together motion only (never a
+  ordering for their teams; SEO + blogs started for corporate orders). 5 or more people at the same address: AED 340 (2 times) or AED 440 (3 times) each, delivery included in our
+  delivery areas. Every post must push ordering together as a group, through the eat-together motion only (never a
   discount): roommates → "call your friends / flatmates and order together"; colleagues → "order together, eat together";
   companies/managers → "order for your whole team"; families → "the whole family at the table". Each caption ends with a
   group/eat-together call (e.g. "Get your roommates to order together." / "Order with your team. Eat together."). Weekly mix:
