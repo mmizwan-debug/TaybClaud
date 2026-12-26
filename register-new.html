@@ -512,7 +512,7 @@ document.addEventListener('input',markStart,true); document.addEventListener('cl
   var AI={'chatgpt.com':'chatgpt','chat.openai.com':'chatgpt','perplexity.ai':'perplexity','claude.ai':'claude','gemini.google.com':'gemini','copilot.microsoft.com':'copilot','meta.ai':'meta_ai','grok.com':'grok','deepseek.com':'deepseek','chat.deepseek.com':'deepseek'};
   var ai=AI[host]||'';
   if(!s.attr){ var a={landing:location.pathname+location.search, at:new Date().toISOString(), ref:host||''};
-    ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid','fbclid','ttclid','msclkid'].forEach(function(k){ var v=q.get(k); if(v) a[k]=v.slice(0,200); });
+    ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid','fbclid','ttclid','msclkid','gref','mt'].forEach(function(k){ var v=q.get(k); if(v) a[k]=v.slice(0,200); });
     if(ai) a.ai=ai; s.attr=a; }
   if(ai){ track('ai_referral',{ai_source:ai}); try{ gtag('set','user_properties',{ai_source:ai}); }catch(e){} }
   if(q.get('k')) track('followup_return',{});

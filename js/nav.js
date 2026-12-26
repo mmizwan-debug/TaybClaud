@@ -67,7 +67,8 @@ document.addEventListener('click', function (e) {
   try { refHost = ref ? new URL(ref).hostname : ''; } catch (e) {}
   var cur = {
     utm_source: q.get('utm_source') || '', utm_medium: q.get('utm_medium') || '', utm_campaign: q.get('utm_campaign') || '',
-    utm_content: q.get('utm_content') || '', gclid: q.get('gclid') || q.get('gbraid') || q.get('wbraid') || '', fbclid: q.get('fbclid') || ''
+    utm_content: q.get('utm_content') || '', gclid: q.get('gclid') || q.get('gbraid') || q.get('wbraid') || '', fbclid: q.get('fbclid') || '',
+    utm_term: q.get('utm_term') || '', gbraid: q.get('gbraid') || '', wbraid: q.get('wbraid') || '', mt: q.get('mt') || ''
   };
   var channel = '';
   if (cur.gclid || /^google$/i.test(cur.utm_source) && /cpc|paid/i.test(cur.utm_medium)) channel = 'google_ads';
@@ -80,7 +81,16 @@ document.addEventListener('click', function (e) {
   var stored = read();
   // a new paid click always wins; otherwise keep the first known source
   if (channel && (!stored || channel === 'google_ads' || channel === 'meta_ads')) {
+    var oldRef = stored && stored.gref;
     stored = { t: Date.now(), src: channel, utm_source: cur.utm_source, utm_medium: cur.utm_medium, utm_campaign: cur.utm_campaign, utm_content: cur.utm_content, gclid: cur.gclid, fbclid: cur.fbclid, landing: location.pathname };
+    // Google Ads lead tracking (owner, 26 Dec 2026): a short ref for this visitor, sent once with the click ID and keyword, and added
+    // to the WhatsApp message (see below) so a chat or registration can be matched to the ad. No personal data is sent.
+    if (channel === 'google_ads') {
+      var A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r = 'G';
+      if (/^G[A-HJ-NP-Z2-9]{4}$/.test(oldRef || '')) r = oldRef; else for (var i = 0; i < 4; i++) r += A[Math.floor(Math.random() * 32)];
+      stored.gref = r; stored.utm_term = cur.utm_term; stored.mt = cur.mt; stored.gbraid = cur.gbraid; stored.wbraid = cur.wbraid; if (!q.get('gclid')) stored.gclid = '';
+      try { fetch('https://europe-west1-tayb-app.cloudfunctions.net/webreg', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'adclick', gref: r, gclid: q.get('gclid') || '', gbraid: cur.gbraid, wbraid: cur.wbraid, utm_source: cur.utm_source, utm_campaign: cur.utm_campaign, utm_content: cur.utm_content, utm_term: cur.utm_term, mt: cur.mt, landing: location.pathname, test: q.get('adtest') === '1' ? 1 : 0 }) }).catch(function () {}); } catch (e) {}
+    }
     save(stored);
   }
   if (!stored) { stored = { t: Date.now(), src: 'direct', landing: location.pathname }; save(stored); }
@@ -89,7 +99,7 @@ document.addEventListener('click', function (e) {
     for (var i = 0; i < links.length; i++) {
       try {
         var u = new URL(links[i].href);
-        ['src', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'gclid', 'fbclid', 'landing'].forEach(function (k) {
+        ['src', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'gbraid', 'wbraid', 'fbclid', 'landing', 'gref', 'mt'].forEach(function (k) {
           if (stored[k]) u.searchParams.set(k, String(stored[k]).slice(0, 150));
         });
         links[i].href = u.toString();
@@ -97,6 +107,15 @@ document.addEventListener('click', function (e) {
     }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', decorate); else decorate();
+  // Ad visitors only: "(Ref G7K2)" at the end of the ready-made message to our WhatsApp number (the agent never sees it).
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me/971582871967"], a[href*="api.whatsapp.com/send?phone=971582871967"]');
+    if (!a || stored.src !== 'google_ads' || !stored.gref) return;
+    try {
+      var u = new URL(a.href), txt = u.searchParams.get('text') || 'Hi Tayb Meals';
+      if (txt.indexOf('(Ref ' + stored.gref + ')') < 0) { u.searchParams.set('text', txt + ' (Ref ' + stored.gref + ')'); a.href = u.toString(); }
+    } catch (e2) {}
+  }, true);
 })();
 
 /* Premium: theme toggle + motion */
