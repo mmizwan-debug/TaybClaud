@@ -4,7 +4,7 @@
 - CURRENT PRICES (keep, never "fix" them): **AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day**, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian. 359 and 459 are the CURRENT prices again. Never replace them with 170 / 290 / 390, 199, 250 / 350 / 450 or any other old price. No VAT line, no price per meal.
 - GROUP PRICE (owner, 26 Dec 2026, 9:13 AM): 5 or more people at the SAME address: **AED 340 for 2 times, AED 440 for 3 times a day, per person a month**. 1 time stays AED 249. Each person fills their own form and picks the group size. 100 people or more: special price, the owner calls them. 340 and 440 are CURRENT again as group prices: never hide, archive or "fix" them, and never write "same price for everyone" or "no group discount" again.
 - Sunday is optional: AED 30 a month for one meal, AED 50 for breakfast and lunch, no Sunday dinner. The day-by-day menus show Sundays with an "Optional" tag (owner, 26 Dec 2026): keep them visible.
-- Menu wording (owner, 26 Dec 2026, 12:46 PM): say "30 days, 30 varieties" (Kerala and South Indian). North Indian: "a different meal every day of the week", it repeats weekly. Never "new menu every month", "new menu every week" or "new dishes added weekly" on the website.
+- Menu wording (owner, 26 Dec 2026, 12:46 PM): say "30 days, 30 varieties" (Kerala and South Indian). North Indian: "a different meal every day of the week", it repeats weekly. Never "new menu every month", "new menu every week" or "new dishes added weekly". Never "300+ dishes/meals/menus", "250+", "Custom Menu" or "choose your own dishes" (owner, 12:53 PM), on the website or in replies.
 - Registrations are OPEN and free: https://taybmeals.com/join. Earliest start 2 January 2027. Monthly plans only: no 15-day plan, no trial.
 - Refund wording: "Cancel anytime. Unused meals are refunded within 48 hours." This is the current wording again, don't remove it. The full terms are /terms.html (PDF: /tayb-meals-terms.pdf); the AED 50 fee is only there. Don't bring the old Drive terms link back.
 - "Many areas in Dubai", never "all across Dubai" or "110+ areas". Area picker and timings page: only the 25 areas in js/delivery-areas.js. AL BARSHA SOUTH (owner, 26 Dec 2026, 10:08 AM): it is far, so it is not a sure area. Show and promote only "Al Barsha" and Barsha Heights, never Al Barsha South, in pages, posts, replies and ads. People there register as Al Barsha and we check if delivery to the building is possible. The 33 area pages outside them stay, with their box "Register or leave your area"; don't remove the box.
@@ -111,7 +111,7 @@ A. Already in another mess (MAIN SERIES, at least 2 reels a week):
 B. Registrations are open (since 22 Dec 2026; the old "opening soon" lines are retired):
    - "Registrations are open. Register free today."
    - "Your mess ends on the 31st? Register free now, eat with us from the 2nd of January."
-C. Menu: "A new menu every month. Follow to see the next one." / "A different menu every day. Follow to see it."
+C. Menu: "30 days, 30 varieties. Follow to see the menu." / "A different menu every day. Follow to see it."
 D. Moments: "New year, new mess? Follow us before January." / "Salary day is coming. Follow now, plan your food once." /
    "New to Dubai? Follow. You'll need this after week one."
 E. Series and friends: "Part 2 tomorrow. Follow or your roommate tells you the ending." (post part 2 the next day) / "One person in every
@@ -246,7 +246,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   - (Old, 22 Dec: now say "a month, Monday to Saturday".) Don't name days (no "Mon-Sat", no Sunday add-on): say "30 days" / "15 days". Owner also said (22 Dec): no bathroom jokes.
   - AREA wording = the /join page: "Delivering in many areas of Dubai" (screen, caption and voiceover). Don't write or say "all over Dubai",
     "all across Dubai" or "anywhere in Dubai" in anything new. Asked about an area in a comment or DM: see REPLIES ONLY at the top.
-  - MENU wording = the /join page: fixed monthly menu, "a new menu every month, with a different menu every day". Say "this month's menu".
+  - MENU wording = the /join page: fixed monthly menu, "30 days, 30 varieties" (Kerala and South Indian), North Indian "a different meal every day of the week". Say "this month's menu".
     Don't write "this week's menu", "new menu every week" or "menu changes every week" in anything new.
   - ALREADY PUBLISHED POSTS WITH 170/290/390 STAY UP. Daily audit and every other task: don't hide, archive, expire, make private, edit,
     delete or list them. Since 26 Dec 2026 the same goes for 199 and 208.95: nothing is hidden for its price.
@@ -351,7 +351,7 @@ registration and links. Not for replies at all. What is left here is for posts):
     change them without the owner's OK.
   * Link order in every caption/bio/story/pinned comment: 1) https://taybmeals.com/join  2) WhatsApp
     https://wa.me/971582871967. Story link stickers = /join.
-  * Variety theme (at least 2 posts a week): "A new menu every month, a different menu every day - you won't get bored with the same
+  * Variety theme (at least 2 posts a week): "30 days, 30 varieties, a different meal every day - you won't get bored with the same
     food." Show dishes from the monthly menu (page /meal-plan-menu).
   * Ads (owner runs them): use "Comment MENU" in the ad text; the same automation answers ad comments - check the first
     ad's comments get the DM.
@@ -368,7 +368,7 @@ registration and links. Not for replies at all. What is left here is for posts):
   4. Instagram bio + "Register" highlight: owner must do these in the Instagram APP (web cannot change links; web bio save
      fails). Ask him once until done: Website/links = taybmeals.com/join + WhatsApp; bio text below; add each
      link-sticker story to a pinned "Register" highlight (first highlight).
-     Bio text (no green tick): "🍛 Homestyle Kerala, South & North Indian food / Halal · 300+ dishes · Many areas of Dubai /
+     Bio text (no green tick): "🍛 Homestyle Kerala, South & North Indian food / Halal · 30 days, 30 varieties · Many areas of Dubai /
      🔄 New menu every month / 👇 Menu, WhatsApp & register below"; links in this order: menu.html, taybmeals.com/whatsapp?src=instagram ("WhatsApp us" - tracked redirect to
      wa.me/971582871967 with a prefilled "found you on Instagram" message; Instagram won't link the WhatsApp API number
      directly), taybmeals.com/join.
@@ -394,7 +394,7 @@ registration and links. Not for replies at all. What is left here is for posts):
   workers are people who deserve home food, never "cheap labour food". Website page: /construction-site-camp-meals-dubai
   (SEO team builds it — see docs/seo-log.md).
 - Never mention payment methods, bank details, Tabby/Tamara, card fees or "billed upfront" in posts/replies.
-- Keep: homestyle Kerala, South Indian (Madurai-style Tamil) and North Indian food, 300+ dishes, delivery included
+- Keep: homestyle Kerala, South Indian (Madurai-style Tamil) and North Indian food, 30 days, 30 varieties, delivery included
   in many areas of Dubai, "Food is better when it's shared."
 - EVERY creative goes to the owner for approval before posting (daily batch approval stays).
 - NEVER create, reuse, repost or update any creative, reel, story, voiceover, end card or post with the old prices or old
@@ -428,7 +428,7 @@ Words: never "try", "trial", "Starter Plan", "pay on the 2nd day", "pay only for
 "New clients"; "free" only in the CTA above (and "free delivery" stays allowed only in spoken voiceover — prefer
 "delivery included"). "Mess food" for Kerala/South Indian, "tiffin service" for North Indian. Tamil food = Madurai style.
 Use a DIFFERENT dish each post — don't repeat the same photo/dish. Delivery included — no delivery charge in any
-area we deliver to. Don't name days in posts. Delivers on public holidays. A new menu every month, a different menu every day. All food
+area we deliver to. Don't name days in posts. Delivers on public holidays. 30 days, 30 varieties (Kerala and South Indian). All food
 halal. Referral: only if the owner OKs a referral post.
 Cancel/stop/pause before 10:00 AM for the next day, menu changes take 1 working day (DM facts only, never in posts).
 Terms: https://taybmeals.com/terms.html
