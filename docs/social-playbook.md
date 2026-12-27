@@ -1209,6 +1209,7 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 27 Dec 2026, 11:50 AM: the Sun 27 5:30 PM Short uploaded fine after the 24 h wait (limit had blocked it on 26 Dec): YouTube qDyJNtQO5pI, scheduled 27 Dec 17:30 GMT+4, English, location Dubai, AI = Yes, not for kids. Sun 27 is now complete on FB, IG and YouTube. Tip: max about 6 uploads a day on this channel until the owner verifies the phone number.
 - 27 Dec 2026 STUDIO (building Mon 28, waiting for the owner's OK): already scheduled = IG 12:30 "Chatti choru in Dubai?" (instagram.com; caption names fish fry + /meal-plan-menu
   link - flagged, left) and FB + IG 8 PM roti + egg curry (end card = Register now 249/359/459, checked). IG Draft 6:46 PM with 350/200 stays in Drafts. YOUTUBE PROBLEM: every Short
   uploaded 25 Dec (Sat 26 VousiRkXcSk / bU4lKEVncBY / h894zM83t5Q included) shows Private, 0 views - nothing public since 24 Dec; asked the owner. New: Tayb-W9-Mon-lunch-1.mp4
