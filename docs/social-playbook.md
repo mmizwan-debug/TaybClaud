@@ -1209,6 +1209,13 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 27 Dec 2026 STUDIO (building Mon 28, waiting for the owner's OK): already scheduled = IG 12:30 "Chatti choru in Dubai?" (instagram.com; caption names fish fry + /meal-plan-menu
+  link - flagged, left) and FB + IG 8 PM roti + egg curry (end card = Register now 249/359/459, checked). IG Draft 6:46 PM with 350/200 stays in Drafts. YOUTUBE PROBLEM: every Short
+  uploaded 25 Dec (Sat 26 VousiRkXcSk / bU4lKEVncBY / h894zM83t5Q included) shows Private, 0 views - nothing public since 24 Dec; asked the owner. New: Tayb-W9-Mon-lunch-1.mp4
+  (12:30 FB + YT, "Dubai, you asked: Fresh or frozen?", 14.9 s, Premium-Plate, also the spare) and Tayb-W9-Mon-eve-1.mp4 (5:30 FB + IG + YT, Al Warqa "2027 resolutions, expiry
+  3 January" sticky notes + stamps, 17.7 s, Snack-Time-Groove) + -lunch/-eve/-night-story.jpg + captions-1. End card = 7.75 s to end of Tayb-W9-Sun-night-1.mp4 (video only), one
+  music track over the whole reel (no break). Used 27 Dec: NEW seedream_1227_fridge / _friends (3 clearly different men, carpet dinner) / _food (curry cup crop; the full picture has
+  an odd chicken piece on the rice - use only the crop x700-1536, y550-2035). ElevenLabs 50% discount slots are used up: seedream-5.5 now 212 credits per picture.
 - 26 Dec 2026 SCHEDULED (owner OK ~11 AM: "ok, approved" = Sun 27 batch + Sat 26 YouTube Shorts): Sat 26 YouTube Shorts were Private, now scheduled 12:30 VousiRkXcSk, 17:30
   bU4lKEVncBY, 20:00 h894zM83t5Q (GMT+4). Sun 27: 5:30 Tayb-W9-Sun-eve-1 = Facebook (Business Suite, FB only, story share off) + Instagram (instagram.com, AI label ON, location
   Karama, Dubai, U.A.E., caption with /join); 8 PM Tayb-W9-Sun-night-1 = Facebook only. Stories FB + IG 12:30 / 5:30 / 8 PM: FB "Add link" wa.me, IG link sticker "Register now"
