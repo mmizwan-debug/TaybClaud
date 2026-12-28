@@ -4694,7 +4694,8 @@ Ideas for the morning run:
 - Google Analytics (landing page, 30 Nov – 27 Dec): Kerala page 197 sessions. More than 10 a day until 9 Dec, then about 2 to 7 a day. So the fall began around 10 Dec, before the 13 Dec edits.
 - Live check done (Chrome): new description, links and buttons are there. Indexing requested (5 ✅): kerala-mess-dubai, mess-in-international-city, tamil-mess-dubai, mess-in-karama, north-indian-tiffin-service-dubai. Left for tonight if the limit allows: al-qusais, al-nahda, dip, al-barsha, muhaisnah, warsan.
 
-**Waiting for the owner's yes (branch `kerala-areas-heading`, don't merge without it):** Kerala page heading "delivered all across Dubai" → "delivered near you in Dubai"; Kerala page area lists and FAQ answers name only today's delivery areas and times; home FAQ: "a mess near you" → "a food mess near you" (one word).
+**Owner's yes, 28 Dec, 9:04 AM ("Only the Kerala page"), live today:** Kerala page heading "delivered all across Dubai" → "delivered near you in Dubai" (main words kept). Its area lists and 13 FAQ answers (visible + JSON-LD) name only today's delivery areas with today's times (7:30 AM, 8:00 PM); places outside say "not on our regular delivery route right now, leave your area". FAQ questions not changed. Before/after is in this commit; revert it to undo.
+**Owner said no to the home page change** ("a food mess near you"): the home page stays exactly as it is, don't propose it again.
 
 **Do not:** change the Kerala title, add more pages for these two searches, or repeat these links on more pages. Next fair reading: 4 January (28 Dec – 3 Jan by day), then 11 January.
 **Ideas:** Tamil and North Indian pages still name areas outside the list in their FAQ answers, and their headings say "all across Dubai" (same yes needed).
