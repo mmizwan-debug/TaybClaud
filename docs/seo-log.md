@@ -4820,3 +4820,12 @@ staff-meals-bulk-mess-dubai, construction-site-camp-meals-dubai (both shown with
 1. Request indexing first thing for the staff and construction pages (Google AI quotes 170 / 290 / 390 + VAT from old copies).
 2. Staff page: one FAQ "Is it cheaper to order individual meals or bulk catering for the office?" (a real search, pos 7.3), only after the other session's bulk work settles.
 3. Bur Dubai, Al Barsha and Business Bay pages lost places (8.5→13.1, 6.7→11.8, 3.9→13.2): check what changed on them in the last week.
+
+## 2026-12-28 - Threads light activity
+- Likes: 6 (iameejoy temperature post, denishive first-week-in-Dubai post, explore.with.sehar Monday post, rk.phh last week of December, adyzonnnnnn hot soup, gulalekofficial Dubai math).
+- Comments:
+  1. "The cold AC at every bus stop still gets me. Walk 2 minutes in the heat and it feels like a reward 😄" - https://www.threads.com/@denishive/post/Dhfk6IyoRQv
+  2. "And the last 2 km on SZR somehow takes the longest 😅" - https://www.threads.com/@gulalekofficial/post/DhbU1BuHgPn
+- Reply on our own thread: to izzzi.life_mint ("So cool !") with "Thank you! Dubai traffic does give us time to think 😄". Other Activity items were already answered or not comments needing a reply.
+- Follows: 0. Followers: 2.
+- Warnings/blocks: none.
