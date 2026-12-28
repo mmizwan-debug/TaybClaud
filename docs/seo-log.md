@@ -4673,3 +4673,26 @@ Ideas for the morning run:
 - Follows: 0
 - Followers: 2
 - Warnings: none
+
+## 2026-12-28 — CURRENT FOCUS for the morning and evening runs: "kerala mess near me" and "food mess near me" (owner, 28 Dec 2026: he wants both in Google's top 3)
+**Target pages:** kerala mess near me → kerala-mess-dubai.html · food mess near me → home page (/). Nobody can promise a Google place; work on the causes.
+
+**What Search Console says (daily, 1–27 Dec; 27 Dec may still fill in):**
+- The weekly averages (11.6 and 15.4) were pulled down by ONE day, 21 Dec. That day Google counted deep showings of many of our pages: kerala mess near me 16 impr at 22.1 (Deira 29, Tamil 31, Al Nahda 55, Marina 55, Dubai South 72, menu 75 and more), food mess near me 11 impr at 40.2. Why that day: not known.
+- Without 21 Dec nothing fell. kerala mess near me: Kerala page 5.8 on 22–27 Dec (29 impr), about 5.6 before. food mess near me: all pages 5.4 on 22–27 Dec (28 impr), about 6 before. It was before the 25 and 26 Dec edits, so those did not cause it.
+- Read these two searches BY DAY and BY PAGE, never only the weekly average.
+- **Real problem, older:** the Kerala page's clicks from ALL searches: 89 on 1–12 Dec → 25 on 16–27 Dec (2.28k impr before). The step is 13 Dec, same day as our meta, video and robots edits; cause not proven. "tayb meals" showings on it halved (240 → 127); visible Kerala searches went 15 → 6 clicks with about the same places.
+
+**Live on google.ae (owner's Chrome, logged in, pws=0, International City, so rough):**
+- kerala mess near me: Kerala page is the **first website**. Above it: 3 map places (387, 977, 846 reviews), an AI answer that quotes us, pictures. Next: three other mess sites.
+- food mess near me: home is the **third website**, after an Instagram page and a Facebook group. Above: 3 map places (176, 218, 167 reviews) and the AI answer (quotes us first).
+- The map and AI blocks are probably why the average stays near 5 even when we are the first website. We are not in the map top 3 (16 reviews): Google reviews are the other half of this job.
+
+**Changed today:**
+- kerala-mess-dubai.html: meta, og and twitter description back to the wording from before 13 Dec, with today's price. Old: "Kerala mess near you — Malayali food delivery in Dubai: matta rice meals, puttu, appam and biriyani to your room. Halal, delivery included." New: "Kerala mess near you in Dubai: matta rice meals, puttu, appam, parotta and biriyani to your room or office. Halal, delivery included. From AED 249 a month." Title not touched.
+- The home page had logo links only, no text link from any page. Added one text link to / with "food mess" or "mess food near you" words on 11 pages: Kerala, Tamil, North Indian (existing words became the link) and International City, Warsan, Karama, Al Qusais, Al Nahda, DIP, Al Barsha, Muhaisnah (one short sentence before "Want to compare prices?"). Deira and Bur Dubai left alone (test to 2 Jan).
+
+**Waiting for the owner's yes (branch `kerala-areas-heading`, don't merge without it):** Kerala page heading "delivered all across Dubai" → "delivered near you in Dubai"; Kerala page area lists and FAQ answers name only today's delivery areas and times; home FAQ: "a mess near you" → "a food mess near you" (one word).
+
+**Do not:** change the Kerala title, add more pages for these two searches, or repeat these links on more pages. Next fair reading: 4 January (28 Dec – 3 Jan by day), then 11 January.
+**Ideas:** Tamil and North Indian pages still name areas outside the list in their FAQ answers, and their headings say "all across Dubai" (same yes needed).
