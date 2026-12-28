@@ -215,7 +215,7 @@ document.addEventListener('click', function (e) {
 (function () {
   var c = document.getElementById("priceCalc");
   if (c) {
-    var meals = 249, sun = 0, labels = { 249: "1 time", 359: "2 times", 459: "3 times" };
+    var meals = 199, sun = 0, labels = { 199: "1 time", 359: "2 times", 459: "3 times" };
     var out = document.getElementById("calcTotal"), cta = document.getElementById("calcCta");
     function upd() {
       var base = meals + sun, shown = base; out.textContent = base;

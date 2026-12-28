@@ -1,8 +1,8 @@
 /* Tayb Meals — Dubai monthly budget calculator. Runs fully in the browser; nothing is sent anywhere. */
 (function () {
   'use strict';
-  var TAYB = { 1: 249, 2: 359, 3: 459 }; // monthly, Mon–Sat: AED 249 / 359 / 459
-  var TAYB_GROUP = { 1: 249, 2: 340, 3: 440 }; // 5 or more people at the same address (owner, 26 Dec 2026)
+  var TAYB = { 1: 199, 2: 359, 3: 459 }; // monthly, Mon–Sat: AED 199 / 359 / 459
+  var TAYB_GROUP = { 1: 199, 2: 340, 3: 440 }; // 5 or more people at the same address (owner, 26 Dec 2026)
   var SUNDAY = { 1: 30, 2: 50, 3: 50 }; // Sunday add-on: breakfast or lunch AED 30, breakfast + lunch AED 50
   var PAGE = 'https://taybmeals.com/dubai-budget-calculator.html';
 
