@@ -184,6 +184,11 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
 
 ### All other social rules
 (Prices, plan, refund, area and registration facts: the 25 Dec 2026 owner instruction at the very top of this file wins over everything below. The rules here are for POSTS; for comments and DMs only REPLIES ONLY counts.)
+- **VOICE MUST MATCH THE PERSON (owner, 28 Dec 2026, 12:43 PM, for every reel from now on).** BEFORE you make any voice, look at every person in the picture or clip,
+  write down their age (young man, middle-aged man, and so on) and who says which line. Young man = young voice; middle-aged man = older voice. Each person keeps the same voice
+  for the whole reel. Put the pairs in the approval batch ("young flatmate = ..., older flatmate = ..."). If a voice doesn't fit the face, change the voice before you send the batch.
+- **LOOK OF NEW CREATIVES (owner, 28 Dec 2026).** Text, pills, end cards and design: brand colours only, red #E11936, pink #F6B6C1, dark #2D2D2D, white (no yellow, no green).
+  Food pictures: natural ones made with Pomelli from our real meal photos. Never a raw video frame: he said again and again that it looks like a screenshot. ElevenLabs is for voices only.
 - **AREAS - ONLY PLACES WE DELIVER TO (owner, 25 Dec 2026, 7:21 PM: "tell the social media team to use only the locations we are delivering. Don't use
   the outside areas until I say."). It beats every older area name, plan row, idea or audit decision in this file and in any task prompt.**
   Name ONLY these areas in anything new (reel, voice, on-screen text, image, story, caption, title, hashtag, location tag, X, Threads):
@@ -860,6 +865,12 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
+**TUE 29 DEC 2026 IS FULL: OWNER SAID YES, 28 DEC, 12:43 PM, AND IT IS SCHEDULED. Don't ask him again and don't schedule this batch or anything else in these slots.**
+- 12:30 PM: Tamil "Metro full, stomach empty" reel on Facebook, plus its story on Facebook and Instagram. Instagram 12:30 PM already has the office curry reel.
+- 5:30 PM: English "New Year comes twice" reel on Instagram and Facebook, plus its story on both. This uses the 10:30 PM India / 12:00 Dubai idea: give Thu 31 Dec 5:30 PM another idea.
+- 8 PM: Hindi "Day 4 of the same dal" reel on Facebook, plus its story on Facebook and Instagram. Instagram 8 PM already has the Kerala parotta post. No extra Instagram 9 PM post.
+- YouTube for these 3 reels is not uploaded yet (daily upload limit): another session does it on the morning of 29 Dec. The studio leaves it alone.
+- Always look at what is already scheduled in Business Suite, Instagram and YouTube before you add a post.
 Decisions from audit 28 Dec 2026 (apply to Tue 29 Dec posts and after, until replaced). STRICT RULES first: "Register now ✅", prices 249 / 359 / 459
 (a month, Monday to Saturday), only the AREAS list, Comment MENU stays.
 1. MORE SPOKEN SKITS (our new winner). Sun 27 8 PM Kannur fish fry (first reel with real spoken dialogue, 2 flatmates, Kannur slang, "even a cat won't eat it") = 1,436 IG views
