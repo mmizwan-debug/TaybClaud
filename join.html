@@ -62,6 +62,19 @@
       .vary .n{background:#E11936;color:#fff;border-radius:12px;padding:9px 13px;font:700 .82rem/1.15 Poppins,sans-serif;text-align:center}.vary .n b{display:block;font-size:1.75rem;line-height:1;font-weight:800}
       .vary strong{display:block;font:700 1.22rem/1.15 Poppins,sans-serif;color:#E11936;text-wrap:balance}.vary small{display:block;font-size:.88rem;line-height:1.35;margin-top:4px;color:#55555c}
       .varyband{background:#E11936;color:#fff;border-radius:20px;padding:clamp(20px,3.4vw,34px);margin:0 auto 1.6rem;max-width:1000px;text-align:center}.varyband strong{display:block;font:800 clamp(1.6rem,4.4vw,2.5rem)/1.1 Poppins,sans-serif;text-wrap:balance}.varyband p{margin:.7rem auto 0;color:#fff;max-width:620px;font-size:1.02rem;line-height:1.5}.varyband b{font-weight:700}
+      /* first screen: price, area check, Register (owner, 28 Dec 2026) */
+      .d5box{background:#fff;color:#2D2D2D;border:2px solid #E11936;border-radius:18px;padding:16px;margin:0 0 1.1rem;text-align:center;box-shadow:0 10px 26px rgba(225,25,54,.12);max-width:520px}
+      .d5box .p{font:700 1.45rem/1.2 var(--font-heading);color:#E11936;margin:0}.d5box .s{font-size:.95rem;color:#555;margin:.25rem 0 .8rem}
+      .d5box label{display:block;font-weight:600;font-size:1rem;margin:0 0 .4rem}
+      .d5box select{width:100%;min-height:52px;font-size:16px;font-family:inherit;color:#2D2D2D;background:#fff;border:1.5px solid #cfcfca;border-radius:12px;padding:0 12px}
+      .d5box .r{font-size:1rem;font-weight:600;line-height:1.4;margin:.7rem 0 0}.d5box .r.ok{color:#1b7f3b}.d5box .r:empty{display:none}
+      .d5box .jcta{width:100%;margin-top:.8rem;box-sizing:border-box}
+      @media(max-width:600px){.jhero{padding:1.2rem 0 2rem}.jhero h1{font-size:1.75rem;margin-bottom:.5rem}.jhero p.lead{font-size:1rem;margin-bottom:.9rem}.jhero .hero-greeting{margin-bottom:.6rem}}
+      /* three buttons in the bottom bar: WhatsApp, E-Menu Book, Register */
+      #stickyCtaBar .sticky-cta-btn{padding-left:.3rem;padding-right:.3rem;gap:.4rem;white-space:nowrap}
+      #stickyCtaBar .sticky-cta-menu{background:#fff;color:#E11936}
+      #stickyCtaBar .sticky-cta-reg{background:#E11936;color:#fff}
+      @media(max-width:420px){#stickyCtaBar .sticky-cta-btn{font-size:.8rem}#stickyCtaBar .sticky-cta-btn svg{width:18px;height:18px}}
       .jtrust{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:1.4rem;font-size:.9rem;font-weight:600}
       .jtrust span::before{content:"✓ ";color:var(--color-red,#E11936)}
       .jtiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -103,9 +116,16 @@
                 <h1>Homestyle meals, <span class="text-accent">delivered daily in Dubai.</span></h1>
                 <p class="lead">Kerala, South Indian and North Indian homestyle meals on a simple monthly plan, delivered in many areas of Dubai.</p>
                 <div class="jarea" id="jarea" aria-live="polite"></div>
+                <div class="d5box" id="d5box">
+                    <p class="p">From AED 249 a month</p>
+                    <p class="s">1 meal a day, Monday to Saturday. Delivery included.</p>
+                    <label for="d5area">Do we deliver to you?</label>
+                    <select id="d5area"><option value="">Choose your area</option><option value="al-barsha">Al Barsha</option><option value="al-khail-gate">Al Khail Gate</option><option value="al-mankhool">Al Mankhool</option><option value="al-muraqqabat">Al Muraqqabat</option><option value="al-muteena">Al Muteena</option><option value="al-nahda">Al Nahda 1 &amp; 2</option><option value="al-qiyadha">Al Qiyadha</option><option value="al-qusais">Al Qusais</option><option value="al-qusais-industrial">Al Qusais Industrial Area</option><option value="al-rigga">Al Rigga</option><option value="al-warqa">Al Warqa 1 &amp; 2</option><option value="barsha-heights">Barsha Heights (TECOM)</option><option value="bur-dubai">Bur Dubai</option><option value="dafza">DAFZA (Airport Freezone)</option><option value="deira">Deira</option><option value="dip">DIP (Dubai Investments Park)</option><option value="dubai-internet-city">Dubai Internet City</option><option value="international-city">International City</option><option value="jebel-ali">Jebel Ali</option><option value="karama">Karama</option><option value="muhaisnah">Muhaisnah</option><option value="sheikh-colony">Sheikh Colony</option><option value="sonapur">Sonapur</option><option value="al-ittihad">Union (Al Ittihad)</option><option value="warsan">Warsan</option><option value="other">My area is not in the list</option></select>
+                    <p class="r" id="d5res" aria-live="polite"></p>
+                    <a class="jcta" id="d5go" href="https://taybmeals.com/register-new?src=join_hero">Register free</a>
+                </div>
+                <span class="jsub" style="margin:0 0 1.2rem">or <a href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20start%20a%20meal%20plan." target="_blank" rel="noopener noreferrer">chat with us on WhatsApp</a></span>
                 <div class="vary"><span class="n"><b>30</b>varieties</span><div><strong>A different meal every day</strong><small>Kerala and South Indian: 30 days, 30 varieties. North Indian: a different meal every day of the week.</small></div></div>
-                <a class="jcta" href="https://taybmeals.com/register-new?src=join_hero">Register free</a>
-                <span class="jsub">or <a href="https://wa.me/971582871967?text=Hi%2C%20I%27d%20like%20to%20start%20a%20meal%20plan." target="_blank" rel="noopener noreferrer">chat with us on WhatsApp</a></span>
                 <div class="jtrust"><span>Many areas of Dubai</span><span>Halal &amp; tayyib</span><span>A different meal every day</span><span>Cancel anytime</span></div>
             </div>
             <video src="images/register/plan-hot.mp4" poster="images/register/plan-hot.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Hot idly, chicken biryani and chicken curry from Tayb Meals"></video>
@@ -557,6 +577,7 @@
         </svg>
         <span>E-Menu Book</span>
     </a>
+    <a href="https://taybmeals.com/register-new?src=join_sticky" class="sticky-cta-btn sticky-cta-reg"><span>Register free</span></a>
 </div>
 <script src="js/delivery-areas.js"></script>
 <script>
@@ -585,6 +606,20 @@
   document.querySelectorAll('a[href*="register-new"]').forEach(function(a){a.href+=q;});
   if(window.gtag) gtag("event","join_area_view",{area:area});
 }catch(e){}})();
+</script>
+<script>
+/* Area check in the first screen (owner, 28 Dec 2026): the picked area goes to the form */
+(function(){
+  var ar=document.getElementById('d5area'), go=document.getElementById('d5go'), rs=document.getElementById('d5res'); if(!ar) return;
+  ar.onchange=function(){
+    var u=new URL(go.href), v=ar.value, nm=v?ar.options[ar.selectedIndex].text:'';
+    if(v) u.searchParams.set('area',v); else u.searchParams.delete('area');
+    go.href=u.toString(); rs.className='r'+(v&&v!=='other'?' ok':'');
+    rs.textContent=!v?'':v==='other'?'We are not there yet. Leave your area and we will message you when we start.':'\u2713 Yes, we deliver in '+nm+'. We check your building after you register.';
+    go.textContent=v==='other'?'Leave your area':'Register free';
+    try{ if(v) gtag('event','area_check',{area:v,page_path:location.pathname}); }catch(e){}
+  };
+})();
 </script>
 <script src="js/carousel.js"></script>
 <script src="js/photo-scroll.js" defer></script>

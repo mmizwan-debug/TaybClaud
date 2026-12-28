@@ -175,6 +175,9 @@ textarea{min-height:84px;resize:vertical}
 .areas{max-height:340px;overflow:auto;border:1.5px solid var(--line);border-radius:14px;background:#fff}
 .areas button{display:flex;justify-content:space-between;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:#fff;padding:12px 14px;font-size:15px;cursor:pointer}
 .areas button:hover{background:var(--pink2)}.areas button small{color:var(--ok);font-weight:600}
+.okarea{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#e7f5ec;color:#145c32;border-radius:14px;padding:14px 16px;font-weight:600;margin-bottom:14px}.okarea button{border:0;background:none;color:#145c32;text-decoration:underline;font-family:inherit;font-weight:600;font-size:14px;padding:8px;cursor:pointer}
+.areas.all{max-height:none}.areas.all button{min-height:48px;align-items:center}
+.hintarea{background:#e7f5ec;color:#145c32;border-radius:14px;padding:12px 14px;margin:10px 0 4px;font-weight:600}.hintarea .btn{margin-top:10px;width:100%}
 .kchip{display:inline-block;background:#e7f5ec;color:#145c32;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:600}
 .terms li{margin:4px 0}
 </style>
@@ -212,12 +215,20 @@ var q = new URLSearchParams(location.search);
 var s = {otherArea:'', sunday:'', company:'', cemail:'', coarea:'', people:'', bmeals:[], bfood:'', bstart:'', attr:null, started:0, leadSent:false, step:0, area:'', meals:[], days:30, cuisine:'', food:'All', group:'Just me', cid:'', rice:'', start:'', name:'', phone:'', whatsapp:'', building:'', room:'', access:'', landmark:'', map:'', note:'', pay:'', email:'', terms:false, lang:'English', src:(q.get('src')||q.get('utm_source')||'').slice(0,80), wait:false, done:null};
 var errors = {}, busyNow = false, qf = '';
 try{ var sv=JSON.parse(localStorage.getItem('tayb_kreg')||'null'); if(sv && !sv.done && Date.now()-(sv.at||0)<7*864e5){ for(var k in sv) if(k in s && k!=='step' && k!=='done') s[k]=sv[k]; } s.days=30; s.pay=''; if(s.area==='al-barsha-south') s.area='al-barsha'; if(!COVERED[s.area]) s.area=''; if(s.wait&&s.wait!=='sent') s.wait=false; if(!SUNDAY_ADDON||!SUNDAY[s.sunday]) s.sunday=''; }catch(e){}
-(function(){ if(q.get('group')==='100') s.group='100+ people'; if(q.get('area')==='other'&&s.wait!=='sent'){ s.wait=true; s.area=''; } var cta=q.get('cta')||''; if(/^[a-z0-9_]{1,30}$/.test(cta) && String(s.src||'').indexOf(cta)<0) s.src=(s.src?s.src+'|':'')+cta; var p=+q.get('plan'); if(!s.meals.length && p===3) s.meals=['Breakfast','Lunch','Dinner']; if(!s.cuisine && q.get('cuisine')==='north') s.cuisine='North Indian'; var a=(q.get('area')||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(a && !s.area){ Object.keys(COVERED).forEach(function(id){ var l=COVERED[id].toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(s.area&&s.area.replace(/-/g,' ')===a) return; if(l===a || l.indexOf(a)===0 || id.replace(/-/g,' ')===a || (/^al barsha( south| first| second| third| [1-4])$/.test(a) && id==='al-barsha')) s.area=id; }); if(!s.area&&!s.otherArea) s.otherArea=String(q.get('area')).slice(0,60); } if(s.otherArea==='other') s.otherArea=''; })();
+(function(){ if(q.get('group')==='100') s.group='100+ people'; if(q.get('area')==='other'&&s.wait!=='sent'){ s.wait=true; s.area=''; } var cta=q.get('cta')||''; if(/^[a-z0-9_]{1,30}$/.test(cta) && String(s.src||'').indexOf(cta)<0) s.src=(s.src?s.src+'|':'')+cta; var p=+q.get('plan'); if(!s.meals.length && p===3) s.meals=['Breakfast','Lunch','Dinner']; if(!s.cuisine && q.get('cuisine')==='north') s.cuisine='North Indian'; var qa=q.get('area')||''; if(COVERED[qa]&&s.wait!=='sent'){ s.area=qa; s.wait=false; } /* picked on the join or menu page */ var a=qa.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(a && !s.area){ Object.keys(COVERED).forEach(function(id){ var l=COVERED[id].toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(s.area&&s.area.replace(/-/g,' ')===a) return; if(l===a || l.indexOf(a)===0 || id.replace(/-/g,' ')===a || (/^al barsha( south| first| second| third| [1-4])$/.test(a) && id==='al-barsha')) s.area=id; }); if(!s.area&&!s.otherArea) s.otherArea=String(q.get('area')).slice(0,60); } if(s.otherArea==='other') s.otherArea=''; })();
 
 function $(id){ return document.getElementById(id); }
 function esc(t){ return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
 function areaLabel(){ return COVERED[s.area]||(s.wait?String(s.otherArea).trim():''); }
 function covered(){ return !!COVERED[s.area]; }
+/* Typed area that we do cover (owner, 28 Dec 2026: at least 3 people in our areas left on "not listed"). Only a suggestion, the client taps it. */
+var AREA_WORDS={'barsha-heights':['tecom','t com','barsha heights'],'dubai-internet-city':['internet city'],'al-qusais-industrial':['qusais industrial','qusais ind'],'al-qusais':['qusais'],'al-nahda':['nahda'],'al-khail-gate':['khail gate'],'karama':['karama'],'international-city':['international city'],'al-qiyadha':['qiyadha','qiyadah'],'al-ittihad':['union','ittihad'],'al-rigga':['rigga'],'al-muteena':['muteena'],'al-muraqqabat':['muraqqabat'],'al-mankhool':['mankhool'],'bur-dubai':['bur dubai'],'dafza':['dafza','airport freezone','airport free zone'],'sheikh-colony':['sheikh colony'],'al-warqa':['warqa 1','warqa 2','warqa'],'warsan':['warsan'],'sonapur':['sonapur'],'muhaisnah':['muhaisnah','muhaisanah'],'al-barsha':['al barsha','barsha 1','barsha 2','barsha 3'],'dip':['dip','investment park','investments park'],'jebel-ali':['jebel ali'],'deira':['deira']};
+function areaFor(v){
+  var x=' '+String(v||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').replace(/\b(jabal|jabel|jebal)\b/g,'jebel').trim()+' ';
+  if(x.length<5 || /barsha south|jebel ali (village|gardens)|discovery|warqa (3|4)|muhaisnah (1|3)/.test(x)) return '';
+  for(var id in AREA_WORDS) for(var i=0;i<AREA_WORDS[id].length;i++) if(x.indexOf(' '+AREA_WORDS[id][i]+' ')>=0) return id;
+  return '';
+}
 function n(){ return s.meals.length; }
 /* Company order (owner, 24 Dec 2026 10:13 AM, DRAFT): same form; picking 100+ people turns it into a company order:
    company name and email, no menu, no prices, 3 short steps. Switching back keeps what was typed. */
@@ -314,18 +325,21 @@ function render(){
   if(st>=2&&(!s.start||s.start<minStart())){ s.start=minStart(); delete errors.start; try{persist();}catch(e){} } /* comes filled with the earliest day (owner, 25 Dec 2026) */
   if(st===0){
     var list=Object.keys(COVERED).map(function(id){ return [id,COVERED[id],1]; }).sort(function(a,b){ return a[1].localeCompare(b[1]); });
-    var f=qf.toLowerCase();
-    h='<div class="media"><video autoplay muted loop playsinline preload="metadata" poster="images/register/plan-hot.jpg"><source src="images/register/plan-hot.mp4" type="video/mp4"></video><div class="cap">Hot homestyle meals, delivered daily. Breakfast &amp; lunch in the morning, dinner in the evening.</div></div>'+
-      '<div class="step"><div class="eyebrow">Step 1 of '+(big()?3:5)+'</div><h2>Let\'s get started</h2><p class="lead">Your answers are saved as you go, so you can come back any time and continue.</p>'+
-      '<div class="card"><h3>How many people are you ordering for?</h3><div class="hint">'+(big()?'Company order: special price and a separate staff menu, anywhere in Dubai.':'Ordering for friends or family too? Tell us, so we can message you once for everyone. Please fill one form per person. 5 or more people at the same address get the group price: 2 times AED '+GROUP_PRICES[2]+', 3 times AED '+GROUP_PRICES[3]+' per person.')+'</div>'+chips('group',GROUPS.map(function(g){ return [g, g==='100+ people'?'100+ people (company)':g]; }),s.group)+'</div>'+
-      (big()?'<div class="card"><h3>Your company</h3>'+field('company','Company name',true,'text','e.g. ABC Contracting LLC')+field('name','Your name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('cemail','Company email',true,'email','you@company.com')+'</div>'
-        :'<div class="card"><h3>Your contact</h3><div class="hint">So we can save your progress and help you if you get stuck.</div>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div>')+
-      (big()?'<div class="card"><h3>Where should we deliver?</h3><div class="hint">We deliver staff meals anywhere in Dubai.</div>'+field('coarea','Area in Dubai',true,'text','e.g. Jebel Ali Industrial Area 1')+'<label class="f">Map location (optional)</label>'+mapTools()+'</div></div>':
-      '<h2 style="margin-top:18px">Where should we deliver?</h2><p class="lead">Pick your area to see the plans.</p>'+
-      '<input type="text" id="qf" placeholder="Search your area" value="'+esc(qf)+'" style="margin-bottom:10px">'+
-      '<div class="areas">'+list.filter(function(a){ return !f || a[1].toLowerCase().indexOf(f)>=0; }).map(function(a){ return '<button type="button" data-area="'+a[0]+'"><span>'+esc(a[1])+'</span>'+(s.area===a[0]?'<small>✓ selected</small>':'')+'</button>'; }).join('')+'</div>'+
-      (errors.area?'<div class="err">'+esc(errors.area)+'</div>':'')+
-      '<div class="card" style="margin-top:14px"><h3>Didn\'t see your area?</h3><div class="hint">Type your area and leave your details. We\'ll message you when we start there.</div><button type="button" class="btn g" id="noArea" style="width:100%">My area is not listed</button></div></div>');
+    var f=qf.toLowerCase(), hit=f.length>2?areaFor(f):'';
+    var media='<div class="media"><video autoplay muted loop playsinline preload="metadata" poster="images/register/plan-hot.jpg"><source src="images/register/plan-hot.mp4" type="video/mp4"></video><div class="cap">Hot homestyle meals, delivered daily. Breakfast &amp; lunch in the morning, dinner in the evening.</div></div>', people='<div class="card"><h3>How many people are you ordering for?</h3><div class="hint">'+(big()?'Company order: special price and a separate staff menu, anywhere in Dubai.':'Ordering for friends or family too? Tell us, so we can message you once for everyone. Please fill one form per person. 5 or more people at the same address get the group price: 2 times AED '+GROUP_PRICES[2]+', 3 times AED '+GROUP_PRICES[3]+' per person.')+'</div>'+chips('group',GROUPS.map(function(g){ return [g, g==='100+ people'?'100+ people (company)':g]; }),s.group)+'</div>';
+    if(big()){
+      h=media+'<div class="step"><div class="eyebrow">Step 1 of 3</div><h2>Let\'s get started</h2><p class="lead">Your answers are saved as you go, so you can come back any time and continue.</p>'+people+'<div class="card"><h3>Your company</h3>'+field('company','Company name',true,'text','e.g. ABC Contracting LLC')+field('name','Your name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('cemail','Company email',true,'email','you@company.com')+'</div>'+'<div class="card"><h3>Where should we deliver?</h3><div class="hint">We deliver staff meals anywhere in Dubai.</div>'+field('coarea','Area in Dubai',true,'text','e.g. Jebel Ali Industrial Area 1')+'<label class="f">Map location (optional)</label>'+mapTools()+'</div></div>';
+    } else if(!s.area){
+      /* area first, contact after (owner, 28 Dec 2026) */
+      h='<div class="step"><div class="eyebrow">Step 1 of 5</div><h2>Where should we deliver?</h2><p class="lead">Tap your area. It is free to register, no payment here.</p>'+
+        '<input type="text" id="qf" placeholder="Search your area" value="'+esc(qf)+'" style="margin-bottom:10px">'+
+        '<div class="areas all">'+list.filter(function(a){ return !f || a[1].toLowerCase().indexOf(f)>=0 || a[0]===hit; }).map(function(a){ return '<button type="button" data-area="'+a[0]+'"><span>'+esc(a[1])+'</span><span aria-hidden="true">›</span></button>'; }).join('')+'</div>'+
+        '<div class="card" style="margin-top:14px"><h3>Didn\'t see your area?</h3><div class="hint">Type your area and leave your details. We\'ll message you when we start there.</div><button type="button" class="btn g" id="noArea" style="width:100%">My area is not listed</button></div>'+
+        '<p class="hint" style="text-align:center">100 or more people? <a href="#" id="bigGo" style="color:var(--red);font-weight:600">Company order</a></p></div>'+media;
+    } else {
+      h='<div class="step"><div class="eyebrow">Step 1 of 5</div><h2>Your contact</h2><div class="okarea"><span>✓ We deliver in '+esc(areaLabel())+'</span><button type="button" id="chArea">Change</button></div>'+
+        '<div class="card"><div class="hint">So we can save your progress and help you if you get stuck.</div>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div>'+people+'</div>';
+    }
   }
   if(st===1){
     h='<div class="step"><div class="eyebrow">Step 2 of 5</div><h2>Choose your plan</h2><p class="lead"><span class="kchip">✓ We deliver in '+esc(areaLabel())+'</span><br>Your meals are cooked fresh every day.</p>'+
@@ -364,7 +378,7 @@ function render(){
   $('app').innerHTML=h;
   $('bar').style.width=((st+1)/(big()?3:STEPS.length)*100)+'%';
   $('back').style.display=st===0?'none':'';
-  $('next').style.display=st===0&&!big()?'none':'';
+  $('next').style.display=st===0&&!big()&&!s.area?'none':'';
   $('next').textContent=st===4?'Submit registration':'Continue';
   $('next').disabled=busyNow;
   bind();
@@ -408,8 +422,10 @@ function renderWait(){
   $('bar').style.width='100%'; $('back').style.display=''; $('next').style.display=s.wait==='sent'?'none':''; $('next').textContent='Send my details'; $('next').disabled=busyNow;
   if(s.wait==='sent'){ $('back').style.display='none'; $('app').innerHTML='<div class="step"><h2>Thank you ✅</h2><p class="lead">We\'ve noted '+esc(areaLabel())+'. We\'ll message you when we start delivering there.</p><p style="margin-top:18px"><a href="#" id="otherAddr" style="color:var(--red);font-weight:600;text-decoration:underline">Have another address in Dubai? Register here</a></p></div>'; $('otherAddr').onclick=function(e){ e.preventDefault(); s.wait=false; s.area=''; s.otherArea=''; s.cid=''; s.step=0; persist(); location.replace('/register-new'); }; return; }
   $('app').innerHTML='<div class="step"><div class="eyebrow">Area not listed</div><h2>Tell us your area</h2><p class="lead">We\'re adding new areas. Leave your details and we\'ll message you when we start there.</p><div class="card">'+
-    field('otherArea','Your area in Dubai',true,'text','e.g. Al Quoz 3')+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div></div>';
+    field('otherArea','Your area in Dubai',true,'text','e.g. Al Quoz 3')+'<div id="areaHint" aria-live="polite"></div>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div></div>';
   bind();
+  var oi=$('otherArea'), hintArea=function(){ var id=areaFor(s.otherArea), bx=$('areaHint'); if(!bx) return; bx.innerHTML=id?'<div class="hintarea">Good news: we deliver in '+esc(COVERED[id])+'.<button type="button" class="btn" id="useArea">Continue with '+esc(COVERED[id])+'</button></div>':''; var ub=$('useArea'); if(ub) ub.onclick=function(){ s.area=id; s.wait=false; s.otherArea=''; errors={}; s.step=0; persist(); track('form_choice',{area:id,covered:true,from:'typed'}); render(); window.scrollTo(0,0); }; };
+  if(oi) oi.addEventListener('input',function(){ s.otherArea=oi.value; hintArea(); }); hintArea();
 }
 /* after a successful submit (same as the old form's finish): thank-you page, user data for Google / Meta matching,
    conversions once per registration (a refresh or Back can't count it twice), then WhatsApp opens by itself */
@@ -443,7 +459,9 @@ function renderDone(){
 }
 function bind(){
   var na=$('noArea'); if(na) na.onclick=function(){ s.wait=true; s.area=''; errors={}; persist(); track('form_choice',{area:'not listed',covered:false}); renderWait(); window.scrollTo(0,0); };
-  document.querySelectorAll('[data-area]').forEach(function(b){ b.onclick=function(){ s.area=b.getAttribute('data-area'); delete errors.area; persist(); if(!check(0)){ render(); var e=document.querySelector('.err'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); return; } track('form_choice',{area:s.area,covered:covered()}); s.wait=false; go(1); }; });
+  document.querySelectorAll('[data-area]').forEach(function(b){ b.onclick=function(){ s.area=b.getAttribute('data-area'); s.wait=false; qf=''; errors={}; persist(); track('form_choice',{area:s.area,covered:covered()}); if(check(0)){ go(1); return; } errors={}; render(); window.scrollTo(0,0); }; });
+  var ca=$('chArea'); if(ca) ca.onclick=function(){ s.area=''; errors={}; persist(); render(); window.scrollTo(0,0); };
+  var bg=$('bigGo'); if(bg) bg.onclick=function(e){ e.preventDefault(); s.group='100+ people'; errors={}; persist(); track('form_choice',{field:'group',value:s.group}); render(); window.scrollTo(0,0); };
   var qi=$('qf'); if(qi){ qi.oninput=function(){ qf=qi.value; var p=qi.selectionStart; render(); var n2=$('qf'); n2.focus(); try{ n2.setSelectionRange(p,p); }catch(e){} }; }
   document.querySelectorAll('.chips').forEach(function(g){ var k=g.getAttribute('data-g'); g.querySelectorAll('.chip').forEach(function(c){ c.onclick=function(){ var v=c.getAttribute('data-v'); s[k]=k==='days'?+v:v; track('form_choice',{field:k,value:String(v)}); if(k==='cuisine') s.rice=v==='Kerala'?'Motta':v==='South Indian'?'Barik':''; delete errors[k]; persist(); render(); }; }); });
   document.querySelectorAll('.tiles[data-g="meals"] .tile').forEach(function(t){ t.onclick=function(){ var v=t.getAttribute('data-v'), i=s.meals.indexOf(v); if(i>=0) s.meals.splice(i,1); else s.meals.push(v); s.meals.sort(function(a,b){ return ['Breakfast','Lunch','Dinner'].indexOf(a)-['Breakfast','Lunch','Dinner'].indexOf(b); }); delete errors.meals; persist(); render(); }; });
