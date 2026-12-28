@@ -4754,3 +4754,15 @@ The run could not save its work. Put in by hand the same day with the owner's ye
 - Reply to 4 Google reviews and keep asking new clients for reviews.
 - Edit the Instagram reel caption (AED 170 + VAT), Instagram / Facebook bios (300+ dishes, all over Dubai, new menu every week), the old WhatsApp catalog (old number, AED 199) and the Paperform page (AED 199 + VAT), or take them down.
 - Yes / no: change the H1 "all across Dubai" on about, Tamil and North Indian pages to "near you in Dubai" (same as the Kerala page).
+
+## 2026-12-28 — Evening
+- No "Morning fixes" or "Plan for tonight" today; followed the rules and the 28 Dec owner block (prices AED 199 / 359 / 459).
+- **Changed (pushed, 1bbff7a):** new money post, blog.html card + Blog JSON-LD, save-money-in-dubai.html list, sitemap (new URL; blog and save-money lastmod 2026-12-28), llms.txt and llms-full.txt blog lists.
+- **Affordability post:** https://taybmeals.com/blog-emergency-fund-small-salary-dubai.html (2026-12-28), "An emergency fund in Dubai on a small salary: a simple plan". Basic month, saving on salary day, the AED 5 ILOE job-loss insurance (60% of basic salary, cap AED 10,000, 3 months, 12 months of premiums first, claim within 30 days, AED 400 / 200 fines), where to keep the money, honest food section (cooking with room-mates is cheapest), sharing. Links: calculator, save-money hub, bachelor page, hidden-expenses, food-cost, room-mates posts. 3 FAQs (visible + JSON-LD). Sources opened today: UAE Government portal ILOE page, Dubai.ae ILOE page, The National (20 Jun 2025), Gulf News (15 Nov 2025).
+- **Blog post:** none (last 2026-12-23; next on or after Wed 30 Dec, team/company week).
+- **Proposed (PR #15):** https://github.com/mmizwan-debug/TaybClaud/pull/15 — 16 delivery-area pages still show the old zone times (7:00 AM / 7:30 PM; DIP and Al Khail Gate 6:00 AM / 7:00 PM; Al Warqa 8:00 AM / 9:30 PM; Internet City 7:30 AM / 8:30 PM). PR sets breakfast and lunch before 7:30 AM, dinner before 8:00 PM (text, tables, FAQ JSON-LD). Deira and Bur Dubai left out (test to 2 Jan).
+- **Left, changed in the last day (note only):** llms.txt line 12 and llms-full.txt line 17 still list "AED 199 for 1 time a day" among the OLD prices, while the same files now quote 199 as current. Should probably say "AED 249 for 1 time a day". Not touched (changed today, 07:45 UTC).
+- **Seen, not touched:** the owner's form change today (c987a73) closes registration for fewer than 50 people ("Registrations will open soon") and shows the old number 050 948 7880 for company orders, with "Our team will call you". Pages and llms files still say registration is open. Owner to confirm what the site should say.
+- **Live check (Chrome):** new post loads with H1, buttons and the AED 459 line.
+- **Indexing:** requested 1 ✅ (new post; "URL is not on Google" before).
+- **Next idea:** after PR #15, the delivery-timings page and Tamil / North Indian FAQ answers with old zone times.
