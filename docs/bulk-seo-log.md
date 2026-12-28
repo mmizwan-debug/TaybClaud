@@ -1,0 +1,66 @@
+# Bulk SEO log (staff, site and camp meals)
+
+Goal (owner, 28 Dec 2026): make the bulk page number 1 for staff, site and camp meal searches in Dubai, in Google and in AI answers, with daily work. This file belongs to the bulk orders task. The other SEO tasks keep `seo-log.md` and `seo-strategy.md`.
+
+Pages: `/staff-meals-bulk-mess-dubai.html` (bulk page) and `/construction-site-camp-meals-dubai.html` (camp page).
+
+## Rules
+- Without asking: small true additions on these two pages (a question, clearer area or shift wording, structured data, links between our pages), one useful article for managers at a time, and the TITLE of these two pages when search data supports it (owner's yes, 28 Dec 2026): one title change at a time, old title and date written below, wait at least 7 days before the next one.
+- The owner's yes first: main headings (H1), addresses, other pages' titles and SEO text, every public post (full text and place shown), directory listings, anything paid.
+- Emails and messages to companies are written here and sent by the owner himself. Never bulk mail.
+- No invented reviews, clients, numbers or certificates. No bought links. No page per area made only for Google. No prices for teams: price on request. Hatta is not served. Dubai only.
+- Positions: google.ae, English, not personalised (`gl=ae&hl=en&pws=0`), on the owner's computer. The website result only; the map box is separate. Full check on Mondays.
+
+## Title changes
+| Date | Page | Old title | New title | Why |
+|---|---|---|---|---|
+| 28 Dec 2026 | camp page | Meals for Construction Sites & Labour Camps in Dubai \| Tayb Meals | Labour Camp Catering & Construction Site Meals in Dubai \| Tayb Meals | All 7 results above us for "labour camp catering dubai" have the word "catering" in the title; ours had it nowhere. H1 not changed. Check 4 Jan 2027; put the old one back if "construction site meals dubai" falls from 1st and camp catering does not rise. |
+
+## 28 Dec 2026, start: website positions
+| Search | Our place | Our page | Above us | Map box |
+|---|---|---|---|---|
+| staff meals for companies in dubai | 1 | bulk | | yes |
+| company mess dubai staff | 1 (and 3, staff cost article) | bulk | | no |
+| worker meals supplier dubai | 1 | bulk | | yes |
+| bulk food order dubai monthly | 1 | bulk | | yes |
+| office lunch for employees dubai monthly | 1 | bulk | | no |
+| staff meals in dip dubai | 1 (and 5, DIP page) | bulk | | yes |
+| construction site meals dubai | 1 | camp | | no |
+| labour camp food supply dubai | 2 | camp | tiffinservice.ae | yes |
+| labour camp food in al quoz | 2 | Al Quoz page | an Instagram post | yes |
+| staff meals dubai | 4 | bulk | staffmeal.ae, mychef.ae, zomato.com | no |
+| staff food dubai | 4 | bulk | staffmeal.ae, mychef.ae, zomato.com | no |
+| labour camp catering dubai | 8 | camp | procat, limscatering, expandacatering, tastyeatscatering, xlcatering, eaglecater, aycatering | yes |
+| staff catering dubai | not in first 9 | | mychef, cateringuae, bateel, procat, tastestudio, monchef and others | yes |
+| labour accommodation catering dubai | not in first 9 | | procat, limscatering, expandacatering and others | yes |
+
+First in 7 of 14.
+
+Why others are above us (read from the results, so partly a judgement):
+- "Catering" searches: their titles and addresses say "catering"; ours did not. Our FAQ even said "not catering".
+- staffmeal.ae: the name is the search itself, plus an app and an Instagram account. mychef.ae: a page made only for "Staff Meals Catering". Zomato: its own size.
+- We have few mentions on other sites as a staff meal supplier.
+
+Search Console, 28 days to 26 Dec: bulk page 10 clicks, 261 views, place 4.9. Camp page 3 clicks, 188 views, place 6.3. Real searches are few and long ("site lunch", "site mess", "dubai labor camp food catering tiffin service", "bulk order indian food", and an Arabic question on staff meal programmes). So few people search: number 1 alone will not bring enough companies, direct contact is needed too.
+
+## 28 Dec 2026: AI answers
+| Where | Question | Tayb named? |
+|---|---|---|
+| Google AI answer | all searches above | Yes, first or among the first in most staff, bulk and site searches; it still repeats old prices (AED 170, 249, 290, 390) |
+| Gemini | daily meals for 100 workers at a site or labour camp in Dubai | Yes, FIRST of 7; it still quotes AED 249 to 459 from the old camp page |
+| ChatGPT | monthly staff meals for workers in Dubai, 100 people | NO. It names Al Yusuf, ProCat, Public Kitchen, Abela, Al Mazroui, Quadrant, Blue Ginger, LIMS, Southern Food, Taste of Home: each with a phone number, most with capacity |
+| Perplexity | same | Not checked: it needs a sign-in |
+
+What buyers are told to check: Dubai Municipality food permit, Foodwatch, packed boxes or bulk containers, delivery time.
+
+## Plan, most useful first
+1. "Catering" words, true for us: daily staff catering and labour camp catering as a monthly plan. Done 28 Dec: one question on each page, new title on the camp page.
+2. ChatGPT: it lists suppliers that business directories and Bing know. Ask the owner about correct, free listings as a staff meal supplier; page facts it can quote (50 people minimum, area, phone) are on the page now.
+3. Old prices in AI answers: ask Google to read both pages again (daily limit was used up on 28 Dec), then recheck.
+4. Food permit and Foodwatch line on both pages, once the owner has the document. Biggest missing proof for site and HR managers.
+5. One article for managers at a time: (a) labour camp food rules in Dubai: what a camp must have, (b) VAT on food for workers in remote sites, FTA Decision 17 of 2026, (c) Ramadan 2027 meal times for site crews, (d) packed boxes or bulk containers.
+6. Links to the two pages from pages that fit (site crew article, Al Quoz, DIP, Jebel Ali, Dubai South, DIC pages).
+7. Five companies a day: written personally, sent by the owner. The list is in the task's own notes, not here.
+
+## Done
+- 28 Dec: both pages rebuilt and live, footer link on 87 pages, team prices out of 31 pages and both llms files, "price on request" with a link. Two new questions, the sales number in the structured data (Service > availableChannel), camp page title.
