@@ -4704,4 +4704,52 @@ Ideas for the morning run:
 The Monday weekly review could not save its work, so these two were put in by hand:
 - delivery-timings.html title, social titles and page name: old "Delivery Timings All Across Dubai | Tayb Meals Mess Food" → new "Delivery Timings in Dubai Areas | Tayb Meals Mess Food". This is today's one title change. Heading and text unchanged; sitemap date set.
 - llms.txt and llms-full.txt: group price line (5 or more people at the same room and building: AED 340 / 440, 1 time AED 249, 100 or more on request), earliest start 2 January 2027, and 340 / 440 no longer listed as old prices.
-Not put in (no yes yet): the review's terms link change in the llms files, its update of docs/seo-strategy.md and its "Weekly review 2026-12-28" log entry. They are saved in that run's patch file.
+The rest of the review followed at 11:50 AM, see "Weekly review 2026-12-28" below.
+
+## Weekly review 2026-12-28
+
+Data: Search Console 20–26 Dec vs 13–19 Dec, and 29 Nov–26 Dec vs 1–28 Nov (custom dates); Google Analytics 21–27 vs 14–20 Dec; Google profile and google.ae (pws=0) in the owner's logged-in Chrome, so rough.
+
+### KPIs
+- Clicks **816** (788, +4%). Impressions 15.9k (13.9k). CTR 5.1% (5.7%). Position 5.5 (5.6). 28 days: **3.22k clicks** (757), 50k impressions (6.96k).
+- **Non-brand clicks 118 (147, −20%).** Brand 140 (132). 28-day table: non-brand 543, brand 556.
+- Indexed **88** (63), not indexed 43: noindex 34 (intended), alternative canonical 6, redirect 3. **Discovered 0, crawled-not-indexed 0** (report 25 Dec).
+- Near-me (week, clicks | impr | pos; prev): monthly mess near me 12 | 160 | 4.1 (8, 4.4) · mess near me 8 | 198 | 4.8 (14, 4.5) · mess food near me 7 | 85 | 4.6 (4, 4.8) · food mess near me 2 | 43 | 13.9 (1, 4.5) · tiffin service near me 0 | 96 | 7.9 (4, 6.7) · kerala mess near me 0 | 45 | 11.3 (3, 5.0). The two focus searches are pulled down by 21 Dec (see the 28 Dec focus note); read them by day.
+- Best moving searches (week): "dubai mess menu" 8.6 → 5.2 (117 impr, 0 clicks), "mess" 7.8 → 5.1, "tiffin service dubai" 5.8 → 5.1, "monthly mess dubai" 1.8 → 1.3 (7 clicks).
+- >50 impr and CTR <3% (28 d): mess 0 | 604 · cost of living in dubai 0 | 476 (pos 1, blog) · tiffin service near me 11 | 421 · meals near me 1 | 228 · mess food 6 | 216 · dubai mess menu 0 | 212 · kerala mess near me 5 | 198 · indian food delivery dubai 0 | 117 (pos 24) · tiffin 0 | 111 · home cooked indian food delivery (in) dubai 0 | 95 + 82 (pos 18–19) · indian meal delivery near me 0 | 90 (pos 22) · tiffin service in dubai 2 | 89 · malayali delivery (dubai) 0 | 145 (pos 15–20) · is 3000 aed a good salary in dubai 0 | 84 · indian lunch delivery near me 0 | 72 (pos 23) · food cost in dubai per month 0 | 122. Ignored: pandhi, tayyab / tayeb.
+- Places 4–15 with volume: mess near me 5.4 · mess food near me 6.1 · tiffin service near me 7.3 · kerala mess near me 6.9 · food mess near me 10.4 · mess in karama 7.3 · monthly food mess near me 7.5 · north indian tiffin service near me 10.3.
+- New / growing: tiffin service discovery gardens 10 clicks, pos 1.8 · tamil monthly mess near me 7 · south indian monthly mess near me 4 (pos 7.4 → 2.7) · best mess in dubai 4 · kerala monthly mess in dubai 4 · monthly mess in dip 1 3. Company / staff / bachelor: almost nothing (staff food 1 click, office mess 1, no bachelor query).
+- Pages (28 d, clicks): / 1,730 · kerala 142 · discovery-gardens 124 · tamil 120 · north-indian 102 · dip 99 · deira 95 · menu 78 · international-city 73 · bur-dubai 71 · al-qusais 59 · karama 58 · al-barsha 57 · jebel-ali 40 · business-bay 35 · staff 10 · bachelor 5 (488 impr, pos 7.1) · tiffin page 5 (246 impr).
+- Analytics (21–27 vs 14–20 Dec): sessions **4,727** (1,968) · Direct 1,938 (519) · Organic Social 1,222 (56) · Organic Search **1,150 (1,045, +10%)** · AI Assistant 259 (256) · Paid Search 103 (0). Engagement rate 76.5% (69.1%). **whatsapp_click 1,072 | 909 users** (461 | 382). Registration open: form_start 546 users, register_click 525 users, **generate_lead 152 | 144 users** (2), begin_checkout 178 users, form_error 199 users. Key events 546 (1); from Organic Search 117, Direct 361, AI 27.
+
+### Google profile (read only, nothing changed)
+- Jul–Dec: **144 views** (27 on 24 Dec) · 13 interactions · 9 website clicks (views and website clicks read from a picture) · chat clicks: chat link removed by Google · searches "<50", search terms not shown.
+- **Reviews 16, 4.6** (11, 4.5). **Unreplied 4**. Photos: not counted (grid not readable).
+- Panel: shows when opened from the profile manager; on a plain "tayb meals" / "tayb meals dubai" search (logged in, gl=ae) no panel was seen this time. Profile card shows "Add place's phone number" (phone not shown publicly).
+- Map box on google.ae (pws=0, logged in): **not in it** for mess near me, monthly mess near me, tiffin service near me, mess food near me. tiffin service dubai: no map box. The 3 map places have 155 to 1,400 reviews.
+- Web place: monthly mess near me #1 · mess food near me #1 · mess near me #2 (Instagram "monthly mess" page #1) · tiffin service near me #3 · tiffin service dubai #3.
+- Paused ad "Tayb - Near me" still shown as PAUSED (not changed).
+
+### Old prices seen off the site (owner only)
+- Instagram reel caption on "mess near me" page 1: "1 meal for AED 170 + VAT … 290 … 390 + VAT".
+- WhatsApp catalog on the "Tayb Meals" search: old number and "From AED 199", "20 lunches", "Keto".
+- taybmeals.paperform.co: "AED 199 + VAT".
+- Instagram and Facebook bios: "300+ dishes", "All over Dubai" / "across Dubai", "New menu every week".
+- Google sitelink still shows "Delivery times for 110+ Dubai areas" (old copy; site text is already "many Dubai areas").
+
+### Changed today
+The run could not save its work. Put in by hand the same day with the owner's yes: the delivery-timings title and the llms files (see "Two changes from the weekly review put live"), then (11:50 AM) the /terms.html link beside the refund lines in llms.txt and llms-full.txt (PDF kept), this week's numbers in docs/seo-strategy.md and this entry. Not changed: the learnings and the per-meal lines in docs/seo-strategy.md.
+
+### Indexing
+- Requested (5 ✅): mess-in-al-qusais, mess-in-al-nahda, mess-in-dip, mess-in-al-barsha, mess-in-muhaisnah (all "URL is on Google"; changed today with the home-page text link). mess-in-warsan → **Quota exceeded**, stopped.
+- Left: mess-in-warsan, delivery-timings (new title), monthly-mess-for-bachelors-dubai, staff-meals-bulk-mess-dubai, tiffin-service-dubai.
+
+### Priorities this week
+1. **Google reviews → map box.** We are top 2 as a website on 4 of 5 near-me searches but in no map box (16 reviews vs 155–1,400). Every paying client gets a review request; reply to the 4 open reviews.
+2. **Non-brand clicks back over 140 a week.** Hold the Kerala page and home steady (no title changes); read "kerala mess near me" and "food mess near me" by day on 4 Jan. Daily quota only for pages changed that day.
+3. **Clean old prices off Google.** Owner fixes the off-site items above; website keeps one price set; ask Google to recrawl delivery-timings when quota allows.
+
+### What only the owner can do
+- Reply to 4 Google reviews and keep asking new clients for reviews.
+- Edit the Instagram reel caption (AED 170 + VAT), Instagram / Facebook bios (300+ dishes, all over Dubai, new menu every week), the old WhatsApp catalog (old number, AED 199) and the Paperform page (AED 199 + VAT), or take them down.
+- Yes / no: change the H1 "all across Dubai" on about, Tamil and North Indian pages to "near you in Dubai" (same as the Kerala page).
