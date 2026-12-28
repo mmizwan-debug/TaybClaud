@@ -4773,3 +4773,50 @@ The run could not save its work. Put in by hand the same day with the owner's ye
 - **Live check (Chrome):** new post loads with H1, buttons and the AED 459 line.
 - **Indexing:** requested 1 ✅ (new post; "URL is not on Google" before).
 - **Next idea:** after PR #15, the delivery-timings page and Tamil / North Indian FAQ answers with old zone times.
+
+## 2026-12-28 — GSC + GA daily
+Rules followed: the newest owner block in docs/seo-strategy.md (28 Dec, 6:43 PM: only orders for 50+ people open, smaller orders "Registrations will open soon"; 1 time AED 199). Chrome reachable.
+
+### Search Console (21–27 Dec vs 14–20 Dec)
+- Clicks **846 (762, +11%)** · impressions 16.1k (14.5k) · CTR 5.3% (5.2%) · position 5.5 (5.5).
+- Non-brand (query not containing "tayb"): **126 clicks (134, −6%)**, 5.09k impressions (4.25k), CTR 2.5% (3.2%), position 7.5 (7.9).
+- Top searches (clicks, prev): tayb meals 99 (110) · taybmeals 29 (6) · monthly mess near me 11 (6), pos 4.1 · mess near me 8 (13), pos 4.7 · monthly mess 8 (3), pos 7.6 (2.4) · mess food near me 7 (4) · monthly mess dubai 7 (5), pos 1.3 · tiffin service dubai 4 (9) · mess in dubai 4 (1), pos 10 (4) · monthly tiffin service in dubai 3 (0) · monthly food mess near me 2, pos 12.5 (4.6) · tiffin service in karama 2 (new) · mess dip 2 (new).
+- >50 impressions, <3% CTR: cost of living in dubai 0 | 370 (pos 1, blog) · dubai mess menu 0 | 129 (pos 5.3, was 8.5) · mess 0 | 121 · tiffin service near me 0 | 104 (pos 7.7) · meals near me 0 | 98 · mess food 0 | 60.
+- Places 4–15: kerala mess near me 0 | 47, **pos 11.3 (4.7)** · food mess near me 1 | 42, **pos 14.3 (4.2)** · mess in dubai pos 10 (4) · monthly food mess near me 12.5 (4.6). The two focus searches are still down.
+- New searches in our subjects: tiffin service in karama, mess in dip 1, tamil mess, "is it cheaper to order individual meals or bulk catering for the office?" (4 impr, pos 7.3), kerala fish meals near me. No bachelor, camp or staff search with clicks.
+- Pages (clicks, prev): / 427 (416) · menu 30 (24) · dip 29 (18) · north-indian 26 (19) · discovery-gardens 20 (23) · tamil 19 (14) · international-city 18 (20) · al-quoz 18 (9) · silicon-oasis 14 · tiffin page 13 (0) · al-qusais 13, pos 13.2 · jebel-ali 13 · kerala 12 (18), 721 impr, pos 7.4 · barsha-heights 12 (1) · al-rigga 12 (2).
+- Falling area pages: bur-dubai 3 (14), pos 13.1 (8.5) · al-barsha 11 (19), pos 11.8 (6.7) · business-bay 4 (9), pos 13.2 (3.9) · deira 11 (21). Staff page 5 | 155, pos 4.2 (5.7) · construction 3 | 136, pos 5.3 (8.1) · bachelor 0 | 75.
+- Indexing: **88 indexed, 43 not** (34 noindex, 6 canonical, 3 redirect; discovered 0, crawled 0). Same as last report.
+
+### Google Analytics (22–28 Dec vs 15–21 Dec; 28 Dec part day)
+- Active users 3,504 (1,391). Sessions 4,763 (1,967). UAE 3,173 users (1,105), India 202 (129). Device: not visible (Chrome 42%, Safari 38% by browser).
+- Channels (sessions): Direct 1,978 (525, +277%) · Organic Social 1,215 (82) · **Organic Search 1,140 (1,003, +14%)** · AI Assistant 249 (267, −7%) · Paid Search 118 (4) · Referral 98 (44) · Paid Social 8 (11). AI sources detail: not visible.
+- Landing pages (sessions): /menu.html 1,189 (508) · /join 1,118 (21) · / 676 (625) · /meal-plan-menu 561 (0) · /register-new 303 (48) · /whatsapp 174 · mess-in-dip 45 · app.html 42 · north-indian 31 · tiffin page 31 · discovery-gardens 26 · tamil 26 · kerala 24 · al-barsha 22 · al-quoz 20.
+- Events (count | users, prev users): **whatsapp_click 1,071 | 907 (384)** · form_start 709 | 630 (8) · form_step 1,902 | 430 · begin_checkout 247 | 199 · **generate_lead 171 | 163 (1)** · app_register 19 | 16 (14) · purchase 0 (not in the list) · waitlist_join 68 | 63 · reg_notify_tap 145 | 132.
+- Form: 630 people opened it, 163 finished (26%). 28 Dec alone: form_start 84 users, generate_lead 19, waitlist_join 18 (small orders closed from today, so registrations should now go to the waitlist).
+
+### Market gaps (subject today: office lunch / monthly staff meals)
+- Google suggestions: "corporate catering dubai", "catering company dubai", "office lunch delivery dubai", "corporate lunch in dubai", "business lunch in dubai"; no suggestions for staff food supply, labour camp food supply, bulk food supply.
+- google.ae (pws=0): "staff meals monthly dubai" → our staff page #1 web result and the AI answer cites taybmeals.com but shows **OLD prices AED 170 / 290 / 390 + VAT and "no minimum headcount"** (old copy of the page, "prices valid from 16 December 2026"). "labour camp food supply dubai" → AI answer names Tayb with 249 / 359 / 459 and "110+ Dubai areas" (old copy of the construction page); map pack has 3 Al Quoz / DIP caterers, not us. "bulk meals for company staff dubai" → AI answer shows 170 / 290 / 390 + VAT and "about AED 5 a meal"; our staff page is the #1 web result. The live pages are already fixed: Google needs to recrawl them.
+- Competitors seen: Messify, myCHEF (AED 90 / person), F&B Caterers, LIMS, Procat, tiffinservice.ae (100+ meals), Dana Prime, Allo Broasted.
+
+### AI answers (ChatGPT with web search, 2 questions)
+- "Which companies supply monthly staff meals for 50 or more workers in Dubai…": Tayb **not named** as a supplier (LIMS, Al Yusuf, Procat, Al Mazroui, Quadrant, PublicKitchen; AED 7–28 a meal).
+- "Best monthly Kerala mess in Dubai with delivery…": **Tayb #1**, with AED 249 / 359 / 459 (1 time is AED 199 now), next MealsKart 250 / 350 / 450.
+
+### Gaps used (files)
+- None on pages tonight. The staff, construction and llms files were changed by another session in the last hour (a9a1306, 16:00 UTC), so left alone. The gap (Google's old prices on staff searches) needs a recrawl: requested below.
+
+### ChatGPT Business Hub
+- Not changed. The site now takes only 50+ orders, but the owner block says prices and SEO text stay; the About text (AED 199/359/459) is not wrong. Owner to decide if the listing should say "staff orders for 50+ people, smaller orders open soon".
+
+### Indexing requested
+- staff-meals-bulk-mess-dubai → **Quota exceeded** at the first request (quota used earlier today). Nothing requested.
+
+### Left for tomorrow
+staff-meals-bulk-mess-dubai, construction-site-camp-meals-dubai (both shown with old prices in Google's AI answers), mess-in-warsan, delivery-timings, monthly-mess-for-bachelors-dubai, tiffin-service-dubai.
+
+### Ideas for the morning run
+1. Request indexing first thing for the staff and construction pages (Google AI quotes 170 / 290 / 390 + VAT from old copies).
+2. Staff page: one FAQ "Is it cheaper to order individual meals or bulk catering for the office?" (a real search, pos 7.3), only after the other session's bulk work settles.
+3. Bur Dubai, Al Barsha and Business Bay pages lost places (8.5→13.1, 6.7→11.8, 3.9→13.2): check what changed on them in the last week.
