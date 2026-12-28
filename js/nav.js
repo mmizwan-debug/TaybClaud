@@ -336,14 +336,16 @@ document.addEventListener('click', function (e) {
       var t = (e.textContent || "").replace(/\s+/g, " ").trim(); if (!t || t.length > 420) continue;
       if (e.tagName === "P" && /please register or leave your area/i.test(t)) { for (j = 0; j < e.childNodes.length; j++) if (e.childNodes[j].nodeType === 3 && /please register or leave/i.test(e.childNodes[j].nodeValue)) e.childNodes[j].nodeValue = " Registrations will open soon. Leave your area and we will message you when it opens."; continue; }
       if (e.tagName === "A" || e.tagName === "BUTTON") {
+        if (/^start this plan on whatsapp$/i.test(t)) { e.textContent = "Ask us on WhatsApp"; continue; }
         if (!BTN.test(t) || /group=/.test(e.getAttribute("href") || "")) continue;
+        if (e.classList.contains("sticky-cta-btn")) { (e.querySelector("span") || e).textContent = STAFF ? "Get a quote" : "Notify me"; if (STAFF) e.href = "https://taybmeals.com/register-new?group=50&src=staff_page"; continue; }
         if (STAFF && e.tagName === "A") e.href = "https://taybmeals.com/register-new?group=50&src=staff_page";
         if (/^register here$/i.test(t)) { e.textContent = STAFF ? "ask for a quote here" : (t.charAt(0) === "R" ? "Leave your details here" : "leave your details here"); continue; }
         var walker = document.createTreeWalker(e, NodeFilter.SHOW_TEXT, null), n, done = false;
         while ((n = walker.nextNode())) { if (/regist/i.test(n.nodeValue)) { n.nodeValue = n.nodeValue.replace(/(register (free|now|here|or leave your area)|start registration)( for free)?( in .*)?/i, SOON); done = true; break; } }
         if (!done) e.textContent = SOON;
       } else if (e.children.length < 6) {
-        for (j = 0; j < LINES.length; j++) if (LINES[j][0].test(t)) { if (!e.querySelector("a[href*='/register-new'], button")) e.textContent = LINES[j][1]; break; }
+        for (j = 0; j < LINES.length; j++) if (LINES[j][0].test(t)) { if (!e.querySelector("a[href*='/register-new'], button")) { var same = false; Array.prototype.forEach.call(e.parentNode.children, function (x) { if (x !== e && x.textContent === LINES[j][1]) same = true; }); if (same) e.style.display = "none"; else e.textContent = LINES[j][1]; } break; }
       }
     }
   }
