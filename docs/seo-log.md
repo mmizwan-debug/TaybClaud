@@ -4699,3 +4699,9 @@ Ideas for the morning run:
 
 **Do not:** change the Kerala title, add more pages for these two searches, or repeat these links on more pages. Next fair reading: 4 January (28 Dec – 3 Jan by day), then 11 January.
 **Ideas:** Tamil and North Indian pages still name areas outside the list in their FAQ answers, and their headings say "all across Dubai" (same yes needed).
+
+## 2026-12-28 — Two changes from the weekly review put live (owner's yes, 28 Dec 2026, 11:43 AM)
+The Monday weekly review could not save its work, so these two were put in by hand:
+- delivery-timings.html title, social titles and page name: old "Delivery Timings All Across Dubai | Tayb Meals Mess Food" → new "Delivery Timings in Dubai Areas | Tayb Meals Mess Food". This is today's one title change. Heading and text unchanged; sitemap date set.
+- llms.txt and llms-full.txt: group price line (5 or more people at the same room and building: AED 340 / 440, 1 time AED 249, 100 or more on request), earliest start 2 January 2027, and 340 / 440 no longer listed as old prices.
+Not put in (no yes yet): the review's terms link change in the llms files, its update of docs/seo-strategy.md and its "Weekly review 2026-12-28" log entry. They are saved in that run's patch file.
