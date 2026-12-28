@@ -795,54 +795,41 @@ most shares + WhatsApp clicks and drop the weakest; report the top 3 posts and t
 - If the owner hasn't created/logged in to the TikTok or YouTube account yet, skip that platform and remind him
   once a week.
 
-## Next week plan — Wed 23 to Tue 29 Dec 2026 (weekly review 21 Dec; daily studio builds from this)
-Tue 22 Dec is already built from the 21 Dec audit decisions - leave it. If a newer daily audit decision disagrees with this plan, the audit wins.
+## Next week plan — Wed 30 Dec 2026 to Tue 5 Jan 2027 (weekly review 28 Dec; daily studio builds from this)
+If a newer daily audit decision disagrees with this plan, the audit wins. STRICT RULES first (top of file, owner 25-26 Dec): "Register now ✅" + /join, end card 249 / 359 / 459
+(a month, Monday to Saturday), no price per meal (so NO "about AED 5" line this week, although the Monday task text still allows 2 - the newer owner rule wins), never "new menu
+every week" (say "30 days, 30 varieties" / "a different meal every day"), only the AREAS list, each area once this week, earliest start 2 January, Comment MENU + main follow line.
 RULES THIS WEEK
-- 21 reels, no photos or carousels (every static post last week got under 60 views). 10-12 s. Frame 1 = full-screen food or a real-looking scene, never a
-  plain colour card or a price banner. "Dubai" or an area name said and shown in the first 2 s. Each area only once this week (Business Bay and Karama are used on Tue 22).
-- "About AED 5 a meal" in 2 posts only (Sat 12:30, Tue 8 PM), on screen in the second half (owner rule of 18 Dec: max 2 a week, not the default first line).
-- Every reel: main follow line + "Comment MENU" at the end. Every caption: the usual lines, camp line, group call. One easy question per post.
-- A = "already in another mess" series. Native-language lines are drafts: the owner checks the words in the daily batch.
+- EVERY reel has a human voice: a spoken line in the first 2 s (audit 28 Dec: spoken Kannur skit 1,436 vs 190-317 for silent bubble reels). Script lines in Malayalam slang,
+  Tamil or Hindi go to the owner in the batch BEFORE voices are made. ElevenLabs has only ~5,700 credits left until 12 Jan: voices only, no ElevenLabs pictures or music.
+- Two "Kannur flatmates" episodes (Thu 31, Sun 3): same pair, new small food fight, standalone, 15-20 s. No fish fry (on the dishes-on-hold list).
+- Dish = on that day's menu in js/partner-menu.js (January menu from 2 Jan). Performers: chapati + chicken curry, biryani, ghee rice + chicken, parotta + chicken curry. No puttu.
+- No IG photo posts, no FB-only versions, no silent chat-bubble reels.
 | Day | 12:30 PM (food + Dubai moment) | 5:30 PM (flat life / share) | 8:00 PM (hero) |
 |---|---|---|---|
-| Wed 23 | Malayalam. "7 AM, Al Nahda. Bathroom queue: 4 people. Puttu: ready." Clip 5 + pic (8). Ask: "Puttu or parotta?" | English. "Our Dubai fridge, 23 December: one onion, half a lemon, hope." Pics (9), (10), end on a full plate. "Send this to the one who said he'll buy groceries." | Hindi, A. "Abhi kisi aur mess mein ho? Finish your month." Calendar to 31 Dec, then chapati plate. Ask: "When does your mess month finish?" |
-| Thu 24 | Cricket, Hindi + English. "Dubai flat, 5:30 PM: enemies. 8 PM: one table." Clip 2 + pics (1), (2). No teams, scores or predictions | English, office. "Secret Santa in every Dubai office: a mug. A mug. Another mug." Barsha Heights. Pic (3). "Order with your team. Eat together." | Hindi. "Movie tonight? Dinner first." Al Qusais. Clip 3 (chapati + chicken aloo curry, on Thursday's dinner menu). No film titles, posters or actors |
-| Fri 25 | Malayalam. "Friday in Bur Dubai. Nobody is cooking." Clip 1 (chicken curry + choru, like Friday's Kasargod dinner). | NEW SERIES "Dubai-il oru divasam" part 1: "Bed space tour, Deira. 12 seconds." Pic (5): bunk, suitcase, ID card, dinner on the mat. Warm, proud, never pity. "Follow for part 2" | Construction site no. 1. "They build Dubai. Lunch should feel like home." Pic (4). "Any quantity, delivered to site." Tag a site supervisor |
-| Sat 26 | New menu. "4 flatmates. 4 plates. No fight." Pic (6). AED 5 line no. 1 (3 times plan, delivery included) | "Flat group chat" part 3: "Who's coming to DSF?" Everyone "5 minutes" - then dinner arrives and all are home. ONLY if part 2 passed 174 views; if not, repeat Wed's fridge format with a new list | Tamil, A. "Ippo vera mess-la irukeengala? Maasam mudiyattum." (Area from the AREAS list, not JLT.) New Ambur-style biryani picture (Saturday's dinner menu) |
-| Sun 27 | Cricket, Tamil + English. "The flatmate who 'doesn't watch cricket'. 5:29 PM: front seat." Clip 2 (0-2.5 s) + pic (2). 3rd T20I at 5:30 PM Dubai | "Our flat's 2026 wins." One paper flag per win in a big biryani box: "Rice not burned since March", "Nobody lost the key", "We ate together". (Area from the AREAS list, not Discovery Gardens) | English. "First week in Dubai? Nobody tells you this about dinner." Al Barsha. 3 beats: shop, cook, wash = 10 PM. Then the open box |
-| Mon 28 | Office / company. "Monday, Internet City. 12 colleagues, 12 desks, 0 table." Then the shared table. Pic (3) other crop + new team picture | "2027 resolutions of our flat. Expiry date: 3 January." Gym, cooking, waking up early. Last one: "Eat together" - no expiry | Construction site no. 2, Hindi, for camp bosses and HR: "50 log ya 500? Ek WhatsApp." (Area from the AREAS list, not Al Quoz.) Pic (4) + food clip |
-| Tue 29 | Tamil. "Metro full. Vayiru empty." International City. Biryani plate waiting at home (white mutton biryani is Tuesday's dinner) | BEST BET: "New Year comes twice in our Dubai flat. 10:30 PM: India. 12:00: Dubai." Clip 4 + pic (7). "Who will you call at 10:30?" Send to your family group | A, English. "Your mess month ends on the 31st? Follow now, thank yourself on the 1st." AED 5 line no. 2 (in the body) |
-HEADS-UP Wed 30 - Fri 1 Jan: remake the 10:30 PM call in Malayalam for Wed 30, 8 PM and Tamil for Thu 31, 12:30. Thu 31 = month end, salary mood. Fri 1 Jan =
-"First meal of 2027: together." RTA Metro and road plan for New Year's Eve was not out yet on 21 Dec: use only the official RTA news when it comes.
-On 1 Jan the Facebook link limit resets: 8 links for the month, best reels only.
-
-SCORE CARD FOR THIS WEEK: double = dated Dubai moment + full-screen food (12:30). Stop = photos, carousels, event-info posts. New series to test = "Dubai-il oru divasam".
-Goals (our own targets): 1 real comment a day, 10+ shares in the week, IG 425, FB 122, YouTube 15.
-
+| Wed 30 | Malayalam, spoken. Al Nahda. "Mess-inu nale last day aanu!" - month-end calendar, then the plate: "Register now, start from 2 January." | English, spoken. Al Rigga. "Metro runs 44 hours on New Year's Eve. Our flat's plan: balcony, biryani, together." (RTA plan, The National 26 Dec; no RTA logo, no real building) | TAKEN: bedspace-who-is-eating-1 (IG + YouTube, scheduled). Facebook: no post |
+| Thu 31 | Tamil, spoken. International City. "Month end. Wallet: thin. Lunch: sorted." Biryani/curry from the menu. Never a salary date | Malayalam, spoken. Deira. "10:30 PM: Amma-kku Happy New Year. 12:00: flat-il Happy New Year." India countdown 10:30 PM Dubai. "Who will you call at 10:30?" Send to the family group | KANNUR EP. 2 (spoken, slang to owner first): "Puthiya kollam resolution: njan cook cheyyum." - "Ikka, venda!" -> the open box. "Follow for episode 3" |
+| Fri 1 Jan (holiday) | English, spoken. Al Barsha. "First meal of 2027: together." 4 different flatmates, ghee rice + chicken | Hindi, spoken, bed space. Muhaisnah. "1 January, 1 PM. Sab so rahe hain... khana aaya!" - everyone wakes up | Malayalam, the viral format again (calendar + direct question), spoken: "Pazhaya mess kazhinjo? Nale muthal namukku start cheyyam." (start 2 Jan). Al Qusais |
+| Sat 2 | Day 1 of the January menu. Bur Dubai. "30 days, 30 varieties. Day 1:" (that day's dish), spoken "Comment MENU" | IG TAKEN (chatti choru picture). FB + YouTube: English family, Mankhool. "Schools open on Monday. Lunch at home: sorted?" (KT: schools reopen 4 Jan) | kerala-parotta-9 if the owner OKs it (waiting since 24 Dec); else Tamil 2-flatmate skit, Karama |
+| Sun 3 | Tamil, spoken. Al Warqa. "Sunday. Yaarum samaikkala." Lazy flat, food arrives (no Sunday price on screen) | English. Al Muteena. "Last day of the holidays. Tomorrow: alarm, metro, office." Then: "At least lunch is sorted." | KANNUR EP. 3: "Ninte sambar-o ente sambar-o?" Same pair, spoken |
+| Mon 4 | Office, Hindi + spoken. DAFZA. "Back to office. Desk lunch again?" -> team at one table. "Order with your team. Eat together." | English. Al Khail Gate. "Our 2027 resolutions expired yesterday. All except one: eat together." (follow-up of the Mon 28 post) | Hindi 2-flatmate skit, Union (Al Ittihad). Chapati + chicken curry. "Ghar ka khana, Dubai address" |
+| Tue 5 | Construction site, Hindi, spoken. DIP. "50 log ya 500? Ek WhatsApp." 5-99 at one address: AED 340 / 440 per person; 100+: we call (owner) | Malayalam, "Dubai-il oru divasam" part 2, Sonapur, metro + home call, food in the last 3 s | Tamil, the viral format (calendar + question), spoken: "Pudhu maasam, pudhu mess?" Karama is used Sat: use Sheikh Colony |
+SCORE CARD: double = spoken own-language skits + the viral "already in a mess / start on the 2nd" format at the month change. Stop = silent bubble reels, IG photos, FB-only posts.
+Test = Kannur episodes 2 and 3 (do they keep 2x baseline = 634+?). Goals (ours): 2 reels over 634 views, 20+ shares, IG follows 60+ in the week.
 TREND LIST (facts with sources)
-- India v Sri Lanka T20Is: Tue 22, Thu 24, Sun 27 Dec, 7 PM IST = 5:30 PM Dubai - Wisden, 20 Dec 2026 (read by the 21 Dec audit):
-  https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/ind-vs-sl-t20is-schedule-squads-venues-match-timings
-- New Year twice: Global Village has 7 countdowns on 31 Dec; India's is 10:30 PM Dubai time, UAE at midnight - News Minimalist (from Gulf News), 14 Dec 2026:
-  https://www.newsminimalist.com/articles/dubais-global-village-plans-seven-new-years-eve-countdowns-for-2027-3d33c556 ; Deep Arrival, 20 Dec 2026:
-  https://deeparrival.com/news/global-village-dubai-seven-countdowns-december-31-2026/ . We only use the time difference, not the Global Village name or its photos.
-- New Year's Day, Fri 1 Jan 2027 = paid holiday, public and private sector - The National, 13 Dec 2026 (read by the 20 Dec audit):
-  https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/
-- Weather: fair to partly cloudy, chance of light rain, wind up to 40 km/h, Tue 22 - Fri 25 Dec (UAE-wide) - Gulf News, 21 Dec 2026:
-  https://gulfnews.com/uae/weather/uae-weather-light-rain-temperatures-as-low-as-5c-and-winds-of-up-to-45kmh-expected-1.500790888 . Never promise rain in Dubai.
-- Big films in UAE cinemas on 24 Dec in Hindi, Malayalam and Tamil - tbreak, 29 Nov 2026: https://tbreak.com/uae-cinema-releases-december-2026/ . "Movie night" only.
-- School holidays until 3 Jan; DSF until 17 Jan (sources in the 14 Dec review, git history).
-5 RESEARCHED IDEAS FOR THE STUDIO (copy the format, never the content)
-1. "2026 accomplishment cake": one flag per win, one cut per win. Example 558K views, no fixed sound -> our "Our flat's 2026 wins" (Chatfuel, 15 Dec 2026:
-   https://chatfuel.com/blog/instagram-reels-trends)
-2. "Things I'm leaving behind in 2026": 6-10 s, 3-6 lines -> Tue 22 post, and "2027 resolutions" on Mon 28 (New Engen, 18 Dec 2026:
-   https://newengen.com/insights/instagram-trends/)
-3. "Vision board vs reality": 4-8 pairs, about 1 s each -> "What I told Amma I eat / what I eat" (New Engen, same page). Spare idea for any 5:30 slot.
-4. "Please stop asking Santa for an awesome ...": one short shot, joke in the text -> "Please stop asking your flatmate to cook. He has tried." The original uses a licensed
-   song: use our own music (Chatfuel, same page).
-5. Skits rose to 10.7% of viral reels from 7.3%, funny reels to 19.2% from 14.5% (Aubrium numbers quoted by Sosial, a tool vendor, 11 Dec 2026:
-   https://sosial.app/blog/instagram-reels-community-replies) -> keep the 5:30 slot for jokes.
-Music this week: new Flat-Banter-pop-house (jokes, 12.9 s) and Year-End-Call-hiphop (family, New Year, 30 s), plus the four Western tracks he likes. The owner has not
-heard the two new ones yet: name the track in the batch.
+- New Year's Eve: Metro Red + Green lines non-stop from 5 AM Thu 31 Dec to 1 AM Sat 2 Jan; Downtown roads close in phases 4-11 PM on 31 Dec - The National, 26 Dec 2026:
+  https://www.thenationalnews.com/news/uae/2026/12/26/dubai-new-years-eve-2027-guide-to-road-closures-metro-times-and-free-buses/ ; also Khaleej Times (already in Decisions):
+  https://www.khaleejtimes.com/uae/dubai-new-years-eve-2027-metro-45-hours-burj-khalifa-station-close-from-5pm
+- India's New Year = 10:30 PM Dubai (Global Village countdowns, 14 and 20 Dec sources in the old plan, git history). Use only the time difference.
+- New Year's Day Fri 1 Jan = paid holiday - The National, 13 Dec 2026: https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/
+- Schools reopen Mon 4 Jan 2027 (September-start schools; break 14 Dec - 3 Jan) - Khaleej Times, 23 Nov 2026:
+  https://www.khaleejtimes.com/uae/education/winter-break-2026-2027-start-when-will-classes-resume
+- Weather: cooler, chance of light rain Wed 30 - Fri 1 Jan over some coastal, northern and eastern areas, wind up to 40 km/h - Gulf News (NCM), updated 28 Dec 2026:
+  https://gulfnews.com/uae/weather/uae-weather-temperatures-to-drop-to-4c-rain-possible-over-new-year-holiday-1.500797786 . Never promise rain in Dubai; "cold evening" is fine.
+- Cricket: no India men's match found 30 Dec - 10 Jan; India v Australia Tests start 21 Jan 2027 (Wikipedia: https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2026%E2%80%9327). No cricket posts this week.
+- Earliest plan start 2 January (owner, 25 Dec) = the real month-change reason to register now.
+ASSETS THIS WEEK: none new (see the 28 Dec weekly review in Learnings). Build from what we have: 1221 set (unused: (3) other crops, (7) New Year call 9:16 stills in zip (8),
+clip 1221_4 New Year call, 1221_2 0-2.5 s), seedream_1222/1224/1225/1226/1227 pictures. Check each against the people + logic rules before use.
 
 ## Dubai audience first (owner, 20 Dec 2026: "83% of viewers are from India. That's not our target audience ... fix it")
 WHAT WE KNOW: the problem is seen on YouTube only. Rasam Short: India 82.9%, UAE 3.0%. Followers: Instagram 92.4% UAE (Dubai 82.1%),
@@ -1238,6 +1225,22 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 28 Dec 2026 — WEEKLY REVIEW #3 (Business Suite "Last 7 days" = 20-26 Dec vs 13-19 Dec; per-post table read 28 Dec ~10:40 AM Dubai, posts 20-27 Dec).
+  FOLLOWERS (21 Dec -> 28 Dec): Instagram 420 -> 1.2K (Business Suite home; 766 follows in the 7 days), Facebook 117 -> 120 (3 follows), YouTube 10 -> 13.
+  INSTAGRAM: views 206.4K (+6.9K%), reach 131.1K (+9.1K%), interactions 10.8K, link clicks 140, profile visits 4.5K. Daily views fell back: 123.2K (22 Dec) -> 1,689 (26 Dec).
+  FACEBOOK: views 1.1K (-23.8%), viewers 714 (-39.7%), interactions 8 (+100%), visits 69 (+30.2%), link clicks 0. YOUTUBE (7 days): 3.8K views, 4.9 h, +3 subs; 48-h views 305.
+  WhatsApp clicks and registrations: not visible in these screens. Stories: no "Failed to publish" in Active or Scheduled (28 Dec).
+  TOP 3 (IG): 1) Mon 21, 8 PM "Dubai-il ippo vere messil aano?" (Malayalam, calendar, "Finish your month", Comment MENU) 175,066 views, 124,898 reach, 3,732 shares, 1,496 saves,
+  479 comments, 773 follows, 8 s avg. 2) Mon 21, 12:30 "Monday. 1 PM. Dubai. Lunch is sorted" 3,623 views, 13 shares, 18 saves, 7 follows. 3) Sun 20, 8 PM "Kazhicho?" Amma's
+  first question 1,509 views, 5 comments, 3 follows; next: Sun 27 Kannur fish fry (spoken) 1,436, Wed 23 fridge 1,364, Tue 22 "Things our flat is leaving" 1,284 (7 saves).
+  WORST: Facebook copies 11-55 views each; IG photo Sat 26 (96 views, 49 reach); Sat 26 poratha 175; Thu 24 "450 + VAT?" reply reel 12 (FB).
+  SLOTS: 8 PM best (viral + Kannur). 5:30 jokes did 1.2-1.4K on 22-23 Dec (viral halo) and 190-200 on 26-27. Baseline back to ~317.
+  READING: the two hits share one thing: people talking to a clear Dubai group in their own language (direct question / spoken slang). Silent text reels died once the halo ended.
+  WHAT CHANGES (plan above): every reel spoken; Kannur episodes twice a week; viral format again at the month change (start 2 Jan); no photos, no FB-only posts; no price per meal.
+  RULE CLASH: this Monday task's text still says 170 / 290 / 390 + VAT, "about AED 5" and "new menu every week"; the owner's 25-26 Dec rules at the top of this file replace
+  them (249 / 359 / 459, no price per meal). This plan follows the owner's newest words. The owner should update the task text.
+  ASSETS NOT MADE: Pomelli says "monthly image generation limit" again (28 Dec); Kling moved to kling.ai and shows "Sign in" (owner must sign in, Claude never types passwords);
+  ElevenLabs has 5,761 credits left until 12 Jan (seedream picture = 212 credits), kept for the spoken skits. The studio builds from existing pictures this week.
 - 27 Dec 2026, 11:50 AM: the Sun 27 5:30 PM Short uploaded fine after the 24 h wait (limit had blocked it on 26 Dec): YouTube qDyJNtQO5pI, scheduled 27 Dec 17:30 GMT+4, English, location Dubai, AI = Yes, not for kids. Sun 27 is now complete on FB, IG and YouTube. Tip: max about 6 uploads a day on this channel until the owner verifies the phone number.
 - 27 Dec 2026 STUDIO (building Mon 28, waiting for the owner's OK): already scheduled = IG 12:30 "Chatti choru in Dubai?" (instagram.com; caption names fish fry + /meal-plan-menu
   link - flagged, left) and FB + IG 8 PM roti + egg curry (end card = Register now 249/359/459, checked). IG Draft 6:46 PM with 350/200 stays in Drafts. YOUTUBE PROBLEM: every Short
