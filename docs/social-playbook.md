@@ -868,7 +868,8 @@ decisions to tomorrow's posts (within STRICT RULES).
 **TUE 29 DEC 2026 IS FULL: OWNER SAID YES, 28 DEC, 12:43 PM, AND IT IS SCHEDULED. Don't ask him again and don't schedule this batch or anything else in these slots.**
 - 12:30 PM: Tamil "Metro full, stomach empty" reel on Facebook, plus its story on Facebook and Instagram. Instagram 12:30 PM already has the office curry reel.
 - 5:30 PM: English "New Year comes twice" reel on Instagram and Facebook, plus its story on both. This uses the 10:30 PM India / 12:00 Dubai idea: give Thu 31 Dec 5:30 PM another idea.
-- 8 PM: Hindi "Day 4 of the same dal" reel on Facebook, plus its story on Facebook and Instagram. Instagram 8 PM already has the Kerala parotta post. No extra Instagram 9 PM post.
+- 8 PM: Hindi "Day 4 of the same dal" reel on Facebook, plus its story on Facebook and Instagram. Instagram 8 PM already has the Kerala parotta post.
+- 9 PM: the same Hindi reel on Instagram (owner said yes, 28 Dec, 1:15 PM). Scheduled too.
 - YouTube for these 3 reels is not uploaded yet (daily upload limit): another session does it on the morning of 29 Dec. The studio leaves it alone.
 - Always look at what is already scheduled in Business Suite, Instagram and YouTube before you add a post.
 Decisions from audit 28 Dec 2026 (apply to Tue 29 Dec posts and after, until replaced). STRICT RULES first: "Register now ✅", prices 249 / 359 / 459
