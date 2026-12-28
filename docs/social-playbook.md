@@ -1,8 +1,8 @@
 # Tayb Meals — Social Playbook (single source of truth for all social tasks)
 
 **Owner instruction (permanent), 25 Dec 2026, prices updated 28 Dec 2026. It replaces the 16 Dec "PRICE + OFFER UPDATE" in EVERY task prompt and every older price, plan, Sunday, refund, area and registration line in this repository, even one marked MANDATORY.**
-- CURRENT PRICES (keep, never "fix" them): **KERALA and SOUTH INDIAN: AED 199 / 359 / 459 a month for 1 / 2 / 3 times a day** (owner, 28 Dec 2026, 1:46 PM: 1 time is AED 199 now, it was AED 249). **NORTH INDIAN: AED 249 / 359 / 459** until the owner gives its new price. Monday to Saturday, delivery included. 199 is a CURRENT price again, but always plain AED 199: never "199 + VAT" and never 208.95. A "from" price says AED 199. AED 249 is old for Kerala and South Indian, and correct only next to the words North Indian. Never write "the same price for all food". Never go back to 170 / 290 / 390, 250 / 350 / 450 or any other old price. No VAT line, no price per meal.
-- GROUP PRICE (owner, 26 Dec 2026, 9:13 AM): 5 or more people at the SAME address: **AED 340 for 2 times, AED 440 for 3 times a day, per person a month**. 1 time has no group price (AED 199, North Indian AED 249). Each person fills their own form and picks the group size. 100 people or more: special price, the owner calls them. 340 and 440 are CURRENT again as group prices: never hide, archive or "fix" them, and never write "same price for everyone" or "no group discount" again.
+- CURRENT PRICES (keep, never "fix" them): **AED 199 / 359 / 459 a month for 1 / 2 / 3 times a day**, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian (owner, 28 Dec 2026: 1 time is AED 199 now, it was AED 249). 199 is a CURRENT price again, but always plain AED 199: never "199 + VAT" and never 208.95. A "from" price says AED 199. AED 249 is OLD now, for every menu. Never go back to 249, 170 / 290 / 390, 250 / 350 / 450 or any other old price. No VAT line, no price per meal.
+- GROUP PRICE (owner, 26 Dec 2026, 9:13 AM): 5 or more people at the SAME address: **AED 340 for 2 times, AED 440 for 3 times a day, per person a month**. 1 time has no group price: AED 199. Each person fills their own form and picks the group size. 100 people or more: special price, the owner calls them. 340 and 440 are CURRENT again as group prices: never hide, archive or "fix" them, and never write "same price for everyone" or "no group discount" again.
 - Sunday is optional: AED 30 a month for one meal, AED 50 for breakfast and lunch, no Sunday dinner. The day-by-day menus show Sundays with an "Optional" tag (owner, 26 Dec 2026): keep them visible.
 - Menu wording (owner, 26 Dec 2026, 12:46 PM): say "30 days, 30 varieties" (Kerala and South Indian). North Indian: never "30 varieties" and no variety line; the heading is only "North Indian menu" with a small grey "January menu" (owner, 26 Dec, 1:50 PM). Only when someone asks: a different meal every day of the week, repeats weekly. Never "new menu every month", "new menu every week" or "new dishes added weekly". Never "300+ dishes/meals/menus", "250+", "Custom Menu" or "choose your own dishes" (owner, 12:53 PM), on the website or in replies.
 - Registrations are OPEN and free: https://taybmeals.com/join. Earliest start 2 January 2027. Monthly plans only: no 15-day plan, no trial.
@@ -11,7 +11,7 @@
 - Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
 - Never restore old wording, never hide, archive or delete a page or post because it shows 199, 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
 - What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.
-- SOCIAL: published posts with 199, 249, 359 or 459 stay up. NO POST IS HIDDEN FOR ITS PRICE ANY MORE (owner, 26 Dec 2026, 10:21 AM: "So you can keep the reels"): every task, the daily audit too, leaves every published reel, post, Short, story and ad up, also with 199, 208.95, 170 / 290 / 390 or 250 / 350 / 450. This beats every hide, archive, expire or "set to private" line in this file and in any task's own prompt. Questions about an old price get the December plan answer (REPLIES ONLY). New posts say "Register now", not "Registration opens soon", and new end cards show the current prices (top of this file: AED 199 / 359 / 459; a North Indian post AED 249 / 359 / 459) (owner, 25 Dec 2026, 8:20 PM; this ends the 24 Dec "no prices" rule). Replies to comments and DMs: "REPLIES ONLY" in STRICT RULES.
+- SOCIAL: published posts with 199, 249, 359 or 459 stay up. NO POST IS HIDDEN FOR ITS PRICE ANY MORE (owner, 26 Dec 2026, 10:21 AM: "So you can keep the reels"): every task, the daily audit too, leaves every published reel, post, Short, story and ad up, also with 199, 208.95, 170 / 290 / 390 or 250 / 350 / 450. This beats every hide, archive, expire or "set to private" line in this file and in any task's own prompt. Questions about an old price get the December plan answer (REPLIES ONLY). New posts say "Register now", not "Registration opens soon", and new end cards show the current prices (top of this file: AED 199 / 359 / 459) (owner, 25 Dec 2026, 8:20 PM; this ends the 24 Dec "no prices" rule). Replies to comments and DMs: "REPLIES ONLY" in STRICT RULES.
 
 Updated 11 Dec 2026 (owner): Claude runs Tayb's social media full time, like an award-winning viral content
 creator whose posts go viral again and again. Goal: more followers, shares and engagement, and make Tayb Meals
@@ -150,7 +150,7 @@ answers in its steps 3 and 5, and every older reply line in this file. The task'
 How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement rules.**
 - REGISTRATIONS ARE OPEN AND FREE. Say "Register now, it's free ✅ https://taybmeals.com/join". One link for everything, also for the menu. Never /meal-plan-menu, menu.html,
   /register-new or paperform. WhatsApp only when they want to talk to someone: https://wa.me/971582871967
-- PRICES, a month, Monday to Saturday, delivery included, Kerala and South Indian: 1 time a day AED 199 (North Indian AED 249), 2 times AED 359, 3 times
+- PRICES, a month, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian: 1 time a day AED 199, 2 times AED 359, 3 times
   AED 459. Give the price for the times they ask; if they only ask "price", all three. Never a price per meal, also when they ask ("Our plans are monthly ✅").
   Don't mention VAT; if they ask: "That is the full price, nothing is added ✅". No discount.
 - SUNDAY is optional: "If you don't want Sunday, just don't choose it." One Sunday meal AED 30 a month, breakfast and lunch AED 50. No dinner on Sundays.
@@ -169,7 +169,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   say it was our December plan and it has changed, then the current January price for the times they ask (all three if they don't say) and the register link. Short and confident, no "sorry",
   no long reason. Never say the reel is wrong, and never hide or delete a reel, post or ad because of such a comment: old reels stay up. Someone who already registered or has a running plan: not
   this answer, that goes to Mizwan.
-- GROUPS (owner, 26 Dec 2026, 9:13 AM): 5 to 99 people at the same address, which means the same room and building: 2 times AED 340, 3 times AED 440 per person a month, 1 time AED 199 (North Indian AED 249), one form
+- GROUPS (owner, 26 Dec 2026, 9:13 AM): 5 to 99 people at the same address, which means the same room and building: 2 times AED 340, 3 times AED 440 per person a month, 1 time AED 199, one form
   per person. Say it when someone asks about a group, friends, roommates or staff (ready answer below). Fewer than 5, or different addresses: the normal price. 100 OR MORE (company, camp, site), anywhere in Dubai: never quote. Say our team will contact them with a special price,
   ask for the details in a DM, and collect it for Mizwan as "BULK"; he calls them himself.
 - KITCHEN QUESTIONS ("who cooks?", "which kitchen?", "where?"): "Our kitchen is in Al Twar 1, Dubai ✅ The food is cooked fresh and delivered
@@ -205,7 +205,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
     https://wa.me/971582871967".
   - Never in posts: "wait list", "opens soon", "we'll message you when it opens", /meal-plan-menu, menu.html, /register-new.
   - PRICES ON THE END CARD (owner, 25 Dec 2026, 8:20 PM: "Change it to register now for the upcoming creatives. And the prices also changed." It ends the 24 Dec "no prices"
-    rule): "1 time a day AED 199", "2 times a day AED 359", "3 times a day AED 459", "a month, Monday to Saturday". North Indian posts: 1 time a day AED 249 (owner, 28 Dec 2026).
+    rule): "1 time a day AED 199", "2 times a day AED 359", "3 times a day AED 459", "a month, Monday to Saturday". The same for Kerala, South Indian and North Indian (owner, 28 Dec 2026).
     3 times a day stands out (yellow box). No VAT line, no price per meal, no 15-day plan, no Sunday add-on on the card.
   - Captions need no price. If one shows a price, only these three. Never 170 / 290 / 390 or 450 / 250 / 350 / 200. (Replies in comments and DMs: REPLIES ONLY at the top.)
   - End card = moving words on the beat (24 Dec, 8:16 PM: "you can use some fun animating texts"): "Register" drops in, "now" bounces, the three price boxes pop one after the
@@ -230,7 +230,7 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   so people comment instead of tapping away. Text: "Comment MENU and we'll DM you this month's menu 👇". Add it after the post goes live.**
   HOW (22 Dec): facebook.com/profile.php?id=61590433252817&sk=reels_tab > open reel > "Comment as Tayb meals" > type > Enter. Facebook web offers no
   "Pin" for reels (only Edit/Delete); our author comment shows first anyway. Done 22 Dec on Mon 21 (3 reels) and Tue 22 12:30 + 5:30.
-- **OUT OF DATE SINCE 25 DEC 2026: THE 22 DEC PRICES. Never use 450 / 250 / 350 / 200 or 15 days in anything new, post or reply. Current: AED 199 / 359 / 459 (North Indian AED 249 / 359 / 459), monthly, Monday to Saturday (top of this
+- **OUT OF DATE SINCE 25 DEC 2026: THE 22 DEC PRICES. Never use 450 / 250 / 350 / 200 or 15 days in anything new, post or reply. Current: AED 199 / 359 / 459, monthly, Monday to Saturday (top of this
   file), and new end cards show those three (REGISTER NOW - POSTS TOO above). The style notes below (end card animation, dishes, people, voices, sound, food) still count.**
   His words: "just 450 only. And 250 for 15 days for 3 time plan ... The North Indian reels and creatives show the North Indian prices.
   350 for 3 times for 30 days, 200 for 3 times for 15 days." / "and highlight 3 time plan." / "For the old creatives and reels, let it be. Leave it."
@@ -337,8 +337,8 @@ How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement
   AED 50 from day 1 and 20 working days: also old.)
 PRICE + OFFER UPDATE (owner, 16 Dec 2026 — REPLACED on 25 Dec 2026 by the owner instruction at the top of this file for prices, plans, VAT, refund, trial, Sunday,
 registration and links. Not for replies at all. What is left here is for posts):
-- Plans: AED 199 / 359 / 459, North Indian AED 249 / 359 / 459 a month (top of this file). New end cards show them: REGISTER NOW - POSTS TOO in STRICT RULES.
-- (Changed 25 Dec 2026: 359 / 459 are current. Changed 28 Dec 2026: 1 time is AED 199, North Indian AED 249.) DELETE every old price (208.95, 199 + VAT) and the names Tayb Starter / Special / Pro. Never reuse a
+- Plans: AED 199 / 359 / 459 a month (top of this file). New end cards show them: REGISTER NOW - POSTS TOO in STRICT RULES.
+- (Changed 25 Dec 2026: 359 / 459 are current. Changed 28 Dec 2026: 1 time is AED 199.) DELETE every old price (208.95, 199 + VAT) and the names Tayb Starter / Special / Pro. Never reuse a
   photo, video, end card or story that shows an old price (check baked-in text and voiceovers before reusing anything).
 - NO PRICE PER MEAL anywhere in new posts or replies (owner, 25 Dec 2026; replaces "about AED 5 per meal"). Lead with taste, variety ("a different meal every day"), togetherness and
   "Comment MENU".
@@ -522,9 +522,9 @@ STRICT RULES. This section wins over older reply lines.
 **READY ANSWERS** (DM version; under a public comment use the first line)
 | They ask (link = https://taybmeals.com/join) | Reply (vary the words) |
 |---|---|
-| Price | Monthly plans, Monday to Saturday, delivery included ✅ 1 time a day AED 199 (North Indian AED 249), 2 times AED 359, 3 times AED 459. Register now, it's free: https://taybmeals.com/join |
+| Price | Monthly plans, Monday to Saturday, delivery included ✅ 1 time a day AED 199, 2 times AED 359, 3 times AED 459. Register now, it's free: https://taybmeals.com/join |
 | Price for 1, 2 or 3 times | Only that price, then the link: "3 times a day is AED 459 a month, Monday to Saturday, with delivery ✅ Register free: (link)" |
-| North Indian price | North Indian is AED 249 / 359 / 459 a month for 1 / 2 / 3 times a day ✅ Delivery included. Register free: (link) |
+| North Indian price | The same price for all our food ✅ 199 / 359 / 459 a month for 1 / 2 / 3 times a day. Register free: (link) |
 | Price per meal | Our plans are monthly ✅ 3 times a day is AED 459 a month, delivery included. |
 | Menu, same food every day? | A different meal every day ✅ Kerala and South Indian: 30 days, 30 menus. See it here: (link) (North Indian: a different menu every day of the week.) |
 | Area, "do you deliver to X?" (any area of Dubai) | Please register first, it's free ✅ (link) You will then get confirmation from our delivery team for your location. No payment is needed before that. (Al Nahda is in Dubai and in Sharjah: ask which one.) |
@@ -544,23 +544,23 @@ STRICT RULES. This section wins over older reply lines.
 | Fresh or frozen | We deliver fresh food ✅ You can reheat it to taste best. |
 | Who cooks, where is your kitchen | Our kitchen is in Al Twar 1, Dubai ✅ The food is cooked fresh and delivered to your door. |
 | Any other kitchen question, or a kitchen name | We are Tayb Meals ✅ The food is cooked fresh in Al Twar 1, Dubai, and delivered to your door. (Never confirm or deny a name.) |
-| Group of 5 to 99, same address (same room and building) | Yes, for 5 or more people at the same address ✅ 2 times a day is AED 340 and 3 times a day is AED 440 per person a month, delivery included. 1 time a day is AED 199 (North Indian AED 249). Each person fills their own form and chooses the group size (5-9 people or more): https://taybmeals.com/join |
+| Group of 5 to 99, same address (same room and building) | Yes, for 5 or more people at the same address ✅ 2 times a day is AED 340 and 3 times a day is AED 440 per person a month, delivery included. 1 time a day is AED 199. Each person fills their own form and chooses the group size (5-9 people or more): https://taybmeals.com/join |
 | Group of 2 to 4, or different addresses | The normal price: 199 / 359 / 459 for 1 / 2 / 3 times a day ✅ From 5 people at the same address there is a group price. Each person registers free: (link) |
 | Group, but they don't say how many | How many people are you, and all at the same address? ✅ |
 | 100 or more people | Our team will contact you with a special price ✅ In a DM ask for: company, number of people, meals a day, area, when they want to start (don't promise it) and a contact number. Then collect it for Mizwan as "BULK". Never quote a price. |
-| Discount, too expensive | Our prices are fixed, and delivery is included ✅ 2 times a day is AED 359, 1 time is AED 199 (North Indian AED 249). |
+| Discount, too expensive | Our prices are fixed, and delivery is included ✅ 2 times a day is AED 359, 1 time is AED 199. |
 | An old price, or "your reel / ad says 170, 290, 390, 250, 350, 450" | That was our December plan, and it has changed now ✅ From January it is AED 199 / 359 / 459 a month for 1 / 2 / 3 times a day, delivery included. Register now, it's free: (link) |
-| "You said 249", "your post says 249" (Kerala or South Indian, 1 time) | Good news ✅ 1 time a day is now AED 199 a month for Kerala and South Indian. North Indian is AED 249. Register free: (link) Someone who ALREADY registered at 249 and asks for 199: don't promise it, that goes to Mizwan. |
+| "You said 249", "your post says 249" (1 time) | Good news ✅ 1 time a day is now AED 199 a month, the same for all our food. Register free: (link) Already registered at 249 or 250 for 1 time and not paid yet: they pay AED 199 too (owner, 28 Dec 2026). |
 | When can I start | The earliest start date is 2 January ✅ Register now, it's free: (link) |
 | Pay later, half now, after salary, cash | Sorry, we only offer prepaid plans ✅ You pay only after we confirm delivery to your address. |
 | How do I pay, Tabby? | You pay only after we confirm delivery to your address ✅ Then you get the payment options on WhatsApp. (Tabby, Tamara, card, bank transfer: "Yes, it is one of the options ✅") |
 | Cancel or refund terms (new people asking) | Cancel anytime ✅ Unused meals are refunded within 48 hours. Full terms: https://taybmeals.com/terms.html |
-| Renewal: "I want to renew", "my plan is ending" | Our kitchen upgradation is going on and our delivery routes are changing ✅ So please register again, it is free: (link) We check delivery to your address and message you on WhatsApp. (DM: add "The earliest start date is 2 January." If they name an old price: now it is AED 199 / 359 / 459, North Indian 249 for 1 time.) |
+| Renewal: "I want to renew", "my plan is ending" | Our kitchen upgradation is going on and our delivery routes are changing ✅ So please register again, it is free: (link) We check delivery to your address and message you on WhatsApp. (DM: add "The earliest start date is 2 January." If they name an old price: now it is AED 199 / 359 / 459.) |
 | "I registered, what next?" | Thank you ✅ We have your registration. Our team will message you on WhatsApp. No start date and no promise. Put them on the list for Mizwan. |
 | Call me, your number? | You can WhatsApp us here ✅ https://wa.me/971582871967 |
 | Hi, info, interested | Hi ✅ Monthly meals in many areas in Dubai: 199 / 359 / 459 for 1 / 2 / 3 times a day, with a different meal every day. Register now, it's free: (link) |
 **New automatic DM texts** (LIVE since 25 Dec 2026 with the owner's OK)
-- MENU, price or details: "Hi ✅ Here is everything: a different meal every day, Kerala, South Indian and North Indian. Monthly, Monday to Saturday, delivery included: 1 time a day AED 199 (North Indian AED 249), 2 times AED 359, 3 times AED 459. Menu and free registration: https://taybmeals.com/join"
+- MENU, price or details: "Hi ✅ Here is everything: a different meal every day, Kerala, South Indian and North Indian. Monthly, Monday to Saturday, delivery included: 1 time a day AED 199, 2 times AED 359, 3 times AED 459. Menu and free registration: https://taybmeals.com/join"
 - Location: "Please register first, it's free ✅ https://taybmeals.com/join You will then get confirmation from our delivery team for your location. No payment is needed before that."
 - Every new DM: "Hi, welcome to Tayb Meals ✅ Registrations are open, and it's free: https://taybmeals.com/join The earliest start date is 2 January. Which area are you in?"
 - Public reply under the comment: "Sent you a DM ✅ Register now, it's free."
@@ -740,7 +740,7 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
 6. TEXT STYLE (owner 13 Dec: old stroke/outline text looks "old style" — don't use it). Use modern pill labels:
    Inter Display ExtraBold/Black, rounded pills (white pill + dark text, brand-red pill + white text for the key
    words/prices, pink pill + red text for "Delivery included"), soft shadow, pop-in slide-up 0.18 s.
-   End card (25 Dec 2026): "Register now" with AED 199 / 359 / 459 (changed 28 Dec 2026; a card that still shows 249 is old, North Indian posts excepted) (REGISTER NOW - POSTS TOO in STRICT RULES; picture:
+   End card (25 Dec 2026): "Register now" with AED 199 / 359 / 459 (changed 28 Dec 2026; one card for all food; a card that still shows 249 is old) (REGISTER NOW - POSTS TOO in STRICT RULES; picture:
    reels-register-now/endcard-register-now.png). The 450/250, 350/200 and 170/290/390 cards are retired.
    Script: scratchpad d13c/mk.py pattern (pills()). End card always has a GREEN WhatsApp button with the WhatsApp
    icon + number and "Message us on WhatsApp" (owner 13 Dec). Icon: outputs/Tayb-WhatsApp-icon-white.png.
@@ -873,7 +873,7 @@ decisions to tomorrow's posts (within STRICT RULES).
 - 9 PM: the same Hindi reel on Instagram (owner said yes, 28 Dec, 1:15 PM). Scheduled too.
 - YouTube for these 3 reels is not uploaded yet (daily upload limit): another session does it on the morning of 29 Dec. The studio leaves it alone.
 - Always look at what is already scheduled in Business Suite, Instagram and YouTube before you add a post.
-Decisions from audit 28 Dec 2026 (apply to Tue 29 Dec posts and after, until replaced). STRICT RULES first: "Register now ✅", prices 199 / 359 / 459 (North Indian 249 / 359 / 459)
+Decisions from audit 28 Dec 2026 (apply to Tue 29 Dec posts and after, until replaced). STRICT RULES first: "Register now ✅", prices 199 / 359 / 459
 (a month, Monday to Saturday), only the AREAS list, Comment MENU stays.
 1. MORE SPOKEN SKITS (our new winner). Sun 27 8 PM Kannur fish fry (first reel with real spoken dialogue, 2 flatmates, Kannur slang, "even a cat won't eat it") = 1,436 IG views
    = 4.5x baseline, 7 s avg watch; every silent chat-bubble/text reel of Sat-Sun got 192-317. Data agrees: speech lifts 10-second retention almost 25% vs music-only

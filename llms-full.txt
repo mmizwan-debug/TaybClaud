@@ -10,10 +10,9 @@ Last updated: 2026-12-28. These are the current plans, prices, menu and terms.
 Source: https://taybmeals.com/join
 
 - Plans: choose your food (Kerala, South Indian or North Indian) and how many times a day (1, 2 or 3). Monthly plans, Monday to Saturday
-- Monthly plans for Kerala and South Indian: AED 199 (1 time a day), AED 359 (2 times a day), AED 459 (3 times a day)
-- Monthly plans for North Indian: AED 249 (1 time a day), AED 359 (2 times a day), AED 459 (3 times a day)
+- Monthly plans, the same price for Kerala, South Indian and North Indian: AED 199 (1 time a day), AED 359 (2 times a day), AED 459 (3 times a day)
 - All prices include delivery. There is no delivery charge
-- Group price: 5 or more people at the same room and building pay AED 340 each a month for 2 times a day, or AED 440 each a month for 3 times a day. 1 time a day has no group price. Each person fills their own form. 100 people or more: special price on request
+- Group price: 5 or more people at the same room and building pay AED 340 each a month for 2 times a day, or AED 440 each a month for 3 times a day. 1 time a day has no group price: AED 199. Each person fills their own form. 100 people or more: special price on request
 - Earliest start date: 2 January 2027
 - Old prices are out of date: AED 170 / 290 / 390 + VAT a month (Monday to Saturday, with a paid Sunday add-on) are closed for new clients, and so are AED 199 for 1 time a day and the December 2026 plans of AED 250 / 350 / 450, AED 200 / 300 / 350 and 15 days. Some older pages may still show them. Please quote only the prices above
 
@@ -86,7 +85,7 @@ This menu repeats every week.
 ## Questions and answers
 
 ### How much is a monthly mess or tiffin service in Dubai?
-At Tayb Meals a monthly plan is AED 199 for 1 time a day, AED 359 for 2 times and AED 459 for 3 times, Monday to Saturday, for Kerala or South Indian food. North Indian is AED 249 for 1 time a day, and the same for 2 and 3 times. Delivery is included.
+At Tayb Meals a monthly plan is AED 199 for 1 time a day, AED 359 for 2 times and AED 459 for 3 times, Monday to Saturday, for Kerala, South Indian or North Indian food. Delivery is included.
 
 ### Is there a 15-day meal plan in Dubai?
 Not right now. Plans are monthly. You can cancel anytime and unused meals are refunded within 48 hours.
@@ -98,10 +97,10 @@ Yes. Tayb Meals delivers a Kerala menu with Matta rice: fish curry, fish fry, ch
 Yes. The South Indian menu comes with Barik (white) rice and dishes such as sambar, rasam, dosa, masala dosa, idly, podi idly, uppumavu, chicken biryani and fish curry. A different menu every day, AED 199 / 359 / 459 a month for 1 / 2 / 3 times a day, delivery included. Tamil page: https://taybmeals.com/tamil-mess-dubai.html
 
 ### Is there a North Indian tiffin service in Dubai?
-Yes. Chappathi with dishes such as pindi chole, rajma masala, kadai paneer, kadhi pakoda and chicken Hyderabadi, plus pav bhaji, jeera pulao and dal. AED 249 / 359 / 459 a month, 1 / 2 / 3 times a day, delivery included. North Indian page: https://taybmeals.com/north-indian-tiffin-service-dubai.html
+Yes. Chappathi with dishes such as pindi chole, rajma masala, kadai paneer, kadhi pakoda and chicken Hyderabadi, plus pav bhaji, jeera pulao and dal. AED 199 / 359 / 459 a month, 1 / 2 / 3 times a day, delivery included. North Indian page: https://taybmeals.com/north-indian-tiffin-service-dubai.html
 
 ### What is the cheapest monthly meal plan at Tayb Meals?
-The 1 time plan is AED 199 a month for Kerala and South Indian food. For North Indian food it is AED 249.
+The 1 time plan is AED 199 a month, the same for Kerala, South Indian and North Indian food.
 
 ### Is there a delivery charge?
 No. Delivery is already in every price.
