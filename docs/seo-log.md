@@ -4691,6 +4691,8 @@ Ideas for the morning run:
 **Changed today:**
 - kerala-mess-dubai.html: meta, og and twitter description back to the wording from before 13 Dec, with today's price. Old: "Kerala mess near you — Malayali food delivery in Dubai: matta rice meals, puttu, appam and biriyani to your room. Halal, delivery included." New: "Kerala mess near you in Dubai: matta rice meals, puttu, appam, parotta and biriyani to your room or office. Halal, delivery included. From AED 249 a month." Title not touched.
 - The home page had logo links only, no text link from any page. Added one text link to / with "food mess" or "mess food near you" words on 11 pages: Kerala, Tamil, North Indian (existing words became the link) and International City, Warsan, Karama, Al Qusais, Al Nahda, DIP, Al Barsha, Muhaisnah (one short sentence before "Want to compare prices?"). Deira and Bur Dubai left alone (test to 2 Jan).
+- Google Analytics (landing page, 30 Nov – 27 Dec): Kerala page 197 sessions. More than 10 a day until 9 Dec, then about 2 to 7 a day. So the fall began around 10 Dec, before the 13 Dec edits.
+- Live check done (Chrome): new description, links and buttons are there. Indexing requested (5 ✅): kerala-mess-dubai, mess-in-international-city, tamil-mess-dubai, mess-in-karama, north-indian-tiffin-service-dubai. Left for tonight if the limit allows: al-qusais, al-nahda, dip, al-barsha, muhaisnah, warsan.
 
 **Waiting for the owner's yes (branch `kerala-areas-heading`, don't merge without it):** Kerala page heading "delivered all across Dubai" → "delivered near you in Dubai"; Kerala page area lists and FAQ answers name only today's delivery areas and times; home FAQ: "a mess near you" → "a food mess near you" (one word).
 
