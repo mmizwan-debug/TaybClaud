@@ -562,7 +562,7 @@ STRICT RULES. This section wins over older reply lines.
 | Call me, your number? | You can WhatsApp us here ✅ https://wa.me/971582871967 |
 | Hi, info, interested | Hi ✅ Monthly meals in many areas in Dubai: 199 / 359 / 459 for 1 / 2 / 3 times a day, with a different meal every day. Register now, it's free: (link) |
 **New automatic DM texts** (LIVE since 25 Dec 2026 with the owner's OK)
-- MENU, price or details: "Hi ✅ Here is everything: a different meal every day, Kerala, South Indian and North Indian. Monthly, Monday to Saturday, delivery included: we recommend 2 times a day, AED 359. 1 time a day is AED 199, 3 times AED 459. Menu and free registration: https://taybmeals.com/join"
+- MENU, price or details: "Hi ✅ Here is everything: a different meal every day, Kerala, South Indian and North Indian. Monthly, Monday to Saturday, delivery included: 1 time a day AED 199, 2 times AED 359, 3 times AED 459. Menu and free registration: https://taybmeals.com/join" (this exact text is live in both "Comment to message" automations, price changed and read back 28 Dec 2026)
 - Location: "Please register first, it's free ✅ https://taybmeals.com/join You will then get confirmation from our delivery team for your location. No payment is needed before that."
 - Every new DM: "Hi, welcome to Tayb Meals ✅ Registrations are open, and it's free: https://taybmeals.com/join The earliest start date is 2 January. Which area are you in?"
 - Public reply under the comment: "Sent you a DM ✅ Register now, it's free."
