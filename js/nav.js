@@ -325,7 +325,7 @@ document.addEventListener('click', function (e) {
     c.textContent = ".soonbar{background:#FFF4D6;color:#3a2c00;border-bottom:1px solid #f0d58a;padding:10px 16px;text-align:center;font:500 .95rem/1.45 var(--font-body,Inter,sans-serif)}.soonbar b{font-weight:700}.soonbar a{color:#B80F2A;font-weight:700;text-decoration:underline;white-space:nowrap}";
     document.head.appendChild(c);
     var d = document.createElement("div"); d.className = "soonbar"; d.setAttribute("role", "note");
-    d.innerHTML = '<b>Registrations will open soon.</b> Ordering for 50 or more people? <a href="' + BULK_URL + '">Request a quote</a>';
+    d.innerHTML = (STAFF ? '<b>Staff orders for 50 or more people are open.</b> Price on request. <a' : '<b>Registrations will open soon.</b> Ordering for 50 or more people? <a') + ' href="' + BULK_URL + '">Request a quote</a>';
     var m = document.querySelector("main"), h = document.querySelector("header");
     if (m) m.insertBefore(d, m.firstChild); else if (h) h.parentNode.insertBefore(d, h.nextSibling);
   }
