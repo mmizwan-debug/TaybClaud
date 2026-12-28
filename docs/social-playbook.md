@@ -9,6 +9,7 @@
 - Refund wording: "Cancel anytime. Unused meals are refunded within 48 hours." This is the current wording again, don't remove it. The full terms are /terms.html (PDF: /tayb-meals-terms.pdf); the AED 50 fee is only there. Don't bring the old Drive terms link back.
 - "Many areas in Dubai", never "all across Dubai" or "110+ areas". Area picker and timings page: only the 25 areas in js/delivery-areas.js. AL BARSHA SOUTH (owner, 26 Dec 2026, 10:08 AM): it is far, so it is not a sure area. Show and promote only "Al Barsha" and Barsha Heights, never Al Barsha South, in pages, posts, replies and ads. People there register as Al Barsha and we check if delivery to the building is possible. The 33 area pages outside them stay, with their box "Register or leave your area"; don't remove the box.
 - Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
+- SCHEDULE TEXTS (28 Dec 2026): the prompts of the studio, the SEO morning and evening tasks and the daily audit may still say AED 249 for 1 time, or call 199 old. That is out of date: 1 time is AED 199, also on new end cards and in captions.
 - Never restore old wording, never hide, archive or delete a page or post because it shows 199, 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
 - What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.
 - SOCIAL: published posts with 199, 249, 359 or 459 stay up. NO POST IS HIDDEN FOR ITS PRICE ANY MORE (owner, 26 Dec 2026, 10:21 AM: "So you can keep the reels"): every task, the daily audit too, leaves every published reel, post, Short, story and ad up, also with 199, 208.95, 170 / 290 / 390 or 250 / 350 / 450. This beats every hide, archive, expire or "set to private" line in this file and in any task's own prompt. Questions about an old price get the December plan answer (REPLIES ONLY). New posts say "Register now", not "Registration opens soon", and new end cards show the current prices (top of this file: AED 199 / 359 / 459) (owner, 25 Dec 2026, 8:20 PM; this ends the 24 Dec "no prices" rule). Replies to comments and DMs: "REPLIES ONLY" in STRICT RULES.
@@ -897,7 +898,7 @@ STILL VALID from 25 Dec: "already in another mess?" series stays PAUSED; 5:30 = 
 STILL VALID: Comment MENU on every reel; YouTube frame 1 = food/fridge/question card, people from second 2; no taybmeals.com links on Facebook until 1 Jan;
    dated Dubai moments at 12:30. Facebook still shows our reels to 9-80 people each - no fix found yet.
 OWNER, NOT STUDIO: pin the viral reel; answer its real comments. The audit task's "hide old prices" list (199, 208.95, 359, 459, 340/440, Starter/Special/Pro) is out of date:
-   since 25 Dec 359 / 459 and group 340 / 440 are CURRENT prices and 450 / 350 / 250 / 200 are old. The audit hides nothing on the new numbers until he updates the list.
+   since 28 Dec AED 199 (1 time) and since 25 Dec 359 / 459 and group 340 / 440 are CURRENT prices and 450 / 350 / 250 / 200 are old. The audit hides nothing on the new numbers until he updates the list.
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
