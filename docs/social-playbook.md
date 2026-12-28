@@ -1225,6 +1225,19 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 28 Dec 2026 STUDIO (saved by hand at noon, the task could not reach GitHub; building Tue 29, waiting for the owner's OK; batch sent ~10:30 AM, reminder 7 PM): already scheduled Tue 29 = IG 12:30 office picture "Kiska khana hai?"
+  (caption has old /meal-plan-menu link - flagged, fixed caption in captions-1, not changed) and IG 8 PM Kerala parotta + chicken fry picture (OK). FB, YouTube and all Tue stories were empty;
+  no "Failed to publish". New, ALL SPOKEN (audit decision 2): Tayb-W9-Tue-lunch-1.mp4 (12:30 FB + YT, Tamil, International City "Metro full, vayiru empty", 21.5 s, Snack-Time-Groove),
+  -eve-1.mp4 (5:30 FB + IG + YT, English, "New Year comes twice in our Dubai flat" 10:30 PM India / 12:00 Dubai, 24.4 s, Year-End-Call), -night-1.mp4 (8 PM FB + YT, IG 9 PM optional,
+  Hindi, Al Qusais "Bhai, phir se dal?", 21.8 s, Premium-Plate) + -lunch/-eve/-night-story.jpg + captions-1. Kannur episode 2 script sent for his slang check (no voice made yet).
+  Used 28 Dec: NEW seedream_1228_intlcity_flat / _biryani (ref food-12) / _newyear_call / _alqusais_kitchen / _chapati (ref food-11), tayb_video_1221_4 (fireworks + biryani + call).
+  Voices: Tamil Muthu gJvkwI7wGFW2czmyfJhp (young) + MDSR Magesh KJIZ3EOXJQgesBXt00sr (mid-40s); English Chiranth C + Ratan M; Hindi Dishant sd5bV3QomAJtiGe812sZ (young) + Raunak M. All atempo 1.1.
+  END CARD FIX: the Register-now card in Tayb-W9-Mon-eve-1.mp4 starts at 12.17 s (not 9.9 s - earlier cut showed Monday's food first); it is 5.5 s, all prices up >2 s. Seedream-5.5 = 212 credits
+  (164 without a reference); ElevenLabs 7,120 credits left before this run, ~1,100 used. Research: Instagram trend pages have no lists after 17 Dec ("My next relationship filter", Vlogmas,
+  SocialBee 17 Dec: https://socialbee.com/blog/instagram-trends/); "Absolute/Ezhuthachan" comment trend (Onmanorama 11 Dec:
+  https://www.onmanorama.com/news/kerala/2026/12/11/malayalis-hijack-americans-washington-trend-with-ezhuthachan-now-he-finds-absolute-place-in-ads.html); NYE Metro 44 h, 5 AM 31 Dec to
+  1 AM 2 Jan (Gulf Business 23 Dec: https://gulfbusiness.com/en/2026/dubai/dubai-new-year-2027-metro-timings-road-closures-and-parking-arrangements-announced/). Builder: scratchpad
+  build.py (spec JSON -> Pillow frames -> ffmpeg; numpy mix, music ducked to 0.16 under voice; loudnorm -14).
 - 28 Dec 2026 — WEEKLY REVIEW #3 (Business Suite "Last 7 days" = 20-26 Dec vs 13-19 Dec; per-post table read 28 Dec ~10:40 AM Dubai, posts 20-27 Dec).
   FOLLOWERS (21 Dec -> 28 Dec): Instagram 420 -> 1.2K (Business Suite home; 766 follows in the 7 days), Facebook 117 -> 120 (3 follows), YouTube 10 -> 13.
   INSTAGRAM: views 206.4K (+6.9K%), reach 131.1K (+9.1K%), interactions 10.8K, link clicks 140, profile visits 4.5K. Daily views fell back: 123.2K (22 Dec) -> 1,689 (26 Dec).
