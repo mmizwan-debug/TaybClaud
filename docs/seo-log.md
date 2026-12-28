@@ -1,5 +1,12 @@
 # Tayb Meals — SEO / GEO log
 
+**NEWEST owner instruction, 28 Dec 2026, 6:43 PM, until the owner says otherwise. It comes before the block below and every task prompt.**
+- ONLY ORDERS FOR 50 OR MORE PEOPLE are open (companies, sites, labour camps, staff rooms), anywhere in Dubai, price on request: https://taybmeals.com/register-new?group=50 or call / WhatsApp 050 948 7880 (this number only for orders of 50 or more people).
+- One person or fewer than 50 people: "Registrations will open soon". They leave name, mobile and email at https://taybmeals.com/register-new. Do NOT say "Register now", do not give plan prices, a start date or a group price in replies, DMs, captions or new posts. The line "Registrations are OPEN" below is paused, not deleted.
+- The website shows this through `window.TAYB_REG_CLOSED = true` in js/nav.js (visible words only). Never set it back or "fix" the button words. Titles, headings, FAQ, prices and SEO text in the HTML stay as they are: don't remove them.
+- Reply to comments and DMs that ask price, menu, area or how to join: "Registrations will open soon ✅ Leave your name, mobile and email here and we will message you when it opens: https://taybmeals.com/register-new". For 50 or more people: "Yes, we do staff meals for 50 or more people, anywhere in Dubai ✅ Price on request: https://taybmeals.com/register-new?group=50 or call 050 948 7880".
+- Give no other reason than "we are taking orders for 50 or more people right now".
+
 **Owner instruction (permanent), 25 Dec 2026, prices updated 28 Dec 2026. It replaces the 16 Dec "PRICE + OFFER UPDATE" in EVERY task prompt and every older price, plan, Sunday, refund, area and registration line in this repository, even one marked MANDATORY.**
 - CURRENT PRICES (keep, never "fix" them): **AED 199 / 359 / 459 a month for 1 / 2 / 3 times a day**, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian (owner, 28 Dec 2026: 1 time is AED 199 now, it was AED 249). 199 is a CURRENT price again, but always plain AED 199: never "199 + VAT" and never 208.95. A "from" price says AED 199. AED 249 is OLD now, for every menu. Never go back to 249, 170 / 290 / 390, 250 / 350 / 450 or any other old price. No VAT line, no price per meal.
 - GROUP PRICE (owner, 26 Dec 2026, 9:13 AM): 5 or more people at the SAME address: **AED 340 for 2 times, AED 440 for 3 times a day, per person a month**. 1 time has no group price: AED 199. Each person fills their own form and picks the group size. 100 people or more: special price, the owner calls them. 340 and 440 are CURRENT again as group prices: never hide, archive or "fix" them, and never write "same price for everyone" or "no group discount" again.
@@ -4754,3 +4761,15 @@ The run could not save its work. Put in by hand the same day with the owner's ye
 - Reply to 4 Google reviews and keep asking new clients for reviews.
 - Edit the Instagram reel caption (AED 170 + VAT), Instagram / Facebook bios (300+ dishes, all over Dubai, new menu every week), the old WhatsApp catalog (old number, AED 199) and the Paperform page (AED 199 + VAT), or take them down.
 - Yes / no: change the H1 "all across Dubai" on about, Tamil and North Indian pages to "near you in Dubai" (same as the Kerala page).
+
+## 2026-12-28 — Evening
+- No "Morning fixes" or "Plan for tonight" today; followed the rules and the 28 Dec owner block (prices AED 199 / 359 / 459).
+- **Changed (pushed, 1bbff7a):** new money post, blog.html card + Blog JSON-LD, save-money-in-dubai.html list, sitemap (new URL; blog and save-money lastmod 2026-12-28), llms.txt and llms-full.txt blog lists.
+- **Affordability post:** https://taybmeals.com/blog-emergency-fund-small-salary-dubai.html (2026-12-28), "An emergency fund in Dubai on a small salary: a simple plan". Basic month, saving on salary day, the AED 5 ILOE job-loss insurance (60% of basic salary, cap AED 10,000, 3 months, 12 months of premiums first, claim within 30 days, AED 400 / 200 fines), where to keep the money, honest food section (cooking with room-mates is cheapest), sharing. Links: calculator, save-money hub, bachelor page, hidden-expenses, food-cost, room-mates posts. 3 FAQs (visible + JSON-LD). Sources opened today: UAE Government portal ILOE page, Dubai.ae ILOE page, The National (20 Jun 2025), Gulf News (15 Nov 2025).
+- **Blog post:** none (last 2026-12-23; next on or after Wed 30 Dec, team/company week).
+- **Proposed (PR #15):** https://github.com/mmizwan-debug/TaybClaud/pull/15 — 16 delivery-area pages still show the old zone times (7:00 AM / 7:30 PM; DIP and Al Khail Gate 6:00 AM / 7:00 PM; Al Warqa 8:00 AM / 9:30 PM; Internet City 7:30 AM / 8:30 PM). PR sets breakfast and lunch before 7:30 AM, dinner before 8:00 PM (text, tables, FAQ JSON-LD). Deira and Bur Dubai left out (test to 2 Jan).
+- **Left, changed in the last day (note only):** llms.txt line 12 and llms-full.txt line 17 still list "AED 199 for 1 time a day" among the OLD prices, while the same files now quote 199 as current. Should probably say "AED 249 for 1 time a day". Not touched (changed today, 07:45 UTC).
+- **Seen, not touched:** the owner's form change today (c987a73) closes registration for fewer than 50 people ("Registrations will open soon") and shows the old number 050 948 7880 for company orders, with "Our team will call you". Pages and llms files still say registration is open. Owner to confirm what the site should say.
+- **Live check (Chrome):** new post loads with H1, buttons and the AED 459 line.
+- **Indexing:** requested 1 ✅ (new post; "URL is not on Google" before).
+- **Next idea:** after PR #15, the delivery-timings page and Tamil / North Indian FAQ answers with old zone times.
