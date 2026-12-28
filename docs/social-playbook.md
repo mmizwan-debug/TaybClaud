@@ -686,6 +686,7 @@ Business Suite can't schedule a reel once music is added in its composer, so mus
 - Use **Trial Reels** (shown to non-followers first) to test 2 hooks on the same video before posting widely.
 
 ## Hook bank (write fresh each week; these are patterns)
+- SPOKEN 2-flatmate food fight in regional slang, punchline line first (Kannur fish fry, 27 Dec: 1,436 IG = 4.5x). Owner checks slang first.
 Price shock (use sparingly, max ~2 posts/week - owner 18 Dec): "Only about AED 5 per meal." / "3 meals a day. About AED 5 a meal. Delivery included." / "Homestyle food in Dubai for about AED 5 a meal."
 Relatable bachelor life: "POV: it's day 4 of your roommate's dal." / "Bachelor fridge at 9 PM:" / "Salary day vs the 25th."
 Identity (Malayali / Tamil / North Indian): "If you're a Malayali in Dubai, you know this smell." / "Tamil in Dubai? This one's for you." / "Ghar ka khana, Dubai address."
@@ -872,20 +873,23 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
-Decisions from audit 26 Dec 2026 (apply to Sun 27 Dec posts and after, until replaced). STRICT RULES first: "Register now ✅", the new end-card prices
-249 / 359 / 459 (a month, Monday to Saturday), only the AREAS list, Comment MENU stays.
-0. NO MORE EMPTY DAYS. Fri 25 had 0 posts and 48-hour YouTube views fell to 701; Buffer's 2.1M-post study finds weeks with no posts grow below baseline and reach per post
-   rises with frequency (https://buffer.com/resources/how-often-to-post-on-instagram/, Aug 2025). In every batch, add 1 SPARE reel with no price and no date
-   (flat joke + full-screen food + Register now), so the owner can approve it fast if a planned reel is held. Never post without his OK.
-1. KEEP "DUBAI, YOU ASKED" REPLY REELS AT 12:30 - and make one with the NEW price. Thu 24 "450 + VAT?" is still our best non-viral reel (1,569 IG+FB, 438 YouTube,
-   5 shares, 2 saves). Its price (450) is now an OLD price. Next price reply reel: comment bubble "How much now?" over full-screen food -> the 3 new price boxes
-   (3 times a day stands out) -> "Register now, it's free ✅". Also non-price questions from real comments: "Fresh or frozen?", "Matta rice?", "Sunday food?". 10-13 s.
-2. NEW YEAR WEEK, OUT-OF-INDUSTRY FORMATS (5:30 slot, flat at home, Dubai named in 2 s):
-   a) "Accomplishment cake" -> flags in a biryani box: one flag per flat win of 2026 (New Engen, 4 Dec 2026: https://newengen.com/insights/new-years-tiktok-instagram-trends/).
-   b) "NYE transition" (one cut, pyjamas -> party look) -> flipped: dressed for the party at 11 PM, one cut, back on the sofa in pyjamas with the dinner box, flatmates
-      around (same page). Own music, AI label.
-   c) Micro-drama (top India trend of 2026: https://www.buzzincontent.com/insight/punch-to-spotify-wrapped-up-10-instagram-trends-that-kept-india-scrolling-in-2026-12898134,
-      11 Dec 2026) -> "Bed space, Deira" episodes that each STAND ALONE (no "Part 2" on screen - Part 2 flopped twice), each ends on a small cliffhanger line.
+Decisions from audit 28 Dec 2026 (apply to Tue 29 Dec posts and after, until replaced). STRICT RULES first: "Register now ✅", prices 249 / 359 / 459
+(a month, Monday to Saturday), only the AREAS list, Comment MENU stays.
+1. MORE SPOKEN SKITS (our new winner). Sun 27 8 PM Kannur fish fry (first reel with real spoken dialogue, 2 flatmates, Kannur slang, "even a cat won't eat it") = 1,436 IG views
+   = 4.5x baseline, 7 s avg watch; every silent chat-bubble/text reel of Sat-Sun got 192-317. Data agrees: speech lifts 10-second retention almost 25% vs music-only
+   (Emplifi via Social Media Today, 22 Mar 2026: https://www.socialmediatoday.com/news/human-speech-and-presence-help-drive-reels-engagement/). Do: 8 PM = a NEW standalone
+   2-flatmate spoken skit (same Kannur pair, new small fight about food: "who ate my fish?", "your sambar or mine?"), 15-20 s, punchline in the first 2 s on screen as text too.
+   Slang lines go to the owner FIRST (his rule) - write the script into the batch for his check; until he OKs the voice, use the spare. Think "Kannur Kafe" style: short
+   standalone episodes, two a week (Malayalam sitcom that went viral on Reels with Kannur dialect: https://www.inkl.com/news/meet-the-team-behind-kannur-kafe-the-malayalam-sitcom-that-has-gone-viral).
+2. NO MORE SILENT BUBBLE REELS at 12:30 and 5:30. Give each one human voice line in the first 2 s (flatmate says the hook out loud: "Fridge-il onnum illa!", "Bhai, khana aaya?")
+   + a person or the food in frame 1. Keep 12-15 s. "Dubai, you asked" stays, but the question is SPOKEN, not only a bubble.
+3. YOUTUBE IS STUCK: 48-hour views fell to 304 (701 on 26 Dec, 1,376 on 24 Dec). 10 Shorts uploaded 23-25 Dec are still PRIVATE (incl. Sat 26 Al Barsha / Deira / Poratha
+   and Sun 27 menu + Kannur fish fry); only Karama (194 views, 64% viewed) went public on Sat-Sun. Studio: at the top of the approval batch, list these Private Shorts and ask
+   the owner which to schedule (Kannur fish fry first - it is our best new reel). Never publish without his OK. Also ask him whether the Kannur reel may go on Facebook too
+   (it was IG + YouTube only).
+OUT OF INDUSTRY (test once, 5:30): Kerala inside-joke comment trends move fast ("Absolute Ezhuthachan", Gulf News, 11 Dec 2026:
+   https://gulfnews.com/world/offbeat/washington-vs-ezhuthachan-the-story-behind-instagrams-absolute-viral-trend-1.500780196) - make a flat skit where one flatmate answers
+   every question with one word (only "Absolute"), last answer = "Absolute... dinner here" -> food. Own music, AI label, no real creator names or faces.
 STILL VALID from 25 Dec: "already in another mess?" series stays PAUSED; 5:30 = flat jokes at home, not office; NYE Metro 44 h idea (Khaleej Times, 22 Dec 2026:
    https://www.khaleejtimes.com/uae/dubai-new-years-eve-2027-metro-45-hours-burj-khalifa-station-close-from-5pm) for Tue 29/Wed 30 5:30; balcony fireworks idea for 31 Dec 5:30
    (https://www.khaleejtimes.com/dubai-new-years-eve-2027-42-fireworks-shows-across-33-locations-road-closures-from-4pm). No RTA logo, no real building names.
@@ -896,6 +900,31 @@ OWNER, NOT STUDIO: pin the viral reel; answer its real comments. The audit task'
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
+
+### 28 Dec 2026 (posts 26-27 Dec; numbers read 9:25-9:55 AM Dubai)
+Meta per-post table has posts up to Sun 27 8 PM; account graphs end on 26 Dec. Sun posts are 13-21 h old. IG avg watch / length = watched %.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | Likes / comments / shares / saves (IG) | Follows (IG) | YouTube | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Sun 27 Kannur flatmates and one fish fry (IG only; FB had "How much now?") | 8 PM | reel 20 s, spoken Kannur slang | 1,436 (IG) | 1,284 / - | 7s (35%) | 9 / 0 / 0 / 1 | 0 | Private, 0 | WIN (4.5x) - real voices + regional slang + simple food fight; IG pushed it to non-followers |
+| Sun 27 "Dubai, you asked: how much now?" 249/359/459 (FB only) | 8 PM | reel 13 s | 55 (FB) | - / 52 | - / 2s | 0 / 0 / 0 / 0 | 0 | not uploaded | FLOP - FB only, silent bubble |
+| Sun 27 Karama, 5:29 PM "I don't even watch cricket" | 5:30 | reel 17 s, chat bubbles | 190+117=307 | 163 / 108 | 4s / 2s (24%) | 1 / 0 / 0 / 0 | 0 | 194, 64% avg viewed, 1 like | OK on YouTube, FLOP on IG (0.7x of old baseline) - silent, cricket not big enough |
+| Sun 27 Some days biryani, some days poratha | 12:30 | reel 14 s | 185+132=317 | 161 / 126 | 3s / 2s | 1 / 0 / 0 / 1 | 0 | Private, 0 | FLOP (0.7x) - plain food montage, ends "Registration opens soon" |
+| Sat 26 Dinner is here! Poratha and chicken curry | 8 PM | reel 13 s | 175+17=192 | 161 / 17 | 2s / 3s (15%) | 1 / 0 / 0 / 0 | 1 | Private, 0 | FLOP (0.4x) - generic food clip, no joke |
+| Sat 26 Deira flat: DSF 12-hour sale or dinner? | 5:30 | reel 15 s | 197+25=222 | 172 / 25 | 3s / 2s (20%) | 1 / 0 / 0 / 1 | 0 | Private, 0 | FLOP (0.5x) - silent text joke |
+| Sat 26 Al Barsha flat: best lunch day? (IG = photo) | 12:30 | photo IG / reel FB | 96+130=226 | 49 / 116 | - / 3s | 0 / 0 / 0 / 0 | 0 | Private, 0 | FLOP - IG photo got 49 reach |
+Account: IG 30 days to 26 Dec: views 213.1K (+219.6%), reach 132.9K (+90.7%), interactions 10.8K, link clicks 140; IG daily views 24 Dec 5,930 / 25 Dec 1,873 / 26 Dec 1,689
+  (viral wave over, back near 1.7K a day); IG follows 25-26 Dec: 7, 4. FB 30 days: views 3.1K (Meta arrow shows -96.6% vs previous period), viewers 1.9K, follows 7;
+  FB daily 25 Dec 21 / 26 Dec 179. YouTube 28 days: 6.7K views, 9.0 h, +6 subscribers, total 13; 48-hour views 304 (was 701). Monthly audience 1.6K, 99% new viewers.
+Stories: IG 12:30 / 5:30 / 8 PM = 80 / 51 / 43 (Sun), 80 / 69 / - (Sat). FB stories 0 (insights off).
+Old prices: hid nothing. Public YouTube "Al Qusais, Dubai: abhi kisi aur mess mein ho?" (117 views) caption still has "AED 350 for 30 days / 200 for 15 days" (old) - not on the
+  audit's hide list and only in the caption; flagged to the owner again. 359/459 are current, so not hidden.
+Baseline (median of 15 reels 22-27 Dec, IG+FB): 317 (was 427 - weekend posts were weak). Viral line 2x = 634+.
+- Working: SPOKEN regional-slang skit (Kannur fish fry 1,436 with no help from YouTube or FB); Facebook gave Sun reels 108-126 viewers (better than 10-80 before).
+- Not working: silent chat-bubble/text reels (192-317), plain food clips (192-317), IG photo (49 reach), YouTube (10 Shorts still Private, 48-h views 304).
+- Research found: speech beats music-only, +~25% 10-second retention; person in first 3 s +~10% (Emplifi, 10,110 FB Reels, Social Media Today 22 Mar 2026:
+  https://www.socialmediatoday.com/news/human-speech-and-presence-help-drive-reels-engagement/); Kannur-dialect sitcom "Kannur Kafe" grew on Reels/Shorts with short
+  standalone episodes twice a week (https://www.inkl.com/news/meet-the-team-behind-kannur-kafe-the-malayalam-sitcom-that-has-gone-viral); Kerala inside-joke trend
+  "Absolute Ezhuthachan" (Gulf News, 11 Dec 2026: https://gulfnews.com/world/offbeat/washington-vs-ezhuthachan-the-story-behind-instagrams-absolute-viral-trend-1.500780196).
 
 ### 26 Dec 2026 (posts 23-24 Dec again; numbers read 9:25-9:45 AM Dubai)
 RE-CHECK 10:45 AM (owner asked for the audit again): Meta Insights still end on 24 Dec - same numbers as below (Thu 8 PM IG 208 / FB 27, 5:30 IG 177 / FB 10; IG stories 52 / 57). No change to the
