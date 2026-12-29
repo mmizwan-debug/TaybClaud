@@ -4870,3 +4870,5 @@ Rules followed: the newest owner block in docs/seo-strategy.md (28 Dec, 6:43 PM:
 - /join meta description says "delivered across Dubai" (only you can change /join).
 - Paused Google ad still has old "Starter Plan: Pay on Day 2" text: edit or remove it before you turn the ad on again.
 - Optional: post in the "BACHELOR MEALS - MONTHLY MESS - DUBAI" Facebook group.
+
+- **Owner yes, 29 Dec (in chat):** llms.txt and llms-full.txt "old prices" line: "AED 199 for 1 time a day" → "AED 249 for 1 time a day" (199 is current). "Last updated" → 2026-12-29. Plan for tonight item 2 is done.
