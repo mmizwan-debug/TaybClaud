@@ -172,3 +172,4 @@ vercel-live-feedback{display:none!important}   /* the black tool button on previ
 .card{background:var(--wash);border-radius:16px;padding:14px 16px;margin-top:12px}
 .card p{color:var(--mute);font-size:15px}
 .card .btn{min-height:46px;margin-top:12px;font-size:16px}
+.team .top svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}

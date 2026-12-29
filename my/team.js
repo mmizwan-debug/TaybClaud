@@ -77,9 +77,9 @@
   }
   function loadChat(uid) { if (DEMO) return; api('c_team_chat', { uid: uid }).then(function (r) { if (!bad(r) && S.chat && S.chat.chat.uid === uid && !S.busy) put(r); }).catch(function () {}).then(soon); }
   function openChat(uid) {
-    if (DEMO) { S.chat = SAMPLE.chat(uid); S.found = null; S.draft = ''; return render(); }
+    if (DEMO) { S.chat = SAMPLE.chat(uid); S.found = null; S.draft = ''; S.q = S.chat.chat.ask ? S.chat.chat.ask.phone : ''; if (S.q) return find(S.q); return render(); }
     S.draft = ''; S.photo = ''; S.found = null; S.err = '';
-    api('c_team_chat', { uid: uid }).then(function (r) { if (bad(r)) return; S.chat = null; put(r); soon(); }).catch(function () { S.err = 'No internet. Try again.'; render(); });
+    api('c_team_chat', { uid: uid }).then(function (r) { if (bad(r)) return; S.chat = null; put(r); soon(); S.q = ''; if (!r.orders.length && r.chat.ask && r.chat.ask.phone) find(r.chat.ask.phone); }).catch(function () { S.err = 'No internet. Try again.'; render(); });
   }
   function say() {
     var t = S.draft.trim(); if (S.busy || (!t && !S.photo)) return;
@@ -95,7 +95,7 @@
   function find(q) {
     S.q = q; S.err = '';
     if (q.length < 3) { S.err = 'Type a name or at least 4 digits.'; return render(); }
-    if (DEMO) { S.found = SAMPLE.orders; return render(); }
+    if (DEMO) { S.found = SAMPLE.orders.filter(function (o) { return o.name.toLowerCase().indexOf(q.toLowerCase()) >= 0 || q.slice(-4) === o.last4; }); return render(); }
     S.busy = true; render();
     api('c_team_find', { q: q }).then(function (r) { S.busy = false; if (bad(r)) return; S.found = r.orders; render(); }).catch(function () { S.busy = false; S.err = 'No internet. Try again.'; render(); });
   }

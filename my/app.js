@@ -396,6 +396,7 @@
   if (k) set('k', k);
   var hashTab = function (u) { var m = String(u).match(/#(updates|support)$/); if (m) S.tab = m[1]; };
   hashTab(location.hash);
+  if (q.get('tab') === 'you') S.tab = 'you';   // from the delete-account page
   if (k || location.hash) history.replaceState(null, '', '/my/');   // the personal link doesn't stay in the address bar
   if (APP) {
     APP.onTap(function (u, side) { if (side === 'team') { location.href = '/my/team.html' + (u.match(/#.*$/) || [''])[0]; return; } hashTab(u); if (get('s')) refresh(); });
