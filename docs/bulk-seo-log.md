@@ -77,3 +77,4 @@ What buyers are told to check: Dubai Municipality food permit, Foodwatch, packed
 - Google's AI answer for "labour accommodation catering" sorts suppliers into mess halls and housing with meals, so our page now says plainly which one we are.
 - Links from pages that fit (plan 6) were already there: Al Quoz, Al Qusais, DIP, Dubai South, Jebel Ali, Muhaisnah, both articles.
 - Next: ask Google to read both pages again (needs the owner's Chrome), then article (a), labour camp food rules: "What are the rules for labour camps" is a question Google shows on these searches.
+- 29 Dec, 1:32 PM, owner's suggestion: a "Request a quote" button in each part of both pages as people scroll (4 more on the camp page, 6 more on the bulk page). Each has its own `cta=` name, so the clicks can be compared. Words, titles and headings not changed.
