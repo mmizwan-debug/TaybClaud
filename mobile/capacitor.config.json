@@ -1,0 +1,14 @@
+{
+  "appId": "com.taybmeals.app",
+  "appName": "Tayb Meals",
+  "webDir": "www",
+  "server": { "allowNavigation": ["tayb-app.web.app"] },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 900, "backgroundColor": "#ffffff", "showSpinner": false },
+    "FirebaseAuthentication": { "skipNativeAuth": false, "providers": ["google.com", "apple.com"] },
+    "FirebaseMessaging": { "presentationOptions": ["badge", "sound", "alert"] }
+  },
+  "ios": { "backgroundColor": "#ffffff" },
+  "android": { "backgroundColor": "#ffffff" },
+  "experimental": { "ios": { "spm": { "swiftToolsVersion": "6.1", "packageTraits": { "@capacitor-firebase/authentication": ["Google"] } } } }
+}
