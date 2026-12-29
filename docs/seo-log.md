@@ -4889,3 +4889,4 @@ Data: Search Console 2 to 27 Dec, Google Analytics 1 to 28 Dec, Google.ae result
 - **Party page:** heading → "Indian party catering in Dubai, delivered in any quantity", description, new section "Kerala, Tamil and North Indian catering", 5 new questions (small party at home, food for 50 people, cheapest food, cuisines, finger food).
 - Footer link words on 91 pages: "Party Food Dubai" → "Party Catering Dubai". No title, heading or text on any ranking page changed.
 - Still delivery only, price on request, no minimum. Check both pages on 5 Jan and 12 Jan: indexed, views, place. No title change on them before 12 Jan.
+- **Owner yes, 29 Dec, 3:42 PM (in chat):** home page, one new line under "Choose your food" with links to both pages ("Ordering for one day? See our iftar boxes in Dubai and Indian party catering in Dubai."). Title, description, headings, FAQ, buttons and tracking not changed.
