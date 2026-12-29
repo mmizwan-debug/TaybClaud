@@ -4952,3 +4952,15 @@ delivery-timings, mess-in-karama, mess-in-al-qusais, kerala-mess-dubai.
 1. Staff page: Tayb is not named by ChatGPT as a supplier for 50+ staff; add one clear line "monthly tiffin for 50 or more company staff, anywhere in Dubai, price on request" near the top text (no title change), and the same short answer in llms.txt.
 2. Bur Dubai page after 2 Jan: a "tiffin service in Bur Dubai" FAQ (Google suggests it; competitors rank, our area page doesn't).
 3. "mess in dubai" fell to 10.5 (4.1) and "monthly food mess near me" to 11.9 (5.0): check which page Google shows for them.
+
+## 2026-12-29 - Threads light activity
+- Likes: 7 (marcmedia.ae weather, temporaryname567 laptop spots, i_am_the_only_aks workstation, bindhu_rathees spending joke, foodomania98 winter question, venusian_life weather, thecoffeebar___ drink question)
+- Comments (2):
+  - "Wearing a hoodie at 22 degrees is a very real thing here 😂 the brain catches up slowly" - https://www.threads.com/@foodomania98/post/DhiWV51Ezc-
+  - "Karak chai, no contest. Gets me every cool evening 🙂" - https://www.threads.com/@thecoffeebar___/post/DhiWlcRCq1N
+- Activity replies (2, simple friendly):
+  - to izzzi.life_mint "Yes!": "Haha, we all need that little pause in traffic 🙂" - https://www.threads.com/@izzzi.life_mint/post/Dhia1YrAGMv
+  - to denishive "That AC feels earned": "Exactly, best two minutes of the day 😄" - https://www.threads.com/@denishive/post/Dhga9fHmRhK
+- Follows: 0
+- Followers: 2
+- Warnings/blocks: none
