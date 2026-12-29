@@ -4890,3 +4890,18 @@ Data: Search Console 2 to 27 Dec, Google Analytics 1 to 28 Dec, Google.ae result
 - Footer link words on 91 pages: "Party Food Dubai" → "Party Catering Dubai". No title, heading or text on any ranking page changed.
 - Still delivery only, price on request, no minimum. Check both pages on 5 Jan and 12 Jan: indexed, views, place. No title change on them before 12 Jan.
 - **Owner yes, 29 Dec, 3:42 PM (in chat):** home page, one new line under "Choose your food" with links to both pages ("Ordering for one day? See our iftar boxes in Dubai and Indian party catering in Dubai."). Title, description, headings, FAQ, buttons and tracking not changed.
+
+## 2026-12-29 — Evening
+Rules followed: the newest owner block in docs/seo-strategy.md (28–29 Dec: 1 time AED 199; only 50+ and iftar / party orders open). Chrome reachable.
+- **Changed (pushed, 71e5a5f):** monthly-mess-for-bachelors-dubai.html (plan item 4; the lines were over a day old):
+  - "staff accommodation across Dubai" → "in many areas of Dubai" (intro + FAQ Q1, visible and JSON-LD).
+  - "Areas we serve first" list: removed Dubai South, DIC, Discovery Gardens (not on the delivery list); added Deira, Al Qusais, International City.
+  - "We also deliver to …" line: Silicon Oasis, JVC, Dubai Marina → Muhaisnah, Warsan, Al Warqa, Al Rigga, Al Barsha, Barsha Heights (Al Nahda kept).
+  - FAQ "bachelor mess near me" (visible + JSON-LD): area list now DIP, Jebel Ali, Karama, Bur Dubai, Deira, Al Qusais, International City.
+- **Blog post:** none (last 2026-12-23; due on or after Wed 30 Dec, team/company week).
+- **Affordability post:** none (last 2026-12-28; next on or after Sat 2 Jan).
+- **Proposed (PR #16):** https://github.com/mmizwan-debug/TaybClaud/pull/16 — Dubailand, Dubai South, Al Furjan, Business Bay: FAQ answers and time tables said "Yes, we deliver" with old times; now "not on our regular delivery route right now, register or leave your area, we message you on WhatsApp", regular-route times 7:30 AM / 8:00 PM, "50+ people anywhere in Dubai, price on request" on office answers, two "most of our orders" lines removed. Same for the other 29 pages if he says yes. PR #15 (times on 16 list pages) still waits.
+- **Live check (Chrome):** bachelor page loads, H1 there, new area list and wording live.
+- **Indexing:** requested 3 ✅ (quota back): staff-meals-bulk-mess-dubai, monthly-mess-for-bachelors-dubai, construction-site-camp-meals-dubai. Left for tomorrow: monthly-mess-price-dubai, mess-in-warsan, delivery-timings, tiffin-service-dubai.
+- **Not done:** plan item 5 (Bur Dubai / Al Barsha / Business Bay changes check) — for the morning.
+- **Next idea:** Wednesday blog post (team/company week, "new joiners and the lunch table"), linking the staff meals page; after PR #16, the other 29 non-list area pages.
