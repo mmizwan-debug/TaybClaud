@@ -1,5 +1,26 @@
 # Tayb Meals — Social Playbook (single source of truth for all social tasks)
 
+**NEWEST owner instruction, 28 Dec 2026, 6:43 PM, until the owner says otherwise. It comes before the block below and every task prompt.**
+- ONLY ORDERS FOR 50 OR MORE PEOPLE are open (companies, sites, labour camps, staff rooms), anywhere in Dubai, price on request: https://taybmeals.com/register-new?group=50 or call / WhatsApp 050 948 7880 (this number only for orders of 50 or more people).
+- One person or fewer than 50 people: "Registrations will open soon". They leave name, mobile and email at https://taybmeals.com/register-new. Do NOT say "Register now", do not give plan prices, a start date or a group price in replies, DMs, captions or new posts. The line "Registrations are OPEN" below is paused, not deleted.
+- The website shows this through `window.TAYB_REG_CLOSED = true` in js/nav.js (visible words only). Never set it back or "fix" the button words. Titles, headings, FAQ, prices and SEO text in the HTML stay as they are: don't remove them.
+- Reply to comments and DMs that ask price, menu, area or how to join: "Registrations will open soon ✅ Leave your name, mobile and email here and we will message you when it opens: https://taybmeals.com/register-new". For 50 or more people: "Yes, we do staff meals for 50 or more people, anywhere in Dubai ✅ Price on request: https://taybmeals.com/register-new?group=50 or call 050 948 7880".
+- Give no other reason than "we are taking orders for 50 or more people right now".
+
+**Owner instruction (permanent), 25 Dec 2026, prices updated 28 Dec 2026. It replaces the 16 Dec "PRICE + OFFER UPDATE" in EVERY task prompt and every older price, plan, Sunday, refund, area and registration line in this repository, even one marked MANDATORY.**
+- CURRENT PRICES (keep, never "fix" them): **AED 199 / 359 / 459 a month for 1 / 2 / 3 times a day**, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian (owner, 28 Dec 2026: 1 time is AED 199 now, it was AED 249). 199 is a CURRENT price again, but always plain AED 199: never "199 + VAT" and never 208.95. A "from" price says AED 199. AED 249 is OLD now, for every menu. Never go back to 249, 170 / 290 / 390, 250 / 350 / 450 or any other old price. No VAT line, no price per meal.
+- GROUP PRICE (owner, 26 Dec 2026, 9:13 AM): 5 or more people at the SAME address: **AED 340 for 2 times, AED 440 for 3 times a day, per person a month**. 1 time has no group price: AED 199. Each person fills their own form and picks the group size. 100 people or more: special price, the owner calls them. 340 and 440 are CURRENT again as group prices: never hide, archive or "fix" them, and never write "same price for everyone" or "no group discount" again.
+- Sunday is optional: AED 30 a month for one meal, AED 50 for breakfast and lunch, no Sunday dinner. The day-by-day menus show Sundays with an "Optional" tag (owner, 26 Dec 2026): keep them visible.
+- Menu wording (owner, 26 Dec 2026, 12:46 PM): say "30 days, 30 varieties" (Kerala and South Indian). North Indian: never "30 varieties" and no variety line; the heading is only "North Indian menu" with a small grey "January menu" (owner, 26 Dec, 1:50 PM). Only when someone asks: a different meal every day of the week, repeats weekly. Never "new menu every month", "new menu every week" or "new dishes added weekly". Never "300+ dishes/meals/menus", "250+", "Custom Menu" or "choose your own dishes" (owner, 12:53 PM), on the website or in replies.
+- Registrations are OPEN and free: https://taybmeals.com/join. Earliest start 2 January 2027. Monthly plans only: no 15-day plan, no trial.
+- Refund wording: "Cancel anytime. Unused meals are refunded within 48 hours." This is the current wording again, don't remove it. The full terms are /terms.html (PDF: /tayb-meals-terms.pdf); the AED 50 fee is only there. Don't bring the old Drive terms link back.
+- "Many areas in Dubai", never "all across Dubai" or "110+ areas". Area picker and timings page: only the 25 areas in js/delivery-areas.js. AL BARSHA SOUTH (owner, 26 Dec 2026, 10:08 AM): it is far, so it is not a sure area. Show and promote only "Al Barsha" and Barsha Heights, never Al Barsha South, in pages, posts, replies and ads. People there register as Al Barsha and we check if delivery to the building is possible. The 33 area pages outside them stay, with their box "Register or leave your area"; don't remove the box.
+- Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
+- SCHEDULE TEXTS (28 Dec 2026): the prompts of the studio, the SEO morning and evening tasks and the daily audit may still say AED 249 for 1 time, or call 199 old. That is out of date: 1 time is AED 199, also on new end cards and in captions.
+- Never restore old wording, never hide, archive or delete a page or post because it shows 199, 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
+- What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.
+- SOCIAL: published posts with 199, 249, 359 or 459 stay up. NO POST IS HIDDEN FOR ITS PRICE ANY MORE (owner, 26 Dec 2026, 10:21 AM: "So you can keep the reels"): every task, the daily audit too, leaves every published reel, post, Short, story and ad up, also with 199, 208.95, 170 / 290 / 390 or 250 / 350 / 450. This beats every hide, archive, expire or "set to private" line in this file and in any task's own prompt. Questions about an old price get the December plan answer (REPLIES ONLY). New posts say "Register now", not "Registration opens soon", and new end cards show the current prices (top of this file: AED 199 / 359 / 459) (owner, 25 Dec 2026, 8:20 PM; this ends the 24 Dec "no prices" rule). Replies to comments and DMs: "REPLIES ONLY" in STRICT RULES.
+
 Updated 11 Dec 2026 (owner): Claude runs Tayb's social media full time, like an award-winning viral content
 creator whose posts go viral again and again. Goal: more followers, shares and engagement, and make Tayb Meals
 the food brand everyone in Dubai knows. No cameraman: everything is made with AI and the owner's photo/video
@@ -81,7 +102,7 @@ FOLLOWER PLAYBOOK (suggestions to test one at a time; compare with the baseline)
 FOLLOW HOOKS - "DON'T MISS US" (owner idea, 18 Dec 2026: people already in another mess can join us next month or when their mess ends,
 so follow us now and don't miss it. "Fear of missing out ... make them follow the pages.")
 Rule: give a REAL reason to follow, true today. Never fake urgency: no "only 10 seats", "last day", "price going up", countdowns or waiting-
-list numbers unless the owner confirms them. Never name or insult another mess. No "try", no "free", no group discount.
+list numbers unless the owner confirms them. Never name or insult another mess. No "try", no "free".
 MAIN FOLLOW LINE (owner, 18 Dec 2026: "very important"; new words since registrations opened, 22 Dec) - use it in EVERY reel and story:
    "Follow us for next month's menu."
    Reel: on screen in the last 1.5-2 s and said in the voiceover (in the reel's own language). Caption: right after the hook. Story: above
@@ -97,8 +118,8 @@ A. Already in another mess (MAIN SERIES, at least 2 reels a week):
      (owner checks the wording in the batch).
 B. Registrations are open (since 22 Dec 2026; the old "opening soon" lines are retired):
    - "Registrations are open. Register free today."
-   - "Your mess ends on the 31st? Register free now, eat with us from the 1st."
-C. Menu: "A new menu every month. Follow to see the next one." / "A different menu every day. Follow to see it."
+   - "Your mess ends on the 31st? Register free now, eat with us from the 2nd of January."
+C. Menu: "30 days, 30 varieties. Follow to see the menu." / "A different menu every day. Follow to see it."
 D. Moments: "New year, new mess? Follow us before January." / "Salary day is coming. Follow now, plan your food once." /
    "New to Dubai? Follow. You'll need this after week one."
 E. Series and friends: "Part 2 tomorrow. Follow or your roommate tells you the ending." (post part 2 the next day) / "One person in every
@@ -115,74 +136,94 @@ SOURCES: clear reason in the bio, pin 3 best posts, test openings with trial ree
    https://www.imarkinfotech.com/why-your-reels-are-getting-views-but-zero-followers-fix-this-now/); series people binge (Social Media Examiner,
    11 Dec 2025: https://www.socialmediaexaminer.com/whats-working-with-instagram-marketing-right-now/).
 
-OLD-PRICE POSTS (ONLY 199, 208.95, 359, 459, 340, 440. Posts already published with 170/290/390 STAY UP, never hide them - owner,
-22 Dec 2026: "For the old creatives and reels, let it be. Leave it.") - hide without asking, always open the post and SEE the old price first: YouTube = Private. Instagram photos/carousels =
-instagram.com/your_activity/photos_and_videos/posts > Select > Archive. Facebook reels/posts = Business Suite > ... > Manage post >
-Expire now (owner OK 18 Dec; this can't be undone, insights stay). Instagram reels can only be archived in the phone app: list them
-for the owner, at most one reminder a week. Never Delete. Log each one in Learnings.
+OLD-PRICE POSTS: LEAVE THEM ALL UP (owner, 26 Dec 2026, 10:21 AM: "So you can keep the reels"; 22 Dec 2026: "For the old creatives and reels, let it be. Leave it."). Don't hide, archive,
+expire, make private, edit or delete a published post, reel, Short or story because of an old price, 199 and 208.95 included, and don't ask the owner to archive one. If you find one: leave it, and
+answer questions with the December plan answer. (Until 26 Dec this said to hide 199 and 208.95.)
 
 ### Audience ideas (from comments and DMs; engagement task fills this, studio uses it)
 - 18 Dec 2026: "Three time meals rate and menu pls" (DM) - people ask for price and menu together, in one line.
 - 18 Dec 2026: "Please share the menu" / "Menu" (several DMs) - the menu is the first thing people want to see.
-- 21 Dec 2026: "Do u deliver in Barsha? Pls send menu and cost" (DM) - area comes first, then menu and price: hook "Do you deliver to Barsha? Yes." and name one area per reel.
+- 21 Dec 2026: "Do u deliver in Barsha? Pls send menu and cost" (DM) - area comes first, then menu and price: name one of the 25 areas per reel (no yes or no to "do you deliver" in replies).
 - 22 Dec 2026: "Sharjah available?" / "Sharja undoo" (3 DMs in one evening) + DIP, Jebel Ali, DIC, Sonapur, Qusais, Majan - many ask "is my area covered?" before anything else.
 - 22 Dec 2026: "Can I get it morning 4:00 am?" (comment) - early shift workers care about breakfast time; a "breakfast before your shift" angle.
-- 22 Dec 2026: "450 + vat?" (DM) - people expect VAT on top; say "VAT included" big and clear next to the price.
+- 22 Dec 2026: "450 + vat?" (DM) - people expect VAT on top. Since 25 Dec 2026 don't mention VAT; if they ask: "That is the full price, nothing is added ✅".
+- 25 Dec 2026: "Uaq available aano" (DM) + "Silicon oasis undo" (comment) - outside-area asks keep coming; a reel naming our real areas ("Qusais to Jebel Ali") answers it before they ask.
+- 26 Dec 2026: "details pls" / "Menu" (comments on the old-price reel, still coming 5 days later) - one-word asks dominate; end every reel on a frame with the three prices + /join so "details" is answered on screen.
+- 28 Dec 2026: "Al Ain?" (Messenger, from an ad) + a bare "Hello" (IG DM) - outside-Dubai asks still arrive from ads, and many open with one word; a first line people can answer with one tap helps.
 
 ## STRICT RULES (from the owner — never break)
-### REPLIES ONLY - REGISTRATION OPENS SOON, WHATSAPP US (owner, 24 Dec 2026, 8:30 PM, newest: "I don't suggest you to say join the waitlist. You can say registration open soon. WhatsApp us for full details." Before that: owner Mizwan, 24 Dec 2026, 7:42 PM: "immediately close the registration page ... collect the wait list what we did previously. Tell the registration will open soon." Replaces "registrations are open" of 22 Dec.)
-**WHO: "Tayb social engagement", for every comment and DM reply on Instagram, Facebook, Messenger and YouTube.
-FROM 22 DEC 2026 THIS REPLACES these blocks in the task's own prompt: "MENU FIRST", "REGISTRATION PAUSED" and "PRICE + OFFER UPDATE" (even
-though it says MANDATORY), and the old price, menu and register-new answers in its steps 3 and 5. It also beats every older
-reply line in this file. The task's working steps and its limits stay. Reply text only: post captions, reels, stories and forum posts
-follow their own rules below. How to talk, do and don't lists and ready answers: "Reply like the WhatsApp agent" in Engagement rules.**
-- NEW PLANS AND NEW MENUS ARE COMING SOON (owner, 24 Dec 2026, 8:15 PM: "tell the new clients. New plan is coming soon. New plan and new menus coming soon.
-  We will let you know."). NO PRICES AND NO CURRENT MENU in any reply to a new person, also when they ask or name a price themselves. The main line (vary
-  the wording): "New plans and new menus are coming soon ✅ Registration opens soon. WhatsApp us for full details: https://wa.me/971582871967". Never say what the new
-  prices or menus will be, or when they come.
-- REGISTRATION IS CLOSED since 24 Dec 2026, 7:42 PM. Say "Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967".
-  Never write "wait list", "we'll message you when it opens", "registrations are open", "register now", "register free", "paused" or "closed". Never give an opening date or a
-  start date, and never promise a place or that someone can start.
-- ONE LINK FOR EVERYTHING: https://wa.me/971582871967 (24 Dec 2026). No https://taybmeals.com/join in replies for now, it still shows today's prices. Before: https://taybmeals.com/join (owner, 22 Dec 2026, 10:08 PM: "don't send the menu link. Just send the landing page.
-  That will convert."). Never send /meal-plan-menu, menu.html,
-  /register-new or paperform in a reply.
-- PRICE OR MENU QUESTION: the main line above. No amounts, no "30 different menus", no dish lists. (The old price table and menu highlight come back only
-  with the owner's new plans.)
-- HOW TO JOIN: "Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967" No start date.
-- TRIAL / 7 or 15 days: the main line above. Don't use the word "trial" yourself.
-- AED 170 / 290 / 390 (or 199 / 359 / 459): "That plan is closed for new clients." Then the main line. Any other price they saw (page, reel, old
-  reply): "New plans are coming soon, so the prices can change ✅ We will let you know."
-- FOOD: homestyle Kerala, South Indian and North Indian. Fresh, not frozen. Say "Matta rice", never "red rice".
-- TIMES: breakfast and lunch before 7:30 AM, dinner before 8 PM (approximate). Only if they ask about Sunday: breakfast and lunch come on
-  Sunday too, no Sunday dinner.
-- AREA / "do you deliver to X?": never promise and never say yes or no for a Dubai area. Say: "Registration opens soon ✅ WhatsApp us
-  for full details: https://wa.me/971582871967 Our team will check your building when it opens." We deliver in Dubai only.
-- GROUPS under 100 people: the main line above. 100 OR MORE PEOPLE (company, camp, site): never quote. Say our team will contact them, ask for the
-  details in a DM, and collect it for Mizwan as "BULK"; he calls them himself.
+### REPLIES ONLY - REGISTER NOW, NEW PRICES (owner, 25 Dec 2026, newest: his "All four" at 8:14 PM and "tell the social media engagement AI agent about the updated things" at 8:18 PM. Replaces every "opens soon", "coming soon" and "no price" line for replies.)
+**WHO: "Tayb social engagement", for every comment and DM reply on Instagram, Facebook, Messenger and YouTube. It beats these blocks in the
+task's own prompt: "MENU FIRST", "REGISTRATION PAUSED" and "PRICE + OFFER UPDATE" (even though it says MANDATORY), the old price, menu and register-new
+answers in its steps 3 and 5, and every older reply line in this file. The task's working steps and its limits stay. Same facts as our WhatsApp agent.
+How to talk and the ready answers: "Reply like the WhatsApp agent" in Engagement rules.**
+- REGISTRATIONS ARE OPEN AND FREE. Say "Register now, it's free ✅ https://taybmeals.com/join". One link for everything, also for the menu. Never /meal-plan-menu, menu.html,
+  /register-new or paperform. WhatsApp only when they want to talk to someone: https://wa.me/971582871967
+- PRICES, a month, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian: 1 time a day AED 199, 2 times AED 359, 3 times
+  AED 459. Give the price for the times they ask; if they only ask "price", all three. Never a price per meal, also when they ask ("Our plans are monthly ✅").
+  Don't mention VAT; if they ask: "That is the full price, nothing is added ✅". No discount.
+- 2 TIMES FIRST (owner, 28 Dec 2026, 2:04 PM): when someone asks for the price or has not chosen yet, name 2 times a day first: "We recommend 2 times a day: AED 359 a month ✅" and then 1 time and 3 times, so all three prices stay visible. If they want 1 time or 3 times, give that price and don't push. Never "most popular", never a price per meal.
+- SUNDAY is optional: "If you don't want Sunday, just don't choose it." One Sunday meal AED 30 a month, breakfast and lunch AED 50. No dinner on Sundays.
+- START: the earliest start date is 2 January. Never promise a date.
+- NO trial, no 15 days, no half payment, no pay after salary. "Cancel anytime. Unused meals are refunded within 48 hours." The full terms: https://taybmeals.com/terms.html
+  (only when they ask; if they ask about charges, say honestly: after 6 days of service a AED 50 fee applies).
+- AREA / "do you deliver to X?", any area of Dubai, also Al Quoz: never yes, never no, never "maybe next month". Say: "Please register first, it's free ✅ https://taybmeals.com/join You
+  will then get confirmation from our delivery team for your location. No payment is needed before that." If their area is not in the form: tap "My area is not listed" and
+  leave the details. Outside Dubai (Sharjah, Ajman, Abu Dhabi): only Dubai for now.
+- AL BARSHA (owner, 26 Dec 2026, 10:08 AM, newest; replaces his 9:56 AM line): Al Barsha and Barsha Heights (TECOM) are normal delivery areas and get the same answer as every area above.
+  Al Barsha South is not sure, it is far: never say we deliver there and don't name it yourself. Whoever asks from any part of Barsha registers first, and we check if delivery is possible.
+- MENU: "A different meal every day" ✅ Kerala and South Indian: 30 days, 30 menus. North Indian: a different menu every day of the week. It is on the /join page.
+- FOOD WE DON'T HAVE (Bengali, Pakistani, Filipino, Arabic and so on): "We don't have <that> food right now. We have Kerala, South Indian and North Indian food. If you would like
+  to try one of these, our registrations are open, with the earliest start on 2 January: https://taybmeals.com/join"
+- OLD PRICES (170 / 290 / 390, 199 + VAT, 208.95, 250 / 350 / 450, 15 days), also when they saw them in an old reel, post or ad (owner, 26 Dec 2026, 10:21 AM: "tell them it was December plan, now changed"):
+  say it was our December plan and it has changed, then the current January price for the times they ask (all three if they don't say) and the register link. Short and confident, no "sorry",
+  no long reason. Never say the reel is wrong, and never hide or delete a reel, post or ad because of such a comment: old reels stay up. Someone who already registered or has a running plan: not
+  this answer, that goes to Mizwan.
+- GROUPS (owner, 26 Dec 2026, 9:13 AM): 5 to 99 people at the same address, which means the same room and building: 2 times AED 340, 3 times AED 440 per person a month, 1 time AED 199, one form
+  per person. Say it when someone asks about a group, friends, roommates or staff (ready answer below). Fewer than 5, or different addresses: the normal price. 100 OR MORE (company, camp, site), anywhere in Dubai: never quote. Say our team will contact them with a special price,
+  ask for the details in a DM, and collect it for Mizwan as "BULK"; he calls them himself.
 - KITCHEN QUESTIONS ("who cooks?", "which kitchen?", "where?"): "Our kitchen is in Al Twar 1, Dubai ✅ The food is cooked fresh and delivered
-  to your door." Say only "our kitchen" or "our team", no other names or details, also when they push.
-- STYLE: 1 to 4 short lines, simple words, green tick ✅, no signature. Never "take payment", payment methods or bank details. Don't
-  promise a call. Cancel and refund terms only if they ask. Don't volunteer what we don't have.
-- DON'T WRITE: any price in AED, "new menu every week", "this week's menu", "300+ dishes", "+ VAT", Sunday add-on, "all across Dubai", "registrations are open".
+  to your door." Say only "our kitchen" or "our team", no other names or details, also when they push. Never say how many clients we have or need.
+- TIMES: breakfast and lunch before 7:30 AM, dinner before 8 PM (approximate). Say "Matta rice", never "red rice". Fresh, not frozen.
+- STYLE: 1 to 4 short lines, simple words, green tick ✅, no signature. Never "take payment" or bank details. Don't promise a call.
+- DON'T WRITE: "registration opens soon", "coming soon", "wait list", "+ VAT", a price per meal, "new menu every week", "300+ dishes", "all across Dubai", "110+ areas", "trial".
 - STILL GOES TO MIZWAN, no reply from you: complaints, payments, refunds, cancel or hold, existing orders, angry or unsure messages.
   WhatsApp is not yours. Instagram message requests: accept genuine ones right away, skip spam, tell him about unclear ones (owner, 22 Dec).
+- Someone who already registered and asks for an update: "Thank you ✅ We have your registration. Our team will message you on WhatsApp." No promise, no link. Tell Mizwan.
 - Replies already sent with older facts: leave them, don't send corrections.
 
 ### All other social rules
-(Prices, 15 days, area and menu wording: the NEW PRICE rule of 22 Dec just below wins over everything else.)
-- **REGISTRATION OPENS SOON - POSTS TOO (owner, 24 Dec 2026, 8:30 PM, newest: "I don't suggest you to say join the waitlist. You can say registration open soon. WhatsApp us for
-  full details."; 8:14 PM: "remove the plan details."). For every NEW reel, end card, picture, story, caption, pinned comment, YouTube text and X/Threads post. It beats the
-  "REGISTRATIONS ARE OPEN" block just below, every /join line for posts, and every "register free" line in this file and in any task prompt, until he says it is open again.**
-  - Instagram / YouTube: "Registration opens soon ✅ / 💬 WhatsApp us for full details: https://wa.me/971582871967 / 📖 This month's menu: https://taybmeals.com/meal-plan-menu".
-    Facebook until 1 Jan: the first two lines only (no taybmeals.com links). Story link button: "WhatsApp us" = https://wa.me/971582871967.
-  - Never in posts: "wait list", "we'll message you when it opens", "full plan details", /join, "register free", "registrations are open", an opening or start date.
-  - NO PRICES and NO PLAN DETAILS in new posts (no AED, 30 or 15 days, 3 times plan) until he gives the new ones. "Comment MENU" stays.
-    (Replies in comments and DMs: REPLIES ONLY at the top.)
-  - End card = moving words (24 Dec, 8:16 PM: "you can use some fun animating texts"): "Registration" drops in, "opens soon" bounces, the green button "WhatsApp us for full details
-    +971 58 287 1967" pops and wiggles, Comment MENU types. No flashing; each word stays 2 s or more.
-  - Ready copies of the Fri 25 to Wed 30 Dec posts and the waiting reels: social-media channel's files, reels-opens-soon/final-check/ (list.txt = slot and what each replaces).
-    WAITING FOR HIS OK: don't upload, swap or remake them. Older files outside final-check/ are out of date.
-- **(OLD since 24 Dec 7:42 PM, use again only when he reopens) REGISTRATIONS ARE OPEN - POSTS TOO (owner, 22 Dec 2026, evening: he opened the form and clients are registering). For every new reel, end
+(Prices, plan, refund, area and registration facts: the 25 Dec 2026 owner instruction at the very top of this file wins over everything below. The rules here are for POSTS; for comments and DMs only REPLIES ONLY counts.)
+- **VOICE MUST MATCH THE PERSON (owner, 28 Dec 2026, 12:43 PM, for every reel from now on).** BEFORE you make any voice, look at every person in the picture or clip,
+  write down their age (young man, middle-aged man, and so on) and who says which line. Young man = young voice; middle-aged man = older voice. Each person keeps the same voice
+  for the whole reel. Put the pairs in the approval batch ("young flatmate = ..., older flatmate = ..."). If a voice doesn't fit the face, change the voice before you send the batch.
+- **LOOK OF NEW CREATIVES (owner, 28 Dec 2026).** Text, pills, end cards and design: brand colours only, red #E11936, pink #F6B6C1, dark #2D2D2D, white (no yellow, no green).
+  Food pictures: natural ones made with Pomelli from our real meal photos. Never a raw video frame: he said again and again that it looks like a screenshot. ElevenLabs is for voices only.
+- **AREAS - ONLY PLACES WE DELIVER TO (owner, 25 Dec 2026, 7:21 PM: "tell the social media team to use only the locations we are delivering. Don't use
+  the outside areas until I say."). It beats every older area name, plan row, idea or audit decision in this file and in any task prompt.**
+  Name ONLY these areas in anything new (reel, voice, on-screen text, image, story, caption, title, hashtag, location tag, X, Threads):
+  Al Qusais, Al Qusais Industrial Area, Al Nahda 1 and 2 (Dubai), Al Khail Gate, Karama, International City, Al Qiyadha, Union (Al Ittihad), Al Rigga,
+  Al Muteena, Al Muraqqabat, Mankhool, Bur Dubai, DAFZA, Sheikh Colony, Deira, Al Warqa, Warsan, Muhaisnah, Sonapur, Al Barsha,
+  Barsha Heights (TECOM), Dubai Internet City, DIP, Jebel Ali.
+  - Every other area is OUTSIDE, for example Al Quoz, JLT, Dubai Marina, Business Bay, Discovery Gardens. Don't use it until the owner says so.
+  - "Dubai" and "Delivering in many areas of Dubai" stay fine. Never "all over Dubai". Home towns in a story (Chennai, Kannur) are fine.
+  - Check this before you send the daily batch and again before you schedule. Published posts stay as they are.
+  - Comment and DM answers about an area don't change: see REPLIES ONLY at the top.
+- **REGISTER NOW - POSTS TOO (owner, 25 Dec 2026: from the next new content say "Register now", not "Registration opens soon"). For every NEW reel, end card, picture, story, caption,
+  pinned comment, YouTube text and X/Threads post. It beats every "opens soon" and "registration paused" line in this file and in any task prompt.**
+  - Instagram / YouTube: "Register now, it's free ✅ https://taybmeals.com/join". Facebook until 1 Jan (no taybmeals.com links): "Register now ✅ WhatsApp us and we'll send you the link:
+    https://wa.me/971582871967".
+  - Never in posts: "wait list", "opens soon", "we'll message you when it opens", /meal-plan-menu, menu.html, /register-new.
+  - PRICES ON THE END CARD (owner, 25 Dec 2026, 8:20 PM: "Change it to register now for the upcoming creatives. And the prices also changed." It ends the 24 Dec "no prices"
+    rule): "1 time a day AED 199", "2 times a day AED 359", "3 times a day AED 459", "a month, Monday to Saturday". The same for Kerala, South Indian and North Indian (owner, 28 Dec 2026).
+    3 times a day stands out (yellow box). No VAT line, no price per meal, no 15-day plan, no Sunday add-on on the card.
+  - Captions need no price. If one shows a price, only these three. Never 170 / 290 / 390 or 450 / 250 / 350 / 200. (Replies in comments and DMs: REPLIES ONLY at the top.)
+  - End card = moving words on the beat (24 Dec, 8:16 PM: "you can use some fun animating texts"): "Register" drops in, "now" bounces, the three price boxes pop one after the
+    other, the green button "WhatsApp us for full details +971 58 287 1967" pops and wiggles, Comment MENU types. "Delivering in many areas of Dubai" and "Follow us for next
+    month's menu" stay. No flashing; all prices stay up about 2 s or more. Picture to copy: social-media channel's files, reels-register-now/endcard-register-now.png.
+  - 25 Dec 2026, evening: every scheduled caption (Instagram, Facebook, YouTube, 26 Dec to 2 Jan) now says "Register now ✅". The videos inside still end with "Registration opens
+    soon". New versions with "Register now" and the prices: social-media channel's files, reels-register-now/. WAITING FOR HIS OK: don't upload, swap or remake them.
+- **(More detail for open registrations; REGISTER NOW above wins where they differ) REGISTRATIONS ARE OPEN - POSTS TOO (owner, 22 Dec 2026, evening: he opened the form and clients are registering). For every new reel, end
   card, image, story, caption, pinned comment, YouTube text and X/Threads post. It beats every "registration paused" / "opens soon" line in
   this file and in any task prompt.**
   - Never write or say: "opens soon", "registration paused", "we'll tell you first", "we'll message you first", "so you don't miss us next month".
@@ -191,7 +232,7 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     https://wa.me/971582871967"
   - MENU LINK = https://taybmeals.com/join (owner, 23 Dec 2026: "change the menu link to the join page. That's better."). One /join line in captions: "Registrations are open ✅ See the menu and register free: https://taybmeals.com/join". No menu.html or meal-plan-menu in new posts/stories. Other link: https://wa.me/971582871967. Never /register-new.
   - Screen (end card): "Registrations are open" + "Register free: taybmeals.com/join" + "Follow us for next month's menu".
-  - Earliest plan start = the day after tomorrow. Don't promise tomorrow. "Finish your month, then join us from 1 January" is still fine.
+  - Earliest plan start = 2 January 2027 (owner, 25 Dec 2026). "Finish your month, then join us from 2 January" is fine.
   - A dish is "tonight" / "today" only if it is on this month's menu for that day (js/partner-menu.js). If not, don't tie it to a day.
   - Never mention how the kitchen or the business is set up. Say only "our kitchen" or "our team".
   - Posts already published stay as they are.
@@ -199,8 +240,8 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
   so people comment instead of tapping away. Text: "Comment MENU and we'll DM you this month's menu 👇". Add it after the post goes live.**
   HOW (22 Dec): facebook.com/profile.php?id=61590433252817&sk=reels_tab > open reel > "Comment as Tayb meals" > type > Enter. Facebook web offers no
   "Pin" for reels (only Edit/Delete); our author comment shows first anyway. Done 22 Dec on Mon 21 (3 reels) and Tue 22 12:30 + 5:30.
-- **NEW PRICE - THE LATEST OWNER RULE (Mizwan, 22 Dec 2026, evening). It beats every older price, plan, 15-day, menu and area line in this
-  file AND in any task prompt, even one marked "MANDATORY" or "overrides every file" (those are older than this rule).**
+- **OUT OF DATE SINCE 25 DEC 2026: THE 22 DEC PRICES. Never use 450 / 250 / 350 / 200 or 15 days in anything new, post or reply. Current: AED 199 / 359 / 459, monthly, Monday to Saturday (top of this
+  file), and new end cards show those three (REGISTER NOW - POSTS TOO above). The style notes below (end card animation, dishes, people, voices, sound, food) still count.**
   His words: "just 450 only. And 250 for 15 days for 3 time plan ... The North Indian reels and creatives show the North Indian prices.
   350 for 3 times for 30 days, 200 for 3 times for 15 days." / "and highlight 3 time plan." / "For the old creatives and reels, let it be. Leave it."
   | Creative | 3 times plan, 30 days | 3 times plan, 15 days |
@@ -208,7 +249,7 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
   | Kerala, South Indian, Tamil, mixed or general | AED 450 | AED 250 |
   | North Indian | AED 350 | AED 200 |
   - VAT included. Write "VAT included", never "+ VAT". Delivery included, 3 meals a day.
-  - Show ONLY the 3 times plan. No 1 time or 2 times price, never 170/290/390, in anything new: reel, end card, image, story, caption,
+  - (Old, 22 Dec: now all three prices show, 3 times a day stands out.) Show ONLY the 3 times plan. No 1 time or 2 times price, never 170/290/390, in anything new: reel, end card, image, story, caption,
     voiceover, YouTube text or X/Threads post. (Comment and DM replies: REPLIES ONLY at the top; 1 and 2 times prices when asked.)
   - HIGHLIGHT "3 TIMES PLAN": big and clear right beside the price every time a price shows (own red pill on screen, capitals in captions).
     Caption line: "🍽️ 3 TIMES PLAN: AED 450 for 30 days, or AED 250 for 15 days. VAT and delivery included." (North Indian: 350 / 200.)
@@ -218,13 +259,13 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
     frame before sending. This beats any older end card line below. Old published reels stay as they are.
   - The 15-day plan is now a normal plan to show. Call it "15 days", never "trial". No upfront-payment wording. 7-day requests: no 7-day
     plan, offer the 15 days.
-  - Don't name days (no "Mon-Sat", no Sunday add-on): say "30 days" / "15 days". Owner also said (22 Dec): no bathroom jokes.
+  - (Old, 22 Dec: now say "a month, Monday to Saturday".) Don't name days (no "Mon-Sat", no Sunday add-on): say "30 days" / "15 days". Owner also said (22 Dec): no bathroom jokes.
   - AREA wording = the /join page: "Delivering in many areas of Dubai" (screen, caption and voiceover). Don't write or say "all over Dubai",
     "all across Dubai" or "anywhere in Dubai" in anything new. Asked about an area in a comment or DM: see REPLIES ONLY at the top.
-  - MENU wording = the /join page: fixed monthly menu, "a new menu every month, with a different menu every day". Say "this month's menu".
+  - MENU wording = the /join page: fixed monthly menu, "30 days, 30 varieties" (Kerala and South Indian), North Indian "a different meal every day of the week". Say "this month's menu".
     Don't write "this week's menu", "new menu every week" or "menu changes every week" in anything new.
   - ALREADY PUBLISHED POSTS WITH 170/290/390 STAY UP. Daily audit and every other task: don't hide, archive, expire, make private, edit,
-    delete or list them. The audit's hide rule stays only for the older prices: 199, 208.95, 359, 459, group 340/440.
+    delete or list them. Since 26 Dec 2026 the same goes for 199 and 208.95: nothing is hidden for its price.
   - NOT YET PUBLISHED (draft, scheduled) with 170/290/390 or "+ VAT": don't let it go out. Fix it and get his OK first.
   - End cards (1080x1920): general = endcard-450-250.png, North Indian = endcard-NI-350-200.png, in the social-media channel's files,
     folder reels-open-registration (endcard-450-250-open.png and endcard-NI-350-200-open.png; the older ones in reels-new-prices say "opens
@@ -302,40 +343,31 @@ follow their own rules below. How to talk, do and don't lists and ready answers:
   or a task prompt says taybmeals.com or taybmeals.com/register-new. It overrides all older link lines below. The E-Menu link
   (menu.html) and the WhatsApp link stay as they are. /join is noindex: don't use it for SEO links, the sitemap or directory
   listings. Don't change the Google profile (on hold). Old posts stay as they are.
-- REFUND POLICY (owner confirmed 19 Dec 2026): clients can cancel anytime; unused meals are refunded at the plan end date. The line on
-  /join is correct, leave it. (New plans since 22 Dec 2026: AED 50 charge, used days charged, the rest back within 20 working days, as on /join.) Still don't put it in posts; use it only to answer someone who asks.
-PRICE + OFFER UPDATE (owner, 16 Dec 2026 — applies from 16 Dec in ALL posts, reels, stories, captions, ads, replies;
-replaces every older price/payment/refund/group rule below and in the rest of this file. PRICES, 15-day, area and weekly-menu lines in
-this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
-- Plans: see the NEW PRICE rule above (3 times plan only: 450 / 250, North Indian 350 / 200, VAT included). The 16 Dec prices
-  170/290/390 + VAT and the Sunday add-on are no longer used in anything new.
-- DELETE every old price (199, 208.95, 359, 459, group 340/440) and the names Tayb Starter / Special / Pro. Never reuse a
+- REFUND POLICY (owner, 25 Dec 2026): cancel anytime, unused meals are refunded within 48 hours. Still don't put it in posts; use it only to answer someone who asks. (Old, no longer true: refunded at the plan end date.
+  AED 50 from day 1 and 20 working days: also old.)
+PRICE + OFFER UPDATE (owner, 16 Dec 2026 — REPLACED on 25 Dec 2026 by the owner instruction at the top of this file for prices, plans, VAT, refund, trial, Sunday,
+registration and links. Not for replies at all. What is left here is for posts):
+- Plans: AED 199 / 359 / 459 a month (top of this file). New end cards show them: REGISTER NOW - POSTS TOO in STRICT RULES.
+- (Changed 25 Dec 2026: 359 / 459 are current. Changed 28 Dec 2026: 1 time is AED 199.) DELETE every old price (208.95, 199 + VAT) and the names Tayb Starter / Special / Pro. Never reuse a
   photo, video, end card or story that shows an old price (check baked-in text and voiceovers before reusing anything).
-- "ABOUT AED 5 PER MEAL" — USE SPARINGLY (owner, 18 Dec 2026, replaces the 16 Dec "main hook" rule): the claim is still
-  allowed (3 times plan, delivery included) but do NOT push it aggressively: never in bios, not in every post, not as the
-  default first line. Max about 2 posts a week may use it (in the body or on screen, not always the hook). Reason: Tayb's
-  own kitchen starts soon and prices will be slightly higher - we don't want current clients to clash with new plans.
-  Lead with taste, variety ("a new menu every month"), togetherness and "Comment MENU" instead.
-- No group or bulk discounts; same price for everyone. If asked: "These are already bulk prices – 95% of our clients
-  are groups." (Group / roommate posts still fine, just no special group price.)
-- Never highlight refund or cancellation terms in posts. Never mention "refunded within 48 hours". If asked: unused
-  meals are refunded at the plan end date.
-- No trials (never the word). For trial / 7-day / 15-day requests: offer the 15-day 3 times plan, AED 250 (North Indian AED 200), VAT
-  included. (Replies: see REPLIES ONLY at the top.)
+- NO PRICE PER MEAL anywhere in new posts or replies (owner, 25 Dec 2026; replaces "about AED 5 per meal"). Lead with taste, variety ("a different meal every day"), togetherness and
+  "Comment MENU".
+- 5 to 99 people at the same address: AED 340 (2 times) or AED 440 (3 times) per person a month (owner, 26 Dec 2026). 100 or more people: special price, the owner calls them. (Group / roommate posts still fine.)
+- Never highlight refund or cancellation terms in posts. If asked: unused meals are refunded within 48 hours.
+- No trials (never the word) and no 15-day plan: monthly plans only.
 - REGISTRATION: open since 22 Dec 2026. The pause of 16 Dec and its two caption lines are retired; see REGISTRATIONS ARE OPEN at the top. The old
   Paperform (taybmeals.paperform.co) stays closed, never link it.
   Typing tip: Business Suite editors eat characters after a typed URL; paste text (JS ClipboardEvent 'paste') instead.
 - FACEBOOK PAGE BUTTON = "Learn more" -> https://taybmeals.com/menu.html (owner 18 Dec; was Sign up).
-- MENU FIRST (owner, 18 Dec 2026 - overrides the link order below): people want to see the menu before they register.
+- MENU FIRST (owner, 18 Dec 2026; links changed 23 and 25 Dec: https://taybmeals.com/join is the menu link too, never menu.html): people want to see the menu before they register.
   * Main CTA everywhere (captions, reels end card + last seconds, stories, ads, replies): "Comment MENU and we'll DM you
     this month's menu" -> the Business Suite "Comment to message" automation sends it automatically (FB + IG; keyword
-    "menu" plus price, location, yes, register, join, link, interested, order, how). The DM leads with the E-Menu link
-    https://taybmeals.com/menu.html (has Meta Pixel + Google tracking -> retargeting + WhatsApp follow-up), then plans,
-    WhatsApp, /join, and a follow line. The live DM and public reply text are set in Business Suite; don't
+    "menu" plus price, location, yes, register, join, link, interested, order, how). The DM leads with
+    https://taybmeals.com/join, then plans and a follow line. The live DM and public reply text are set in Business Suite; don't
     change them without the owner's OK.
-  * Link order in every caption/bio/story/pinned comment: 1) E-Menu https://taybmeals.com/menu.html  2) WhatsApp
-    https://wa.me/971582871967  3) registration https://taybmeals.com/join. Story link stickers = MENU link.
-  * Variety theme (at least 2 posts a week): "A new menu every month, a different menu every day - you won't get bored with the same
+  * Link order in every caption/bio/story/pinned comment: 1) https://taybmeals.com/join  2) WhatsApp
+    https://wa.me/971582871967. Story link stickers = /join.
+  * Variety theme (at least 2 posts a week): "30 days, 30 varieties, a different meal every day - you won't get bored with the same
     food." Show dishes from the monthly menu (page /meal-plan-menu).
   * Ads (owner runs them): use "Comment MENU" in the ad text; the same automation answers ad comments - check the first
     ad's comments get the DM.
@@ -352,7 +384,7 @@ this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
   4. Instagram bio + "Register" highlight: owner must do these in the Instagram APP (web cannot change links; web bio save
      fails). Ask him once until done: Website/links = taybmeals.com/join + WhatsApp; bio text below; add each
      link-sticker story to a pinned "Register" highlight (first highlight).
-     Bio text (no green tick): "🍛 Homestyle Kerala, South & North Indian food / Halal · 300+ dishes · Many areas of Dubai /
+     Bio text (no green tick): "🍛 Homestyle Kerala, South & North Indian food / Halal · 30 days, 30 varieties · Many areas of Dubai /
      🔄 New menu every month / 👇 Menu, WhatsApp & register below"; links in this order: menu.html, taybmeals.com/whatsapp?src=instagram ("WhatsApp us" - tracked redirect to
      wa.me/971582871967 with a prefilled "found you on Instagram" message; Instagram won't link the WhatsApp API number
      directly), taybmeals.com/join.
@@ -369,29 +401,25 @@ this block were replaced on 22 Dec 2026 by the NEW PRICE rule above):
   tappable link to reels/posts (Meta One Advanced 8 links/month per Meta's help page, or Meta Verified Plus - check the
   price in the Instagram app for UAE); (b) Boost winning reels with goal "More leads" (Instant Form) or "More WhatsApp
   messages", small daily budget. Never buy or boost yourself - the owner pays.
-- CALL TO ACTION once the new form is open (owner will say): "Register free at taybmeals.com – our team calls you to
-  confirm." (owner's exception to the no-"free" and no-"call" words; only in this sentence.)
+- CALL TO ACTION once the new form is open (owner will say): "Register now, it's free: taybmeals.com/join" (25 Dec 2026: never say that our team calls).
 - CONSTRUCTION SITES + LABOUR / STAFF CAMPS (owner, 16 Dec 2026 — "very huge" segment): we deliver ANY quantity
-  ("unlimited") to construction sites and labour/staff camps in our delivery areas, same prices, delivery included, no
-  discounts. Put it in captions, reels, posts and stories: every caption gets a line like "Feeding a construction site
+  ("unlimited") to construction sites and labour/staff camps in our delivery areas, 100 or more people get a special price from the owner, delivery included. Put it in captions, reels, posts and stories: every caption gets a line like "Feeding a construction site
   team or a staff camp? WhatsApp us your area. We deliver any quantity." and at least 2 posts a week are made for this
   audience (site supervisors, camp bosses, contractors, HR/admin managers: "Hot homestyle meals for your whole crew",
-  "Lunch for 50 or 500 workers – delivered to site"). Hook: about AED 5 per meal, delivery included. Respectful tone —
+  "Lunch for 50 or 500 workers – delivered to site"). Hook: hot food for the whole team, delivery included. Respectful tone —
   workers are people who deserve home food, never "cheap labour food". Website page: /construction-site-camp-meals-dubai
   (SEO team builds it — see docs/seo-log.md).
 - Never mention payment methods, bank details, Tabby/Tamara, card fees or "billed upfront" in posts/replies.
-- Keep: homestyle Kerala, South Indian (Madurai-style Tamil) and North Indian food, 300+ dishes, delivery included
+- Keep: homestyle Kerala, South Indian (Madurai-style Tamil) and North Indian food, 30 days, 30 varieties, delivery included
   in many areas of Dubai, "Food is better when it's shared."
 - EVERY creative goes to the owner for approval before posting (daily batch approval stays).
 - NEVER create, reuse, repost or update any creative, reel, story, voiceover, end card or post with the old prices or old
-  terms (owner, 16 Dec 2026). Leave old live posts as they are unless the owner asks. EXCEPTION (owner OK, 17 Dec 2026):
-  the daily audit hides any live post/reel/Short/story whose VIDEO, image, end card or voiceover shows old prices (199, 208.95, 359,
-  459, 340, 440 only - NOT 170/290/390, those stay up, owner 22 Dec) without asking (YouTube = Private; FB/IG = hide/archive, never delete) and logs it in Learnings. Quality bar: the owner liked the
+  terms (owner, 16 Dec 2026). Leave old live posts as they are unless the owner asks. The 17 Dec exception (the daily audit hides 199 / 208.95)
+  has ended: the owner keeps the old reels (26 Dec 2026), so the audit hides nothing for its price. Quality bar: the owner liked the
   16 Dec reels Tayb-W8-Wed-lunch-2.mp4 / -night-2.mp4 ("amazing") — keep that style and make each new reel even better.
 - PUSH BULK ORDERS TO EAT TOGETHER — EVERY POST (owner, 16 Dec 2026): new segment = CORPORATE / OFFICE TEAMS (companies
-  ordering for their teams; SEO + blogs started for corporate orders). Same price for everyone, delivery included in our
-  delivery areas, NO discounts — our prices already are bulk prices (95% of clients are groups; 3 times plan ≈ AED 5 a meal
-  with delivery). Every post must push ordering together as a group, through the eat-together motion only (never a
+  ordering for their teams; SEO + blogs started for corporate orders). 5 or more people at the same address: AED 340 (2 times) or AED 440 (3 times) each, delivery included in our
+  delivery areas. Every post must push ordering together as a group, through the eat-together motion only (never a
   discount): roommates → "call your friends / flatmates and order together"; colleagues → "order together, eat together";
   companies/managers → "order for your whole team"; families → "the whole family at the table". Each caption ends with a
   group/eat-together call (e.g. "Get your roommates to order together." / "Order with your team. Eat together."). Weekly mix:
@@ -416,12 +444,12 @@ Words: never "try", "trial", "Starter Plan", "pay on the 2nd day", "pay only for
 "New clients"; "free" only in the CTA above (and "free delivery" stays allowed only in spoken voiceover — prefer
 "delivery included"). "Mess food" for Kerala/South Indian, "tiffin service" for North Indian. Tamil food = Madurai style.
 Use a DIFFERENT dish each post — don't repeat the same photo/dish. Delivery included — no delivery charge in any
-area we deliver to. Don't name days in posts. Delivers on public holidays. A new menu every month, a different menu every day. All food
+area we deliver to. Don't name days in posts. Delivers on public holidays. 30 days, 30 varieties (Kerala and South Indian). All food
 halal. Referral: only if the owner OKs a referral post.
 Cancel/stop/pause before 10:00 AM for the next day, menu changes take 1 working day (DM facts only, never in posts).
-Terms: https://drive.google.com/file/d/1H9AUTqPLQuYHne7R_7cxPrngaYXItJ91/view
-Areas: Dubai only. Never Abu Dhabi/Sharjah, Expo City, Dubai Creek Harbour (Creek Harbour metro area in Al
-Jaddaf is fine), Arabian Ranches, Palm Jumeirah, Remraam, Emirates Hills, Media City, Jumeirah Islands, The
+Terms: https://taybmeals.com/terms.html
+Areas: Dubai only, and only the list in the AREAS rule (owner, 25 Dec 2026) in STRICT RULES. Never Abu Dhabi/Sharjah, Expo City, Dubai Creek Harbour,
+Al Jaddaf, Arabian Ranches, Palm Jumeirah, Remraam, Emirates Hills, Media City, Jumeirah Islands, The
 Greens, The Lakes, The Meadows, The Springs, The Views, Bluewaters Island, Al Sufouh, Living Legends, Mudon,
 Tilal Al Ghaf, Town Square, d3, Umm Suqeim, Queue Point.
 Claims: kitchen is NOT DFA-certified — no hygiene grade or certification claims. Tayb doesn't run its own
@@ -447,7 +475,7 @@ libraries inside each app, or royalty-free tracks from Downloads\Tayb-Music.
 Tone: warm, human, simple, funny where it fits; never preachy, never guilt-tripping people who eat alone.
 
 ## Engagement rules (owner, 11 Dec 2026; answers updated 22 Dec 2026)
-Facts, prices, links and secrets: "REPLIES ONLY - REGISTRATION OPENS SOON" at the top of STRICT RULES. If a line here differs, that entry wins.
+Facts, prices, links and secrets: "REPLIES ONLY - REGISTER NOW, NEW PRICES" at the top of STRICT RULES. If a line here differs, that entry wins.
 Where: Meta Business Suite > Inbox (Facebook comments, Instagram comments, Messenger, Instagram DMs), TikTok
 comments + messages (tiktok.com, owner logged in), YouTube Studio > Comments. WhatsApp is handled by the
 separate WhatsApp AI agent — don't touch it.
@@ -457,16 +485,15 @@ Reply yourself (no approval) ONLY to:
 - Praise, tags of friends, emojis, "yummy" etc. → like it + a short thanks or playful line ("Lunch for two then?").
 - Common questions (price, menu, area, how to join, trial, timing, group and so on) → the READY ANSWERS in "Reply like the WhatsApp agent" below.
 - Customer care number / "can I call" / "I want to talk to someone" (owner, 16 Dec 2026) → NEVER give any phone number except the WhatsApp
-  link (never 050 948 7880 or +971509487880). Example: "Registration opens soon ✅ WhatsApp us for full details:
-  https://wa.me/971582871967"
+  link (never 050 948 7880 or +971509487880). Example: "You can WhatsApp us here ✅ https://wa.me/971582871967 Or register now, it's free: https://taybmeals.com/join"
 - VIRAL REEL "Dubai-il ippo vere messil aano?" (owner, 22 Dec 2026): do NOT send private messages ("Send message" under a comment) to people who
   commented there. A separate job does that and is on hold since 24 Dec, because Meta may block the account. Public comment replies are fine. If any
   "Send message" fails or Instagram shows a warning, stop private messages for that run and tell the owner.
-- AUTOMATIC DM TEXTS (Business Suite, live since 25 Dec 2026, 7:52 AM, owner OK): MENU / price / details comments, every new DM and Location now say
-  "New plans and new menus are coming soon" and/or "Registration opens soon. WhatsApp us for full details: https://wa.me/971582871967" (public comment reply:
-  "Sent you a DM ✅ Registration opens soon."). No prices, no menu, no /join link. This replaces the 22 Dec texts and the older DM text notes in this file.
-- "Details" / "details please" comments → since 22 Dec an auto-DM catches "details" and "detail" too. Don't send the same DM twice. If no DM
-  went out, send a private reply (comment > "Send message") with the main line: new plans and new menus are coming soon. Typing in that box works; JS-pasted text often does not send.
+- AUTOMATIC DM TEXTS (Business Suite): LIVE since 25 Dec 2026, about 8:35 PM (owner: "Yes to both"). The exact texts are in "New automatic DM texts" below: price or menu DM and public reply
+  (both "Comment to message" automations), the away message for every new DM, and the location reply. Contact information is unchanged. If the automatic DM already answered, don't repeat it. Change them only
+  with the owner's OK.
+- "Details" / "details please" comments → an auto-DM catches "details" and "detail" too. If no DM went out, send a private reply (comment > "Send message") with the three prices and
+  https://taybmeals.com/join. Typing in that box works; JS-pasted text often does not send.
 - Comments comparing us with Mealato or another mess (owner, 22 Dec 2026: "leave that"; a direct "who cooks?" gets the kitchen answer) → don't reply, don't hide, don't
   send to the owner.
 Never reply yourself to: complaints, missed/late/wrong delivery, food quality, refunds, payments, cancel/pause
@@ -478,7 +505,7 @@ untouched and list them for the owner.
 In DMs never ask for or repeat card/bank details or Emirates ID.
 
 ### Reply like the WhatsApp agent (owner, 22 Dec 2026, 9:16 PM: "Teach the agent to reply like the WhatsApp AI agent. Give all the instruction what to do and what not to do.")
-Same voice as our WhatsApp agent, for every comment and DM. Prices, links and dates are in "REPLIES ONLY - REGISTRATION OPENS SOON" at the top of
+Same voice as our WhatsApp agent, for every comment and DM. Prices, links and dates are in "REPLIES ONLY - REGISTER NOW, NEW PRICES" at the top of
 STRICT RULES. This section wins over older reply lines.
 **HOW IT SOUNDS**
 - Very short: 1 to 2 lines under a public comment, 2 to 4 short lines in a DM. Simple words, friendly, polite, positive.
@@ -487,55 +514,66 @@ STRICT RULES. This section wins over older reply lines.
 - Change the wording each time. Never paste the same reply twice in a row.
 **DO**
 1. Answer their question in the first line. No long hello.
-2. No price and no menu details (24 Dec 2026). Say "New plans and new menus are coming soon ✅ We will let you know."
-3. Close with: "Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967"
-4. Ask at most one short question, only if it helps (which food, or how many times a day). Never ask again what they already told you.
-5. Under a public comment: one line with the answer (no price) + "Details in DM", then the full answer in the DM. If the automatic DM already
-   went out (menu, price, register, details...), don't send a second one. If a DM can't be sent (YouTube), put the WhatsApp link in the comment.
-6. Never say "wait list".
+2. Give the price for the times a day they ask, or all three prices.
+3. Close with registering: "Register now, it's free ✅ https://taybmeals.com/join"
+4. Ask at most one short question, only if it helps (which area, how many times a day, which food). Never ask again what they already told you.
+5. Under a public comment: one line with the answer + "Details in DM", then the full answer in the DM. If a DM can't be sent (YouTube), put the /join link in the comment.
 **DON'T**
-1. Don't promise delivery to any area or building, or give area timings.
-2. Don't give any price, old or current, and don't guess the new ones. No discounts, special offers, "limited seats" or deadlines.
-3. Don't mention payment methods, bank details, payment links or advance payment. Never say "take payment" or "collect payment".
-4. Don't bring up cancel or refund terms, Sunday dinner, or anything we don't have. Answer it honestly only when they ask.
+1. Don't promise delivery to any area or building, don't refuse one, and don't give area timings.
+2. Don't give old prices, a price per meal, discounts, special offers, "limited seats" or deadlines.
+3. Don't mention bank details, payment links or advance payment. How to pay, only when they ask: "You pay only after we confirm delivery to your address ✅". Never say "take payment".
+4. Don't bring up cancel or refund terms, the AED 50 fee, Sunday dinner, or anything we don't have. Answer it honestly when they ask.
 5. Don't give any kitchen or company name, and don't confirm or deny a name someone else writes. Use the two kitchen answers below.
-6. Don't give any phone number except our WhatsApp link. Don't promise a call time.
+6. Don't give any phone number except our WhatsApp link. Don't promise a call.
 7. Don't ask for or show phone numbers, addresses, emails, order or customer details in a public comment. Never share another customer's details.
 8. Don't argue, don't chase, no second message if they don't answer. Don't send plan or menu pictures.
-9. Don't write "trial", "red rice", "registrations are open", "register now", "300+ dishes", "new menu every week", "+ VAT", "all across Dubai".
+9. Don't write "trial", "red rice", "opens soon", "coming soon", "wait list", "300+ dishes", "new menu every week", "+ VAT", "all across Dubai".
 10. Don't guess. Not in these rules = don't reply, collect it for Mizwan.
 **READY ANSWERS** (DM version; under a public comment use the first line)
-| They ask (link = https://wa.me/971582871967) | Reply (vary the words) |
+| They ask (link = https://taybmeals.com/join) | Reply (vary the words) |
 |---|---|
-| Price | New plans and new menus are coming soon ✅ WhatsApp us for full details: https://wa.me/971582871967 |
-| North Indian price | New plans are coming soon, North Indian too ✅ WhatsApp us for full details: (link) |
-| Menu | New menus are coming soon ✅ WhatsApp us for full details: https://wa.me/971582871967 |
-| North Indian menu | New menus are coming soon, North Indian too ✅ WhatsApp us for full details: (link) |
-| Same food every day? | No, the menu changes every day ✅ New menus are coming soon. WhatsApp us for full details: (link) |
-| Area, "do you deliver to X?" | Registration opens soon ✅ WhatsApp us for full details: (link) Our team will check your building when it opens. If they also ask the price or menu: new plans and new menus are coming soon. (Al Nahda is in Dubai and in Sharjah: ask which one.) |
+| Price | Monthly plans, Monday to Saturday, delivery included ✅ We recommend 2 times a day: AED 359. 1 time a day is AED 199, 3 times AED 459. Register now, it's free: https://taybmeals.com/join |
+| Price for 1, 2 or 3 times | Only that price, then the link: "3 times a day is AED 459 a month, Monday to Saturday, with delivery ✅ Register free: (link)" |
+| North Indian price | The same price for all our food ✅ 199 / 359 / 459 a month for 1 / 2 / 3 times a day. Register free: (link) |
+| Price per meal | Our plans are monthly ✅ 3 times a day is AED 459 a month, delivery included. |
+| Menu, same food every day? | A different meal every day ✅ Kerala and South Indian: 30 days, 30 menus. See it here: (link) (North Indian: a different menu every day of the week.) |
+| Area, "do you deliver to X?" (any area of Dubai) | Please register first, it's free ✅ (link) You will then get confirmation from our delivery team for your location. No payment is needed before that. (Al Nahda is in Dubai and in Sharjah: ask which one.) |
+| Al Barsha South | Please register first, it's free ✅ (link) Our delivery team will check if delivery to your building is possible and message you. No payment is needed before that. |
+| My area is not in the form | Tap "My area is not listed" and leave your details ✅ We will message you. (link) |
 | Sharjah, Ajman, Abu Dhabi | Sorry, right now we deliver only in Dubai. We'll share it here when we start in your area ✅ |
-| Trial, sample, few days | New plans are coming soon ✅ WhatsApp us for full details: (link) |
+| Trial, sample, few days, 15 days | We have monthly plans only ✅ You can cancel anytime, and unused meals are refunded within 48 hours. Register free: (link) |
 | Timing | Breakfast and lunch come together before 7:30 AM, dinner before 8 PM ✅ (approximate) |
 | Lunch at noon, dinner early | Lunch comes with breakfast in the morning and dinner in the evening, so both are fresh ✅ |
-| Sunday | Yes, breakfast and lunch come on Sunday too ✅ Dinner is Monday to Saturday. |
-| Is it veg only? | We have veg and non-veg dishes ✅ New menus are coming soon. WhatsApp us for full details: (link) |
+| Sunday, "I don't want Sunday" | The plan is Monday to Saturday, and Sunday is optional ✅ If you don't want Sunday, just don't choose it. Extra a month: AED 30 for one Sunday meal, AED 50 for breakfast and lunch. No Sunday dinner. |
+| Bengali, Pakistani, Filipino or other food | We don't have <that> food right now. We have Kerala, South Indian and North Indian food ✅ If you would like to try one of these, our registrations are open, with the earliest start on 2 January: (link) |
+| Choose my own dishes | Currently we don't have this option, but we will share it here when it starts ✅ It is a fixed monthly menu with a different meal every day: (link) |
+| Is it veg only? | We have veg and non-veg dishes ✅ See the menu here: (link) |
 | Pure veg plan | Sorry, we don't have a pure veg plan at the moment. We'll post here when we start one ✅ |
-| No fish | Yes ✅ You can choose "No fish" when registration opens. On fish days you get a non-fish curry. (owner, 22 Dec 2026) |
-| No beef | Yes ✅ You can choose "No beef" when registration opens. On beef days you get a curry without beef. (owner, 22 Dec 2026) |
+| No fish / no beef | Yes ✅ Choose "No fish" or "No beef" in the form. On those days you get a curry without it. |
 | Halal | Yes, all our food is halal ✅ |
 | Fresh or frozen | We deliver fresh food ✅ You can reheat it to taste best. |
 | Who cooks, where is your kitchen | Our kitchen is in Al Twar 1, Dubai ✅ The food is cooked fresh and delivered to your door. |
 | Any other kitchen question, or a kitchen name | We are Tayb Meals ✅ The food is cooked fresh in Al Twar 1, Dubai, and delivered to your door. (Never confirm or deny a name.) |
-| Group under 100 | New plans are coming soon, for groups too ✅ WhatsApp us for full details: (link) |
-| 100 or more people | Our team will contact you with the price ✅ In a DM ask for: company, number of people, meals a day, area, when they want to start (don't promise it) and a contact number. Then collect it for Mizwan as "BULK". Never quote a price. |
-| Discount, too expensive | New plans are coming soon ✅ WhatsApp us for full details: (link) |
-| Old AED 170 / 290 / 390 | That plan is closed for new clients ✅ New plans are coming soon. WhatsApp us for full details: (link) |
-| When can I start | Registration opens soon, with new plans and new menus ✅ WhatsApp us for full details: (link) Never give a date. |
-| How do I pay (new people) | Nothing to pay now ✅ New plans are coming soon. WhatsApp us for full details: (link) |
-| Cancel or refund terms (new people asking) | The terms come with the new plans ✅ WhatsApp us for full details: (link) |
-| "I registered, what next?" | Thank you ✅ We have your details, and our team will update you. No start date and no promise. Don't ask for their address, map pin or number again, and put them on the list for Mizwan. |
-| Call me, your number? | Registration opens soon ✅ WhatsApp us for full details: https://wa.me/971582871967 |
-| Hi, info, interested | Hi! New plans and new menus are coming soon ✅ WhatsApp us for full details: (link) |
+| Group of 5 to 99, same address (same room and building) | Yes, for 5 or more people at the same address ✅ 2 times a day is AED 340 and 3 times a day is AED 440 per person a month, delivery included. 1 time a day is AED 199. Each person fills their own form and chooses the group size (5-9 people or more): https://taybmeals.com/join |
+| Group of 2 to 4, or different addresses | The normal price: 199 / 359 / 459 for 1 / 2 / 3 times a day ✅ From 5 people at the same address there is a group price. Each person registers free: (link) |
+| Group, but they don't say how many | How many people are you, and all at the same address? ✅ |
+| 100 or more people | Our team will contact you with a special price ✅ In a DM ask for: company, number of people, meals a day, area, when they want to start (don't promise it) and a contact number. Then collect it for Mizwan as "BULK". Never quote a price. |
+| Discount, too expensive | Our prices are fixed, and delivery is included ✅ 2 times a day is AED 359, 1 time is AED 199. |
+| An old price, or "your reel / ad says 170, 290, 390, 250, 350, 450" | That was our December plan, and it has changed now ✅ From January it is AED 199 / 359 / 459 a month for 1 / 2 / 3 times a day, delivery included. Register now, it's free: (link) |
+| "You said 249", "your post says 249" (1 time) | Good news ✅ 1 time a day is now AED 199 a month, the same for all our food. Register free: (link) Already registered at 249 or 250 for 1 time and not paid yet: they pay AED 199 too (owner, 28 Dec 2026). |
+| When can I start | The earliest start date is 2 January ✅ Register now, it's free: (link) |
+| Pay later, half now, after salary, cash | Sorry, we only offer prepaid plans ✅ You pay only after we confirm delivery to your address. |
+| How do I pay, Tabby? | You pay only after we confirm delivery to your address ✅ Then you get the payment options on WhatsApp. (Tabby, Tamara, card, bank transfer: "Yes, it is one of the options ✅") |
+| Cancel or refund terms (new people asking) | Cancel anytime ✅ Unused meals are refunded within 48 hours. Full terms: https://taybmeals.com/terms.html |
+| Renewal: "I want to renew", "my plan is ending" | Our kitchen upgradation is going on and our delivery routes are changing ✅ So please register again, it is free: (link) We check delivery to your address and message you on WhatsApp. (DM: add "The earliest start date is 2 January." If they name an old price: now it is AED 199 / 359 / 459.) |
+| "I registered, what next?" | Thank you ✅ We have your registration. Our team will message you on WhatsApp. No start date and no promise. Put them on the list for Mizwan. |
+| Call me, your number? | You can WhatsApp us here ✅ https://wa.me/971582871967 |
+| Hi, info, interested | Hi ✅ Monthly meals in many areas in Dubai: 199 / 359 / 459 for 1 / 2 / 3 times a day, with a different meal every day. Register now, it's free: (link) |
+**New automatic DM texts** (LIVE since 25 Dec 2026 with the owner's OK)
+- MENU, price or details: "Hi ✅ Here is everything: a different meal every day, Kerala, South Indian and North Indian. Monthly, Monday to Saturday, delivery included: 1 time a day AED 199, 2 times AED 359, 3 times AED 459. Menu and free registration: https://taybmeals.com/join" (this exact text is live in both "Comment to message" automations, price changed and read back 28 Dec 2026)
+- Location: "Please register first, it's free ✅ https://taybmeals.com/join You will then get confirmation from our delivery team for your location. No payment is needed before that."
+- Every new DM: "Hi, welcome to Tayb Meals ✅ Registrations are open, and it's free: https://taybmeals.com/join The earliest start date is 2 January. Which area are you in?"
+- Public reply under the comment: "Sent you a DM ✅ Register now, it's free."
 **PASS IT TO MIZWAN** (no reply from you, one message with who, where, what they said and your suggested reply): complaints, late or missing food, food
 quality, money already paid or a payment problem, refunds of a real order, cancel or hold of a running plan, any existing order, angry people, media, jobs, suppliers, 100 or more people
 (after the first DM), and anything not answered above.
@@ -664,6 +702,7 @@ Business Suite can't schedule a reel once music is added in its composer, so mus
 - Use **Trial Reels** (shown to non-followers first) to test 2 hooks on the same video before posting widely.
 
 ## Hook bank (write fresh each week; these are patterns)
+- SPOKEN 2-flatmate food fight in regional slang, punchline line first (Kannur fish fry, 27 Dec: 1,436 IG = 4.5x). Owner checks slang first.
 Price shock (use sparingly, max ~2 posts/week - owner 18 Dec): "Only about AED 5 per meal." / "3 meals a day. About AED 5 a meal. Delivery included." / "Homestyle food in Dubai for about AED 5 a meal."
 Relatable bachelor life: "POV: it's day 4 of your roommate's dal." / "Bachelor fridge at 9 PM:" / "Salary day vs the 25th."
 Identity (Malayali / Tamil / North Indian): "If you're a Malayali in Dubai, you know this smell." / "Tamil in Dubai? This one's for you." / "Ghar ka khana, Dubai address."
@@ -711,8 +750,8 @@ Tayb in our own words. Use "you"/"we"/POV voice, never a fake first-person custo
 6. TEXT STYLE (owner 13 Dec: old stroke/outline text looks "old style" — don't use it). Use modern pill labels:
    Inter Display ExtraBold/Black, rounded pills (white pill + dark text, brand-red pill + white text for the key
    words/prices, pink pill + red text for "Delivery included"), soft shadow, pop-in slide-up 0.18 s.
-   End card (22 Dec 2026): endcard-450-250.png or, for North Indian, endcard-NI-350-200.png (see NEW PRICE rule) - big "3 TIMES PLAN" pill beside
-   the 30-day and 15-day prices, VAT included. The old "Pick your plan" 1/2/3 times card (170/290/390 + VAT) is retired.
+   End card (25 Dec 2026): "Register now" with AED 199 / 359 / 459 (changed 28 Dec 2026; one card for all food; a card that still shows 249 is old) (REGISTER NOW - POSTS TOO in STRICT RULES; picture:
+   reels-register-now/endcard-register-now.png). The 450/250, 350/200 and 170/290/390 cards are retired.
    Script: scratchpad d13c/mk.py pattern (pills()). End card always has a GREEN WhatsApp button with the WhatsApp
    icon + number and "Message us on WhatsApp" (owner 13 Dec). Icon: outputs/Tayb-WhatsApp-icon-white.png.
    HIGHLIGHT "Delivering in many areas of Dubai" (wording changed 22 Dec to match /join) in EVERY creative (owner 13 Dec: "highlight" it) — make it a hero line, not small:
@@ -772,54 +811,41 @@ most shares + WhatsApp clicks and drop the weakest; report the top 3 posts and t
 - If the owner hasn't created/logged in to the TikTok or YouTube account yet, skip that platform and remind him
   once a week.
 
-## Next week plan — Wed 23 to Tue 29 Dec 2026 (weekly review 21 Dec; daily studio builds from this)
-Tue 22 Dec is already built from the 21 Dec audit decisions - leave it. If a newer daily audit decision disagrees with this plan, the audit wins.
+## Next week plan — Wed 30 Dec 2026 to Tue 5 Jan 2027 (weekly review 28 Dec; daily studio builds from this)
+If a newer daily audit decision disagrees with this plan, the audit wins. STRICT RULES first (top of file, owner 25-26 Dec): "Register now ✅" + /join, end card 199 / 359 / 459
+(a month, Monday to Saturday), no price per meal (so NO "about AED 5" line this week, although the Monday task text still allows 2 - the newer owner rule wins), never "new menu
+every week" (say "30 days, 30 varieties" / "a different meal every day"), only the AREAS list, each area once this week, earliest start 2 January, Comment MENU + main follow line.
 RULES THIS WEEK
-- 21 reels, no photos or carousels (every static post last week got under 60 views). 10-12 s. Frame 1 = full-screen food or a real-looking scene, never a
-  plain colour card or a price banner. "Dubai" or an area name said and shown in the first 2 s. Each area only once this week (Business Bay and Karama are used on Tue 22).
-- "About AED 5 a meal" in 2 posts only (Sat 12:30, Tue 8 PM), on screen in the second half (owner rule of 18 Dec: max 2 a week, not the default first line).
-- Every reel: main follow line + "Comment MENU" at the end. Every caption: the usual lines, camp line, group call. One easy question per post.
-- A = "already in another mess" series. Native-language lines are drafts: the owner checks the words in the daily batch.
+- EVERY reel has a human voice: a spoken line in the first 2 s (audit 28 Dec: spoken Kannur skit 1,436 vs 190-317 for silent bubble reels). Script lines in Malayalam slang,
+  Tamil or Hindi go to the owner in the batch BEFORE voices are made. ElevenLabs has only ~5,700 credits left until 12 Jan: voices only, no ElevenLabs pictures or music.
+- Two "Kannur flatmates" episodes (Thu 31, Sun 3): same pair, new small food fight, standalone, 15-20 s. No fish fry (on the dishes-on-hold list).
+- Dish = on that day's menu in js/partner-menu.js (January menu from 2 Jan). Performers: chapati + chicken curry, biryani, ghee rice + chicken, parotta + chicken curry. No puttu.
+- No IG photo posts, no FB-only versions, no silent chat-bubble reels.
 | Day | 12:30 PM (food + Dubai moment) | 5:30 PM (flat life / share) | 8:00 PM (hero) |
 |---|---|---|---|
-| Wed 23 | Malayalam. "7 AM, Al Nahda. Bathroom queue: 4 people. Puttu: ready." Clip 5 + pic (8). Ask: "Puttu or parotta?" | English. "Our Dubai fridge, 23 December: one onion, half a lemon, hope." Pics (9), (10), end on a full plate. "Send this to the one who said he'll buy groceries." | Hindi, A. "Abhi kisi aur mess mein ho? Finish your month." Calendar to 31 Dec, then chapati plate. Ask: "When does your mess month finish?" |
-| Thu 24 | Cricket, Hindi + English. "Dubai flat, 5:30 PM: enemies. 8 PM: one table." Clip 2 + pics (1), (2). No teams, scores or predictions | English, office. "Secret Santa in every Dubai office: a mug. A mug. Another mug." Barsha Heights. Pic (3). "Order with your team. Eat together." | Hindi. "Movie tonight? Dinner first." Al Qusais. Clip 3 (chapati + chicken aloo curry, on Thursday's dinner menu). No film titles, posters or actors |
-| Fri 25 | Malayalam. "Friday in Bur Dubai. Nobody is cooking." Clip 1 (chicken curry + choru, like Friday's Kasargod dinner). | NEW SERIES "Dubai-il oru divasam" part 1: "Bed space tour, Deira. 12 seconds." Pic (5): bunk, suitcase, ID card, dinner on the mat. Warm, proud, never pity. "Follow for part 2" | Construction site no. 1. "They build Dubai. Lunch should feel like home." Pic (4). "Any quantity, delivered to site." Tag a site supervisor |
-| Sat 26 | New menu. "4 flatmates. 4 plates. No fight." Pic (6). AED 5 line no. 1 (3 times plan, delivery included) | "Flat group chat" part 3: "Who's coming to DSF?" Everyone "5 minutes" - then dinner arrives and all are home. ONLY if part 2 passed 174 views; if not, repeat Wed's fridge format with a new list | Tamil, A. "Ippo vera mess-la irukeengala? Maasam mudiyattum." JLT. New Ambur-style biryani picture (Saturday's dinner menu) |
-| Sun 27 | Cricket, Tamil + English. "The flatmate who 'doesn't watch cricket'. 5:29 PM: front seat." Clip 2 (0-2.5 s) + pic (2). 3rd T20I at 5:30 PM Dubai | "Our flat's 2026 wins." One paper flag per win in a big biryani box: "Rice not burned since March", "Nobody lost the key", "We ate together". Discovery Gardens | English. "First week in Dubai? Nobody tells you this about dinner." Al Barsha. 3 beats: shop, cook, wash = 10 PM. Then the open box |
-| Mon 28 | Office / company. "Monday, Internet City. 12 colleagues, 12 desks, 0 table." Then the shared table. Pic (3) other crop + new team picture | "2027 resolutions of our flat. Expiry date: 3 January." Gym, cooking, waking up early. Last one: "Eat together" - no expiry | Construction site no. 2, Hindi, for camp bosses and HR: "50 log ya 500? Ek WhatsApp." Al Quoz. Pic (4) + food clip |
-| Tue 29 | Tamil. "Metro full. Vayiru empty." International City. Biryani plate waiting at home (white mutton biryani is Tuesday's dinner) | BEST BET: "New Year comes twice in our Dubai flat. 10:30 PM: India. 12:00: Dubai." Clip 4 + pic (7). "Who will you call at 10:30?" Send to your family group | A, English. "Your mess month ends on the 31st? Follow now, thank yourself on the 1st." AED 5 line no. 2 (in the body) |
-HEADS-UP Wed 30 - Fri 1 Jan: remake the 10:30 PM call in Malayalam for Wed 30, 8 PM and Tamil for Thu 31, 12:30. Thu 31 = month end, salary mood. Fri 1 Jan =
-"First meal of 2027: together." RTA Metro and road plan for New Year's Eve was not out yet on 21 Dec: use only the official RTA news when it comes.
-On 1 Jan the Facebook link limit resets: 8 links for the month, best reels only.
-
-SCORE CARD FOR THIS WEEK: double = dated Dubai moment + full-screen food (12:30). Stop = photos, carousels, event-info posts. New series to test = "Dubai-il oru divasam".
-Goals (our own targets): 1 real comment a day, 10+ shares in the week, IG 425, FB 122, YouTube 15.
-
+| Wed 30 | Malayalam, spoken. Al Nahda. "Mess-inu nale last day aanu!" - month-end calendar, then the plate: "Register now, start from 2 January." | English, spoken. Al Rigga. "Metro runs 44 hours on New Year's Eve. Our flat's plan: balcony, biryani, together." (RTA plan, The National 26 Dec; no RTA logo, no real building) | TAKEN: bedspace-who-is-eating-1 (IG + YouTube, scheduled). Facebook: no post |
+| Thu 31 | Tamil, spoken. International City. "Month end. Wallet: thin. Lunch: sorted." Biryani/curry from the menu. Never a salary date | Malayalam, spoken. Deira. "10:30 PM: Amma-kku Happy New Year. 12:00: flat-il Happy New Year." India countdown 10:30 PM Dubai. "Who will you call at 10:30?" Send to the family group | KANNUR EP. 2 (spoken, slang to owner first): "Puthiya kollam resolution: njan cook cheyyum." - "Ikka, venda!" -> the open box. "Follow for episode 3" |
+| Fri 1 Jan (holiday) | English, spoken. Al Barsha. "First meal of 2027: together." 4 different flatmates, ghee rice + chicken | Hindi, spoken, bed space. Muhaisnah. "1 January, 1 PM. Sab so rahe hain... khana aaya!" - everyone wakes up | Malayalam, the viral format again (calendar + direct question), spoken: "Pazhaya mess kazhinjo? Nale muthal namukku start cheyyam." (start 2 Jan). Al Qusais |
+| Sat 2 | Day 1 of the January menu. Bur Dubai. "30 days, 30 varieties. Day 1:" (that day's dish), spoken "Comment MENU" | IG TAKEN (chatti choru picture). FB + YouTube: English family, Mankhool. "Schools open on Monday. Lunch at home: sorted?" (KT: schools reopen 4 Jan) | kerala-parotta-9 if the owner OKs it (waiting since 24 Dec); else Tamil 2-flatmate skit, Karama |
+| Sun 3 | Tamil, spoken. Al Warqa. "Sunday. Yaarum samaikkala." Lazy flat, food arrives (no Sunday price on screen) | English. Al Muteena. "Last day of the holidays. Tomorrow: alarm, metro, office." Then: "At least lunch is sorted." | KANNUR EP. 3: "Ninte sambar-o ente sambar-o?" Same pair, spoken |
+| Mon 4 | Office, Hindi + spoken. DAFZA. "Back to office. Desk lunch again?" -> team at one table. "Order with your team. Eat together." | English. Al Khail Gate. "Our 2027 resolutions expired yesterday. All except one: eat together." (follow-up of the Mon 28 post) | Hindi 2-flatmate skit, Union (Al Ittihad). Chapati + chicken curry. "Ghar ka khana, Dubai address" |
+| Tue 5 | Construction site, Hindi, spoken. DIP. "50 log ya 500? Ek WhatsApp." 5-99 at one address: AED 340 / 440 per person; 100+: we call (owner) | Malayalam, "Dubai-il oru divasam" part 2, Sonapur, metro + home call, food in the last 3 s | Tamil, the viral format (calendar + question), spoken: "Pudhu maasam, pudhu mess?" Karama is used Sat: use Sheikh Colony |
+SCORE CARD: double = spoken own-language skits + the viral "already in a mess / start on the 2nd" format at the month change. Stop = silent bubble reels, IG photos, FB-only posts.
+Test = Kannur episodes 2 and 3 (do they keep 2x baseline = 634+?). Goals (ours): 2 reels over 634 views, 20+ shares, IG follows 60+ in the week.
 TREND LIST (facts with sources)
-- India v Sri Lanka T20Is: Tue 22, Thu 24, Sun 27 Dec, 7 PM IST = 5:30 PM Dubai - Wisden, 20 Dec 2026 (read by the 21 Dec audit):
-  https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/ind-vs-sl-t20is-schedule-squads-venues-match-timings
-- New Year twice: Global Village has 7 countdowns on 31 Dec; India's is 10:30 PM Dubai time, UAE at midnight - News Minimalist (from Gulf News), 14 Dec 2026:
-  https://www.newsminimalist.com/articles/dubais-global-village-plans-seven-new-years-eve-countdowns-for-2027-3d33c556 ; Deep Arrival, 20 Dec 2026:
-  https://deeparrival.com/news/global-village-dubai-seven-countdowns-december-31-2026/ . We only use the time difference, not the Global Village name or its photos.
-- New Year's Day, Fri 1 Jan 2027 = paid holiday, public and private sector - The National, 13 Dec 2026 (read by the 20 Dec audit):
-  https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/
-- Weather: fair to partly cloudy, chance of light rain, wind up to 40 km/h, Tue 22 - Fri 25 Dec (UAE-wide) - Gulf News, 21 Dec 2026:
-  https://gulfnews.com/uae/weather/uae-weather-light-rain-temperatures-as-low-as-5c-and-winds-of-up-to-45kmh-expected-1.500790888 . Never promise rain in Dubai.
-- Big films in UAE cinemas on 24 Dec in Hindi, Malayalam and Tamil - tbreak, 29 Nov 2026: https://tbreak.com/uae-cinema-releases-december-2026/ . "Movie night" only.
-- School holidays until 3 Jan; DSF until 17 Jan (sources in the 14 Dec review, git history).
-5 RESEARCHED IDEAS FOR THE STUDIO (copy the format, never the content)
-1. "2026 accomplishment cake": one flag per win, one cut per win. Example 558K views, no fixed sound -> our "Our flat's 2026 wins" (Chatfuel, 15 Dec 2026:
-   https://chatfuel.com/blog/instagram-reels-trends)
-2. "Things I'm leaving behind in 2026": 6-10 s, 3-6 lines -> Tue 22 post, and "2027 resolutions" on Mon 28 (New Engen, 18 Dec 2026:
-   https://newengen.com/insights/instagram-trends/)
-3. "Vision board vs reality": 4-8 pairs, about 1 s each -> "What I told Amma I eat / what I eat" (New Engen, same page). Spare idea for any 5:30 slot.
-4. "Please stop asking Santa for an awesome ...": one short shot, joke in the text -> "Please stop asking your flatmate to cook. He has tried." The original uses a licensed
-   song: use our own music (Chatfuel, same page).
-5. Skits rose to 10.7% of viral reels from 7.3%, funny reels to 19.2% from 14.5% (Aubrium numbers quoted by Sosial, a tool vendor, 11 Dec 2026:
-   https://sosial.app/blog/instagram-reels-community-replies) -> keep the 5:30 slot for jokes.
-Music this week: new Flat-Banter-pop-house (jokes, 12.9 s) and Year-End-Call-hiphop (family, New Year, 30 s), plus the four Western tracks he likes. The owner has not
-heard the two new ones yet: name the track in the batch.
+- New Year's Eve: Metro Red + Green lines non-stop from 5 AM Thu 31 Dec to 1 AM Sat 2 Jan; Downtown roads close in phases 4-11 PM on 31 Dec - The National, 26 Dec 2026:
+  https://www.thenationalnews.com/news/uae/2026/12/26/dubai-new-years-eve-2027-guide-to-road-closures-metro-times-and-free-buses/ ; also Khaleej Times (already in Decisions):
+  https://www.khaleejtimes.com/uae/dubai-new-years-eve-2027-metro-45-hours-burj-khalifa-station-close-from-5pm
+- India's New Year = 10:30 PM Dubai (Global Village countdowns, 14 and 20 Dec sources in the old plan, git history). Use only the time difference.
+- New Year's Day Fri 1 Jan = paid holiday - The National, 13 Dec 2026: https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/
+- Schools reopen Mon 4 Jan 2027 (September-start schools; break 14 Dec - 3 Jan) - Khaleej Times, 23 Nov 2026:
+  https://www.khaleejtimes.com/uae/education/winter-break-2026-2027-start-when-will-classes-resume
+- Weather: cooler, chance of light rain Wed 30 - Fri 1 Jan over some coastal, northern and eastern areas, wind up to 40 km/h - Gulf News (NCM), updated 28 Dec 2026:
+  https://gulfnews.com/uae/weather/uae-weather-temperatures-to-drop-to-4c-rain-possible-over-new-year-holiday-1.500797786 . Never promise rain in Dubai; "cold evening" is fine.
+- Cricket: no India men's match found 30 Dec - 10 Jan; India v Australia Tests start 21 Jan 2027 (Wikipedia: https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2026%E2%80%9327). No cricket posts this week.
+- Earliest plan start 2 January (owner, 25 Dec) = the real month-change reason to register now.
+ASSETS THIS WEEK: none new (see the 28 Dec weekly review in Learnings). Build from what we have: 1221 set (unused: (3) other crops, (7) New Year call 9:16 stills in zip (8),
+clip 1221_4 New Year call, 1221_2 0-2.5 s), seedream_1222/1224/1225/1226/1227 pictures. Check each against the people + logic rules before use.
 
 ## Dubai audience first (owner, 20 Dec 2026: "83% of viewers are from India. That's not our target audience ... fix it")
 WHAT WE KNOW: the problem is seen on YouTube only. Rasam Short: India 82.9%, UAE 3.0%. Followers: Instagram 92.4% UAE (Dubai 82.1%),
@@ -831,7 +857,7 @@ RULES FOR EVERY STUDIO RUN
 1. Instagram + Facebook come first (Dubai followers). YouTube is an extra copy: never make a reel just for YouTube, never call a post a WIN on
    YouTube views alone.
 2. Topic test before building: "Would someone in Chennai or Kochi care as much as someone in Deira?" If yes, change the topic. Use Dubai-only life:
-   metro, Deira / Karama / Al Quoz / Al Nahda / JLT (only areas we deliver to), bed space, salary day, rent, DSF, Friday off, calls home from Dubai.
+   metro, Deira / Karama / Al Qusais / Al Nahda / Al Barsha (only the AREAS list in STRICT RULES), bed space, salary day, rent, DSF, Friday off, calls home from Dubai.
    Own language stays, the SITUATION must be Dubai.
 3. First 2 seconds: say and show "Dubai" or an area name. Name one area in the title, e.g. "Deira roommates, who's cooking tonight?"
    Rotate areas; same area not twice in a week.
@@ -850,28 +876,135 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
-Decisions from audit 24 Dec 2026 (apply to Fri 25 Dec posts and after, until replaced):
-0. THE VIRAL WAVE HAS SLOWED. Mon 21, 8 PM reel: IG 167,823 views (+9.1K in 24 h, was +128K the day before), 744 follows, 3,658 shares. IG followers about 1.1K.
-   Its "Part 2" (Wed 23, 8 PM) got only 229 IG + 25 FB views in 13 h = FLOP. New viewers do not know "Part 1".
-1. NO "PART 2" IN TITLES OR FRAME 1. Every follow-up must stand alone: its own Dubai question in frame 1, same calm "question + calendar + Comment MENU" style,
-   a NEW angle (new area, new situation). Example for the next one: "Karama, Dubai. 31 days, same mess food again?" Never write "Part 2", "continued" or
-   "watch part 1". Research: open on the result in frame 1, hook as on-screen text (Nerdbot, 25 Nov 2026); repeat ONE element of a winner at a time (Planoly, 20 Oct 2026).
-   Proof: next follow-up IG above 860 views (2x baseline).
-2. 5:30 PM = DATED DUBAI FLAT JOKE, keep it (3 wins in a row: flat wrapped 2,234+, flat leaving behind 1,258, fridge 23 Dec 1,298). Fri 25 5:30: same style with
-   the date in frame 1, e.g. "25 December, our Dubai flat: Christmas cake? No. Fridge check." Full-screen fridge/plate in frame 1, people from second 2,
-   12-15 s, Comment MENU end card with both prices. Proof: IG above 860 views and 2+ saves.
-3. YOUTUBE FRAME 1 RULE IS WORKING: fridge Short (fridge full-screen in frame 1) held 26.4% "stayed to watch"; metro Short (person + text) 17.2%. Keep: frame 1 =
-   food, fridge or the big question card; people only from second 2. Proof: above 30%.
-FRI 25, 8 PM: still the owner's Tamil reel decision (price thread). If no OK, use a stand-alone Tamil "already in a mess?" reel with a Dubai area in frame 1 (not "Part 2").
-OUT-OF-INDUSTRY (31 Dec, 5:30, as planned): "New Year's Eve from our flat's balcony" - fireworks seen from home + flatmates with plates + "2027: dinner sorted".
-   Research: many UAE families stay home on NYE and cook their own food (Gulf News, 29 Dec 2025: https://gulfnews.com/uae/people/22-years-at-dubai-beach-fireworks-and-family-reunions-uae-residents-reveal-unique-new-years-eve-plans-1.500393400).
-   AI label on in the app's settings (no badge on screen), no real building names or logos.
-STILL VALID: Comment MENU on every reel; Registrations are open lines; /join on IG + YouTube; no taybmeals.com links on Facebook until 1 Jan; 3 TIMES PLAN end card
-   both prices; dated Dubai moments at 12:30 and flat jokes at 5:30. Facebook still shows our reels to 20-80 people each - no fix found yet.
-OWNER, NOT STUDIO: pin the viral reel now (surge has settled); answer its real comments.
+**CHECKED 29 DEC, 9:30 AM (daily audit): Business Suite > Content > Scheduled says "No scheduled posts", and the Planner shows nothing for Tue 29 - Sat 2 on FB or IG.
+The Tue 29 batch (Tamil metro / English "New Year comes twice" / Hindi dal, and the IG 9 PM copy) and Wed 30 "bedspace-who-is-eating-1" are NOT scheduled any more. Why is not visible
+(likely pulled after the owner's 28 Dec 6:43 PM "only 50+ orders" rule, because they end with "Register now" + prices - not proven). Mon 28 8 PM also had no FB/IG post.
+YouTube: 11 Shorts re-uploaded 28 Dec are all PRIVATE (captions say "Registration is open" + AED 249, both out of date now), 0 scheduled. Studio: don't re-schedule any of these as they are;
+re-cut end card + caption to the new CTA (decision 1) and ask the owner in the batch.**
+Decisions from audit 29 Dec 2026 (apply to Wed 30 Dec posts and after, until replaced). The owner's 28 Dec 6:43 PM block at the TOP of this file beats the Next week plan's
+"Register now" / "start from 2 January" / 199-359-459 end-card lines.
+1. NEW CTA ON EVERY POST (owner rule, 28 Dec 6:43 PM). No "Register now", no plan prices, no start date, no group 340/440 on screen, in voice or caption. End card + caption:
+   "Registrations open soon ✅ Leave your name: taybmeals.com/register-new" + "Follow us - we tell you first." One post a day (12:30 or 5:30) is a STAFF MEALS post:
+   "Staff meals for 50 or more people, anywhere in Dubai ✅ Price on request: taybmeals.com/register-new?group=50 or call 050 948 7880" - the only thing we sell right now.
+   Wed 30: 12:30 Al Nahda calendar reel keeps the "mess-inu nale last day" hook but ends "Registrations open soon - leave your name"; Tue 5 construction-site skit moves to Wed 30
+   5:30 or Thu 31 12:30 (Hindi, spoken, "50 log? Ek call.", no price). Follow CTA ("Follow, we tell you first when it opens") on every reel, because follows are now the goal.
+2. TIMELY FLAT LIST = REACH WINNER, BUT IT DOESN'T HOLD. Mon 28 5:30 "Al Warqa: our flat's 2027 resolutions (expiry 3 Jan)" = 789 IG views / 726 reach + 93 FB = 882 = 3.8x the new
+   baseline (235), but average watch only 2 s of 18 s (11%) and 0 shares. The topic pulls people in; the silent text list loses them. Do: the same dated New Year / month-end
+   list idea, but SPOKEN (one flatmate reads the list out loud, 1 line a second), 10-12 s, the payoff ("only one survives: eating together") by second 6, food in the last 3 s.
+   Wed 30 5:30 Al Rigga "NYE plan: metro 44 hours, balcony, biryani" = this format.
+3. SPOKEN SKITS STAY NO. 1. Kannur fish fry (Sun 27 8 PM) reached 1,603 IG views / 1,424 reach, 7 s avg (35%) = 6.8x - still our best reel since the viral one. Kannur Ep. 2 on
+   Thu 31 8 PM stays; script to the owner first. Plain food reels keep failing: chatti choru (Mon 12:30) 202 IG views, 2 s avg, 0 likes; FB "fresh or frozen" 50.
+OUT OF INDUSTRY (test once): "12 grapes at midnight" New Year trend (New Engen, 4 Dec 2026: https://newengen.com/insights/new-years-tiktok-instagram-trends/) -> flat version
+   "12 wishes at midnight" spoken by 3 flatmates in 3 languages, last wish = "one mess that cooks like Amma" -> "Registrations open soon". Own music, AI label, no real people.
+STILL VALID: Comment MENU on every reel (answer = "Registrations open soon" + register-new link, per the top block); YouTube frame 1 = food/fridge/question card, people from second 2;
+   dated Dubai moments at 12:30; "already in another mess?" series PAUSED; 5:30 = flat jokes at home; no silent chat-bubble reels; no IG photos; no FB-only posts;
+   NYE Metro 44 h (Khaleej Times, 22 Dec 2026: https://www.khaleejtimes.com/uae/dubai-new-years-eve-2027-metro-45-hours-burj-khalifa-station-close-from-5pm); no RTA logo, no real buildings.
+   Facebook still shows our reels to 47-119 viewers each - no fix found yet.
+OWNER, NOT STUDIO: the audit task's "hide old prices" list is out of date; per the 26 Dec owner rule NO post is hidden for its price - the audit hid nothing.
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
+
+### 29 Dec 2026 (posts 27-28 Dec; numbers read 9:25-9:50 AM Dubai)
+Meta per-post table has posts up to Mon 28 5:30 PM (Mon posts 16-21 h old); account graphs end on 27 Dec. Watched % = IG avg play / length. FB: views / viewers.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | Likes / comments / shares / saves (IG) | Follows (IG) | YouTube | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Mon 28 Al Warqa: our flat's 2027 resolutions (expiry 3 Jan) | 5:30 | reel 18 s, text list | 789+93=882 | 726 / 88 | 2s (11%) / 2s | 2 / 0 / 0 / 1 | 0 | Private, 0 | WIN on reach (3.8x), weak hold - dated New Year flat joke pulled non-followers, silent list lost them by second 2 |
+| Mon 28 Chatti choru in Dubai? (IG) / "fresh or frozen?" (FB) | 12:30 | reel 16 s / 15 s | 202 (IG) + 50 (FB) | 175 / 47 | 2s (13%) / 2s | 0 / 0 / 0 / 0 | 0 | fresh/frozen public: 146 views, 62% avg viewed, 1 like; chatti choru Private | FLOP (0.9x / 0.2x) - plain food + FB bubble question; YouTube liked the question card |
+| Mon 28 8 PM | 8 PM | - | no FB/IG post | - | - | - | - | - | MISSED SLOT |
+| Sun 27 Kannur flatmates and one fish fry (IG) | 8 PM | reel 20 s, spoken Kannur slang | 1,603 (IG) | 1,424 / - | 7s (35%) | 9 / 0 / 1 / 1 | 0 | Private, 0 | WIN (6.8x, near final) - still the best reel since 21 Dec |
+| Sun 27 "how much now?" (FB only) | 8 PM | reel 13 s | 57 (FB) | - / 54 | - / 2s | 0 / 0 / 0 / 0 | - | - | FLOP (final) |
+| Sun 27 Karama "I don't even watch cricket" | 5:30 | reel 17 s | 220+119=339 | 190 / 110 | 4s (24%) / 2s | 1 / 0 / 0 / 0 | 0 | public: 270 views | OK (1.4x, final) - YouTube best this week |
+Account: IG 30 days to 27 Dec: views 216.5K (+248.9%), reach 134.1K, interactions 10.9K, follows 784, unfollows 38; IG daily views 25 / 26 / 27 Dec = 1,873 / 1,689 / 3,668
+  (Kannur reel lifted Sunday); IG follows 25-27 Dec: 4, 7, 7. FB 30 days: views 3.4K (Meta arrow -95.8%, same odd comparison as before - the previous period had one big day),
+  viewers 2,197, follows 8; FB daily 26 / 27 Dec = 179 / 309. Week 20-26 Dec (Meta review): 17 FB + 17 IG posts, 25 IG stories, FB viewers 714, IG reach 131.1K.
+  YouTube 28 days: 7.0K views, 9.3 h, +6 subscribers (total 13); 48-hour views 508 (was 304); monthly audience 1.6K, 99% new. UAE share: not visible.
+Stories: IG Mon 12:30 = 104, Mon 5:30 = 60; Sun 12:30 / 5:30 / 8 PM = 91 / 81 / 91. FB stories 0 (insights off).
+SCHEDULE: Business Suite Scheduled = "No scheduled posts"; Planner empty Tue 29 - Sat 2 (FB + IG). YouTube: 11 Shorts uploaded 28 Dec, all Private, 0 scheduled. Today (Tue 29) has 0 posts unless someone publishes.
+Old prices: hid nothing (owner rule 26 Dec: no post is hidden for its price). Private YouTube captions still say AED 249 + "Registration is open" - out of date, they are private.
+Baseline (median of 15 reel posts 23-28 Dec, IG+FB): 235 (was 317). Viral line 2x = 470+.
+- Working: spoken regional skit (Kannur 1,603, 7 s watch); dated New Year flat list (Al Warqa 882 reach-wise); YouTube question card "fresh or frozen?" (146 in 21 h, 62% viewed).
+- Not working: plain food clips (chatti choru 202, 2 s); FB-only bubble reels (50-57); silent text lists hold only 2 s; empty slots (Mon 8 PM, and nothing scheduled from Tue 29).
+- Research found: New Year formats this month - 12 grapes, recap montage, outfit transition (New Engen, 4 Dec 2026: https://newengen.com/insights/new-years-tiktok-instagram-trends/);
+  India 2026 - micro-dramas and "a day in my life" (Buzzincontent, 11 Dec 2026: https://www.buzzincontent.com/insight/punch-to-spotify-wrapped-up-10-instagram-trends-that-kept-india-scrolling-in-2026-12898134);
+  pre-launch: a waitlist ("leave your name") plus a reason to follow works better than a plain "coming soon" (lead only, not read in full: https://viral-loops.com/blog/build-hype-before-a-product-launch/).
+
+### 28 Dec 2026 (posts 26-27 Dec; numbers read 9:25-9:55 AM Dubai)
+Meta per-post table has posts up to Sun 27 8 PM; account graphs end on 26 Dec. Sun posts are 13-21 h old. IG avg watch / length = watched %.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | Likes / comments / shares / saves (IG) | Follows (IG) | YouTube | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Sun 27 Kannur flatmates and one fish fry (IG only; FB had "How much now?") | 8 PM | reel 20 s, spoken Kannur slang | 1,436 (IG) | 1,284 / - | 7s (35%) | 9 / 0 / 0 / 1 | 0 | Private, 0 | WIN (4.5x) - real voices + regional slang + simple food fight; IG pushed it to non-followers |
+| Sun 27 "Dubai, you asked: how much now?" 249/359/459 (FB only) | 8 PM | reel 13 s | 55 (FB) | - / 52 | - / 2s | 0 / 0 / 0 / 0 | 0 | not uploaded | FLOP - FB only, silent bubble |
+| Sun 27 Karama, 5:29 PM "I don't even watch cricket" | 5:30 | reel 17 s, chat bubbles | 190+117=307 | 163 / 108 | 4s / 2s (24%) | 1 / 0 / 0 / 0 | 0 | 194, 64% avg viewed, 1 like | OK on YouTube, FLOP on IG (0.7x of old baseline) - silent, cricket not big enough |
+| Sun 27 Some days biryani, some days poratha | 12:30 | reel 14 s | 185+132=317 | 161 / 126 | 3s / 2s | 1 / 0 / 0 / 1 | 0 | Private, 0 | FLOP (0.7x) - plain food montage, ends "Registration opens soon" |
+| Sat 26 Dinner is here! Poratha and chicken curry | 8 PM | reel 13 s | 175+17=192 | 161 / 17 | 2s / 3s (15%) | 1 / 0 / 0 / 0 | 1 | Private, 0 | FLOP (0.4x) - generic food clip, no joke |
+| Sat 26 Deira flat: DSF 12-hour sale or dinner? | 5:30 | reel 15 s | 197+25=222 | 172 / 25 | 3s / 2s (20%) | 1 / 0 / 0 / 1 | 0 | Private, 0 | FLOP (0.5x) - silent text joke |
+| Sat 26 Al Barsha flat: best lunch day? (IG = photo) | 12:30 | photo IG / reel FB | 96+130=226 | 49 / 116 | - / 3s | 0 / 0 / 0 / 0 | 0 | Private, 0 | FLOP - IG photo got 49 reach |
+Account: IG 30 days to 26 Dec: views 213.1K (+219.6%), reach 132.9K (+90.7%), interactions 10.8K, link clicks 140; IG daily views 24 Dec 5,930 / 25 Dec 1,873 / 26 Dec 1,689
+  (viral wave over, back near 1.7K a day); IG follows 25-26 Dec: 7, 4. FB 30 days: views 3.1K (Meta arrow shows -96.6% vs previous period), viewers 1.9K, follows 7;
+  FB daily 25 Dec 21 / 26 Dec 179. YouTube 28 days: 6.7K views, 9.0 h, +6 subscribers, total 13; 48-hour views 304 (was 701). Monthly audience 1.6K, 99% new viewers.
+Stories: IG 12:30 / 5:30 / 8 PM = 80 / 51 / 43 (Sun), 80 / 69 / - (Sat). FB stories 0 (insights off).
+Old prices: hid nothing. Public YouTube "Al Qusais, Dubai: abhi kisi aur mess mein ho?" (117 views) caption still has "AED 350 for 30 days / 200 for 15 days" (old) - not on the
+  audit's hide list and only in the caption; flagged to the owner again. 359/459 are current, so not hidden.
+Baseline (median of 15 reels 22-27 Dec, IG+FB): 317 (was 427 - weekend posts were weak). Viral line 2x = 634+.
+- Working: SPOKEN regional-slang skit (Kannur fish fry 1,436 with no help from YouTube or FB); Facebook gave Sun reels 108-126 viewers (better than 10-80 before).
+- Not working: silent chat-bubble/text reels (192-317), plain food clips (192-317), IG photo (49 reach), YouTube (10 Shorts still Private, 48-h views 304).
+- Research found: speech beats music-only, +~25% 10-second retention; person in first 3 s +~10% (Emplifi, 10,110 FB Reels, Social Media Today 22 Mar 2026:
+  https://www.socialmediatoday.com/news/human-speech-and-presence-help-drive-reels-engagement/); Kannur-dialect sitcom "Kannur Kafe" grew on Reels/Shorts with short
+  standalone episodes twice a week (https://www.inkl.com/news/meet-the-team-behind-kannur-kafe-the-malayalam-sitcom-that-has-gone-viral); Kerala inside-joke trend
+  "Absolute Ezhuthachan" (Gulf News, 11 Dec 2026: https://gulfnews.com/world/offbeat/washington-vs-ezhuthachan-the-story-behind-instagrams-absolute-viral-trend-1.500780196).
+
+### 26 Dec 2026 (posts 23-24 Dec again; numbers read 9:25-9:45 AM Dubai)
+RE-CHECK 10:45 AM (owner asked for the audit again): Meta Insights still end on 24 Dec - same numbers as below (Thu 8 PM IG 208 / FB 27, 5:30 IG 177 / FB 10; IG stories 52 / 57). No change to the
+  decisions. YouTube Studio: Thu 24 Al Qusais 87 views, Secret Santa 52. PROBLEM: the 3 Sat 26 Shorts (Al Barsha 12:30, Deira DSF 5:30, Poratha 8 PM) are PRIVATE, not scheduled
+  ("Uploaded 25 Dec"), so YouTube gets 0 posts today unless the owner says to publish them; the 25 Dec log said Al Barsha and Deira were scheduled. Sun 27 Shorts (12:30 menu, 8 PM Kannur)
+  and 28-30 Dec are scheduled. No new or scheduled post shows an old price in its caption; the Sun 27 12:30 video still ends with "Registration opens soon" (owner decision open).
+No new post since Thu 24, 8:01 PM: Fri 25 had 0 posts on FB, IG and YouTube. Sat 26 posts are scheduled (Planner: 12:30, 5:30 and more; YouTube: 3 Shorts on 26 Dec).
+Meta tables and graphs still end on 24 Dec, so the account totals equal yesterday's log.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | Likes / comments / shares / saves (IG) | Follows (IG) | YouTube | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Thu 24 Al Qusais, Dubai. Abhi kisi aur mess mein ho? | 8 PM | reel 17 s | 208+27=235 | 179 / 26 | 4s / 3s | 1 / 0 / 5 / 1 | 0 | 90 | FLOP (0.6x, final) |
+| Thu 24 Secret Santa in every Dubai office | 5:30 | reel 16 s | 177+10=187 | 155 / 10 | 3s / 1s | 0 / 0 / 0 / 0 | 0 | 52 | FLOP (0.4x, final) |
+| Thu 24 "450 + VAT?" Dubai, you asked | 12:30 | reel 18 s | 1,558+11=1,569 | 1,342 / 10 | 5s / 6s | 4 / 0 / 5 / 2 | 1 | 438 (435 in table) | WIN (3.7x, final) |
+| Wed 23 Dubai-il ippozhum vere messil aano? Part 2 | 8 PM | reel 16 s | 310+29=339 | 252 / 23 | 5s / 6s | 0 / 0 / 2 / 1 | 2 | 54 | FLOP (final) |
+| Wed 23 Our Dubai fridge, 23 December | 5:30 | reel 15 s | 1,345+39=1,384 | 1,193 / 35 | 4s / 5s | 2 / 0 / 1 / 1 | 0 | not read | WIN (final) |
+| Wed 23 7 AM, Al Nahda. Metro at 7:40 | 12:30 | reel 10 s | 418+87=505 | 309 / 79 | 5s / 2s | 1 / 2 / 1 / 2 | 1 | not read | OK (final) |
+Account: Meta still shows 30 days to 24 Dec (FB views 3.1K, FB daily 214 / 62 on 23-24 Dec; IG as in the 25 Dec log). YouTube 28 days: 6.6K views, 8.8 h watch time,
+  +6 subscribers, total 13; 48-hour views 701 (no post on Fri). Per-Short "stayed to watch" and UAE share: not visible.
+Stories: no new stories since Thu 24 (IG 45-92 per story that day).
+Old prices: hidden nothing. Live posts with numbers from the audit's hide list: none. BUT the list is out of date (359/459/340/440 are current since 25 Dec). Live posts that now show
+  old prices: "450 + VAT?" reel (video: 450) and the Thu 24 captions (350/200, 450/250) - left up, flagged to the owner. YouTube "Al Quoz site" Short stays Private (Al Quoz is outside).
+Baseline: 427 (unchanged; no new posts). Viral line 860+.
+- Working: reply-to-a-real-question reel (1,569); dated flat + fridge (1,384); flat joke lists (1,273 Tue 22).
+- Not working: empty Friday (0 posts, YouTube 48-h views 701); the "already in another mess" follow-ups and office jokes (final 187-339); Facebook (10-87 viewers per reel).
+- Research found: no-post weeks grow below baseline, reach per post rises with frequency (Buffer, 2.1M posts: https://buffer.com/resources/how-often-to-post-on-instagram/);
+  NYE formats: accomplishment cake, NYE outfit transition, 12 grapes, recap montage (New Engen, 4 Dec 2026: https://newengen.com/insights/new-years-tiktok-instagram-trends/);
+  India 2026: micro-dramas, "a day in my life", year-end recaps (Buzzincontent, 11 Dec 2026: https://www.buzzincontent.com/insight/punch-to-spotify-wrapped-up-10-instagram-trends-that-kept-india-scrolling-in-2026-12898134).
+
+### 25 Dec 2026 (posts 23-24 Dec; run started late, numbers read 5:45-6:15 PM Dubai)
+Views IG+FB from Business Suite (Insights > Content, range ends 24 Dec). Watched % = IG avg play / length. Thu posts were about 22-30 h old.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | Likes / comments / shares / saves (IG) | Follows (IG) | YouTube | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Thu 24 Al Qusais, Dubai. Abhi kisi aur mess mein ho? | 8 PM | reel 17 s | 189+27=216 | 161 / 26 | 4s / 3s (24%) | 1 / 0 / 4 / 1 | 0 | 82 views, stayed not visible | FLOP (0.5x) - 3rd "already in a mess" in 4 days, series is tired; "join from 1 Jan" can't be promised now |
+| Thu 24 Secret Santa in every Dubai office: a mug | 5:30 | reel 16 s | 170+9=179 | 149 / 9 | 3s / 1s (19%) | 0 / 0 / 0 / 0 | 0 | 52 views | FLOP (0.4x) - office, not flat; Christmas gift joke not Dubai-specific enough |
+| Thu 24 "450 + VAT?" Dubai, you asked. No. VAT included | 12:30 | reel 18 s | 1,531+11=1,542 | 1,324 / 10 | 5s / 6s (28%) | 3 / 0 / 5 / 2 | 1 | 428 views | WIN (3.6x) - answers a real question people asked; comment bubble = instant hook |
+| Wed 23 Dubai-il ippozhum vere messil aano? Part 2 | 8 PM | reel 16 s | 300+29=329 | 246 / 23 | 5s / 6s | 0 / 0 / 2 / 1 | 2 | 54 | FLOP (final) |
+| Wed 23 Our Dubai fridge, 23 December | 5:30 | reel 15 s | 1,336+39=1,375 | 1,180 / 35 | 4s / 5s | 2 / 0 / 1 / 1 | 0 | 438 | WIN (final) |
+| Wed 23 7 AM, Al Nahda. Metro at 7:40 | 12:30 | reel 10 s | 410+87=497 | 303 / 79 | 5s / 2s | 2 / 1 / 2 / 1 | 1 | 372 | OK |
+Fri 25: NO post on FB, IG or YouTube by 5:45 PM Dubai (last post Thu 24, 8:01 PM). YouTube: Fri 25 fridge Short (Deira) and 3 "Amma calls: Saaptiya?" Shorts uploaded as Private.
+Scheduled (Business Suite): Sat 26 8 PM, Sun 27 12:30, Mon 28 8 PM (FB + IG) - captions still have AED prices and "Registrations are open" (IG copies). YouTube scheduled 26, 27 (x2), 28, 30 Dec.
+  Replacements wait for the owner's OK - flagged, nothing changed (read-only run).
+Account (Meta, 30 days to 24 Dec): IG views 209.9K (+164.9%), reach 131.2K, interactions 10.7K, profile visits 4.7K, link clicks 137, follows 755. IG daily views: 21 Dec 61,462 /
+  22 Dec 123,207 / 23 Dec 11,728 / 24 Dec 5,928 (viral wave over, still about 10x the early-Dec days of 150-500). FB 30 days: views 3.1K (Meta shows -97.2% vs previous period;
+  our log said 2.8K yesterday, so the comparison is odd - FB is tiny either way), viewers 1.8K, follows 6; FB daily views 214 (23 Dec), 62 (24 Dec).
+Stories: IG story views 45-92 each on 24 Dec (12:30 = 72, 5:30 = 57, 8 PM = 45); FB stories 0 (story insights off).
+YouTube: per-Short "stayed to watch" not visible (video analytics page did not load). UAE share: not visible.
+Old prices: captions seen show 350/200 and 450/250 only - none of 199/208.95/359/459/340/440/Starter/Special/Pro. Nothing hidden.
+Baseline: kept at 427 (Thu 24 adds 1,542 / 179 / 216; median barely moves). Viral line 860+.
+- Working: reply-to-a-real-question reel (1,542); dated Dubai flat + fridge (1,375); IG still brings 5-6K views a day after the viral reel.
+- Not working: "already in another mess" follow-ups (329, 216); office jokes at 5:30 (179); Facebook (9-80 viewers per reel); comments near 0; a day with no post (Fri 25).
+- Research found: NYE Metro non-stop 44 h, 42 fireworks shows in 33 places (Khaleej Times, 22 Dec 2026, links in Decisions); scrapbook year-recap format trending in December
+  (https://blog.mean.ceo/instagram-reels-trends-december-2026/, 9 Dec 2026).
 
 ### 24 Dec 2026 (posts 22-23 Dec; numbers read 9:30-9:50 AM Dubai)
 Views IG+FB from the Business Suite Content table. Watched % = IG avg play / length. Wed 8 PM was only 13 h old.
@@ -1133,6 +1266,77 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
   office lunch table in Dubai, 6 countries, 1 box each" POV reel (AI people labelled, no names/quotes).
 
 ## Learnings (Claude updates this from Insights — newest first)
+- 28 Dec 2026 STUDIO (saved by hand at noon, the task could not reach GitHub; building Tue 29, waiting for the owner's OK; batch sent ~10:30 AM, reminder 7 PM): already scheduled Tue 29 = IG 12:30 office picture "Kiska khana hai?"
+  (caption has old /meal-plan-menu link - flagged, fixed caption in captions-1, not changed) and IG 8 PM Kerala parotta + chicken fry picture (OK). FB, YouTube and all Tue stories were empty;
+  no "Failed to publish". New, ALL SPOKEN (audit decision 2): Tayb-W9-Tue-lunch-1.mp4 (12:30 FB + YT, Tamil, International City "Metro full, vayiru empty", 21.5 s, Snack-Time-Groove),
+  -eve-1.mp4 (5:30 FB + IG + YT, English, "New Year comes twice in our Dubai flat" 10:30 PM India / 12:00 Dubai, 24.4 s, Year-End-Call), -night-1.mp4 (8 PM FB + YT, IG 9 PM optional,
+  Hindi, Al Qusais "Bhai, phir se dal?", 21.8 s, Premium-Plate) + -lunch/-eve/-night-story.jpg + captions-1. Kannur episode 2 script sent for his slang check (no voice made yet).
+  Used 28 Dec: NEW seedream_1228_intlcity_flat / _biryani (ref food-12) / _newyear_call / _alqusais_kitchen / _chapati (ref food-11), tayb_video_1221_4 (fireworks + biryani + call).
+  Voices: Tamil Muthu gJvkwI7wGFW2czmyfJhp (young) + MDSR Magesh KJIZ3EOXJQgesBXt00sr (mid-40s); English Chiranth C + Ratan M; Hindi Dishant sd5bV3QomAJtiGe812sZ (young) + Raunak M. All atempo 1.1.
+  END CARD FIX: the Register-now card in Tayb-W9-Mon-eve-1.mp4 starts at 12.17 s (not 9.9 s - earlier cut showed Monday's food first); it is 5.5 s, all prices up >2 s. Seedream-5.5 = 212 credits
+  (164 without a reference); ElevenLabs 7,120 credits left before this run, ~1,100 used. Research: Instagram trend pages have no lists after 17 Dec ("My next relationship filter", Vlogmas,
+  SocialBee 17 Dec: https://socialbee.com/blog/instagram-trends/); "Absolute/Ezhuthachan" comment trend (Onmanorama 11 Dec:
+  https://www.onmanorama.com/news/kerala/2026/12/11/malayalis-hijack-americans-washington-trend-with-ezhuthachan-now-he-finds-absolute-place-in-ads.html); NYE Metro 44 h, 5 AM 31 Dec to
+  1 AM 2 Jan (Gulf Business 23 Dec: https://gulfbusiness.com/en/2026/dubai/dubai-new-year-2027-metro-timings-road-closures-and-parking-arrangements-announced/). Builder: scratchpad
+  build.py (spec JSON -> Pillow frames -> ffmpeg; numpy mix, music ducked to 0.16 under voice; loudnorm -14).
+- 28 Dec 2026 — WEEKLY REVIEW #3 (Business Suite "Last 7 days" = 20-26 Dec vs 13-19 Dec; per-post table read 28 Dec ~10:40 AM Dubai, posts 20-27 Dec).
+  FOLLOWERS (21 Dec -> 28 Dec): Instagram 420 -> 1.2K (Business Suite home; 766 follows in the 7 days), Facebook 117 -> 120 (3 follows), YouTube 10 -> 13.
+  INSTAGRAM: views 206.4K (+6.9K%), reach 131.1K (+9.1K%), interactions 10.8K, link clicks 140, profile visits 4.5K. Daily views fell back: 123.2K (22 Dec) -> 1,689 (26 Dec).
+  FACEBOOK: views 1.1K (-23.8%), viewers 714 (-39.7%), interactions 8 (+100%), visits 69 (+30.2%), link clicks 0. YOUTUBE (7 days): 3.8K views, 4.9 h, +3 subs; 48-h views 305.
+  WhatsApp clicks and registrations: not visible in these screens. Stories: no "Failed to publish" in Active or Scheduled (28 Dec).
+  TOP 3 (IG): 1) Mon 21, 8 PM "Dubai-il ippo vere messil aano?" (Malayalam, calendar, "Finish your month", Comment MENU) 175,066 views, 124,898 reach, 3,732 shares, 1,496 saves,
+  479 comments, 773 follows, 8 s avg. 2) Mon 21, 12:30 "Monday. 1 PM. Dubai. Lunch is sorted" 3,623 views, 13 shares, 18 saves, 7 follows. 3) Sun 20, 8 PM "Kazhicho?" Amma's
+  first question 1,509 views, 5 comments, 3 follows; next: Sun 27 Kannur fish fry (spoken) 1,436, Wed 23 fridge 1,364, Tue 22 "Things our flat is leaving" 1,284 (7 saves).
+  WORST: Facebook copies 11-55 views each; IG photo Sat 26 (96 views, 49 reach); Sat 26 poratha 175; Thu 24 "450 + VAT?" reply reel 12 (FB).
+  SLOTS: 8 PM best (viral + Kannur). 5:30 jokes did 1.2-1.4K on 22-23 Dec (viral halo) and 190-200 on 26-27. Baseline back to ~317.
+  READING: the two hits share one thing: people talking to a clear Dubai group in their own language (direct question / spoken slang). Silent text reels died once the halo ended.
+  WHAT CHANGES (plan above): every reel spoken; Kannur episodes twice a week; viral format again at the month change (start 2 Jan); no photos, no FB-only posts; no price per meal.
+  RULE CLASH: this Monday task's text still says 170 / 290 / 390 + VAT, "about AED 5" and "new menu every week"; the owner's 25-26 Dec rules at the top of this file replace
+  them (249 / 359 / 459, no price per meal). This plan follows the owner's newest words. The owner should update the task text.
+  ASSETS NOT MADE: Pomelli says "monthly image generation limit" again (28 Dec); Kling moved to kling.ai and shows "Sign in" (owner must sign in, Claude never types passwords);
+  ElevenLabs has 5,761 credits left until 12 Jan (seedream picture = 212 credits), kept for the spoken skits. The studio builds from existing pictures this week.
+- 27 Dec 2026, 11:50 AM: the Sun 27 5:30 PM Short uploaded fine after the 24 h wait (limit had blocked it on 26 Dec): YouTube qDyJNtQO5pI, scheduled 27 Dec 17:30 GMT+4, English, location Dubai, AI = Yes, not for kids. Sun 27 is now complete on FB, IG and YouTube. Tip: max about 6 uploads a day on this channel until the owner verifies the phone number.
+- 27 Dec 2026 STUDIO (building Mon 28, waiting for the owner's OK): already scheduled = IG 12:30 "Chatti choru in Dubai?" (instagram.com; caption names fish fry + /meal-plan-menu
+  link - flagged, left) and FB + IG 8 PM roti + egg curry (end card = Register now 249/359/459, checked). IG Draft 6:46 PM with 350/200 stays in Drafts. YOUTUBE PROBLEM: every Short
+  uploaded 25 Dec (Sat 26 VousiRkXcSk / bU4lKEVncBY / h894zM83t5Q included) shows Private, 0 views - nothing public since 24 Dec; asked the owner. New: Tayb-W9-Mon-lunch-1.mp4
+  (12:30 FB + YT, "Dubai, you asked: Fresh or frozen?", 14.9 s, Premium-Plate, also the spare) and Tayb-W9-Mon-eve-1.mp4 (5:30 FB + IG + YT, Al Warqa "2027 resolutions, expiry
+  3 January" sticky notes + stamps, 17.7 s, Snack-Time-Groove) + -lunch/-eve/-night-story.jpg + captions-1. End card = 7.75 s to end of Tayb-W9-Sun-night-1.mp4 (video only), one
+  music track over the whole reel (no break). Used 27 Dec: NEW seedream_1227_fridge / _friends (3 clearly different men, carpet dinner) / _food (curry cup crop; the full picture has
+  an odd chicken piece on the rice - use only the crop x700-1536, y550-2035). ElevenLabs 50% discount slots are used up: seedream-5.5 now 212 credits per picture.
+- 26 Dec 2026 SCHEDULED (owner OK ~11 AM: "ok, approved" = Sun 27 batch + Sat 26 YouTube Shorts): Sat 26 YouTube Shorts were Private, now scheduled 12:30 VousiRkXcSk, 17:30
+  bU4lKEVncBY, 20:00 h894zM83t5Q (GMT+4). Sun 27: 5:30 Tayb-W9-Sun-eve-1 = Facebook (Business Suite, FB only, story share off) + Instagram (instagram.com, AI label ON, location
+  Karama, Dubai, U.A.E., caption with /join); 8 PM Tayb-W9-Sun-night-1 = Facebook only. Stories FB + IG 12:30 / 5:30 / 8 PM: FB "Add link" wa.me, IG link sticker "Register now"
+  = /join in the bottom space. All checked in Content > Scheduled (posts + stories). YOUTUBE: the Sun 5:30 Short could NOT upload - "Daily upload limit reached" (needs the owner's
+  one-time phone verification, or 24 h). Retry set for Sun 27, 11:45 AM. TOOLS: YouTube visibility edit = Details > Visibility > Schedule (date picker + time + GMT+4) > Done > Save.
+  instagram.com time = spinbuttons Hours / Minutes / AM PM (click each, type). Story composer: dates jump layout after the first picker - re-screenshot before clicking.
+- 26 Dec 2026 STUDIO (building Sun 27, waiting for the owner's OK): already scheduled = 12:30 FB + IG "Some days biryani, some days poratha" (caption Register now, video still ends
+  "Registration opens soon", FB caption has "(AI-made scene)" - left, owner's swap decision is open) and 8 PM IG + YouTube Kannur fish fry. No Sun stories were scheduled.
+  New: Tayb-W9-Sun-eve-1.mp4 (5:30 FB + IG + YT, Karama cricket night timed to the 3rd T20I start, chat bubbles, no voice, 17.4 s, Snack-Time-Groove) and
+  Tayb-W9-Sun-night-1.mp4 (8 PM FB only, audit decision 1 "Dubai, you asked: How much now?" with 249/359/459, 13.3 s, Premium-Plate; doubles as the spare) + -lunch/-eve/-night-story.jpg
+  + captions-1. Used 26 Dec: pomelli 1221 (1), (2), a frame of tayb_video_1221_2 (story), NEW Downloads\seedream_1226_chapati.png (seedream-5.5 9:16, ref food-11, chapati +
+  chicken curry cup + rice box, 212 credits full price). Builder: scratchpad build.py (pill/bubble/endcard in Pillow -> ffmpeg; end card = new Register now card with the 3 prices,
+  animated WhatsApp button and Comment MENU, red lockup on a white tag bottom-left). Wrong first draft line "Nobody eats till the first six" while plates were already being eaten -> fixed.
+- 25 Dec 2026 STUDIO (run started late, 5:45 PM; building Sat 26, waiting for the owner's OK): HELD because of prices + "Registrations are open" + "(AI-made scene)":
+  Sat 26 8 PM poratha reel FB + IG -> Business Suite Drafts, YouTube "Poratha and chicken curry" -> Private; IG 5:30 chatti choru picture (instagram.com) -> moved to
+  Sat 2 Jan 2027, 5:30 PM (instagram.com edit allows only ~7 days ahead; caption had prices, dish includes fish fry). IG 12:30 North Indian chicken curry picture = OK, left.
+  STILL SCHEDULED WITH OLD LINES: Sun 27 12:30 "30 days, 30 different menus" and Mon 28 8 PM roti + egg curry (FB + IG + YouTube) - next run holds them unless the owner says no.
+  New (no prices, opens-soon end card): Tayb-W9-Sat-lunch-1.mp4 (12:30, FB + YouTube only, JLT "best lunch day", pic 1221 (6) + clips 1221_1, _3), -eve-1.mp4 (5:30, DSF
+  12-hour sale 26 Dec - Gulf Business 23 Dec 2026, Deira flat, NEW seedream_1225_deira_flat.png = 3 clearly different men), -night-1.mp4 (8 PM, Hindi, Al Quoz site crew,
+  pic 1221 (4)) + -lunch/-eve/-night-story.jpg (WhatsApp link sticker space) + captions-1. All 14.3 s, chat bubbles, no voice. Music: Snack-Time-Groove, Premium-Plate, Snack-Table.
+  NOT USED: pic 1221 (5) bed space - the 3 men look alike and have small shirt logos. Used 25 Dec: 1221 (6), (4), clips 1221_1, 1221_3, seedream_1225_deira_flat.
+  TOOLS: ElevenLabs fallback_download_url (storage.googleapis.com) downloads fine from the shell. Business Suite "Manage post" submenu opens with ArrowRight; Move to Drafts
+  shows as "Failed to publish" in Scheduled until reload, then sits in Drafts. Builder: scratchpad mk.py/build.py (frames in Pillow -> ffmpeg, end card in make_endcard()).
+- 25 Dec 2026 SCHEDULED (owner OK ~7 PM: "all creatives are okay ... remove JLT and give Barsha"): 12:30 = Tayb-W9-Sat-lunch-2.mp4 (Al Barsha) FB (Business Suite) + YouTube
+  VousiRkXcSk; 5:30 = eve-1 FB + IG (instagram.com, AI label on, location Deira) + YouTube bU4lKEVncBY; 8 PM = night-1 FB + YouTube uwyDsDR21sE (Hindi, location Dubai).
+  Stories FB + IG 12:30 / 5:30 / 8 PM (lunch-story-2, eve-story, night-story): FB "Add link" + IG link sticker "WhatsApp us" = wa.me/971582871967, sticker in the bottom space.
+  All checked in Content > Scheduled and Stories > Scheduled. IG chatti choru picture is now really on Sat 2 Jan 5:30 PM (first move had not saved - always reopen and check).
+  OPEN: Instagram 8 PM - a poratha reel ("Registration opens soon" caption, 12 s, scheduled on instagram.com from another chat) already sits at Sat 26 8 PM; asked the
+  owner: Al Quoz at 8 PM (poratha to Sun 3 Jan 8 PM) or keep poratha (Al Quoz on IG at 9 PM). Al Quoz is NOT on Instagram yet.
+  CLOSED 25 Dec, 7:40 PM (owner's AREAS rule): Al Quoz is outside. The reel is off: Facebook draft, YouTube uwyDsDR21sE Private, don't put it on Instagram. Its 8 PM story
+  (FB + IG) moved to 20 Jan 2027. Sat 26, 8 PM is the poratha reel on IG, FB and YouTube. Don't reuse night-1 or night-story while Al Quoz is outside.
+  TOOLS: Business Suite reel composer: "Post to" menu - untick taybmeals for FB-only. Story link sticker: JS pointer+mouse events on document.elementFromPoint(1120,425),
+  document and window, drag to y=672 (below the visible preview) lands it in the bottom empty space. YouTube Studio: setBox() with execCommand insertText on
+  #title-textarea/#description-textarea #textbox, radios by name VIDEO_MADE_FOR_KIDS_NOT_MFK / VIDEO_HAS_ALTERED_CONTENT_YES, language via tp-yt-paper-item text.
 - 24 Dec 2026 STUDIO (building Fri 25, waiting for the owner's OK): Fri 12:30 biryani reel was already scheduled (FB + IG + YouTube, 450/250 caption, checked).
   New: Tayb-W9-Fri-eve-1.mp4 (5:30, English, "25 December, Deira flat: fridge check", 14.7 s) + Tayb-W9-Fri-night-1.mp4 (8 PM, Tamil, "Karama, Dubai. Ippo vera
   mess-la irukeengala?" + calendar, 17.5 s) + -lunch/-eve/-night-story.jpg + captions-1 in Downloads. End card = last 3.57 s (from 14.1 s) of Tayb-W9-Thu-lunch-1.mp4
@@ -1415,6 +1619,8 @@ Baseline (median, 13-16 Dec, IG+FB views): all feed posts ~100; reels ~169; phot
 
 ### Follow + comment log
 (Daily community-growth run; newest first, one line per day, last 30 days. Max 10 follows per platform per day; never follow an account twice.)
+- 28 Dec 2026: IG followed 10: ibnbattutamall, burjuman, citycentredeira, dubaimiraclegarden, carrefouruae, dubaioutletmall, dubaimarinamall, dubaifestivalcity, dubaiairports, dubaihealth. FB followed 10: Dubai Airports, flydubai, Dubai Garden Glow, Dubai Safari Park, Dubai Hills Mall, Radiokeralam 1476 (Karama, 65K), Dubai Holding, Dubai Duty Free, Visit Hatta, Wafi City. Comments 3: IG dubaimiraclegarden ("tell us your good news" reel) "Such a happy idea! Small good news from strangers is the best way to end the year 🌸"; IG dubaioutletmall (Winterville Christmas market) "A Christmas market, Santa and a Nutcracker show under one roof. Perfect plan for a cool Dubai weekend with the kids ✨"; FB Visit Hatta (season's greetings, 25 Dec) "Fresh mountain air and the Hatta dam view, still the best weekend escape from the city. Happy holidays to the whole team ⛰️". Followers: IG 1,172 on the profile page before follows (+14 vs 1,158 on 25 Dec; following 74 before), FB 120 (following 79). No warnings. No runs logged 26-27 Dec. Checked and skipped: IG thedubaimall / dubaisafaripark / lulu / nesto / unioncoop handles (fake or tiny), food-blogger and area handle guesses (dubaifoodies, alnahdadubai, burdubai etc., all tiny); FB Dubai Health (2.9K, unclear), Dubai Food Festival (635, unofficial), Hum FM (not found). Tip: IG topsearch API returns HTML (not usable); FB "Comment as Tayb meals" box confirms the page identity.
+- 25 Dec 2026: IG followed 10: varietyfoodie, foodiee_anu, wheresachi, bylauralai, biggest.bites, emirateslovesindia, dubaitipsadvicess, india_in_uae, daytodaytamilvlogs, tladubai. FB followed 10: Emirates Loves India, Dubai Tips And Advice, Variety Foodie, India in UAE (Embassy of India, Abu Dhabi), Daytodaytamilvlogs, Tamil Ladies Association Dubai, JLT BY DMCC, Dubai Silicon Oasis, Dubai South, Dubai Malayali Association. Comments 3: IG wheresachi (Christmas Eve in Chiang Mai) "Leftover baht is always a sign! Merry Christmas from all of us in Dubai, enjoy Chiang Mai 🎄"; IG bylauralai (homegrown Alserkal gift ideas) "Love that every gift here is made by small homegrown brands. A Dubai-made gift feels so much more personal 🎁"; FB Dubai Tips And Advice (Dubai Marina at night) "A cool evening walk along the Marina after a long workday, still one of the best free things in Dubai ✨". Followers: IG 1,158 on the profile page before follows (og tag said 1,145 after; following 75), FB 118 (following 69). No warnings. Checked and skipped: IG tamilsangam.ae / dubai_tamil_sonthangal (no posts since 2025 / 2020), punjabuae (restaurant), jebelali (not Dubai), small pages (tamil_forum_uae, ivaazilla, maskman_dubai_vlogs, indiansinuaecommunity); wheresachi's South Indian mess reel not commented (competitor promo); FB Emirates Loves India top posts are condolence/news (no comment), Laura Lai / Foodiee Anu / Biggest Bites FB pages not found. Tip: Chrome was slow today; IG profiles need ~20 s to render before the Follow button exists.
 - 24 Dec 2026: IG followed 10: ente_karama, karama_diaries, iiu_uae_official, foodworldreview, waves_of_dubai, gulfuaetamilsangam, rjnivedha, dubai.investments.park, faaisvibes, prashob_thefoodie. FB followed 10: Indians in Dubai (Indiansindubai.in), Dubai Investments Park, Gulf Madhyamam UAE, LuLu Hypermarket, Nesto Hypermarket, Union Coop, Dubai Health Authority, Carrefour UAE, Dubai Department of Economy and Tourism, Emirates. Comments 3: IG waves_of_dubai (E84/E64 speed limit 100 from 29 Dec) "Useful update, thank you! Everyone driving to Hatta or Fujairah this holiday, please note the new 100 limit 🚗"; IG dip.homies (DIP sunset reel, shown on karama_diaries) "A DIP sunset that feels just like an evening back home in Kerala. Beautiful 🌅"; FB Carrefour UAE (new Carrefour Market, First Avenue Mall Jumeirah) "Congrats on the new store! Fresh produce and live shawarma under one roof, Jumeirah is lucky 🎉". Followers: IG 1,151 (+40 vs 1,111 yesterday; following 64), FB 117 (following 59). No warnings. Checked and skipped: IG manifest_dxb (yoga/padel), dubai_events_squad (parties), _bur_dubai / uaetamilweb / dubaihindi / uae.malayalis (small), ajman_panchayat (Ajman); FB Dubai Airports and Dubai Metro (unofficial-looking), Karama Diaries / Food World Review (no FB page found), UAE Malayali pages (small). Tip: IG profile check works with fetch('/handle/') (og:description gives followers) and post dates from fetch of each /p/ or /reel/ link ("on Month D, YYYY"); FB search results Follow button is at the right of each row.
 - 23 Dec 2026: IG followed 9 (one less to make up for 22 Dec): dubaipolicehq, dubaimediaoffice, dubaimunicipality, gulftoday, expocitydubai, mydubai, dubaiopera, dubaiculture, cocacolaarena. FB followed 10: Dubai Opera, Dubai Culture & Arts Authority, Coca-Cola Arena, MyDubai, Al Ghurair Centre, BurJuman, Ibn Battuta Mall, Mall of the Emirates, City Centre Deira, Dubai Marina Mall. Comments 3: IG mydubai (Old Dubai abra + bike reel) "That little abra ride across the Creek still beats any fancy cruise in this city ☕"; IG mydubai (marketing manager workday reel) "Coffee first, then meetings, then the shoot. The true Dubai workday order 💻"; FB Dubai Opera (Steinway Series, Wataru Hisasue, Beethoven) "Beethoven on a Steinway at Dubai Opera, such a lovely way to start the new year 🎹". Followers: IG 1,111 (+294 vs 817 yesterday; following 45), FB 117 (following 49). No warnings. Checked and skipped: IG dubaicalendar / thedubaiframe / dubaifoodfestival (not official, empty), dubaiparksandresorts (private), dubai_foodie (small, old), punjabiindubai.5 (44 followers), suno1024 / radiokeralam / thenationalnews (wrong or tiny); FB Suno 1024, Dragon Mart, International City and Dubai Foodies pages (all small or unofficial). Tip: IG search API by URL does not work; use the Explore search box or open known handles directly. Big official Dubai pages are running out; next runs try Indian community and area pages again.
 - 22 Dec 2026: IG followed 11 (one over the limit by mistake; follow 9 on IG next run): mallu_dxb_karama, jltbydmcc, happening.uae, virginradiodxb, dubai.food.diary, dubai_mallus_, dubailad, iknowuae, mallu_dubai_stories, malayalivibe2024, dubaimalayaleees. FB followed 10: BIG 106.2, Dubai Eye 103.8, Dubai Calendar, Government of Dubai Media Office, Expo City Dubai, Gulf Today, Dubai Parks and Resorts, Dubai Frame, Dubai Municipality, Dubai Police. Comments 3: IG dubailad (robot Santa delivery bot) "Six wheels, antlers and still on time. Rudolph needs to step up his game 🎄"; IG virginradiodxb (Naughty or Nice list) "That sweater alone should get him straight onto the Nice list 😄"; FB BIG 106.2 (Papon at WTC) "Papon's ghazals on a cool Dubai winter night, that must have been pure magic". Followers: IG 817 (big jump from 421 yesterday, +396), FB 117. No warnings. Checked and skipped: IG discovery_garden_community, discovery_gardens_dubai, dubaihindinews (small/rentals), dubai.newsnow (AI-run), dubairadio (Arabic only), mallu_dubai_stories collab post (sad mood, no comment); FB Radio Mango (Kerala, not UAE), DSF pages (unofficial).

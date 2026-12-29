@@ -1,10 +1,41 @@
 # Tayb Meals — SEO & Organic Growth Strategy (owner-approved direction, Dec 2026)
 
+**NEWEST owner instruction, 28 Dec 2026, 6:43 PM, until the owner says otherwise. It comes before the block below and every task prompt.**
+- ONLY ORDERS FOR 50 OR MORE PEOPLE are open (companies, sites, labour camps, staff rooms), anywhere in Dubai, price on request: https://taybmeals.com/register-new?group=50 or call / WhatsApp 050 948 7880 (this number only for orders of 50 or more people).
+- One person or fewer than 50 people: "Registrations will open soon". They leave name, mobile and email at https://taybmeals.com/register-new. Do NOT say "Register now", do not give plan prices, a start date or a group price in replies, DMs, captions or new posts. The line "Registrations are OPEN" below is paused, not deleted.
+- The website shows this through `window.TAYB_REG_CLOSED = true` in js/nav.js (visible words only). Never set it back or "fix" the button words. Titles, headings, FAQ, prices and SEO text in the HTML stay as they are: don't remove them.
+- Reply to comments and DMs that ask price, menu, area or how to join: "Registrations will open soon ✅ Leave your name, mobile and email here and we will message you when it opens: https://taybmeals.com/register-new". For 50 or more people: "Yes, we do staff meals for 50 or more people, anywhere in Dubai ✅ Price on request: https://taybmeals.com/register-new?group=50 or call 050 948 7880".
+- Give no other reason than "we are taking orders for 50 or more people right now".
+
+**Owner instruction (permanent), 25 Dec 2026, prices updated 28 Dec 2026. It replaces the 16 Dec "PRICE + OFFER UPDATE" in EVERY task prompt and every older price, plan, Sunday, refund, area and registration line in this repository, even one marked MANDATORY.**
+- CURRENT PRICES (keep, never "fix" them): **AED 199 / 359 / 459 a month for 1 / 2 / 3 times a day**, Monday to Saturday, delivery included, the same for Kerala, South Indian and North Indian (owner, 28 Dec 2026: 1 time is AED 199 now, it was AED 249). 199 is a CURRENT price again, but always plain AED 199: never "199 + VAT" and never 208.95. A "from" price says AED 199. AED 249 is OLD now, for every menu. Never go back to 249, 170 / 290 / 390, 250 / 350 / 450 or any other old price. No VAT line, no price per meal.
+- GROUP PRICE (owner, 26 Dec 2026, 9:13 AM): 5 or more people at the SAME address: **AED 340 for 2 times, AED 440 for 3 times a day, per person a month**. 1 time has no group price: AED 199. Each person fills their own form and picks the group size. 100 people or more: special price, the owner calls them. 340 and 440 are CURRENT again as group prices: never hide, archive or "fix" them, and never write "same price for everyone" or "no group discount" again.
+- Sunday is optional: AED 30 a month for one meal, AED 50 for breakfast and lunch, no Sunday dinner. The day-by-day menus show Sundays with an "Optional" tag (owner, 26 Dec 2026): keep them visible.
+- Menu wording (owner, 26 Dec 2026, 12:46 PM): say "30 days, 30 varieties" (Kerala and South Indian). North Indian: never "30 varieties" and no variety line; the heading is only "North Indian menu" with a small grey "January menu" (owner, 26 Dec, 1:50 PM). Only when someone asks: a different meal every day of the week, repeats weekly. Never "new menu every month", "new menu every week" or "new dishes added weekly". Never "300+ dishes/meals/menus", "250+", "Custom Menu" or "choose your own dishes" (owner, 12:53 PM), on the website or in replies.
+- Registrations are OPEN and free: https://taybmeals.com/join. Earliest start 2 January 2027. Monthly plans only: no 15-day plan, no trial.
+- Refund wording: "Cancel anytime. Unused meals are refunded within 48 hours." This is the current wording again, don't remove it. The full terms are /terms.html (PDF: /tayb-meals-terms.pdf); the AED 50 fee is only there. Don't bring the old Drive terms link back.
+- "Many areas in Dubai", never "all across Dubai" or "110+ areas". Area picker and timings page: only the 25 areas in js/delivery-areas.js. AL BARSHA SOUTH (owner, 26 Dec 2026, 10:08 AM): it is far, so it is not a sure area. Show and promote only "Al Barsha" and Barsha Heights, never Al Barsha South, in pages, posts, replies and ads. People there register as Al Barsha and we check if delivery to the building is possible. The 33 area pages outside them stay, with their box "Register or leave your area"; don't remove the box.
+- Say that we message people on WhatsApp. Never that a team, an agent or a kitchen will call them.
+- SCHEDULE TEXTS (28 Dec 2026): the prompts of the studio, the SEO morning and evening tasks and the daily audit may still say AED 249 for 1 time, or call 199 old. That is out of date: 1 time is AED 199, also on new end cards and in captions.
+- Never restore old wording, never hide, archive or delete a page or post because it shows 199, 249, 359 or 459, and don't merge pull request 14 (old per-meal prices).
+- What stays as it was: the rules on page titles, headings, links between pages, reviews and tracking codes.
+
 North-star metric: **paid registrations from organic search + AI assistants** (not traffic).
 Supporting metrics (weekly, from Google Search Console, property https://taybmeals.com/):
 clicks, impressions, CTR, average position, indexed pages, non-brand clicks.
 
-## Baseline — this week (21 Dec 2026, GSC data to ~19 Dec)
+## Baseline — this week (28 Dec 2026, GSC data to 26 Dec)
+- Last 7 days (20–26 Dec) vs 13–19 Dec: **816 clicks vs 788 (+4%)**, 15.9k vs 13.9k impressions, CTR 5.1% vs 5.7%, position 5.5 vs 5.6.
+- Non-brand clicks (query table, without "tayb"): **118 vs 147 (−20%)**. Brand 140 vs 132.
+- Last 28 days (29 Nov–26 Dec) vs 1–28 Nov: **3.22k clicks vs 757**, 50k vs 6.96k impressions, CTR 6.4% vs 10.9%, position 5.7 vs 5.4. 28-day query table: non-brand 543 (133), brand 556 (165).
+- Near-me, 28 d (clicks | impr | pos): monthly mess near me 44 | 621 | 4.1 · mess near me 36 | 764 | 5.4 · mess food near me 15 | 416 | 6.1 · tiffin service near me 11 | 421 | 7.3 · kerala mess near me 5 | 198 | 6.9 · food mess near me 5 | 153 | 10.4. Week: kerala mess near me 0 clicks (3), pos 11.3 (5.0) — the 21 Dec dip, see log.
+- Indexing (report 25 Dec): **88 indexed (63 on 18 Dec), 43 not**: 34 noindex (intended), 6 canonical, 3 redirect. **Discovered 0, crawled-not-indexed 0.**
+- Google Analytics 21–27 vs 14–20 Dec: sessions 4,727 (1,968), Organic Search 1,150 (1,045, +10%), Organic Social 1,222 (56), Direct 1,938 (519), AI Assistant 259 (256), Paid Search 103 (0). **whatsapp_click 1,072 | 909 users (461 | 382)**. Registration open: form_start 546 users, **generate_lead 152 | 144 users (2)**, key events from Organic Search 117 (1).
+- Google profile (Jul–Dec): 144 views (27 on 24 Dec) · 13 interactions, 9 website clicks · chat link removed by Google · searches <50 · **16 reviews, 4.6**, 4 unreplied · not in the map box on any of the 5 searches checked · brand panel shows only via the profile link, not on a plain "tayb meals" search (logged in).
+- Pages 28 d (clicks | impr | pos): / 1,730 | 19.9k | 5.7 · kerala 142 · discovery-gardens 124 · tamil 120 · north-indian 102 · dip 99 · deira 95 · menu 78 · international-city 73 · bur-dubai 71 · al-qusais 59 · karama 58 · al-barsha 57 · jebel-ali 40 · business-bay 35. Staff page 10 | 261 | 4.9 · bachelor page 5 | 488 | 7.1 · tiffin page 5 | 246 | 7.0 · construction 3 | 188.
+- Company / staff / bachelor searches: still almost none (staff food 1 click; no bachelor query at all).
+
+## Baseline — last week (21 Dec 2026, GSC data to ~19 Dec)
 - Last 7 days vs previous 7: **788 clicks vs 814 (−3%)**, 13.9k vs 11.7k impressions (+19%), CTR 5.7% vs 6.9%, position 5.6 vs 5.9.
 - Non-brand clicks (query table, without "tayb"): **147 vs 143 (+3%)**; non-brand impressions in the table 3,993 vs 3,348. Brand 132 vs 139.
 - Last 28 days: **2.94k clicks**, 39k impressions, CTR 7.5%, position 5.8 (last week's line: 2.36k / 27k). Previous 28 days (213 clicks) is mostly empty: site data starts ~9 Nov.
@@ -17,7 +48,7 @@ clicks, impressions, CTR, average position, indexed pages, non-brand clicks.
 - Launch areas (28 d, pages): discovery-gardens 115 clicks · bur-dubai 72 · dip 71 · karama 63 · jebel-ali 30 · dubai-south 10 · dic 10.
 - Company / staff / bachelor queries: still almost none in the query table (1–2 impressions each). Staff page 4 clicks / 108 impr / pos 5.6; bachelor page 0 / 269 / 8.5; construction 0 / 51 / 9.5.
 
-## Baseline — last week (14 Dec 2026, GSC data to ~12 Dec)
+## Baseline — two weeks ago (14 Dec 2026, GSC data to ~12 Dec)
 - Last 7 days vs previous 7: **814 clicks vs 798 (+2%)**, 11.7k vs 8.44k impressions (+39%), CTR 6.9% vs 9.5%, avg position 5.9 vs 6.1.
 - Non-brand clicks (query table, without "tayb"): **143 vs 134 (+7%)**. Brand in table: 139 vs 147.
 - Last 28 days: 2.36k clicks, 27k impressions, CTR 8.7%, position 5.8 (previous 28 days ≈ empty: 8 clicks — site data starts ~9 Nov).
@@ -44,7 +75,7 @@ topic (AED 1,500–5,000 earners, new arrivals, bachelors, Malayalis, Tamils, No
 - 4 launch posts (5 Dec): food cost cooking vs eating out vs mess; is AED 3,000 enough; first month budget checklist;
   room-mates split costs. Then 1 affordability post a week (in addition to the weekly eat-together post).
 - Only use prices from sources we link (RTA, Ministry of Economy price platform via Gulf News / Khaleej Times, operators).
-  Tayb per-meal: say only "about AED 5 a meal" (3 times plan, delivery included). No group prices. Be honest: cooking can be cheaper.
+  Tayb per-meal: say only "about AED 5 a meal" (3 times plan, delivery included). Be honest: cooking can be cheaper.
 - Backlog ideas: salary-day plan; 10 hidden expenses; emergency fund on a small salary; cheap healthy eating; things to do
   on your day off without spending; sending money home smartly; Malayalam/Tamil/Hindi versions of the best posts.
 - Distribution: Malayali/Tamil/bachelor Facebook + WhatsApp groups, Reddit r/dubai, expat.com forum threads on saving

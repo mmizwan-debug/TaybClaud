@@ -1,5 +1,6 @@
-/* Registration closed again (owner, 24 Dec 2026 7:42 PM). Set to false to reopen: register buttons read "Get notified when we open"
-   and still go to the form page, which shows "Registrations open soon" with the WhatsApp notify button. Page text in the HTML is unchanged. */
+/* Orders for 50 or more people only (owner, 28 Dec 2026 6:43 PM). true = small groups wait: a line on top says "Registrations will open soon",
+   register buttons read "Get notified when we open" and go to the form, which saves name, mobile and email. 50+ people get a quote link.
+   To open again: set to false here, SMALL_OPEN = true in register-new.html, and tell the server. Page text in the HTML is unchanged. */
 window.TAYB_REG_CLOSED = true;
 (function () {
   var toggle = document.getElementById("navToggle");
@@ -67,7 +68,8 @@ document.addEventListener('click', function (e) {
   try { refHost = ref ? new URL(ref).hostname : ''; } catch (e) {}
   var cur = {
     utm_source: q.get('utm_source') || '', utm_medium: q.get('utm_medium') || '', utm_campaign: q.get('utm_campaign') || '',
-    utm_content: q.get('utm_content') || '', gclid: q.get('gclid') || q.get('gbraid') || q.get('wbraid') || '', fbclid: q.get('fbclid') || ''
+    utm_content: q.get('utm_content') || '', gclid: q.get('gclid') || q.get('gbraid') || q.get('wbraid') || '', fbclid: q.get('fbclid') || '',
+    utm_term: q.get('utm_term') || '', gbraid: q.get('gbraid') || '', wbraid: q.get('wbraid') || '', mt: q.get('mt') || ''
   };
   var channel = '';
   if (cur.gclid || /^google$/i.test(cur.utm_source) && /cpc|paid/i.test(cur.utm_medium)) channel = 'google_ads';
@@ -80,7 +82,16 @@ document.addEventListener('click', function (e) {
   var stored = read();
   // a new paid click always wins; otherwise keep the first known source
   if (channel && (!stored || channel === 'google_ads' || channel === 'meta_ads')) {
+    var oldRef = stored && stored.gref;
     stored = { t: Date.now(), src: channel, utm_source: cur.utm_source, utm_medium: cur.utm_medium, utm_campaign: cur.utm_campaign, utm_content: cur.utm_content, gclid: cur.gclid, fbclid: cur.fbclid, landing: location.pathname };
+    // Google Ads lead tracking (owner, 26 Dec 2026): a short ref for this visitor, sent once with the click ID and keyword, and added
+    // to the WhatsApp message (see below) so a chat or registration can be matched to the ad. No personal data is sent.
+    if (channel === 'google_ads') {
+      var A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r = 'G';
+      if (/^G[A-HJ-NP-Z2-9]{4}$/.test(oldRef || '')) r = oldRef; else for (var i = 0; i < 4; i++) r += A[Math.floor(Math.random() * 32)];
+      stored.gref = r; stored.utm_term = cur.utm_term; stored.mt = cur.mt; stored.gbraid = cur.gbraid; stored.wbraid = cur.wbraid; if (!q.get('gclid')) stored.gclid = '';
+      try { fetch('https://europe-west1-tayb-app.cloudfunctions.net/webreg', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'adclick', gref: r, gclid: q.get('gclid') || '', gbraid: cur.gbraid, wbraid: cur.wbraid, utm_source: cur.utm_source, utm_campaign: cur.utm_campaign, utm_content: cur.utm_content, utm_term: cur.utm_term, mt: cur.mt, landing: location.pathname, test: q.get('adtest') === '1' ? 1 : 0 }) }).catch(function () {}); } catch (e) {}
+    }
     save(stored);
   }
   if (!stored) { stored = { t: Date.now(), src: 'direct', landing: location.pathname }; save(stored); }
@@ -89,7 +100,7 @@ document.addEventListener('click', function (e) {
     for (var i = 0; i < links.length; i++) {
       try {
         var u = new URL(links[i].href);
-        ['src', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'gclid', 'fbclid', 'landing'].forEach(function (k) {
+        ['src', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'gbraid', 'wbraid', 'fbclid', 'landing', 'gref', 'mt'].forEach(function (k) {
           if (stored[k]) u.searchParams.set(k, String(stored[k]).slice(0, 150));
         });
         links[i].href = u.toString();
@@ -97,6 +108,15 @@ document.addEventListener('click', function (e) {
     }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', decorate); else decorate();
+  // Ad visitors only: "(Ref G7K2)" at the end of the ready-made message to our WhatsApp number (the agent never sees it).
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me/971582871967"], a[href*="api.whatsapp.com/send?phone=971582871967"]');
+    if (!a || stored.src !== 'google_ads' || !stored.gref) return;
+    try {
+      var u = new URL(a.href), txt = u.searchParams.get('text') || 'Hi Tayb Meals';
+      if (txt.indexOf('(Ref ' + stored.gref + ')') < 0) { u.searchParams.set('text', txt + ' (Ref ' + stored.gref + ')'); a.href = u.toString(); }
+    } catch (e2) {}
+  }, true);
 })();
 
 /* Premium: theme toggle + motion */
@@ -196,12 +216,12 @@ document.addEventListener('click', function (e) {
 (function () {
   var c = document.getElementById("priceCalc");
   if (c) {
-    var meals = 170, sun = 0, labels = { 170: "1 time", 290: "2 times", 390: "3 times" };
+    var meals = 199, sun = 0, labels = { 199: "1 time", 359: "2 times", 459: "3 times" };
     var out = document.getElementById("calcTotal"), cta = document.getElementById("calcCta");
     function upd() {
-      var base = meals + sun, shown = base + " + VAT"; out.innerHTML = base + ' <small style="font-size:.55em;font-weight:500;opacity:.7">+ VAT</small>';
-      var note = c.querySelector(".calc-note"); if (note) note.textContent = "Delivery is included. All prices + 5% VAT. Same price for everyone, also for groups.";
-      var msg = "Hi Tayb Meals, I'd like to start the " + labels[meals] + " plan" + (sun ? " with the Sunday add-on (AED " + sun + " + VAT)" : "") + " - AED " + shown + "/month.";
+      var base = meals + sun, shown = base; out.textContent = base;
+      var note = c.querySelector(".calc-note"); if (note) note.textContent = "Delivery is included. 5 or more people at the same address pay less.";
+      var msg = "Hi Tayb Meals, I'd like to start the " + labels[meals] + " plan" + (sun ? " with the Sunday add-on (AED " + sun + ")" : "") + " - AED " + shown + "/month.";
       cta.href = "https://wa.me/971582871967?text=" + encodeURIComponent(msg);
     }
     c.querySelectorAll("[data-meals],[data-sun]").forEach(function (b) {
@@ -236,7 +256,8 @@ document.addEventListener('click', function (e) {
 
 /* Floating "Register free" button: appears near the right thumb after the visitor has spent a while on the page (19 Dec 2026) */
 (function () {
-  if (window.TAYB_REG_CLOSED) return;   /* registration closed: no floating register button */
+  var BULK = !!window.TAYB_REG_CLOSED;   /* only 50+ people now: the floating button asks for a quote */
+  if (BULK && document.body.hasAttribute("data-bulk")) return;
   var WAIT_MS = 20000, SCROLL_SHOW = 0.4, KEY = "tayb-freg-closed";
   if (/register|checkout|app\.html|whatsapp\.html/.test(location.pathname)) return;
   var onJoin = /join/.test(location.pathname);
@@ -259,8 +280,9 @@ document.addEventListener('click', function (e) {
     "body.nav-locked .freg{display:none}";
   document.head.appendChild(css);
   var w = document.createElement("div"); w.className = "freg"; w.setAttribute("role", "complementary");
-  w.innerHTML = '<button type="button" aria-label="Hide">&#10005;</button><a href="https://taybmeals.com/register-new" data-freg="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Register free \u2013 we\u2019ll call you</a>';
-  if (onJoin) {   // /join (ads page): count as a join_* register click and keep the visitor's area
+  w.innerHTML = '<button type="button" aria-label="Hide">&#10005;</button><a href="https://taybmeals.com/register-new" data-freg="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Register free</a>';
+  if (BULK) { var fa = w.querySelector("a"); fa.href = "https://taybmeals.com/register-new?group=50&src=float_bulk"; fa.lastChild.nodeValue = "50+ people? Get a quote"; }
+  else if (onJoin) {   // /join (ads page): count as a join_* register click and keep the visitor's area
     var p = new URLSearchParams(location.search), q = "?src=join_float";
     if (p.get("area")) q += "&area=" + encodeURIComponent(p.get("area"));
     if (p.get("sub")) q += "&sub=" + encodeURIComponent(p.get("sub"));
@@ -285,25 +307,49 @@ document.addEventListener('click', function (e) {
   w.querySelector("a").addEventListener("click", function () { if (typeof gtag === "function") gtag("event", "floating_register_click", { page: location.pathname }); if (typeof fbq === "function") fbq("trackCustom", "FloatingRegisterClick"); });
 })();
 
-/* Registration closed: relabel register buttons and the "Register now for free" lines (visible text only, links unchanged) */
+/* Orders for 50 or more people only: a line on top, and new words on register buttons and register lines (visible text only; titles,
+   headings, FAQ and the HTML stay as they are). A page with <body data-bulk> (staff order page) is left alone. */
 (function () {
-  if (!window.TAYB_REG_CLOSED) return;
-  var BTN = /^(register (free|now)( →| ->)?|register now for free|register free in .*)$/i;
-  var LINE = { "register now for free. one of our agents will connect with you on a call.": "Registrations open soon. Tap below and we will tell you first on WhatsApp when it opens.", "no fee to register. one of our agents will call you back.": "We will tell you first on WhatsApp when registration opens." };
+  if (!window.TAYB_REG_CLOSED || document.body.hasAttribute("data-bulk")) return;
+  var BULK_URL = "https://taybmeals.com/register-new?group=50&src=bulk_line", SOON = "Get notified when we open";
+  var BTN = /^(register (free|now|here)( →| ->)?|register now for free|register free in .*|register or leave your area( →)?|start registration( →)?|register free ?(we message you on whatsapp|one of our agents will call you))$/i;
+  var STAFF = /staff-meals|construction-site|site-crew|site-meals/.test(location.pathname);   /* staff order pages: every button asks for a quote */
+  if (STAFF) SOON = "Request a quote";
+  var LINES = STAFF ? [[/^(register now for free\.|(no worries\. )?no fee to register\.)/i, "Price on request for 50 or more people. Send your company details and our team will call you."]] : [
+    [/^register now for free\./i, "Registrations will open soon. Leave your details and we will message you on WhatsApp when it opens."],
+    [/^(no worries\. )?no fee to register\./i, "Leave your details and we will message you on WhatsApp when registrations open."]
+  ];
+  function bar() {
+    if (document.querySelector(".soonbar") || /whatsapp\.html/.test(location.pathname)) return;
+    var c = document.createElement("style");
+    c.textContent = ".soonbar{background:#FFF4D6;color:#3a2c00;border-bottom:1px solid #f0d58a;padding:10px 16px;text-align:center;font:500 .95rem/1.45 var(--font-body,Inter,sans-serif)}.soonbar b{font-weight:700}.soonbar a{color:#B80F2A;font-weight:700;text-decoration:underline;white-space:nowrap}";
+    document.head.appendChild(c);
+    var d = document.createElement("div"); d.className = "soonbar"; d.setAttribute("role", "note");
+    d.innerHTML = (STAFF ? '<b>Staff orders for 50 or more people are open.</b> Price on request. <a' : '<b>Registrations will open soon.</b> Ordering for 50 or more people? <a') + ' href="' + BULK_URL + '">Request a quote</a>';
+    var m = document.querySelector("main"), h = document.querySelector("header");
+    if (m) m.insertBefore(d, m.firstChild); else if (h) h.parentNode.insertBefore(d, h.nextSibling);
+  }
   function run() {
-    var els = document.querySelectorAll("a, button, p, span, div");
-    for (var i = 0; i < els.length; i++) {
-      var e = els[i]; if (e.children.length > 2) continue;
-      var t = (e.textContent || "").replace(/\s+/g, " ").trim(); if (!t || t.length > 140) continue;
-      var low = t.toLowerCase();
-      if (LINE[low]) { e.textContent = LINE[low]; continue; }
-      if ((e.tagName === "A" || e.tagName === "BUTTON") && BTN.test(t)) {
+    var els = document.querySelectorAll("a, button, p, span"), i, j;
+    for (i = 0; i < els.length; i++) {
+      var e = els[i]; if (e.closest(".soonbar, .freg, details, .faq, [itemtype*='Question']")) continue;
+      var t = (e.textContent || "").replace(/\s+/g, " ").trim(); if (!t || t.length > 420) continue;
+      if (e.tagName === "P" && /please register or leave your area/i.test(t)) { for (j = 0; j < e.childNodes.length; j++) if (e.childNodes[j].nodeType === 3 && /please register or leave/i.test(e.childNodes[j].nodeValue)) e.childNodes[j].nodeValue = " Registrations will open soon. Leave your area and we will message you when it opens."; continue; }
+      if (e.tagName === "A" || e.tagName === "BUTTON") {
+        if (/^start this plan on whatsapp$/i.test(t)) { e.textContent = "Ask us on WhatsApp"; continue; }
+        if (!BTN.test(t) || /group=/.test(e.getAttribute("href") || "")) continue;
+        if (e.classList.contains("sticky-cta-btn")) { (e.querySelector("span") || e).textContent = STAFF ? "Get a quote" : "Notify me"; if (STAFF) e.href = "https://taybmeals.com/register-new?group=50&src=staff_page"; continue; }
+        if (STAFF && e.tagName === "A") e.href = "https://taybmeals.com/register-new?group=50&src=staff_page";
+        if (/^register here$/i.test(t)) { e.textContent = STAFF ? "ask for a quote here" : (t.charAt(0) === "R" ? "Leave your details here" : "leave your details here"); continue; }
         var walker = document.createTreeWalker(e, NodeFilter.SHOW_TEXT, null), n, done = false;
-        while ((n = walker.nextNode())) { if (/register/i.test(n.nodeValue)) { n.nodeValue = n.nodeValue.replace(/register (free|now)( for free)?( in .*)?/i, "Get notified when we open"); done = true; break; } }
-        if (!done) e.textContent = "Get notified when we open";
+        while ((n = walker.nextNode())) { if (/regist/i.test(n.nodeValue)) { n.nodeValue = n.nodeValue.replace(/(register (free|now|here|or leave your area)|start registration)( for free)?( in .*)?/i, SOON); done = true; break; } }
+        if (!done) e.textContent = SOON;
+      } else if (e.children.length < 6) {
+        for (j = 0; j < LINES.length; j++) if (LINES[j][0].test(t)) { if (!e.querySelector("a[href*='/register-new'], button")) { var same = false; Array.prototype.forEach.call(e.parentNode.children, function (x) { if (x !== e && x.textContent === LINES[j][1]) same = true; }); if (same) e.style.display = "none"; else e.textContent = LINES[j][1]; } break; }
       }
     }
   }
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
+  function go() { bar(); run(); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
   setTimeout(run, 1500);
 })();
