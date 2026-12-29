@@ -4872,3 +4872,4 @@ Rules followed: the newest owner block in docs/seo-strategy.md (28 Dec, 6:43 PM:
 - Optional: post in the "BACHELOR MEALS - MONTHLY MESS - DUBAI" Facebook group.
 
 - **Owner yes, 29 Dec (in chat):** llms.txt and llms-full.txt "old prices" line: "AED 199 for 1 time a day" → "AED 249 for 1 time a day" (199 is current). "Last updated" → 2026-12-29. Plan for tonight item 2 is done.
+- **Owner yes, 29 Dec 2026, 1:25 PM (in chat):** join.html meta description only: "…monthly meals delivered across Dubai." → "…monthly meals delivered to many areas of Dubai." Nothing else on /join changed; the "never touch /join" rule stays.
