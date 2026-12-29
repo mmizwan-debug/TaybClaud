@@ -4829,3 +4829,44 @@ staff-meals-bulk-mess-dubai, construction-site-camp-meals-dubai (both shown with
 - Reply on our own thread: to izzzi.life_mint ("So cool !") with "Thank you! Dubai traffic does give us time to think 😄". Other Activity items were already answered or not comments needing a reply.
 - Follows: 0. Followers: 2.
 - Warnings/blocks: none.
+
+## 2026-12-29 — Morning check
+Rules followed: the newest owner block in docs/seo-strategy.md (28 Dec, 6:43 PM: only 50+ orders open, smaller orders "Registrations will open soon"; 1 time AED 199). The task prompt's 249 and "never 050 948 7880" lines are older than that block, so not applied. Chrome reachable.
+
+- **Google data used:** "GSC + GA daily" 28 Dec (21–27 Dec: 846 clicks +11%, non-brand 126 −6%; kerala mess near me pos 11.3, food mess near me 14.3; Bur Dubai, Al Barsha, Business Bay pages lost places) and its 3 ideas.
+- **Places (google.ae, owner's Chrome, pws=0, logged in = rough):**
+  - bachelor mess dubai → bachelor page **first website** after a Facebook group (BACHELOR MEALS - MONTHLY MESS - DUBAI, 3.9K). AI answer quotes Tayb first, with **AED 249** (old) for 1 time.
+  - staff food supply dubai → **not on page 1** (officepantry, gulfvending, publickitchen, tastyeats, delibite).
+  - kerala mess al qusais → Al Qusais page **#1**; map: 3 Kerala restaurants. AI answer: "Tayb Meals starting at AED 249" (old).
+  - malayali monthly mess karama → Instagram #1 (its text names Tayb), Karama page **#2** (snippet AED 249). AI answer cites messmeals.com, lists Karama restaurants.
+  - tamil mess in dubai → Tamil page **first website**; home #3 (snippet AED 249). Map: Erode Amman Mess, Nellai Virunthu, Manna Mess.
+  - south indian monthly mess near me → home **first website**; AI answer cites taybmeals.com "AED 170–249".
+  - north indian tiffin service dubai → North Indian page **#1**; AI table: Tayb AED 249–459 (old 249), tiffinservice.ae, Tiffin Wala.
+  - monthly mess price international city → Instagram #1 (shows AED 170 / 290 / 390 + VAT), International City page **#2**, Messify, home #4 (snippet "from AED 249").
+  - The paused Google Ads summary shows an old ad text ("Starter Plan: Pay on Day 2", "Pay only for meals received"). Paused, only visible to the owner. Not touched.
+- **AI check:** Google AI Overview "best monthly mess in dubai" → Tayb named in the top two, with **AED 249 / 359 / 459** (1 time is 199 now); another provider listed with 170 + VAT. "staff meals dubai" → AI answer gives "AED 170–599/month" for monthly bulk catering (sources not shown in text); staff page #4 web result (staffmeal.ae, mychef.ae, Zomato above). ChatGPT / Perplexity: not checked.
+- **Health (repo + live):** all JSON-LD parses; sitemap parses (88 URLs, only app.html left out on purpose); no broken internal links; CSVs 6 rows each, columns even; no AED 249 left in any page. Problems found:
+  1. llms.txt line 14 (and llms-full.txt line 19) still list "AED 199 for 1 time a day" among the OLD prices, while the same files quote 199 as current. Changed 28 Dec 07:45 UTC (under a day), so left again.
+  2. The 33 pages outside the delivery list still have FAQ answers that say "Yes. We deliver to …" (e.g. Dubailand "We deliver to the residential communities across Dubailand", Dubai South "We deliver to all of Dubai South"), with old times (7:00 AM / 7:30 PM). Their top box says "not on our regular delivery route right now". Too big for the morning.
+  3. Bachelor page FAQ lines changed 28 Dec (09:58 UTC) still say "across Dubai" (Q1 answer and intro), and its FAQ links Dubai South, Silicon Oasis and Marina (not on the list). Left (changed in the last day).
+  4. join.html meta description says "delivered across Dubai": /join is never touched. Owner only.
+- **Morning fixes (pushed, bd34a8f + this commit):**
+  - monthly-mess-for-bachelors-dubai.html, FAQ "Is there a delivery charge?" (visible + JSON-LD): "…in any area we deliver to across Dubai." → "…in any of the Dubai areas we deliver to." And the line above the area links: "We deliver across Dubai —" → "We deliver in many areas of Dubai —".
+  - monthly-mess-price-dubai.html, same FAQ (visible + JSON-LD): "in every area we serve across Dubai" → "in every Dubai area we serve".
+  - menu.html, step 4 "Fresh Meals Delivered": "Enjoy tasty meals delivered across Dubai." → "Enjoy tasty meals delivered in many areas of Dubai."
+  - Why: rule "many areas in Dubai, never all across Dubai"; bachelor page is priority 1, menu is the top landing page. Sitemap lastmod 2026-12-29 for the 3 pages. Live check ✅ (bachelor page shows the new FAQ text).
+- **Indexing:** staff-meals-bulk-mess-dubai → **Quota exceeded** at the first request (quota still used up). Nothing requested.
+- **One place for a mention:** the Facebook group "BACHELOR MEALS - MONTHLY MESS - DUBAI" (3.9K members) is the #1 result for "bachelor mess dubai", above our bachelor page. The owner can join and post a plain, honest note in it (if the group's rules allow sellers). Not done for him.
+
+### Plan for tonight
+1. Request indexing when the quota is back: staff-meals-bulk-mess-dubai, construction-site-camp-meals-dubai (Google AI still quotes 170 / 290 / 390 + VAT from them), monthly-mess-for-bachelors-dubai, monthly-mess-price-dubai, then mess-in-warsan, delivery-timings, tiffin-service-dubai.
+2. llms.txt line 14 / llms-full.txt line 19: drop "and so are AED 199 for 1 time a day" (it will be over a day old by tonight; 199 is current).
+3. Proposal (PR, not live): the 33 other-area pages' FAQ answers that say "Yes, we deliver" and show old times → "not on our regular delivery route right now; register or leave your area and we will message you on WhatsApp". Start with Dubailand, Dubai South, Al Furjan, Business Bay.
+4. Bachelor page: "across Dubai" in the 28 Dec lines, and the FAQ links to Dubai South, Silicon Oasis and Marina.
+5. Check what changed on the Bur Dubai (after the 2 Jan test), Al Barsha and Business Bay pages in the last week (idea 3 from 28 Dec).
+
+### Owner to-do
+- Google still shows AED 249 (and 170 / 290 / 390 + VAT on Instagram) in snippets and AI answers: fix the Instagram texts; the site is already right, Google needs time.
+- /join meta description says "delivered across Dubai" (only you can change /join).
+- Paused Google ad still has old "Starter Plan: Pay on Day 2" text: edit or remove it before you turn the ad on again.
+- Optional: post in the "BACHELOR MEALS - MONTHLY MESS - DUBAI" Facebook group.
