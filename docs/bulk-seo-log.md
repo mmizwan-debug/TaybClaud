@@ -64,3 +64,16 @@ What buyers are told to check: Dubai Municipality food permit, Foodwatch, packed
 
 ## Done
 - 28 Dec: both pages rebuilt and live, footer link on 87 pages, team prices out of 31 pages and both llms files, "price on request" with a link. Two new questions, the sales number in the structured data (Service > availableChannel), camp page title.
+- 29 Dec: camp page, two new questions: catering for labour accommodation (packed meals, not a mess hall) and meals for workers during Ramadan 2027. "Labour accommodation" was on neither page before. No title change (next one not before 4 Jan).
+
+## 29 Dec 2026, small check (cloud browser set to Dubai, not the owner's computer, so compare with care)
+| Search | Our place | Our page | Note |
+|---|---|---|---|
+| labour camp catering dubai | 8 | camp | same as 28 Dec. Google still shows our OLD title and the old AED 459 line, so it has not read the new page yet |
+| labour accommodation catering dubai | 6 | camp | not in the first 9 on 28 Dec |
+| ramadan iftar meals for workers labour camp dubai supplier | not in first 9 | | results are charity iftar boxes (from AED 4.99 a box), a one-time product we do not sell: do not chase this search |
+
+- Google's AI answer for "labour camp catering dubai" names Tayb, still with old facts ("no minimum", AED 459 and 359). It should change once Google reads the page again.
+- Google's AI answer for "labour accommodation catering" sorts suppliers into mess halls and housing with meals, so our page now says plainly which one we are.
+- Links from pages that fit (plan 6) were already there: Al Quoz, Al Qusais, DIP, Dubai South, Jebel Ali, Muhaisnah, both articles.
+- Next: ask Google to read both pages again (needs the owner's Chrome), then article (a), labour camp food rules: "What are the rules for labour camps" is a question Google shows on these searches.
