@@ -218,10 +218,10 @@ var COVERED = {'barsha-heights':'Barsha Heights (TECOM)','dubai-internet-city':'
 var PRICES = {1:199, 2:359, 3:459}, SUNDAY_ADDON = true, SUNDAY = {'Breakfast':30, 'Lunch':30, 'Breakfast and lunch':50}, MIN_START = '2027-01-02', LEAD_DAYS = 2;
 var TERMS_URL='/tayb-meals-terms.pdf';
 var q = new URLSearchParams(location.search);
-var s = {otherArea:'', sunday:'', company:'', cemail:'', coarea:'', people:'', bmeals:[], bfood:'', bstart:'', attr:null, started:0, leadSent:false, step:0, area:'', meals:[], days:30, cuisine:'', food:'All', group:'Just me', cid:'', rice:'', start:'', name:'', phone:'', whatsapp:'', building:'', room:'', access:'', landmark:'', map:'', note:'', pay:'', email:'', terms:false, lang:'English', src:(q.get('src')||q.get('utm_source')||'').slice(0,80), wait:false, done:null};
+var s = {edate:'', etime:'', edays:'1', efood:[], ecuisine:'', epack:'', otherArea:'', sunday:'', company:'', cemail:'', coarea:'', people:'', bmeals:[], bfood:'', bstart:'', attr:null, started:0, leadSent:false, step:0, area:'', meals:[], days:30, cuisine:'', food:'All', group:'Just me', cid:'', rice:'', start:'', name:'', phone:'', whatsapp:'', building:'', room:'', access:'', landmark:'', map:'', note:'', pay:'', email:'', terms:false, lang:'English', src:(q.get('src')||q.get('utm_source')||'').slice(0,80), wait:false, done:null};
 var errors = {}, busyNow = false, qf = '';
 try{ var sv=JSON.parse(localStorage.getItem('tayb_kreg')||'null'); if(sv && !sv.done && Date.now()-(sv.at||0)<7*864e5){ for(var k in sv) if(k in s && k!=='step' && k!=='done') s[k]=sv[k]; } s.days=30; s.pay=''; if(s.area==='al-barsha-south') s.area='al-barsha'; if(!COVERED[s.area]) s.area=''; if(s.wait&&s.wait!=='sent') s.wait=false; if(!SUNDAY_ADDON||!SUNDAY[s.sunday]) s.sunday=''; }catch(e){}
-(function(){ if(!SMALL_OPEN&&!/^(50-100|100\+) people$/.test(s.group)){ s.group=''; s.step=0; s.wait=false; } if(q.get('group')==='100') s.group='100+ people'; if(q.get('group')==='50') s.group='50-100 people'; if(big()) s.wait=false; if(SMALL_OPEN&&q.get('area')==='other'&&s.wait!=='sent'){ s.wait=true; s.area=''; } var cta=q.get('cta')||''; if(/^[a-z0-9_]{1,30}$/.test(cta) && String(s.src||'').indexOf(cta)<0) s.src=(s.src?s.src+'|':'')+cta; var p=+q.get('plan'); if(!s.meals.length && p===3) s.meals=['Breakfast','Lunch','Dinner']; if(!s.cuisine && q.get('cuisine')==='north') s.cuisine='North Indian'; var qa=q.get('area')||''; if(COVERED[qa]&&s.wait!=='sent'){ s.area=qa; s.wait=false; } /* picked on the join or menu page */ var a=qa.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(a && !s.area){ Object.keys(COVERED).forEach(function(id){ var l=COVERED[id].toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(s.area&&s.area.replace(/-/g,' ')===a) return; if(l===a || l.indexOf(a)===0 || id.replace(/-/g,' ')===a || (/^al barsha( south| first| second| third| [1-4])$/.test(a) && id==='al-barsha')) s.area=id; }); if(!s.area&&!s.otherArea) s.otherArea=String(q.get('area')).slice(0,60); } if(s.otherArea==='other') s.otherArea=''; })();
+(function(){ if(!SMALL_OPEN&&!/^(50-100|100\+) people$/.test(s.group)&&!evt()){ s.group=''; s.step=0; s.wait=false; } if(q.get('group')==='iftar') s.group='Iftar order'; if(q.get('group')==='party') s.group='Party order'; if(evt()){ s.wait=false; if(!Array.isArray(s.efood)) s.efood=[]; var kd=q.get('kind')||'', qp=Math.floor(+q.get('people')), qd=q.get('days')||''; if(!s.efood.length&&s.group==='Party order') s.efood=kd==='snacks'?['Snacks']:kd==='dinner'?['Full dinner']:kd==='both'?['Snacks','Full dinner']:[]; if(qp>=1&&qp<=100000) s.people=String(qp); if(/^\d{1,2}$/.test(qd)&&+qd>=1) s.edays=qd; else if(qd==='some') s.edays=''; } if(q.get('group')==='100') s.group='100+ people'; if(q.get('group')==='50') s.group='50-100 people'; if(big()) s.wait=false; if(SMALL_OPEN&&q.get('area')==='other'&&s.wait!=='sent'){ s.wait=true; s.area=''; } var cta=q.get('cta')||''; if(/^[a-z0-9_]{1,30}$/.test(cta) && String(s.src||'').indexOf(cta)<0) s.src=(s.src?s.src+'|':'')+cta; var p=+q.get('plan'); if(!s.meals.length && p===3) s.meals=['Breakfast','Lunch','Dinner']; if(!s.cuisine && q.get('cuisine')==='north') s.cuisine='North Indian'; var qa=q.get('area')||''; if(COVERED[qa]&&s.wait!=='sent'){ s.area=qa; s.wait=false; } /* picked on the join or menu page */ var a=qa.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(a && !s.area){ Object.keys(COVERED).forEach(function(id){ var l=COVERED[id].toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(s.area&&s.area.replace(/-/g,' ')===a) return; if(l===a || l.indexOf(a)===0 || id.replace(/-/g,' ')===a || (/^al barsha( south| first| second| third| [1-4])$/.test(a) && id==='al-barsha')) s.area=id; }); if(!s.area&&!s.otherArea) s.otherArea=String(q.get('area')).slice(0,60); } if(s.otherArea==='other') s.otherArea=''; })();
 
 function $(id){ return document.getElementById(id); }
 function esc(t){ return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
@@ -240,7 +240,13 @@ function n(){ return s.meals.length; }
    company name and email, no menu, no prices, 3 short steps. Switching back keeps what was typed. */
 function big(){ return /^(50-100|100\+) people$/.test(s.group); }
 var CO_STEPS=['Company','Order','Review'];
-var GROUPS=SMALL_OPEN?['Just me','2-4 people','5-9 people','10-19 people','20+ people','50-100 people','100+ people']:['Just me','2-4 people','Less than 50 people','50-100 people','100+ people'];
+/* Iftar order and Party order (owner, 29 Dec 2026): one-time food orders, any quantity, even for tomorrow, anywhere in Dubai, price on request,
+   delivery only (no serving staff). An iftar order also asks how many days (1 or more). Open to everyone, also while SMALL_OPEN = false. */
+function evt(){ return /^(Iftar|Party) order$/.test(s.group); }
+function iftar(){ return s.group==='Iftar order'; }
+var EV_STEPS=['Order','Food and place','Contact'];
+function dxbDay(k){ return new Date(Date.now()+4*36e5+k*864e5).toISOString().slice(0,10); }
+var GROUPS=SMALL_OPEN?['Just me','2-4 people','5-9 people','10-19 people','20+ people','50-100 people','100+ people','Iftar order','Party order']:['Just me','2-4 people','Less than 50 people','50-100 people','100+ people','Iftar order','Party order'];
 function groupChips(){ return chips('group',GROUPS.map(function(g){ return [g, g==='50-100 people'?'50 to 100 people (company)':g==='100+ people'?'100+ people (company)':g]; }),s.group); }
 /* Group price (owner, 26 Dec 2026): 5 or more people at the same address, per person. 1 time is the same for everyone. The server checks it too. */
 var GROUP_PRICES={2:340, 3:440};
@@ -256,7 +262,7 @@ function phoneOk(v){ var d=String(v||'').replace(/\D/g,''); return d.length>=9; 
 function persist(){ try{ s.at=Date.now(); localStorage.setItem('tayb_kreg',JSON.stringify(s)); }catch(e){} saveServer(); }
 /* unfinished forms are saved on our server too (like the old form), so the team can follow up if a client stops half way */
 var saveT=null, lastSaved='';
-function saveServer(){ if(!s.cid) s.cid='K'+Date.now().toString(36)+Math.random().toString(36).slice(2,8); if(s.done||(!phoneOk(s.phone)&&!/@/.test(String(s.email||'')))) return; clearTimeout(saveT); saveT=setTimeout(function(){ var d={cid:s.cid,step:s.step,name:s.name,phone:s.phone,email:s.email,area:s.area,areaLabel:areaLabel(),cuisine:s.cuisine,meals:s.meals,days:30,sunday:s.sunday,start:s.start,building:s.building,room:s.room,group:s.group||'Just me',lang:s.lang,src:s.src,wait:!!s.wait}; var body=JSON.stringify({action:'k_save',data:d}); if(body===lastSaved) return; lastSaved=body; try{ fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true}).catch(function(){}); }catch(e){} }, 1500); }
+function saveServer(){ if(evt()) return; /* no plan follow-ups for one-time orders */ if(!s.cid) s.cid='K'+Date.now().toString(36)+Math.random().toString(36).slice(2,8); if(s.done||(!phoneOk(s.phone)&&!/@/.test(String(s.email||'')))) return; clearTimeout(saveT); saveT=setTimeout(function(){ var d={cid:s.cid,step:s.step,name:s.name,phone:s.phone,email:s.email,area:s.area,areaLabel:areaLabel(),cuisine:s.cuisine,meals:s.meals,days:30,sunday:s.sunday,start:s.start,building:s.building,room:s.room,group:s.group||'Just me',lang:s.lang,src:s.src,wait:!!s.wait}; var body=JSON.stringify({action:'k_save',data:d}); if(body===lastSaved) return; lastSaved=body; try{ fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true}).catch(function(){}); }catch(e){} }, 1500); }
 /* tracking, same IDs and event names as the old form (register-classic): GA4 gets every event; Meta gets the useful ones */
 var META_STD={chat_whatsapp_handoff:'Contact',contact_whatsapp:'Contact',contact_call:'Contact',add_payment_info:'AddPaymentInfo'};
 var META_CUSTOM={form_start:'RegFormStart',form_step:'RegStep',form_choice:'RegChoice',chat_open:'RegChatOpen',map_location:'RegMapLocation',form_abandon:'RegAbandon',followup_return:'RegFollowupReturn',ai_referral:'RegAIReferral',waitlist_join:'RegWaitlist'};
@@ -326,7 +332,8 @@ function priceTable(){ var L=function(k){ return '<div class="r"><span>'+k[0]+'<
 
 function render(){
   var h='', st=s.step;
-  if(s.done){ if(s.done.co) renderCoDone(); else renderDone(); return; }
+  if(s.done){ if(s.done.ev) renderEvDone(); else if(s.done.co) renderCoDone(); else renderDone(); return; }
+  if(evt()){ renderEv(st); return; }
   if(!SMALL_OPEN && !big()){ renderSoon(); return; }
   if(s.wait){ renderWait(); return; }
   if(big() && st>0){ renderCo(st); return; }
@@ -417,6 +424,58 @@ function renderCo(st){
   bind();
   document.querySelectorAll('.tiles[data-g="bmeals"] .tile').forEach(function(t){ t.onclick=function(){ var v=t.getAttribute('data-v'), i=s.bmeals.indexOf(v); if(i>=0) s.bmeals.splice(i,1); else s.bmeals.push(v); persist(); render(); }; });
 }
+function renderEv(st){
+  st=Math.min(st,2); var h='', i=iftar(), head='<div class="step"><div class="eyebrow">Step '+(st+1)+' of 3 · '+esc(s.group)+'</div>';
+  if(st===0){
+    h=head+'<h2>'+(i?'Your iftar order':'Your party order')+'</h2><p class="lead">Any quantity, anywhere in Dubai. You can order even for tomorrow. The price is on request.</p>'+
+      '<div class="card"><h3>What are you ordering?</h3>'+groupChips()+'</div>'+
+      '<div class="card"><h3>'+(i?'People and days':'People and date')+'</h3>'+field('people','How many people?',true,'number','e.g. 40')+
+        (i?field('edays','For how many days?',true,'number','1 or more')+'<div class="chips" style="margin-top:8px"><button type="button" class="chip'+(String(s.edays)==='1'?' on':'')+'" data-days="1">1 day</button><button type="button" class="chip'+(String(s.edays)==='30'?' on':'')+'" data-days="30">Whole Ramadan (30 days)</button></div>':'')+
+        field('edate',i?'First day':'Party date',true,'date')+(i?'<div class="hint" style="margin:6px 0 0">Ramadan 2027 is expected to start around 8 February. The moon sighting decides. You can book now.</div>':'')+
+        field('etime',i?'When do you need the food? (optional)':'When do you need the food?',!i,'time')+'</div></div>';
+  }
+  if(st===1){
+    var foods=i?['Full iftar kit','Snacks','Dinner']:['Snacks','Biryani or rice','Breads and curries','Full dinner'];
+    h=head+'<h2>Food and place</h2>'+
+      '<div class="card"><h3>What food do you want?</h3><div class="hint">'+(i?'A sample iftar kit: dates, water, fruit, samosa, one Kerala snack and chicken biryani. You can change it.':'Any type of snacks and any Indian food. Pick one or more.')+'</div><div class="chips">'+foods.map(function(f){ return '<button type="button" class="chip'+(s.efood.indexOf(f)>=0?' on':'')+'" aria-pressed="'+(s.efood.indexOf(f)>=0)+'" data-food="'+esc(f)+'">'+esc(f)+'</button>'; }).join('')+'</div>'+(errors.efood?'<div class="err">'+esc(errors.efood)+'</div>':'')+
+        '<label class="f">Kind of food</label>'+chips('ecuisine',['Kerala','South Indian','North Indian','Mixed'],s.ecuisine)+
+        field('epack','How should we pack it?',false,'text','e.g. one box for each person')+
+        '<label class="f" for="note">Dishes you want, or anything we should know</label><textarea id="note" data-k="note" placeholder="Optional, e.g. 100 samosas, 50 pazham pori, no beef">'+esc(s.note)+'</textarea></div>'+
+      '<div class="card"><h3>Where should we deliver?</h3><div class="hint">Any location in Dubai. We deliver only: we don\'t have serving staff.</div>'+field('coarea','Area in Dubai',true,'text','e.g. Mirdif')+field('building','Building, villa or place name',true,'text','e.g. Villa 12, or ABC office')+'<label class="f">Map location (optional)</label>'+mapTools()+'</div></div>';
+  }
+  if(st===2){
+    h=head+'<h2>Your contact</h2><div class="card">'+field('name','Your name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('company','Company or group',false,'text','if any')+field('email','Email',false,'email','optional')+'</div>'+
+      '<div class="card sum"><h3>Your order</h3>'+evRows().map(function(r){ return '<div class="r"><span>'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></div>'; }).join('')+'</div>'+
+      '<div class="info">Nothing to pay now. We call you with the price. Delivery only, no serving staff.</div></div>';
+  }
+  $('app').innerHTML=h;
+  $('bar').style.width=((st+1)/3*100)+'%';
+  $('back').style.display=st===0?'none':''; $('next').style.display=''; $('next').textContent=st===2?'Get my price':'Continue'; $('next').disabled=busyNow;
+  bind();
+  var ed=$('edate'); if(ed) ed.min=dxbDay(1);
+  document.querySelectorAll('[data-days]').forEach(function(b){ b.onclick=function(){ s.edays=b.getAttribute('data-days'); delete errors.edays; track('form_choice',{field:'edays',value:s.edays}); persist(); render(); }; });
+  document.querySelectorAll('[data-food]').forEach(function(b){ b.onclick=function(){ var v=b.getAttribute('data-food'), k=s.efood.indexOf(v); if(k>=0) s.efood.splice(k,1); else s.efood.push(v); delete errors.efood; persist(); render(); }; });
+}
+function evRows(){
+  return [['Order',s.group],['People',s.people]].concat(iftar()?[['Days',s.edays+(+s.edays===1?' day':' days')],['First day',niceDate(s.edate)]]:[['Date',niceDate(s.edate)]],[['Time',s.etime||'To discuss'],['Food',s.efood.join(' + ')+(s.ecuisine?', '+s.ecuisine:'')],['Packing',s.epack||'To discuss'],['Place',s.building+', '+s.coarea],['Map',s.map?'Added':'Not added']],s.note?[['Note',s.note]]:[]);
+}
+function evText(){ var ref=String((s.done&&s.done.id)||'').slice(0,8).toUpperCase(); return (iftar()?'IFTAR ORDER':'PARTY ORDER')+(ref?' (Ref '+ref+')':'')+'\n'+evRows().slice(1).map(function(r){ return r[0]+': '+(r[0]==='Map'&&s.map?s.map:r[1]); }).join('\n')+'\nName: '+s.name+(s.company?', '+s.company:'')+'\nMobile: '+s.phone; }
+/* saved = the request is also in the console; if the server could not take it, the WhatsApp message carries the whole order */
+function renderEvDone(){
+  $('bar').style.width='100%'; $('back').style.display='none'; $('next').style.display='none';
+  var wa='https://wa.me/'+BULK_PHONE+'?text='+encodeURIComponent(evText()), saved=!!s.done.id;
+  $('app').innerHTML='<div class="step"><h2>'+(saved?'Thank you, '+esc(String(s.name).split(' ')[0])+' ✅':'One last tap, '+esc(String(s.name).split(' ')[0]))+'</h2><p class="lead">'+(saved?'We\'ve got your '+(iftar()?'iftar':'party')+' order for '+esc(s.people)+' people. We call you with the price. Send us the WhatsApp message too, so we can reach you quickly.':'Send your order to us on WhatsApp, and we call you with the price. The message is ready, with everything you filled in.')+'</p>'+
+    '<a class="btn wa" id="waSend" style="display:block;text-align:center;font-size:17px;padding:16px" href="'+esc(wa)+'" onclick="track(\'contact_whatsapp\',{step:\'event-thank-you\'})">Send on WhatsApp</a>'+
+    '<div class="hint" style="margin:8px 0 16px;text-align:center">WhatsApp opens with the message ready. Please tap Send there.</div>'+
+    '<a class="btn g" style="display:block;text-align:center;font-size:16px;padding:14px" href="tel:+'+BULK_PHONE+'" onclick="track(\'contact_call\',{step:\'event-thank-you\'})">Call '+BULK_SHOW+'</a></div>';
+}
+function sendEv(){
+  busy(true);
+  var fin=function(id){ busy(false); s.done={id:id||'',ev:true}; try{ clearTimeout(saveT); localStorage.removeItem('tayb_kreg'); }catch(e){} render(); window.scrollTo(0,0);
+    var k=iftar()?'iftar':'party', tid=id?'ev-'+id:'ev-'+Date.now().toString(36); track('generate_lead',{lead_type:k+'_order',people:+s.people}); track('conversion',{send_to:'AW-18529136473/1Q2sCKPv66QdENnesINF',transaction_id:tid}); try{ fbq('track','Lead',{content_name:s.group,content_category:k},{eventID:tid}); }catch(e){} };
+  post({action:'k_event',data:{type:iftar()?'iftar':'party',people:+s.people,days:iftar()?+s.edays:1,date:s.edate,time:s.etime,food:s.efood,cuisine:s.ecuisine,pack:s.epack,areaText:s.coarea,place:s.building,map:s.map,note:s.note,name:s.name,phone:s.phone,company:s.company,email:s.email,src:s.src,attr:s.attr}}).then(function(j){
+    if(j&&j.ok) return fin(j.id); if(j&&j.error==='missing'){ busy(false); alert2('Please check the form and try again.'); return; } fin(''); }).catch(function(){ fin(''); });
+}
 function renderCoDone(){
   $('bar').style.width='100%'; $('back').style.display='none'; $('next').style.display='none';
   var ref=String((s.done&&s.done.id)||'').slice(0,8).toUpperCase();
@@ -433,7 +492,7 @@ function renderSoon(){
   $('next').style.display=s.group&&!sent?'':'none'; $('next').textContent='Send my details'; $('next').disabled=busyNow;
   if(sent){ $('app').innerHTML='<div class="step"><h2>Registrations will open soon</h2><p class="lead">Thank you, '+esc(String(s.name).split(' ')[0])+' ✅ We saved your details. We\'ll message you on WhatsApp when registration opens.</p><p style="margin-top:18px"><a href="/register-new?group=50" style="color:var(--red);font-weight:600;text-decoration:underline">Ordering for 50 or more people? Request a quote</a></p></div>'; return; }
   $('app').innerHTML='<div class="step"><h2>How many people are you ordering for?</h2><div class="card">'+groupChips()+'</div>'+
-    (s.group?'<div class="card"><h3>Registrations will open soon</h3><div class="hint">'+(s.group==='Just me'?'Registration for one person':'Registration for '+esc(s.group==='Less than 50 people'?'less than 50 people':s.group))+' is not open right now. Leave your details and we\'ll message you when it opens.</div>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div>':'<p class="hint">Company, site and staff orders for 50 or more people are open now. Price on request.</p>')+'</div>';
+    (s.group?'<div class="card"><h3>Registrations will open soon</h3><div class="hint">'+(s.group==='Just me'?'Registration for one person':'Registration for '+esc(s.group==='Less than 50 people'?'less than 50 people':s.group))+' is not open right now. Leave your details and we\'ll message you when it opens.</div>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div>':'<p class="hint">Open now, price on request: company, site and staff orders for 50 or more people, and one-time iftar and party orders for any number of people.</p>')+'</div>';
   bind();
 }
 function sendSoon(){
@@ -487,7 +546,7 @@ function bind(){
   var ca=$('chArea'); if(ca) ca.onclick=function(){ s.area=''; errors={}; persist(); render(); window.scrollTo(0,0); };
   var bg=$('bigGo'); if(bg) bg.onclick=function(e){ e.preventDefault(); s.group='100+ people'; errors={}; persist(); track('form_choice',{field:'group',value:s.group}); render(); window.scrollTo(0,0); };
   var qi=$('qf'); if(qi){ qi.oninput=function(){ qf=qi.value; var p=qi.selectionStart; render(); var n2=$('qf'); n2.focus(); try{ n2.setSelectionRange(p,p); }catch(e){} }; }
-  document.querySelectorAll('.chips').forEach(function(g){ var k=g.getAttribute('data-g'); g.querySelectorAll('.chip').forEach(function(c){ c.onclick=function(){ var v=c.getAttribute('data-v'); s[k]=k==='days'?+v:v; track('form_choice',{field:k,value:String(v)}); if(k==='cuisine') s.rice=v==='Kerala'?'Motta':v==='South Indian'?'Barik':''; delete errors[k]; persist(); render(); }; }); });
+  document.querySelectorAll('.chips').forEach(function(g){ var k=g.getAttribute('data-g'); g.querySelectorAll('.chip').forEach(function(c){ c.onclick=function(){ var v=c.getAttribute('data-v'); s[k]=k==='days'?+v:v; track('form_choice',{field:k,value:String(v)}); if(k==='group'){ s.step=0; if(v==='Iftar order'||v==='Party order'){ s.efood=[]; s.wait=false; } } if(k==='cuisine') s.rice=v==='Kerala'?'Motta':v==='South Indian'?'Barik':''; delete errors[k]; persist(); render(); }; }); });
   document.querySelectorAll('.tiles[data-g="meals"] .tile').forEach(function(t){ t.onclick=function(){ var v=t.getAttribute('data-v'), i=s.meals.indexOf(v); if(i>=0) s.meals.splice(i,1); else s.meals.push(v); s.meals.sort(function(a,b){ return ['Breakfast','Lunch','Dinner'].indexOf(a)-['Breakfast','Lunch','Dinner'].indexOf(b); }); delete errors.meals; persist(); render(); }; });
   document.querySelectorAll('[data-k]').forEach(function(el){ el.oninput=function(){ s[el.getAttribute('data-k')]=el.value; persist(); }; el.onchange=el.oninput; });
   document.querySelectorAll('[data-mact]').forEach(function(b){ b.onclick=function(){ mapAct(b.getAttribute('data-mact')); }; });
@@ -496,6 +555,12 @@ function bind(){
 }
 function check(st){
   errors={};
+  if(evt()){
+    if(st===0){ if(!(+s.people>=1)) errors.people='Please type the number of people.'; if(iftar()&&!(Math.floor(+s.edays)>=1)) errors.edays='Please type 1 day or more.'; if(!s.edate||s.edate<dxbDay(1)) errors.edate='Please pick a day from tomorrow on. For today, call us on '+BULK_SHOW+'.'; if(!iftar()&&!s.etime) errors.etime='Please pick the time you need the food.'; }
+    if(st===1){ if(!s.efood.length) errors.efood='Pick at least one.'; if(!String(s.coarea).trim()) errors.coarea='Please type the area in Dubai.'; if(!String(s.building).trim()) errors.building='Please type the building, villa or place.'; }
+    if(st===2){ if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(String(s.email).trim()&&!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.email).trim())) errors.email='Please type a valid email, or leave it empty.'; }
+    return !Object.keys(errors).length;
+  }
   if(big()){
     if(st===0){ if(!String(s.company).trim()) errors.company='Please type the company name.'; if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.cemail).trim())) errors.cemail='Please type a valid company email.'; if(!String(s.coarea).trim()) errors.coarea='Please type the area in Dubai.'; }
     if(st===1){ if(!(+s.people>=50)) errors.people='Company orders start from 50 people. For fewer people, go back and pick the group size in step 1.'; if(!String(s.building).trim()) errors.building='Please type the site, camp or office name.'; }
@@ -508,15 +573,17 @@ function check(st){
   if(st===4){ if(!s.terms) errors.terms='Please agree to the terms.'; }
   return !Object.keys(errors).length;
 }
-function go(st){ s.step=st; persist(); render(); window.scrollTo({top:0,behavior:'smooth'}); track('form_step',{step:st,name:STEPS[st]});
+function go(st){ s.step=st; persist(); render(); window.scrollTo({top:0,behavior:'smooth'}); track('form_step',{step:st,name:evt()?EV_STEPS[Math.min(st,2)]:STEPS[st]});
+  if(evt()) return;
   if(st>=1 && !s.leadSent && phoneOk(s.phone) && !big()){ s.leadSent=true; persist(); try{ fbq('track','Lead',{currency:'AED',value:fee(),content_name:planName()},{eventID:'lead-'+s.cid}); }catch(e){} track('form_contact_added',{value:fee(),currency:'AED'}); }
   if(st===4 && !big()){ try{ fbq('track','InitiateCheckout',{currency:'AED',value:fee()}); }catch(e){} track('begin_checkout',{currency:'AED',value:fee()}); } }
 function planName(){ return (s.cuisine||'')+' '+n()+' times monthly'+(s.sunday?' + Sunday':''); }
 function post(body){ return fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){ return r.json(); }); }
-function busy(b){ busyNow=b; $('next').disabled=b; $('next').textContent=b?'Sending…':(s.wait||(!SMALL_OPEN&&!big())?'Send my details':big()&&s.step===2?'Request a quote':!big()&&s.step===4?'Submit registration':'Continue'); }
+function busy(b){ busyNow=b; $('next').disabled=b; $('next').textContent=b?'Sending…':evt()?(s.step>=2?'Get my price':'Continue'):(s.wait||(!SMALL_OPEN&&!big())?'Send my details':big()&&s.step===2?'Request a quote':!big()&&s.step===4?'Submit registration':'Continue'); }
 $('back').onclick=function(){ if(SMALL_OPEN&&s.wait){ s.wait=false; s.step=0; render(); return; } if(s.step>0) go(s.step-1); };
 $('next').onclick=function(){
   if(busyNow) return;
+  if(evt()){ if(!check(Math.min(s.step,2))){ track('form_error',{step:s.step,fields:Object.keys(errors).join(',')}); render(); var e0=document.querySelector('.err'); if(e0) e0.scrollIntoView({behavior:'smooth',block:'center'}); return; } if(s.step<2) go(s.step+1); else sendEv(); return; }
   if(!SMALL_OPEN&&!big()){ sendSoon(); return; }
   if(s.wait){
     errors={}; if(!String(s.otherArea).trim()) errors.otherArea='Please type your area.'; if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.email).trim())) errors.email='Please type a valid email.';
@@ -574,21 +641,21 @@ window.addEventListener('pagehide',function(){ if(formStarted && !s.done && !s.w
   function draw(){ var m=$('msgs'); m.innerHTML=chat.map(function(x){ return '<div class="m '+(x.r==='u'?'u':x.r==='t'?'t':'a')+'">'+esc(x.t)+'</div>'; }).join(''); m.scrollTop=m.scrollHeight; }
   function add(r,t){ chat.push({r:r,t:t}); if(chat.length>60) chat=chat.slice(-60); save(); draw(); }
   function handoff(t){
-    var msg='Hi Tayb Meals, I am registering on your website and need help: '+t+' (I am at the "'+STEPS[s.step]+'" step'+(s.name?', name: '+s.name:'')+')';
+    var msg='Hi Tayb Meals, I am registering on your website and need help: '+t+' (I am at the "'+(evt()?s.group+', '+EV_STEPS[Math.min(s.step,2)]:STEPS[s.step])+'" step'+(s.name?', name: '+s.name:'')+')';
     add('a','Our team will answer you on WhatsApp. Tap the button below. Your form answers stay saved here.');
-    var x=document.createElement('a'); x.className='btn wa'; x.style.margin='4px 0'; x.target='_blank'; x.rel='noopener'; x.href='https://wa.me/'+(big()?BULK_PHONE:WA)+'?text='+encodeURIComponent(msg); x.textContent='💬 Continue on WhatsApp'; $('msgs').appendChild(x); $('msgs').scrollTop=$('msgs').scrollHeight;
+    var x=document.createElement('a'); x.className='btn wa'; x.style.margin='4px 0'; x.target='_blank'; x.rel='noopener'; x.href='https://wa.me/'+(big()||evt()?BULK_PHONE:WA)+'?text='+encodeURIComponent(msg); x.textContent='💬 Continue on WhatsApp'; $('msgs').appendChild(x); $('msgs').scrollTop=$('msgs').scrollHeight;
     track('chat_whatsapp_handoff',{step:s.step});
   }
   function ctx(){ return { form:'partner', page:'register-new', group:s.group, step:big()?CO_STEPS[Math.min(s.step,2)]:STEPS[s.step], area:s.area, cuisine:s.cuisine, meals:s.meals.join(', '), days:'monthly, Mon to Sat', sunday:s.sunday, start:s.start, fee:fee(), errors:errors }; }
   $('chatBtn').addEventListener('click',function(){
     open=true; $('chat').classList.remove('hidden'); $('chatBtn').classList.add('hidden');
-    if(!chat.length) add('a','Hi'+(s.name?' '+s.name.split(' ')[0]:'')+'! 👋 I\'m the Tayb registration assistant. '+(SMALL_OPEN?'Questions about plans, prices, dates, the menu or delivery? Ask me here.':'Questions about staff meals for 50 or more people, or when registration opens? Ask me here.'));
+    if(!chat.length) add('a','Hi'+(s.name?' '+s.name.split(' ')[0]:'')+'! 👋 I\'m the Tayb registration assistant. '+(SMALL_OPEN?'Questions about plans, prices, dates, the menu or delivery? Ask me here.':'Questions about staff meals for 50 or more people, iftar and party orders, or when registration opens? Ask me here.'));
     draw(); $('chatIn').focus(); track('chat_open',{step:s.step});
   });
   $('chatX').addEventListener('click',function(){ open=false; $('chat').classList.add('hidden'); $('chatBtn').classList.remove('hidden'); });
   $('chatForm').addEventListener('submit',function(e){
     e.preventDefault(); var t=$('chatIn').value.trim(); if(!t) return; $('chatIn').value='';
-    add('u',t); chat.push({r:'t',t:'typing…'}); draw();
+    add('u',t); if(evt()){ handoff(t); return; } chat.push({r:'t',t:'typing…'}); draw();
     fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'chat',id:cid,phone:String(s.phone||'').replace(/\D/g,''),name:s.name,text:t,ctx:ctx()})})
       .then(function(r){return r.json();})
       .then(function(d){ chat=chat.filter(function(x){return x.r!=='t';}); if(!d.ok||!d.reply) throw new Error('x'); add('a',d.reply); })

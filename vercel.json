@@ -35,6 +35,14 @@
     {
       "source": "/terms",
       "destination": "/terms.html"
+    },
+    {
+      "source": "/iftar",
+      "destination": "/iftar-boxes-dubai.html"
+    },
+    {
+      "source": "/party",
+      "destination": "/party-food-delivery-dubai.html"
     }
   ],
   "redirects": [
