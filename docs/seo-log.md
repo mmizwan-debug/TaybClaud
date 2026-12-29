@@ -4875,3 +4875,17 @@ Rules followed: the newest owner block in docs/seo-strategy.md (28 Dec, 6:43 PM:
 
 - **Owner yes, 29 Dec (in chat):** llms.txt and llms-full.txt "old prices" line: "AED 199 for 1 time a day" → "AED 249 for 1 time a day" (199 is current). "Last updated" → 2026-12-29. Plan for tonight item 2 is done.
 - **Owner yes, 29 Dec 2026, 1:25 PM (in chat):** join.html meta description only: "…monthly meals delivered across Dubai." → "…monthly meals delivered to many areas of Dubai." Nothing else on /join changed; the "never touch /join" rule stays.
+
+## 29 Dec 2026, afternoon: iftar and party pages, first SEO pass (owner's ask, 3:22 PM)
+Data: Search Console 2 to 27 Dec, Google Analytics 1 to 28 Dec, Google.ae results read on 29 Dec.
+| Service | Searches that showed us | Clicks | Place | Analytics |
+|---|---|---|---|---|
+| Staff, office, labour camp | 90 views (many are salary searches, not food) | 2 | 5.4 | bulk page 63 views, 23 people, 42 seconds; camp page 24 views, 10 people, 14 seconds; 2 quote taps |
+| Iftar, Ramadan | none yet | 0 | | pages went live 29 Dec |
+| Party, catering, snacks | 1 to 13 views each | 0 | "north indian catering" 6, "tamil catering" 3, "malayali catering near me" 7, "kerala food catering near me" 9; "indian catering services in dubai" 65 | pages went live 29 Dec |
+- "iftar boxes dubai" first page: ramadanmeals.com, iftarmeal.com, hafla, publickitchen.ae, fnp, noon, studentbiryani.ae. Nearly all say "iftar meal box" in the title, and staff, bulk or corporate. Several ask for 50 boxes or more; we have no minimum.
+- "party catering dubai" first page: smartcatering.ae, jonesthegrocer, mychef.ae, tastestudio.ae, caterinc.ae, eventvendors.ae. People also ask: cost for 50 people, cheapest party food, small party catering.
+- **Iftar page:** title → "Iftar Boxes in Dubai: Iftar Meal Boxes for Staff | Tayb Meals", description, new section "Corporate iftar boxes for staff and labour camps" with an amount guide, 3 new questions (staff iftar, iftar catering, food for 50 people).
+- **Party page:** heading → "Indian party catering in Dubai, delivered in any quantity", description, new section "Kerala, Tamil and North Indian catering", 5 new questions (small party at home, food for 50 people, cheapest food, cuisines, finger food).
+- Footer link words on 91 pages: "Party Food Dubai" → "Party Catering Dubai". No title, heading or text on any ranking page changed.
+- Still delivery only, price on request, no minimum. Check both pages on 5 Jan and 12 Jan: indexed, views, place. No title change on them before 12 Jan.
