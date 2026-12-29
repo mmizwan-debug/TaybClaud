@@ -4905,3 +4905,50 @@ Rules followed: the newest owner block in docs/seo-strategy.md (28–29 Dec: 1 t
 - **Indexing:** requested 3 ✅ (quota back): staff-meals-bulk-mess-dubai, monthly-mess-for-bachelors-dubai, construction-site-camp-meals-dubai. Left for tomorrow: monthly-mess-price-dubai, mess-in-warsan, delivery-timings, tiffin-service-dubai.
 - **Not done:** plan item 5 (Bur Dubai / Al Barsha / Business Bay changes check) — for the morning.
 - **Next idea:** Wednesday blog post (team/company week, "new joiners and the lunch table"), linking the staff meals page; after PR #16, the other 29 non-list area pages.
+
+## 2026-12-29 — GSC + GA daily
+Rules followed: the newest owner block in docs/seo-strategy.md (28–29 Dec: 1 time AED 199; only 50+, iftar and party orders open). Chrome reachable.
+
+### Search Console (22–28 Dec vs 15–21 Dec)
+- Clicks **876 (772, +13%)** · impressions 16k (15.3k) · CTR 5.5% (5.1%) · position 5.5 (5.4).
+- Non-brand (query not containing "tayb"): **125 clicks (136, −8%)**, 4,673 impressions (4,328).
+- Top searches (clicks, prev, position): tayb meals 94 (112) · taybmeals 27 (6) · monthly mess near me 12 (7), 4.1 · monthly mess dubai 8 (5), 1.4 · mess food near me 6 (6), 4.8 · monthly mess 6 (5), 2.8 (was 9) · mess near me 5 (14), 4.7 · tiffin service dubai 4 (8), 4.9 · mess in dubai 4 (1), **10.5 (4.1)** · mess dubai 4 (0) · monthly tiffin service in dubai 3 (0), 2.6 · monthly food mess near me 3 (2), **11.9 (5.0)** · best monthly mess in dubai 2 (0) · tiffin service in karama 2 (0), 8.9 · north indian tiffin service near me 2 (2), 12.3.
+- >50 impressions, <3% CTR: mess near me 5 | 225 (pos 4.7) · cost of living in dubai 0 | 243 (pos 1, blog) · dubai mess menu 0 | 140 (5.4) · mess 0 | 131 · tiffin service near me 0 | 100 (7.8) · meals near me 0 | 98 · pandhi 0 | 64 · indian food delivery dubai 0 | 55 (20.4) · mess food 0 | 51.
+- Better: food mess near me pos 5.2 (14.7) · kerala mess near me 5.9 (10.5). Worse: mess in dubai 10.5 (4.1) · monthly food mess near me 11.9 (5.0).
+- Pages (clicks, prev, position): / 419 (411), 6.4 · mess-in-dip 35 (16) · north-indian 30 (20), **11.4 (9.5)**, 705 impr · discovery-gardens 26 (17) · menu 25 (29) · al-quoz 19 (11) · tamil 18 (15) · kerala 16 (19) · tiffin 16 (0), 432 impr · karama 15 (5) · jebel-ali 15 (12) · silicon-oasis 15 (15) · international-city 14 (24) · al-barsha 13 (18), 11.1 (7.6) · al-rigga 13 (3).
+- New searches in our subjects: tiffin service in karama, mess in dip 1, "is it cheaper to order individual meals or bulk catering for the office?" (4 impr), tamil kadai discovery gardens. No bachelor, camp or staff search with clicks.
+- Indexing: **88 indexed, 43 not** (34 noindex, 6 canonical, 3 redirect; discovered 0, crawled 0). Same.
+
+### Google Analytics (22–28 Dec vs 15–21 Dec)
+- Sessions 4,902 (1,967). UAE 3.3k users, India 208. Device: not visible.
+- Channels (sessions): Direct 2,048 (525, +290%) · Organic Social 1,227 (82) · **Organic Search 1,214 (1,003, +21%)** · AI Assistant 266 (267, 0%) · Paid Search 121 (4) · Referral 100 (44, +127%) · Unassigned 22 (36, −39%). AI sources detail: not visible.
+- Landing pages (sessions): /menu.html 1,199 (508) · /join 1,151 (21) · / 698 (625) · /meal-plan-menu 573 (0) · /register-new 333 (48) · /whatsapp 178 · mess-in-dip 49 · app.html 45 · north-indian 34 · tiffin 33 · discovery-gardens 29 · kerala 28 · tamil 27 · al-barsha 25 · al-quoz 25.
+- Events (count | users, prev users): **whatsapp_click 1,104 | 935 (384)** · form_start 755 | 671 (8) · form_step 1,950 | 436 · begin_checkout 254 | 204 · **generate_lead 178 | 169 (1)** · waitlist_join 100 | 91 · reg_paused_view 435 | 282 · app_register 20 | 17 (14) · purchase: not in the list.
+- Form: 671 people opened it, 169 finished (25%). **29 Dec (part day): form_start 43, generate_lead 2, waitlist_join 37** (28 Dec: 137 / 26 / 50). Expected: small orders are closed, so people now join the waitlist.
+
+### Market gaps (subject today: North Indian / tiffin)
+- Google suggestions: "north indian tiffin service near me", "tiffin service in bur dubai", "tiffin service in dubai internet city", "tiffin service in dubai sports city", "maharashtrian / pakistani / healthy tiffin service in dubai", "veg tiffin service in bur dubai", "pure veg tiffin service dubai".
+- google.ae (pws=0): "north indian tiffin service near me" → our North Indian page **#1 web result**; AI answer names Tayb first but with **AED 249** (old; 199 now). "tiffin service in bur dubai" → tiffinservice.ae, tiffinservicedubai.com, Facebook pages first; our home page about #6; Bur Dubai page not shown. "tiffin service for company staff dubai" (bulk) → **our tiffin page #1** but Google shows an old copy: "From AED 170 + VAT … 110+ areas" (the live page says AED 199, many areas). Staff page also on page 1. "veg tiffin service dubai" → AI answer lists Tayb first, AED 249 / 359 / 459.
+- Competitors seen: tiffinservice.ae (AED 70 a week), tiffinservicedubai.com (AED 300–450 a month), Tiffin Wala (pure veg), Dubai Tiffins (AED 220), Tiffin Eatly, Deli Bite, mychef.ae (AED 90 a person).
+
+### AI answers (ChatGPT with web search, 2 questions)
+- "Which monthly North Indian tiffin service in Dubai delivers Monday to Saturday…": Tayb named as the price benchmark with **AED 199 / 359 / 459**, correct.
+- "Who delivers monthly Indian tiffin meals for 50 or more company staff in Dubai?": Tayb **not named as a supplier**; only in a price table with AED 249 (old). Caterers listed first.
+
+### Gaps used (files)
+- tiffin-service-dubai.html (14e09e7): FAQ "Is there an Indian tiffin service near me in Bur Dubai, Business Bay or Discovery Gardens?" said "We deliver to all three" with old times 7:00 AM / 7:30 PM. Business Bay and Discovery Gardens are not on the delivery list. Now "…in Bur Dubai, Karama or Al Qusais?", answer names only list areas, links Karama and Al Qusais pages, times before 7:30 AM / before 8:00 PM (visible + JSON-LD). Sitemap lastmod 2026-12-29. Live check ✅.
+- No title change today. Bur Dubai page left (test to 2 Jan).
+
+### ChatGPT Business Hub
+- Not changed: no site fact changed tonight.
+
+### Indexing requested
+- ✅ tiffin-service-dubai, north-indian-tiffin-service-dubai, monthly-mess-price-dubai, mess-in-warsan. delivery-timings → **Quota exceeded**.
+
+### Left for tomorrow
+delivery-timings, mess-in-karama, mess-in-al-qusais, kerala-mess-dubai.
+
+### Ideas for the morning run
+1. Staff page: Tayb is not named by ChatGPT as a supplier for 50+ staff; add one clear line "monthly tiffin for 50 or more company staff, anywhere in Dubai, price on request" near the top text (no title change), and the same short answer in llms.txt.
+2. Bur Dubai page after 2 Jan: a "tiffin service in Bur Dubai" FAQ (Google suggests it; competitors rank, our area page doesn't).
+3. "mess in dubai" fell to 10.5 (4.1) and "monthly food mess near me" to 11.9 (5.0): check which page Google shows for them.
