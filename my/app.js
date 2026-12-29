@@ -1,7 +1,7 @@
 /* Tayb Meals client app (25 Dec 2026, phone app and in-app support 29 Dec 2026). Shows a client their own order. Talks only to the
    Tayb server (actions c_*). Google or Apple sign-in proves who it is; a personal link, the last 4 digits or the team proves which
    order. No WhatsApp anywhere in the app (owner, 29 Dec 2026): support is the chat in the Support tab.
-   Preview: ?demo=checking (never on taybmeals.com). The team's side is team.html. */
+   Preview: ?demo=checking (never on taybmeals.com). The team's side is the support console (tayb-app.web.app), opened inside the app; my/team/ is that same page with made-up data. */
 (function () {
   'use strict';
   var APP = window.TaybApp;   // the phone app, null in a browser
@@ -23,6 +23,7 @@
   /* ---------- small helpers ---------- */
   function standalone() { return window.navigator.standalone === true || matchMedia('(display-mode: standalone)').matches; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  var CONSOLE = 'https://tayb-app.web.app/';
   function get(k) { try { return localStorage.getItem('taybmy-' + k) || ''; } catch (e) { return ''; } }
   function set(k, v) { try { v ? localStorage.setItem('taybmy-' + k, v) : localStorage.removeItem('taybmy-' + k); } catch (e) { /* private mode */ } }
   function day(iso, year) { return iso ? new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', Object.assign({ weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }, year ? { year: 'numeric' } : {})) : ''; }
@@ -153,7 +154,7 @@
     signin: function () {
       return door(bubble('See your order, any time', 'Your order status, start date, menu and updates in one place.') + '<p class="sub">We only use your name and email to find your order.</p>',
         (APPLE_ON() ? '<button class="btn dark" data-do="apple"' + (S.busy ? ' disabled' : '') + '>' + APPLE + 'Continue with Apple</button><br>' : '') +
-        '<button class="btn line" data-do="google"' + (S.busy ? ' disabled' : '') + '>' + GOOGLE + (S.busy ? 'Opening Google…' : 'Continue with Google') + '</button><p class="legal"><a href="' + PRIVACY + '" target="_blank" rel="noopener">Privacy</a><a href="/my/team.html' + (DEMO ? '?demo=1' : '') + '">Tayb team</a>' + (APP || DEMO ? '<button data-do="review">Test code</button>' : '') + '</p>');
+        '<button class="btn line" data-do="google"' + (S.busy ? ' disabled' : '') + '>' + GOOGLE + (S.busy ? 'Opening Google…' : 'Continue with Google') + '</button><p class="legal"><a href="' + PRIVACY + '" target="_blank" rel="noopener">Privacy</a><a href="' + (DEMO ? '/my/team/index.html' : CONSOLE) + '" data-do="team">Tayb team</a>' + (APP || DEMO ? '<button data-do="review">Test code</button>' : '') + '</p>');
     },
     inapp: function () {
       var b = IOS || S.demoPhone === 'ios' ? 'Safari' : 'Chrome';
@@ -197,7 +198,7 @@
       return '<h1 class="page-h">' + esc((o && o.name) || S.me.name || 'You') + '</h1><p class="sub" style="margin-top:0">' + esc(S.me.email) + '</p><h2 class="h">This phone</h2><dl class="facts"><div><dt>Notifications</dt><dd>' + (p === 'on' ? '<button class="text" data-do="pushoff">On, turn off</button>' : p === 'none' ? 'Not available in this browser' : '<button class="text" data-do="push">Turn on</button>') + '</dd></div>' +
         (APP || S.sample ? '' : '<div><dt>Home screen</dt><dd>' + (saved() ? 'Saved' : '<button class="text" data-do="install">Save</button>') + '</dd></div>') + '</dl>' +
         '<h2 class="h">Your account</h2><dl class="facts"><div><dt>Privacy</dt><dd><a class="text" href="' + PRIVACY + '" target="_blank" rel="noopener">Read</a></dd></div><div><dt>Delete my account</dt><dd><button class="text" data-do="del">Delete</button></dd></div></dl>' +
-        (S.sample ? '<p class="sub" style="margin-top:16px">Test mode with made-up clients. <a class="text" href="/my/team.html?sample">Open the team side</a></p>' : '') +
+        (S.sample ? '<p class="sub" style="margin-top:16px">Test mode with made-up clients. <a class="text" href="/my/team/index.html">Open the team side</a></p>' : '') +
         '<br><button class="btn line" data-tab="support">' + icon('support') + 'Ask support</button><p style="text-align:center;margin-top:14px"><button class="text" data-do="signout">Sign out</button></p>';
     }
   };
@@ -354,7 +355,7 @@
     if (b.dataset.topic) { S.topic = S.topic === b.dataset.topic ? '' : b.dataset.topic; render(); return; }
     if (b.dataset.pick) { S.pick = Number(b.dataset.pick); render(); return; }
     var link = location.origin + '/my/' + (get('k') ? '?k=' + get('k') : '');
-    ({ google: google, apple: apple, del: askDelete, delyes: reallyDelete, review: review, nophoto: function () { S.photo = ''; render(); }, digits: digits, install: install, push: turnOn, pushoff: turnOff, close: closeSheet, signout: signout,
+    ({ google: google, apple: apple, team: function () { set('side', 'team'); }, del: askDelete, delyes: reallyDelete, review: review, nophoto: function () { S.photo = ''; render(); }, digits: digits, install: install, push: turnOn, pushoff: turnOff, close: closeSheet, signout: signout,
       chrome: function () { if (DEMO) return demo('signin'); location.href = 'intent://' + link.replace(/^https?:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;end'; },
       copy: function () { navigator.clipboard.writeText(link).then(function () { b.textContent = 'Link copied'; }, function () { prompt('Copy this link', link); }); }
     })[b.dataset.do]();
@@ -399,11 +400,12 @@
   if (q.get('tab') === 'you') S.tab = 'you';   // from the delete-account page
   if (k || location.hash) history.replaceState(null, '', '/my/');   // the personal link doesn't stay in the address bar
   if (APP) {
-    APP.onTap(function (u, side) { if (side === 'team') { location.href = '/my/team.html' + (u.match(/#.*$/) || [''])[0]; return; } hashTab(u); if (get('s')) refresh(); });
+    APP.onTap(function (u, side) { if (side === 'team') { if (/^https:\/\/tayb-app\.web\.app\/hub\?chat=[\w-]{1,128}$/.test(u)) location.href = u; return; } hashTab(u); if (get('s')) refresh(); });
     APP.onPush(function () { if (get('s')) refresh(); });
     APP.onToken(function (t) { if (get('s') && get('push')) api('c_push', { token: t }).then(function (r) { if (r.ok) set('tok', t); }).catch(function () {}); });
     APP.onBack(function () { if (document.getElementById('sheet')) return closeSheet(); if (S.screen === 'app' && S.tab !== 'order') { S.tab = 'order'; return render(); } APP.exit(); });
-    if (get('side') === 'team' && !/[?&]client/.test(location.search)) { location.replace('/my/team.html'); return; }
+    if (/[?&]client/.test(location.search)) set('side', '');
+    else if (get('side') === 'team' && !get('s') && navigator.onLine) { location.replace(CONSOLE + 'hub'); return; }   // a staff phone opens on the support console
   } else if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('/my/sw.js', { scope: '/my/' }).catch(function () {});
     navigator.serviceWorker.addEventListener('message', function (e) { if (e.data && e.data.open) { hashTab(e.data.open); refresh(); } });
