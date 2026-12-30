@@ -5069,3 +5069,13 @@ mess-in-al-khail-gate, mess-in-al-mankhool, mess-in-al-muteena, mess-in-al-rigga
 1. "monthly tiffin service in dubai" fell to 13.3 (3.2) and "monthly food mess near me" to 13.3 (3.8) while the tiffin page gained 523 impressions: check if the tiffin page and the home page now compete; a link from the tiffin page's first lines to /join with "monthly tiffin" words may help (after a day without edits).
 2. "tiffin service near me" 95 impressions, 0 clicks, pos 7.8: add a short "near me" FAQ on the tiffin page naming the list areas (Karama, Al Qusais, International City, DIP), once the page has had a day without edits.
 3. Staff page: Google and ChatGPT still show the old 50-person minimum and a tax note: re-check the snippet in 2–3 days after tonight's indexing request; nothing to change on the page.
+
+## 2026-12-30 - Threads light activity
+- Likes: 8 confirmed (+1 tap on a Dubai GPS joke post not visually confirmed), all Dubai life, food, weather, expat or Dubai tourism posts.
+- Comments (2):
+  1. "Finally the AC and the sky agree on something 😄" on https://www.threads.com/@alley_yellaaaa/post/DhjblseFSoF
+  2. "Phone calendar alert set 60 days before expiry has saved us a couple of times" on https://www.threads.com/@alexkadyrovcom/post/DhlB_wAjWDd
+- Activity: no new comments needing a reply (newest item was a like). Older comments already answered.
+- Follows: 0.
+- Followers: 2 (30-day insights: 357 views, net followers +1).
+- Warnings, CAPTCHA or restrictions: none.
