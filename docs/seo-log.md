@@ -4998,3 +4998,8 @@ Rules followed: the newest owner block in docs/seo-strategy.md (28–29 Dec: 1 t
 - Google AI adds a tax note to our prices: the site is right; fix any Instagram or Facebook text that still shows a tax add-on.
 - Paused Google ad: old "Starter Plan: Pay on Day 2" text; edit before you turn it on.
 - Optional: answer requests in the "Monthly Mess & Tiffin in dubai" Facebook group.
+
+## 2026-12-30 — Three headings and the staff description changed (owner's yes, 30 Dec 2026, 1:54 PM: "Yes, change both")
+- Main headings (H1), "all across Dubai" out. about.html: "Homestyle Kerala & Tamil Nadu mess food, in many areas of Dubai." · tamil-mess-dubai.html: "Tamil mess food, delivered in many areas of Dubai." · north-indian-tiffin-service-dubai.html: "North Indian tiffin meals, delivered in many areas of Dubai." The owner to-do for these headings is DONE: don't ask again, don't change them back.
+- staff-meals-bulk-mess-dubai.html, meta + og + twitter description: "for 50 or more people" → "for 100 or more people". Keep 100, don't put 50 back. The title has no number and is unchanged.
+- NOT changed: the staff page's visible text, FAQ and structured data still say 50 people (minimum 50, "Staff order" for 50 to 100). That waits for the owner's own answer: don't change it in a scheduled run.
