@@ -4964,3 +4964,37 @@ delivery-timings, mess-in-karama, mess-in-al-qusais, kerala-mess-dubai.
 - Follows: 0
 - Followers: 2
 - Warnings/blocks: none
+
+## 2026-12-30 — Morning check
+Rules followed: the newest owner block in docs/seo-strategy.md (28–29 Dec: 1 time AED 199; only 50+, iftar and party orders open; the owner's number for those orders). The task prompt's 249 and "never 050 948 7880" lines are older than that block, so not applied. Chrome reachable.
+
+- **Google data used:** "GSC + GA daily" 29 Dec (22–28 Dec: 876 clicks +13%, non-brand 125 −8%; "mess in dubai" 10.5, "monthly food mess near me" 11.9) and its 3 ideas.
+- **Places (google.ae, owner's Chrome, pws=0, logged in = rough):**
+  - monthly mess for bachelors in dubai → home **#1 web result** (snippet AED 199 / 359 / 459), bachelor page #4 (after mealswaala, Instagram). AI answer quotes Tayb with the right prices and the 340 / 440 group price. Facebook groups "BACHELOR MEALS - MONTHLY MESS - DUBAI" and "Monthly Mess & Tiffin in dubai" (15K) shown.
+  - staff meals supplier dubai → staff page **#1 web result** (above mychef, allobroasted, staffmeal.ae, fnbcaterers). AI answer names Tayb first: 50+ staff, special price at 100+.
+  - kerala mess near me → Kerala page **#1 web result** (then mealswaala, choodode, mealskart). AI answer names two restaurants, cites our page.
+  - malayali mess food delivery dubai monthly → not read (Chrome tool blocked the text read).
+  - tamil mess near me → Tamil page **#1**, home #5 (Facebook answers, Zomato above home).
+  - south indian mess in dubai → Tamil page **#1**, home #5 (Instagram posts between).
+  - tiffin service near me → home **#3** (tiffinservice.ae, tiffinservicedubai.com above). Tiffin page and North Indian page not on page 1.
+  - monthly mess price karama → Instagram #1, Karama page **#2**, home #8.
+  - Idea 3 answered: for "mess in dubai" Google shows the **home page #1** (mealswaala, Instagram, mealskart, messmeals below). The 10.5 average is not today's place.
+  - The paused Google ad with the old "Starter Plan: Pay on Day 2" text still shows in the owner's ads summary. Not touched.
+- **AI check:** Google AI Overview "best monthly mess in dubai" → Tayb listed (not in the top highlight) with AED 199 / 359 / 459, but adds a wrong tax note ("plus tax depending on plan"); our site has none. "staff meals supplier dubai" → Tayb first, 50+ staff, correct. ChatGPT / Perplexity: not checked.
+- **Health (repo + live):** home, /join, menu, delivery-timings, about, bachelor, staff, terms, llms.txt, both CSVs, sitemap all load (200). All JSON-LD parses; sitemap parses; CSVs 6 rows, 13 columns, even. No old price shown as today's price, no per-meal price, no old area count. Left: H1s on about, Tamil and North Indian say "all across Dubai" (H1s are never touched: owner only). meal-plan-menu and whatsapp meta said "across Dubai".
+- **Morning fixes (this commit):**
+  - staff-meals-bulk-mess-dubai.html, meta + og + twitter description. Old: "Monthly staff meals for companies in Dubai: halal Kerala, Tamil & North Indian food for offices, sites and camps. Special price for 100+ people." New: "Monthly staff meals for 50 or more people, anywhere in Dubai: halal Kerala, Tamil & North Indian food for offices, sites and camps. Price on request, delivery included." Why: idea 1 (ChatGPT did not name us for 50+ staff); the snippet now says the open offer. Title not changed. Sitemap lastmod 2026-12-30.
+  - meal-plan-menu.html meta description: "…homestyle meals delivered across Dubai." → "…homestyle meals delivered in many areas of Dubai." (rule: many areas; page is noindex, so not in the sitemap).
+- **One place for a mention:** Facebook group "Monthly Mess & Tiffin in dubai" (15K+ followers), shown on Google for "monthly mess for bachelors in dubai". People post requests for a monthly mess there. The owner can answer such requests himself, if the group allows sellers.
+
+### Plan for tonight
+1. "tiffin service near me": home is #3, the tiffin page is not on page 1. Look at the tiffin page's internal links and FAQ for "near me" words (no title change before checking its queries).
+2. Indexing (left from 29 Dec): delivery-timings, mess-in-karama, mess-in-al-qusais, kerala-mess-dubai, then staff-meals-bulk-mess-dubai (new description).
+3. Wednesday blog post (team/company week), linking the staff page.
+4. PR #16 / #15 still wait for the owner.
+
+### Owner to-do
+- H1s on about, Tamil and North Indian pages say "all across Dubai": only you can change headings. Say yes if you want "in many areas of Dubai".
+- Google AI adds a tax note to our prices: the site is right; fix any Instagram or Facebook text that still shows a tax add-on.
+- Paused Google ad: old "Starter Plan: Pay on Day 2" text; edit before you turn it on.
+- Optional: answer requests in the "Monthly Mess & Tiffin in dubai" Facebook group.
