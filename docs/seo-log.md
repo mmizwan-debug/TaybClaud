@@ -4833,7 +4833,7 @@ staff-meals-bulk-mess-dubai, construction-site-camp-meals-dubai (both shown with
 - Warnings/blocks: none.
 
 ## 2026-12-29 — Morning check
-Rules followed: the newest owner block in docs/seo-strategy.md (28 Dec, 6:43 PM: only 50+ orders open, smaller orders "Registrations will open soon"; 1 time AED 199). The task prompt's older price and phone-number lines are older than that block, so not applied. Chrome reachable.
+Rules followed: the newest owner block in docs/seo-strategy.md (28 Dec, 6:43 PM: only 50+ orders open, smaller orders "Registrations will open soon"; 1 time AED 199). The task prompt's 249 and "never 050 948 7880" lines are older than that block, so not applied. Chrome reachable.
 
 - **Google data used:** "GSC + GA daily" 28 Dec (21–27 Dec: 846 clicks +11%, non-brand 126 −6%; kerala mess near me pos 11.3, food mess near me 14.3; Bur Dubai, Al Barsha, Business Bay pages lost places) and its 3 ideas.
 - **Places (google.ae, owner's Chrome, pws=0, logged in = rough):**
