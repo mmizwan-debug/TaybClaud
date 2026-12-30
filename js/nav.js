@@ -1,5 +1,5 @@
-/* Orders for 50 or more people only (owner, 28 Dec 2026 6:43 PM). true = small groups wait: a line on top says "Registrations will open soon",
-   register buttons read "Get notified when we open" and go to the form, which saves name, mobile and email. 50+ people get a quote link.
+/* Only company and staff orders are open (owner, 28 Dec 2026; two choices, less than 100 and 100+, since 30 Dec 2026). true = small groups wait: a line on top says "Registrations will open soon",
+   register buttons read "Get notified when we open" and go to the form, which saves name, mobile and email. Companies of any size get a quote link.
    To open again: set to false here, SMALL_OPEN = true in register-new.html, and tell the server. Page text in the HTML is unchanged. */
 window.TAYB_REG_CLOSED = true;
 (function () {
@@ -256,7 +256,7 @@ document.addEventListener('click', function (e) {
 
 /* Floating "Register free" button: appears near the right thumb after the visitor has spent a while on the page (19 Dec 2026) */
 (function () {
-  var BULK = !!window.TAYB_REG_CLOSED;   /* only 50+ people now: the floating button asks for a quote */
+  var BULK = !!window.TAYB_REG_CLOSED;   /* only company orders now: the floating button asks for a quote */
   if (BULK && document.body.hasAttribute("data-bulk")) return;
   var WAIT_MS = 20000, SCROLL_SHOW = 0.4, KEY = "tayb-freg-closed";
   if (/register|checkout|app\.html|whatsapp\.html/.test(location.pathname)) return;
@@ -281,7 +281,7 @@ document.addEventListener('click', function (e) {
   document.head.appendChild(css);
   var w = document.createElement("div"); w.className = "freg"; w.setAttribute("role", "complementary");
   w.innerHTML = '<button type="button" aria-label="Hide">&#10005;</button><a href="https://taybmeals.com/register-new" data-freg="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Register free</a>';
-  if (BULK) { var fa = w.querySelector("a"); fa.href = "https://taybmeals.com/register-new?group=50&src=float_bulk"; fa.lastChild.nodeValue = "50+ people? Get a quote"; }
+  if (BULK) { var fa = w.querySelector("a"); fa.href = "https://taybmeals.com/register-new?group=50&src=float_bulk"; fa.lastChild.nodeValue = "Company meals? Get a quote"; }
   else if (onJoin) {   // /join (ads page): count as a join_* register click and keep the visitor's area
     var p = new URLSearchParams(location.search), q = "?src=join_float";
     if (p.get("area")) q += "&area=" + encodeURIComponent(p.get("area"));
@@ -307,15 +307,15 @@ document.addEventListener('click', function (e) {
   w.querySelector("a").addEventListener("click", function () { if (typeof gtag === "function") gtag("event", "floating_register_click", { page: location.pathname }); if (typeof fbq === "function") fbq("trackCustom", "FloatingRegisterClick"); });
 })();
 
-/* Orders for 50 or more people only: a line on top, and new words on register buttons and register lines (visible text only; titles,
+/* Only company and staff orders: a line on top with two choices (less than 100, 100+), and new words on register buttons and register lines (visible text only; titles,
    headings, FAQ and the HTML stay as they are). A page with <body data-bulk> (staff order page) is left alone. */
 (function () {
   if (!window.TAYB_REG_CLOSED || document.body.hasAttribute("data-bulk")) return;
-  var BULK_URL = "https://taybmeals.com/register-new?group=50&src=bulk_line", SOON = "Get notified when we open";
+  var FORM = "https://taybmeals.com/register-new?group=", SOON = "Get notified when we open";
   var BTN = /^(register (free|now|here)( →| ->)?|register now for free|register free in .*|register or leave your area( →)?|start registration( →)?|register free ?(we message you on whatsapp|one of our agents will call you))$/i;
   var STAFF = /staff-meals|construction-site|site-crew|site-meals/.test(location.pathname);   /* staff order pages: every button asks for a quote */
   if (STAFF) SOON = "Request a quote";
-  var LINES = STAFF ? [[/^(register now for free\.|(no worries\. )?no fee to register\.)/i, "Price on request for 50 or more people. Send your company details and our team will call you."]] : [
+  var LINES = STAFF ? [[/^(register now for free\.|(no worries\. )?no fee to register\.)/i, "Price on request for companies of any size. Send your company details and our team will contact you."]] : [
     [/^register now for free\./i, "Registrations will open soon. Leave your details and we will message you on WhatsApp when it opens."],
     [/^(no worries\. )?no fee to register\./i, "Leave your details and we will message you on WhatsApp when registrations open."]
   ];
@@ -325,7 +325,8 @@ document.addEventListener('click', function (e) {
     c.textContent = ".soonbar{background:#FFF4D6;color:#3a2c00;border-bottom:1px solid #f0d58a;padding:10px 16px;text-align:center;font:500 .95rem/1.45 var(--font-body,Inter,sans-serif)}.soonbar b{font-weight:700}.soonbar a{color:#B80F2A;font-weight:700;text-decoration:underline;white-space:nowrap}";
     document.head.appendChild(c);
     var d = document.createElement("div"); d.className = "soonbar"; d.setAttribute("role", "note");
-    d.innerHTML = (STAFF ? '<b>Staff orders for 50 or more people are open.</b> Price on request. <a' : '<b>Registrations will open soon.</b> Ordering for 50 or more people? <a') + ' href="' + BULK_URL + '">Request a quote</a>';
+    d.innerHTML = (STAFF ? '<b>Staff orders are open.</b> Price on request. How many people? ' : '<b>Registrations will open soon.</b> Ordering meals for your company or staff? ') +
+      '<a href="' + FORM + '50&src=bulk_line">Less than 100</a> &nbsp;or&nbsp; <a href="' + FORM + '100&src=bulk_line">100+ people</a>';
     var m = document.querySelector("main"), h = document.querySelector("header");
     if (m) m.insertBefore(d, m.firstChild); else if (h) h.parentNode.insertBefore(d, h.nextSibling);
   }

@@ -94,3 +94,8 @@ What buyers are told to check: Dubai Municipality food permit, Foodwatch, packed
 - Above us: ProCat, Expanda, LIMS. All have "catering" in the title and a kitchen or mess hall picture.
 - Done: camp page, new short part "What you get" as the first text under the top picture (packed meals, meals a day, menus, delivery, special price for 100+), with a quote button (`cta=camp_get`). Why: visitors stayed 14 seconds on this page (Google Analytics, 2 to 27 Dec), against 42 on the staff page, and the first text was a long paragraph. Title, H1 and description not changed. Compare the time on the page after 6 Jan.
 - Not changed: the 50 people minimum on both pages. The owner has been asked if the website should say 100+.
+
+## 30 Dec 2026, 2 PM: two choices for company orders (owner, 1:58 PM)
+- "Less than 100" (group=50, send a request) and "100+" (group=100, special price) on both bulk pages, in the top line of every page (js/nav.js) and in the articles. The line "Minimum number: 50" and every "50 or more" for company orders is gone: pages, FAQ, structured data, llms.txt, llms-full.txt, footer link ("Staff Meals for Companies" on 90 pages).
+- Bulk page description: from "for 100 or more people, anywhere in Dubai" to "for companies of any size in Dubai ... Special price for 100+ people". Titles and H1 not changed.
+- For less than 100 people a page never gives a price, a start date or a promise of delivery.
