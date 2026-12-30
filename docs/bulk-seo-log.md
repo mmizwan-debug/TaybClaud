@@ -80,3 +80,17 @@ What buyers are told to check: Dubai Municipality food permit, Foodwatch, packed
 - 29 Dec, 1:32 PM, owner's suggestion: a "Request a quote" button in each part of both pages as people scroll (4 more on the camp page, 6 more on the bulk page). Each has its own `cta=` name, so the clicks can be compared. Words, titles and headings not changed.
 - 29 Dec, 1:33 PM, owner: no prices on bulk pages, only on request. Both bulk pages already had none. The site crew article still showed AED 459 four times and the team lunch article three times: now "Price on request" for 50 or more, and a quote button in the crew article. Plan prices for single clients stay on the other pages.
 - 29 Dec, about 1:40 PM: Search Console "Request indexing" sent for the camp page and the bulk page, after the changes above. Check in a few days that Google no longer shows AED 459.
+
+## 30 Dec 2026, daily check (cloud browser set to Dubai, not the owner's computer, so compare with care)
+| Search | 28 Dec | 29 Dec | 30 Dec | Our page |
+|---|---|---|---|---|
+| labour camp catering dubai | 8 | 8 | **4** | camp |
+| labour accommodation catering dubai | not in first 9 | 6 | **5** | camp |
+| staff meals supplier dubai | | | **1** (morning check, owner's Chrome) | staff |
+
+- Google has read the camp page again: the result shows our new text ("Special price for 100+ workers"), no AED 459 any more. The 5th place was read on the "Web" tab, the 4th on the normal page.
+- Google's AI answer for "labour camp catering dubai" now names Tayb with the owner's bulk number, but still quotes AED 170 / 290 / 390 + VAT as a price example. No open page of ours sells these: only menu-classic and register-classic (both noindex) show them, and llms.txt says they are closed. Recheck in a week.
+- People ask on that search: camp rules in the UAE (article still to write), cost of catering.
+- Above us: ProCat, Expanda, LIMS. All have "catering" in the title and a kitchen or mess hall picture.
+- Done: camp page, new short part "What you get" as the first text under the top picture (packed meals, meals a day, menus, delivery, special price for 100+), with a quote button (`cta=camp_get`). Why: visitors stayed 14 seconds on this page (Google Analytics, 2 to 27 Dec), against 42 on the staff page, and the first text was a long paragraph. Title, H1 and description not changed. Compare the time on the page after 6 Jan.
+- Not changed: the 50 people minimum on both pages. The owner has been asked if the website should say 100+.
