@@ -4890,3 +4890,116 @@ Data: Search Console 2 to 27 Dec, Google Analytics 1 to 28 Dec, Google.ae result
 - Footer link words on 91 pages: "Party Food Dubai" → "Party Catering Dubai". No title, heading or text on any ranking page changed.
 - Still delivery only, price on request, no minimum. Check both pages on 5 Jan and 12 Jan: indexed, views, place. No title change on them before 12 Jan.
 - **Owner yes, 29 Dec, 3:42 PM (in chat):** home page, one new line under "Choose your food" with links to both pages ("Ordering for one day? See our iftar boxes in Dubai and Indian party catering in Dubai."). Title, description, headings, FAQ, buttons and tracking not changed.
+
+## 2026-12-29 — Evening
+Rules followed: the newest owner block in docs/seo-strategy.md (28–29 Dec: 1 time AED 199; only 50+ and iftar / party orders open). Chrome reachable.
+- **Changed (pushed, 71e5a5f):** monthly-mess-for-bachelors-dubai.html (plan item 4; the lines were over a day old):
+  - "staff accommodation across Dubai" → "in many areas of Dubai" (intro + FAQ Q1, visible and JSON-LD).
+  - "Areas we serve first" list: removed Dubai South, DIC, Discovery Gardens (not on the delivery list); added Deira, Al Qusais, International City.
+  - "We also deliver to …" line: Silicon Oasis, JVC, Dubai Marina → Muhaisnah, Warsan, Al Warqa, Al Rigga, Al Barsha, Barsha Heights (Al Nahda kept).
+  - FAQ "bachelor mess near me" (visible + JSON-LD): area list now DIP, Jebel Ali, Karama, Bur Dubai, Deira, Al Qusais, International City.
+- **Blog post:** none (last 2026-12-23; due on or after Wed 30 Dec, team/company week).
+- **Affordability post:** none (last 2026-12-28; next on or after Sat 2 Jan).
+- **Proposed (PR #16):** https://github.com/mmizwan-debug/TaybClaud/pull/16 — Dubailand, Dubai South, Al Furjan, Business Bay: FAQ answers and time tables said "Yes, we deliver" with old times; now "not on our regular delivery route right now, register or leave your area, we message you on WhatsApp", regular-route times 7:30 AM / 8:00 PM, "50+ people anywhere in Dubai, price on request" on office answers, two "most of our orders" lines removed. Same for the other 29 pages if he says yes. PR #15 (times on 16 list pages) still waits.
+- **Live check (Chrome):** bachelor page loads, H1 there, new area list and wording live.
+- **Indexing:** requested 3 ✅ (quota back): staff-meals-bulk-mess-dubai, monthly-mess-for-bachelors-dubai, construction-site-camp-meals-dubai. Left for tomorrow: monthly-mess-price-dubai, mess-in-warsan, delivery-timings, tiffin-service-dubai.
+- **Not done:** plan item 5 (Bur Dubai / Al Barsha / Business Bay changes check) — for the morning.
+- **Next idea:** Wednesday blog post (team/company week, "new joiners and the lunch table"), linking the staff meals page; after PR #16, the other 29 non-list area pages.
+
+## 2026-12-29 — GSC + GA daily
+Rules followed: the newest owner block in docs/seo-strategy.md (28–29 Dec: 1 time AED 199; only 50+, iftar and party orders open). Chrome reachable.
+
+### Search Console (22–28 Dec vs 15–21 Dec)
+- Clicks **876 (772, +13%)** · impressions 16k (15.3k) · CTR 5.5% (5.1%) · position 5.5 (5.4).
+- Non-brand (query not containing "tayb"): **125 clicks (136, −8%)**, 4,673 impressions (4,328).
+- Top searches (clicks, prev, position): tayb meals 94 (112) · taybmeals 27 (6) · monthly mess near me 12 (7), 4.1 · monthly mess dubai 8 (5), 1.4 · mess food near me 6 (6), 4.8 · monthly mess 6 (5), 2.8 (was 9) · mess near me 5 (14), 4.7 · tiffin service dubai 4 (8), 4.9 · mess in dubai 4 (1), **10.5 (4.1)** · mess dubai 4 (0) · monthly tiffin service in dubai 3 (0), 2.6 · monthly food mess near me 3 (2), **11.9 (5.0)** · best monthly mess in dubai 2 (0) · tiffin service in karama 2 (0), 8.9 · north indian tiffin service near me 2 (2), 12.3.
+- >50 impressions, <3% CTR: mess near me 5 | 225 (pos 4.7) · cost of living in dubai 0 | 243 (pos 1, blog) · dubai mess menu 0 | 140 (5.4) · mess 0 | 131 · tiffin service near me 0 | 100 (7.8) · meals near me 0 | 98 · pandhi 0 | 64 · indian food delivery dubai 0 | 55 (20.4) · mess food 0 | 51.
+- Better: food mess near me pos 5.2 (14.7) · kerala mess near me 5.9 (10.5). Worse: mess in dubai 10.5 (4.1) · monthly food mess near me 11.9 (5.0).
+- Pages (clicks, prev, position): / 419 (411), 6.4 · mess-in-dip 35 (16) · north-indian 30 (20), **11.4 (9.5)**, 705 impr · discovery-gardens 26 (17) · menu 25 (29) · al-quoz 19 (11) · tamil 18 (15) · kerala 16 (19) · tiffin 16 (0), 432 impr · karama 15 (5) · jebel-ali 15 (12) · silicon-oasis 15 (15) · international-city 14 (24) · al-barsha 13 (18), 11.1 (7.6) · al-rigga 13 (3).
+- New searches in our subjects: tiffin service in karama, mess in dip 1, "is it cheaper to order individual meals or bulk catering for the office?" (4 impr), tamil kadai discovery gardens. No bachelor, camp or staff search with clicks.
+- Indexing: **88 indexed, 43 not** (34 noindex, 6 canonical, 3 redirect; discovered 0, crawled 0). Same.
+
+### Google Analytics (22–28 Dec vs 15–21 Dec)
+- Sessions 4,902 (1,967). UAE 3.3k users, India 208. Device: not visible.
+- Channels (sessions): Direct 2,048 (525, +290%) · Organic Social 1,227 (82) · **Organic Search 1,214 (1,003, +21%)** · AI Assistant 266 (267, 0%) · Paid Search 121 (4) · Referral 100 (44, +127%) · Unassigned 22 (36, −39%). AI sources detail: not visible.
+- Landing pages (sessions): /menu.html 1,199 (508) · /join 1,151 (21) · / 698 (625) · /meal-plan-menu 573 (0) · /register-new 333 (48) · /whatsapp 178 · mess-in-dip 49 · app.html 45 · north-indian 34 · tiffin 33 · discovery-gardens 29 · kerala 28 · tamil 27 · al-barsha 25 · al-quoz 25.
+- Events (count | users, prev users): **whatsapp_click 1,104 | 935 (384)** · form_start 755 | 671 (8) · form_step 1,950 | 436 · begin_checkout 254 | 204 · **generate_lead 178 | 169 (1)** · waitlist_join 100 | 91 · reg_paused_view 435 | 282 · app_register 20 | 17 (14) · purchase: not in the list.
+- Form: 671 people opened it, 169 finished (25%). **29 Dec (part day): form_start 43, generate_lead 2, waitlist_join 37** (28 Dec: 137 / 26 / 50). Expected: small orders are closed, so people now join the waitlist.
+
+### Market gaps (subject today: North Indian / tiffin)
+- Google suggestions: "north indian tiffin service near me", "tiffin service in bur dubai", "tiffin service in dubai internet city", "tiffin service in dubai sports city", "maharashtrian / pakistani / healthy tiffin service in dubai", "veg tiffin service in bur dubai", "pure veg tiffin service dubai".
+- google.ae (pws=0): "north indian tiffin service near me" → our North Indian page **#1 web result**; AI answer names Tayb first but with **AED 249** (old; 199 now). "tiffin service in bur dubai" → tiffinservice.ae, tiffinservicedubai.com, Facebook pages first; our home page about #6; Bur Dubai page not shown. "tiffin service for company staff dubai" (bulk) → **our tiffin page #1** but Google shows an old copy: "From AED 170 + VAT … 110+ areas" (the live page says AED 199, many areas). Staff page also on page 1. "veg tiffin service dubai" → AI answer lists Tayb first, AED 249 / 359 / 459.
+- Competitors seen: tiffinservice.ae (AED 70 a week), tiffinservicedubai.com (AED 300–450 a month), Tiffin Wala (pure veg), Dubai Tiffins (AED 220), Tiffin Eatly, Deli Bite, mychef.ae (AED 90 a person).
+
+### AI answers (ChatGPT with web search, 2 questions)
+- "Which monthly North Indian tiffin service in Dubai delivers Monday to Saturday…": Tayb named as the price benchmark with **AED 199 / 359 / 459**, correct.
+- "Who delivers monthly Indian tiffin meals for 50 or more company staff in Dubai?": Tayb **not named as a supplier**; only in a price table with AED 249 (old). Caterers listed first.
+
+### Gaps used (files)
+- tiffin-service-dubai.html (14e09e7): FAQ "Is there an Indian tiffin service near me in Bur Dubai, Business Bay or Discovery Gardens?" said "We deliver to all three" with old times 7:00 AM / 7:30 PM. Business Bay and Discovery Gardens are not on the delivery list. Now "…in Bur Dubai, Karama or Al Qusais?", answer names only list areas, links Karama and Al Qusais pages, times before 7:30 AM / before 8:00 PM (visible + JSON-LD). Sitemap lastmod 2026-12-29. Live check ✅.
+- No title change today. Bur Dubai page left (test to 2 Jan).
+
+### ChatGPT Business Hub
+- Not changed: no site fact changed tonight.
+
+### Indexing requested
+- ✅ tiffin-service-dubai, north-indian-tiffin-service-dubai, monthly-mess-price-dubai, mess-in-warsan. delivery-timings → **Quota exceeded**.
+
+### Left for tomorrow
+delivery-timings, mess-in-karama, mess-in-al-qusais, kerala-mess-dubai.
+
+### Ideas for the morning run
+1. Staff page: Tayb is not named by ChatGPT as a supplier for 50+ staff; add one clear line "monthly tiffin for 50 or more company staff, anywhere in Dubai, price on request" near the top text (no title change), and the same short answer in llms.txt.
+2. Bur Dubai page after 2 Jan: a "tiffin service in Bur Dubai" FAQ (Google suggests it; competitors rank, our area page doesn't).
+3. "mess in dubai" fell to 10.5 (4.1) and "monthly food mess near me" to 11.9 (5.0): check which page Google shows for them.
+
+## 2026-12-29 - Threads light activity
+- Likes: 7 (marcmedia.ae weather, temporaryname567 laptop spots, i_am_the_only_aks workstation, bindhu_rathees spending joke, foodomania98 winter question, venusian_life weather, thecoffeebar___ drink question)
+- Comments (2):
+  - "Wearing a hoodie at 22 degrees is a very real thing here 😂 the brain catches up slowly" - https://www.threads.com/@foodomania98/post/DhiWV51Ezc-
+  - "Karak chai, no contest. Gets me every cool evening 🙂" - https://www.threads.com/@thecoffeebar___/post/DhiWlcRCq1N
+- Activity replies (2, simple friendly):
+  - to izzzi.life_mint "Yes!": "Haha, we all need that little pause in traffic 🙂" - https://www.threads.com/@izzzi.life_mint/post/Dhia1YrAGMv
+  - to denishive "That AC feels earned": "Exactly, best two minutes of the day 😄" - https://www.threads.com/@denishive/post/Dhga9fHmRhK
+- Follows: 0
+- Followers: 2
+- Warnings/blocks: none
+
+## 2026-12-30 — Morning check
+Rules followed: the newest owner block in docs/seo-strategy.md (28–29 Dec: 1 time AED 199; only 50+, iftar and party orders open; the owner's number for those orders). The task prompt's older price and phone-number lines are older than that block, so not applied. Chrome reachable.
+
+- **Google data used:** "GSC + GA daily" 29 Dec (22–28 Dec: 876 clicks +13%, non-brand 125 −8%; "mess in dubai" 10.5, "monthly food mess near me" 11.9) and its 3 ideas.
+- **Places (google.ae, owner's Chrome, pws=0, logged in = rough):**
+  - monthly mess for bachelors in dubai → home **#1 web result** (snippet AED 199 / 359 / 459), bachelor page #4 (after mealswaala, Instagram). AI answer quotes Tayb with the right prices and the 340 / 440 group price. Facebook groups "BACHELOR MEALS - MONTHLY MESS - DUBAI" and "Monthly Mess & Tiffin in dubai" (15K) shown.
+  - staff meals supplier dubai → staff page **#1 web result** (above mychef, allobroasted, staffmeal.ae, fnbcaterers). AI answer names Tayb first: 50+ staff, special price at 100+.
+  - kerala mess near me → Kerala page **#1 web result** (then mealswaala, choodode, mealskart). AI answer names two restaurants, cites our page.
+  - malayali mess food delivery dubai monthly → not read (Chrome tool blocked the text read).
+  - tamil mess near me → Tamil page **#1**, home #5 (Facebook answers, Zomato above home).
+  - south indian mess in dubai → Tamil page **#1**, home #5 (Instagram posts between).
+  - tiffin service near me → home **#3** (tiffinservice.ae, tiffinservicedubai.com above). Tiffin page and North Indian page not on page 1.
+  - monthly mess price karama → Instagram #1, Karama page **#2**, home #8.
+  - Idea 3 answered: for "mess in dubai" Google shows the **home page #1** (mealswaala, Instagram, mealskart, messmeals below). The 10.5 average is not today's place.
+  - The paused Google ad with the old "Starter Plan: Pay on Day 2" text still shows in the owner's ads summary. Not touched.
+- **AI check:** Google AI Overview "best monthly mess in dubai" → Tayb listed (not in the top highlight) with AED 199 / 359 / 459, but adds a wrong tax note ("plus tax depending on plan"); our site has none. "staff meals supplier dubai" → Tayb first, 50+ staff, correct. ChatGPT / Perplexity: not checked.
+- **Health (repo + live):** home, /join, menu, delivery-timings, about, bachelor, staff, terms, llms.txt, both CSVs, sitemap all load (200). All JSON-LD parses; sitemap parses; CSVs 6 rows, 13 columns, even. No old price shown as today's price, no per-meal price, no old area count. Left: H1s on about, Tamil and North Indian say "all across Dubai" (H1s are never touched: owner only). meal-plan-menu and whatsapp meta said "across Dubai".
+- **Morning fixes (this commit):**
+  - staff-meals-bulk-mess-dubai.html, meta + og + twitter description. Old: "Monthly staff meals for companies in Dubai: halal Kerala, Tamil & North Indian food for offices, sites and camps. Special price for 100+ people." New: "Monthly staff meals for 50 or more people, anywhere in Dubai: halal Kerala, Tamil & North Indian food for offices, sites and camps. Price on request, delivery included." Why: idea 1 (ChatGPT did not name us for 50+ staff); the snippet now says the open offer. Title not changed. Sitemap lastmod 2026-12-30.
+  - meal-plan-menu.html meta description: "…homestyle meals delivered across Dubai." → "…homestyle meals delivered in many areas of Dubai." (rule: many areas; page is noindex, so not in the sitemap).
+- **One place for a mention:** Facebook group "Monthly Mess & Tiffin in dubai" (15K+ followers), shown on Google for "monthly mess for bachelors in dubai". People post requests for a monthly mess there. The owner can answer such requests himself, if the group allows sellers.
+
+### Plan for tonight
+1. "tiffin service near me": home is #3, the tiffin page is not on page 1. Look at the tiffin page's internal links and FAQ for "near me" words (no title change before checking its queries).
+2. Indexing (left from 29 Dec): delivery-timings, mess-in-karama, mess-in-al-qusais, kerala-mess-dubai, then staff-meals-bulk-mess-dubai (new description).
+3. Wednesday blog post (team/company week), linking the staff page.
+4. PR #16 / #15 still wait for the owner.
+
+### Owner to-do
+- H1s on about, Tamil and North Indian pages say "all across Dubai": only you can change headings. Say yes if you want "in many areas of Dubai".
+- Google AI adds a tax note to our prices: the site is right; fix any Instagram or Facebook text that still shows a tax add-on.
+- Paused Google ad: old "Starter Plan: Pay on Day 2" text; edit before you turn it on.
+- Optional: answer requests in the "Monthly Mess & Tiffin in dubai" Facebook group.
+
+## 2026-12-30 — Three headings and the staff description changed (owner's yes, 30 Dec 2026, 1:54 PM: "Yes, change both")
+- Main headings (H1), "all across Dubai" out. about.html: "Homestyle Kerala & Tamil Nadu mess food, in many areas of Dubai." · tamil-mess-dubai.html: "Tamil mess food, delivered in many areas of Dubai." · north-indian-tiffin-service-dubai.html: "North Indian tiffin meals, delivered in many areas of Dubai." The owner to-do for these headings is DONE: don't ask again, don't change them back.
+- staff-meals-bulk-mess-dubai.html, meta + og + twitter description: "for 50 or more people" → "for 100 or more people". Keep 100, don't put 50 back. The title has no number and is unchanged.
+- NOT changed: the staff page's visible text, FAQ and structured data still say 50 people (minimum 50, "Staff order" for 50 to 100). That waits for the owner's own answer: don't change it in a scheduled run.
