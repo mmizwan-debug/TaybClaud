@@ -5017,3 +5017,8 @@ Rules followed: the newest owner block in docs/seo-strategy.md (28–30 Dec: ind
 - **Live check (Chrome):** new post loads, title and H1 right, "Registrations will open soon" bar shows.
 - **Indexing:** requested 1 ✅ (the new post). Not requested tonight: delivery-timings, mess-in-karama, mess-in-al-qusais, kerala-mess-dubai, staff-meals-bulk-mess-dubai (not new pages).
 - **Next idea:** tiffin page "near me" check tomorrow morning (after a day without edits); Saturday money post (2 Jan), no plan prices while registration is closed.
+
+## 2026-12-30 — PR 15 and PR 16 are merged and live (owner's yes, 30 Dec 2026, 7:20 PM: "Yes, put both live")
+- PR 15: 16 area pages now say breakfast and lunch before about 7:30 AM, dinner before about 8:00 PM (Al Barsha, Barsha Heights, Al Khail Gate, Al Mankhool, Al Muteena, Al Nahda, Al Qusais, Al Rigga, Al Warqa, DIP, Dubai Internet City, International City, Jebel Ali, Karama, Muhaisnah, Warsan). Visible text and FAQ data together. Titles, H1s, prices, buttons and tracking unchanged.
+- PR 16: Dubailand, Dubai South, Al Furjan and Business Bay say in the FAQ, body and times part that they are not on our regular delivery route; company orders stay open anywhere in Dubai.
+- LEFT FOR THE OWNER'S YES, don't change in a scheduled run: (1) the H1 ("delivered Monday to Saturday") and the bold first lines ("Tayb Meals delivers ... to ...") of those 4 pages still promise delivery; (2) old times are still on Deira and Bur Dubai (test until 2 Jan), and in area answers on the Tamil, North Indian, Kerala and tiffin pages and the Karama answer in llms.txt.
