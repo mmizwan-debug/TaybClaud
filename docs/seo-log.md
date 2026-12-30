@@ -5007,3 +5007,13 @@ Rules followed: the newest owner block in docs/seo-strategy.md (28–29 Dec: 1 t
 - Main headings (H1), "all across Dubai" out. about.html: "Homestyle Kerala & Tamil Nadu mess food, in many areas of Dubai." · tamil-mess-dubai.html: "Tamil mess food, delivered in many areas of Dubai." · north-indian-tiffin-service-dubai.html: "North Indian tiffin meals, delivered in many areas of Dubai." The owner to-do for these headings is DONE: don't ask again, don't change them back.
 - staff-meals-bulk-mess-dubai.html, meta + og + twitter description: "for 50 or more people" → "for 100 or more people". Keep 100, don't put 50 back. The title has no number and is unchanged.
 - NOT changed: the staff page's visible text, FAQ and structured data still say 50 people (minimum 50, "Staff order" for 50 to 100). That waits for the owner's own answer: don't change it in a scheduled run.
+
+## 2026-12-30 — Evening
+Rules followed: the newest owner block in docs/seo-strategy.md (28–30 Dec: individual registration "opens soon", company orders in two choices, price on request; no plan prices in new posts). Chrome reachable.
+- **Blog post:** https://taybmeals.com/blog-new-joiner-first-lunch-dubai.html (2026-12-30), "New Joiner in Dubai? How to Welcome New Staff Over a Shared Lunch" (team/company week). First-week plan, lunch buddy, 7 ways, managers section, Sahih al-Bukhari 5392 with scholar line, 3 FAQs (visible + JSON-LD). No plan price; company CTA "price on request" with the two form links (less than 100 / 100+) and the staff page. Links: staff page, staff-meals cost post, team-lunch post, sadya post. Sources opened today: Microsoft Workplace Insights buddy page (600-person pilot; 56 / 73 / 86 / 97%; 23% more satisfied), SHRM 18 Aug 2022, sunnah.com bukhari:5392. Added to blog.html (card + Blog JSON-LD), eat-together.html list, llms.txt, llms-full.txt, sitemap.xml (blog, eat-together lastmod 2026-12-30). Image: images/bulk/staff-lunch-boxes-wide.webp (already used on the staff page).
+- **Affordability post:** none (last 2026-12-28; next on or after Sat 2 Jan).
+- **Changed otherwise:** nothing. Plan item 1 (tiffin page "near me"): not done, the tiffin page was changed in the last day (14e09e7, b1fd7f1), left alone.
+- **Proposed (PR):** none tonight. PR #15 and #16 still wait for the owner.
+- **Live check (Chrome):** new post loads, title and H1 right, "Registrations will open soon" bar shows.
+- **Indexing:** requested 1 ✅ (the new post). Not requested tonight: delivery-timings, mess-in-karama, mess-in-al-qusais, kerala-mess-dubai, staff-meals-bulk-mess-dubai (not new pages).
+- **Next idea:** tiffin page "near me" check tomorrow morning (after a day without edits); Saturday money post (2 Jan), no plan prices while registration is closed.
