@@ -4833,7 +4833,7 @@ staff-meals-bulk-mess-dubai, construction-site-camp-meals-dubai (both shown with
 - Warnings/blocks: none.
 
 ## 2026-12-29 — Morning check
-Rules followed: the newest owner block in docs/seo-strategy.md (28 Dec, 6:43 PM: only 50+ orders open, smaller orders "Registrations will open soon"; 1 time AED 199). The task prompt's 249 and "never 050 948 7880" lines are older than that block, so not applied. Chrome reachable.
+Rules followed: the newest owner block in docs/seo-strategy.md (28 Dec, 6:43 PM: only 50+ orders open, smaller orders "Registrations will open soon"; 1 time AED 199). The task prompt's older price and phone-number lines are older than that block, so not applied. Chrome reachable.
 
 - **Google data used:** "GSC + GA daily" 28 Dec (21–27 Dec: 846 clicks +11%, non-brand 126 −6%; kerala mess near me pos 11.3, food mess near me 14.3; Bur Dubai, Al Barsha, Business Bay pages lost places) and its 3 ideas.
 - **Places (google.ae, owner's Chrome, pws=0, logged in = rough):**
@@ -4966,7 +4966,7 @@ delivery-timings, mess-in-karama, mess-in-al-qusais, kerala-mess-dubai.
 - Warnings/blocks: none
 
 ## 2026-12-30 — Morning check
-Rules followed: the newest owner block in docs/seo-strategy.md (28–29 Dec: 1 time AED 199; only 50+, iftar and party orders open; the owner's number for those orders). The task prompt's 249 and "never 050 948 7880" lines are older than that block, so not applied. Chrome reachable.
+Rules followed: the newest owner block in docs/seo-strategy.md (28–29 Dec: 1 time AED 199; only 50+, iftar and party orders open; the owner's number for those orders). The task prompt's older price and phone-number lines are older than that block, so not applied. Chrome reachable.
 
 - **Google data used:** "GSC + GA daily" 29 Dec (22–28 Dec: 876 clicks +13%, non-brand 125 −8%; "mess in dubai" 10.5, "monthly food mess near me" 11.9) and its 3 ideas.
 - **Places (google.ae, owner's Chrome, pws=0, logged in = rough):**
