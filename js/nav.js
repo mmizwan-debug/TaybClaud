@@ -1,5 +1,6 @@
 /* Only company and staff orders are open (owner, 28 Dec 2026; two choices, less than 100 and 100+, since 30 Dec 2026). true = small groups wait: a line on top says "Registrations will open soon",
-   register buttons read "Get notified when we open" and go to the form, which saves name, mobile and email. Companies of any size get a quote link.
+   register buttons read "Register now" (owner, 31 Dec 2026; before: "Get notified when we open") and go to the form, which opens with "Get notified now", says plans for one person
+   or friends open soon, and saves name, mobile and email. Companies of any size get a quote link.
    To open again: set to false here, SMALL_OPEN = true in register-new.html, and tell the server. Page text in the HTML is unchanged. */
 window.TAYB_REG_CLOSED = true;
 (function () {
@@ -311,7 +312,7 @@ document.addEventListener('click', function (e) {
    headings, FAQ and the HTML stay as they are). A page with <body data-bulk> (staff order page) is left alone. */
 (function () {
   if (!window.TAYB_REG_CLOSED || document.body.hasAttribute("data-bulk")) return;
-  var FORM = "https://taybmeals.com/register-new?group=", SOON = "Get notified when we open";
+  var FORM = "https://taybmeals.com/register-new?group=", SOON = "Register now";
   var BTN = /^(register (free|now|here)( →| ->)?|register now for free|register free in .*|register or leave your area( →)?|start registration( →)?|register free ?(we message you on whatsapp|one of our agents will call you))$/i;
   var STAFF = /staff-meals|construction-site|site-crew|site-meals/.test(location.pathname);   /* staff order pages: every button asks for a quote */
   if (STAFF) SOON = "Request a quote";
@@ -339,11 +340,11 @@ document.addEventListener('click', function (e) {
       if (e.tagName === "A" || e.tagName === "BUTTON") {
         if (/^start this plan on whatsapp$/i.test(t)) { e.textContent = "Ask us on WhatsApp"; continue; }
         if (!BTN.test(t) || /group=/.test(e.getAttribute("href") || "")) continue;
-        if (e.classList.contains("sticky-cta-btn")) { (e.querySelector("span") || e).textContent = STAFF ? "Get a quote" : "Notify me"; if (STAFF) e.href = "https://taybmeals.com/register-new?group=50&src=staff_page"; continue; }
+        if (e.classList.contains("sticky-cta-btn")) { (e.querySelector("span") || e).textContent = STAFF ? "Get a quote" : "Register now"; if (STAFF) e.href = "https://taybmeals.com/register-new?group=50&src=staff_page"; continue; }
         if (STAFF && e.tagName === "A") e.href = "https://taybmeals.com/register-new?group=50&src=staff_page";
-        if (/^register here$/i.test(t)) { e.textContent = STAFF ? "ask for a quote here" : (t.charAt(0) === "R" ? "Leave your details here" : "leave your details here"); continue; }
+        if (/^register here$/i.test(t)) { if (STAFF) e.textContent = "ask for a quote here"; continue; }
         var walker = document.createTreeWalker(e, NodeFilter.SHOW_TEXT, null), n, done = false;
-        while ((n = walker.nextNode())) { if (/regist/i.test(n.nodeValue)) { n.nodeValue = n.nodeValue.replace(/(register (free|now|here|or leave your area)|start registration)( for free)?( in .*)?/i, SOON); done = true; break; } }
+        while ((n = walker.nextNode())) { if (!done && /regist/i.test(n.nodeValue)) { n.nodeValue = n.nodeValue.replace(/(register (free|now|here|or leave your area)|start registration)( for free)?( in .*)?/i, SOON); done = true; } else if (!STAFF && /^\s*one of our agents will call you\s*$/i.test(n.nodeValue)) n.nodeValue = "We message you on WhatsApp"; }
         if (!done) e.textContent = SOON;
       } else if (e.children.length < 6) {
         for (j = 0; j < LINES.length; j++) if (LINES[j][0].test(t)) { if (!e.querySelector("a[href*='/register-new'], button")) { var same = false; Array.prototype.forEach.call(e.parentNode.children, function (x) { if (x !== e && x.textContent === LINES[j][1]) same = true; }); if (same) e.style.display = "none"; else e.textContent = LINES[j][1]; } break; }

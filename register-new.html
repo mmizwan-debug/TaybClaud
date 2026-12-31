@@ -501,10 +501,10 @@ function renderCoDone(){
 /* One person, friends and roommates (owner, 28 Dec 2026): only name, mobile and email are asked, saved as a lead in the console. */
 function renderSoon(){
   var sent=s.wait==='soon'; $('back').style.display='none'; $('bar').style.width=sent?'100%':s.group?'60%':'20%';
-  $('next').style.display=s.group&&!sent?'':'none'; $('next').textContent='Send my details'; $('next').disabled=busyNow;
-  if(sent){ $('app').innerHTML='<div class="step"><h2>Registrations will open soon</h2><p class="lead">Thank you, '+esc(String(s.name).split(' ')[0])+' ✅ We saved your details. We\'ll message you on WhatsApp when registration opens.</p><p style="margin-top:18px"><a href="/register-new?group=50" style="color:var(--red);font-weight:600;text-decoration:underline">Ordering for a company or staff? Request a quote</a></p></div>'; return; }
-  $('app').innerHTML='<div class="step"><h2>How many people are you ordering for?</h2><div class="card">'+groupChips()+'</div>'+
-    (s.group?'<div class="card"><h3>Registrations will open soon</h3><div class="hint">'+(s.group==='Just me'?'Registration for one person':'Registration for '+esc(s.group==='Less than 50 people'?'friends and roommates':s.group))+' is not open right now. Leave your details and we\'ll message you when it opens.</div>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div>':'<p class="hint">Open now, price on request: company, site and staff orders, and one-time iftar and party orders for any number of people.</p>')+'</div>';
+  $('next').style.display=s.group&&!sent?'':'none'; $('next').textContent='Submit and notify me'; $('next').disabled=busyNow;
+  if(sent){ $('app').innerHTML='<div class="step"><h2>Thank you, '+esc(String(s.name).split(' ')[0])+' ✅</h2><p class="lead">You\'re on the list. Plans for one person and friends open soon, and we\'ll message you on WhatsApp when they do.</p><p style="margin-top:18px"><a href="/register-new?group=50" style="color:var(--red);font-weight:600;text-decoration:underline">Ordering for a company or staff? Request a quote</a></p></div>'; return; }
+  $('app').innerHTML='<div class="step"><h2>Get notified now</h2><p class="lead">Plans for one person and friends open soon. Leave your details and we\'ll message you on WhatsApp.</p><div class="card"><h3>How many people are you ordering for?</h3>'+groupChips()+'</div>'+
+    (s.group?'<div class="card"><h3>Your details</h3>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div>':'<p class="hint">Open now, price on request: company, site and staff orders, and one-time iftar and party orders for any number of people.</p>')+'</div>';
   bind();
 }
 function sendSoon(){
@@ -514,7 +514,7 @@ function sendSoon(){
   post({action:'k_wait',data:{cid:s.cid,kind:'soon',group:s.group,name:s.name,phone:s.phone,email:s.email,area:'soon',areaLabel:'Opens soon: '+s.group,src:s.src}}).then(function(j){ busy(false); if(j&&j.ok){ s.wait='soon'; persist(); track('waitlist_join',{group:s.group}); renderSoon(); window.scrollTo(0,0); } else alert2('Could not send. Please try again.'); }).catch(function(){ busy(false); alert2('No connection. Please try again.'); });
 }
 function renderWait(){
-  $('bar').style.width='100%'; $('back').style.display=''; $('next').style.display=s.wait==='sent'?'none':''; $('next').textContent='Send my details'; $('next').disabled=busyNow;
+  $('bar').style.width='100%'; $('back').style.display=''; $('next').style.display=s.wait==='sent'?'none':''; $('next').textContent='Submit and notify me'; $('next').disabled=busyNow;
   if(s.wait==='sent'){ $('back').style.display='none'; $('app').innerHTML='<div class="step"><h2>Thank you ✅</h2><p class="lead">We\'ve noted '+esc(areaLabel())+'. We\'ll message you when we start delivering there.</p><p style="margin-top:18px"><a href="#" id="otherAddr" style="color:var(--red);font-weight:600;text-decoration:underline">Have another address in Dubai? Register here</a></p></div>'; $('otherAddr').onclick=function(e){ e.preventDefault(); s.wait=false; s.area=''; s.otherArea=''; s.cid=''; s.step=0; persist(); location.replace('/register-new'); }; return; }
   $('app').innerHTML='<div class="step"><div class="eyebrow">Area not listed</div><h2>Tell us your area</h2><p class="lead">We\'re adding new areas. Leave your details and we\'ll message you when we start there.</p><div class="card">'+
     field('otherArea','Your area in Dubai',true,'text','e.g. Al Quoz 3')+'<div id="areaHint" aria-live="polite"></div>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div></div>';
@@ -591,7 +591,7 @@ function go(st){ s.step=st; persist(); render(); window.scrollTo({top:0,behavior
   if(st===4 && !big()){ try{ fbq('track','InitiateCheckout',{currency:'AED',value:fee()}); }catch(e){} track('begin_checkout',{currency:'AED',value:fee()}); } }
 function planName(){ return (s.cuisine||'')+' '+n()+' times monthly'+(s.sunday?' + Sunday':''); }
 function post(body){ return fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){ return r.json(); }); }
-function busy(b){ busyNow=b; $('next').disabled=b; $('next').textContent=b?'Sending…':evt()?(s.step>=2?'Get my price':'Continue'):(s.wait||(!SMALL_OPEN&&!big())?'Send my details':big()&&s.step===2?'Request a quote':!big()&&s.step===4?'Submit registration':'Continue'); }
+function busy(b){ busyNow=b; $('next').disabled=b; $('next').textContent=b?'Sending…':evt()?(s.step>=2?'Get my price':'Continue'):(s.wait||(!SMALL_OPEN&&!big())?'Submit and notify me':big()&&s.step===2?'Request a quote':!big()&&s.step===4?'Submit registration':'Continue'); }
 $('back').onclick=function(){ if(SMALL_OPEN&&s.wait){ s.wait=false; s.step=0; render(); return; } if(s.step>0) go(s.step-1); };
 $('next').onclick=function(){
   if(busyNow) return;
