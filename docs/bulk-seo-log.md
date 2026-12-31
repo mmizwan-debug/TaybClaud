@@ -99,3 +99,18 @@ What buyers are told to check: Dubai Municipality food permit, Foodwatch, packed
 - "Less than 100" (group=50, send a request) and "100+" (group=100, special price) on both bulk pages, in the top line of every page (js/nav.js) and in the articles. The line "Minimum number: 50" and every "50 or more" for company orders is gone: pages, FAQ, structured data, llms.txt, llms-full.txt, footer link ("Staff Meals for Companies" on 90 pages).
 - Bulk page description: from "for 100 or more people, anywhere in Dubai" to "for companies of any size in Dubai ... Special price for 100+ people". Titles and H1 not changed.
 - For less than 100 people a page never gives a price, a start date or a promise of delivery.
+
+## 31 Dec 2026, daily check (cloud browser set to Dubai, not the owner's computer, so compare with care)
+| Search | 30 Dec | 31 Dec | Our page |
+|---|---|---|---|
+| labour camp catering dubai | 4 | **4** | camp |
+| labour accommodation catering dubai | 5 | **3** | camp |
+| construction site meals dubai | | **1** (and 4 with the site crew article) | camp |
+| staff meals supplier dubai | 1 (owner's Chrome) | **2** (mychef.ae above) | staff |
+| staff meals dubai | 4 on 28 Dec | **page 2** (cost article first there, staff page 9th there) | staff |
+
+- "staff meals dubai" page 1 is now nearly all mall staff discounts (staffmeal.ae, Reddit, Zomato, KFC), not companies buying meals. Watch it, do not chase it before the next check.
+- "staff food supply company dubai" shows manpower agencies and jobs: wrong people, drop it.
+- Google's AI names Tayb with the owner's number for camp catering and site meals, but still quotes the closed AED 170 to 390 prices. Recheck about 6 Jan.
+- Done: camp page, one new question: "What are the food rules for labour camps in Dubai?" (visible text = structured data). Google shows this kind of question on both camp searches. Source: Dubai Municipality, DM-HSD-GU85-LAC2 version 5, 30 Sep 2025, sections 7-2, 7-3 and 8; u.ae gives the same one third rule. It says nothing about our own permits. Title, H1 and description not changed.
+- Note for the article: the federal rule changed in 2026 (Ministerial Resolution 122 of 2026 replaces 44 of 2022, per Clyde & Co). Read the resolution itself before writing about it. The staff meals cost article mentions the 50 workers and AED 1,500 rule: check it against the new text.
