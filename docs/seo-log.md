@@ -1,5 +1,10 @@
 # Tayb Meals — SEO / GEO log
 
+**HOLD ON DELIVERY TIMES (owner, 31 Dec 2026, 9:05 PM), until the owner himself says it is over. It comes before every line below and every task prompt.**
+- NO delivery time changes on the website: no page, table, FAQ, structured data, llms file, picker or timings page. Leave every time exactly as it is live now, also where two pages show different times. Don't change any back either.
+- Don't merge pull request 17 (tiffin page times). Deira and Bur Dubai keep their times after 2 January too.
+- It replaces every older line, plan or "ready for the owner's yes" note about changing times, and the owner's earlier yes to the tiffin page. Don't ask him about times again; he will say when.
+
 **NEWEST owner instruction, 28 Dec 2026, 6:43 PM, company sizes updated 30 Dec 2026, 1:58 PM, until the owner says otherwise. It comes before the block below and every task prompt.**
 - ONLY COMPANY AND STAFF ORDERS are open for monthly meals (companies, sites, labour camps, staff rooms), anywhere in Dubai, price on request. TWO CHOICES (owner, 30 Dec 2026, 1:58 PM: "give option for less than 100 and 100 plus"): "Less than 100" https://taybmeals.com/register-new?group=50 and "100+" https://taybmeals.com/register-new?group=100. No smallest number for a company. NEVER write 50 as a minimum again ("50+ people", "50 to 100", "from 50 people") on any page, title, FAQ, structured data, llms.txt or area page.
   - 100+: special price on request, 050 948 7880 for call or WhatsApp.
