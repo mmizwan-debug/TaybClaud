@@ -896,32 +896,46 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
-**CHECKED 30 DEC, 9:30 AM (daily audit): Tue 29 Dec had 0 posts on FB, IG and YouTube (2nd empty day after Mon 28 8 PM). Planner shows NOTHING scheduled for Wed 30 - Sat 2
-(only Meta's "reshare your top content" tip). YouTube: newest Shorts are the 28 Dec uploads, still Private, 0 scheduled. The last post anywhere is Mon 28, 5:30 PM.**
-Decisions from audit 30 Dec 2026 (apply to Wed 30 Dec posts and after, until replaced). The owner's 28 Dec 6:43 PM block at the TOP of this file beats the Next week plan's
-"Register now" / "start from 2 January" / 199-359-459 end-card lines.
-1. NO MORE EMPTY DAYS. Two days with no post after our best week. Today's batch must reach the owner EARLY (before 12 noon) and be SMALL and ready to approve: minimum 1 reel today
-   (5:30 PM), 2 tomorrow (Thu 31 12:30 + 8 PM). Every post already carries the new CTA, so nothing waits on a rule question: end card + caption "Registrations open soon ✅
-   Leave your name: taybmeals.com/register-new" + "Follow us - we tell you first." No "Register now", no plan prices, no start date, no 340/440. Staff-meals line (100+ people,
-   price on request, register-new?group=100) only in the staff-meals post, never in auto-replies. Instagram first; YouTube copy only after IG is approved.
-   Why: accounts that stop posting lose reach per post; more posts a week = more reach per post (Buffer, 2M+ posts: https://buffer.com/resources/how-often-to-post-on-instagram/).
-2. NEW YEAR'S EVE = THE ONE BIG MOMENT THIS WEEK. Thu 31 8 PM (or 5:30): spoken flat reel, 10-12 s, "Dubai" or the area in second 1. Best-fit idea from what works (dated flat list
-   = 949 views, spoken skit = 1,603): "Our flat's NYE plan: no resolutions this year" - one flatmate reads 3 dead resolutions out loud, the others shout "venda!", payoff by
-   second 6 ("only one plan: eat together"), food in the last 3 s, then Follow + register-new card. Desi Instagram is mocking resolutions for 2027 (ThePrint lead below) - ride it.
-   Kannur Ep. 2 ("Puthiya kollam resolution: njan cook cheyyum") IS this idea in Kannur slang: if the owner OKs the script, use it as the NYE post.
-3. KEEP: spoken, own-language, Dubai situation. Stop silent text lists (Al Warqa held only 2 s of 18 s even at 949 views) and plain food clips (chatti choru 222, 0 likes).
-   Wed 30 5:30 Al Rigga "Metro 44 hours, balcony, biryani" stays, but SPOKEN and with the new CTA.
-OUT OF INDUSTRY (test once, Fri 1 Jan 12:30): "everyone has plans, he is alone on the balcony" NYE mood (Free Press Journal lead below) -> flip it: at 11:59 PM a bed-space guy sits
-   alone on a Dubai balcony, fireworks far away; door opens, 3 flatmates: "Ithra neram ivide? Vaa, kazhikkam." -> one table, food. Spoken, AI people labelled, own music,
-   no Burj Khalifa logo / real building, ends "Eat together" + Follow.
-STILL VALID: Comment MENU (answer = "Registrations will open soon" + register-new link); YouTube frame 1 = food/fridge/question card (fresh-or-frozen card held 69.9% viewed);
-   5:30 = flat jokes at home; no silent chat-bubble reels; no IG photos; no FB-only posts; NYE Metro 44 h (Khaleej Times, 22 Dec 2026:
-   https://www.khaleejtimes.com/uae/dubai-new-years-eve-2027-metro-45-hours-burj-khalifa-station-close-from-5pm); no RTA logo, no real buildings.
-   Facebook still shows our reels to 50-91 viewers each - no fix found yet.
+**CHECKED 31 DEC, 9:25 AM (daily audit): THIRD DAY WITH NO REEL. Tue 29 and Wed 30 had 0 posts on FB, IG and YouTube. Planner for Thu 31 shows ONLY the 12:30 PM IG story
+(BULK / IFTAR / PARTY). Nothing scheduled Fri 1 - Sat 2. YouTube: newest Shorts still the 28 Dec uploads (10 Private, 0 scheduled). IG views fell 2,587 (28 Dec) -> 1,349 (29 Dec, -48%);
+FB 170 -> 19. YouTube 48-hour views 160 (was 508 on 29 Dec).**
+Decisions from audit 31 Dec 2026 (apply to Thu 31 Dec posts and after, until replaced). The owner's 28 Dec 6:43 PM block at the TOP of this file beats any older CTA or price line.
+1. ONE REEL TODAY, NOT A BIG BATCH. The studio sends the owner ONE ready reel early: the NYE "no resolutions, only one plan: eat together" flat skit (spoken, 10-12 s, "Dubai" in
+   second 1, AI people labelled, own music) for 8 PM tonight (5:30 PM if 8 PM is too late to approve). CTA only: "Registrations open soon ✅ Leave your name: taybmeals.com/register-new"
+   + "Follow us - we tell you first." No "Register now", no prices, no start date. Then 1 reel Fri 1 Jan (12:30 or 5:30). Small and approved beats big and unposted.
+   Why: 3 empty days already cut IG daily views by about half; a dated NYE topic is the best reach chance this week (Al Warqa New Year list = 949, 4.0x).
+2. FRI 1 JAN: "LAST PHOTO OF 2026 / FIRST MEAL OF 2027" (out of industry, rides a live trend). Flat of 4, 11:59 PM "last photo of 2026" (messy kitchen, empty fridge), cut to
+   1 Jan lunch: same 4 at one table, food. Spoken one line in Malayalam/Hindi + English text. Ends "Eat together" + Follow. (Trend: users post a final image of themselves before
+   the year ends; 2016 throwback is also trending - lead links below.) If the owner prefers, use the "alone on the balcony" NYE idea from 30 Dec instead.
+3. KEEP: spoken, own-language, Dubai situation. STOP: silent text lists, plain food clips, FB-only reels. YouTube: copy only the approved IG reel; the 10 Private 28 Dec Shorts
+   carry old captions ("Registration is open", AED 249) - do not publish them as they are.
+STILL VALID: Comment MENU answer = "Registrations will open soon" + register-new link; YouTube frame 1 = question card (fresh/frozen now 161 views, 68% viewed); no RTA logo,
+   no real buildings, no Burj Khalifa logo; staff-meals posts say "100+ people" only.
 OWNER, NOT STUDIO: per the 26 Dec owner rule NO post is hidden for its price - the audit hid nothing.
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
+
+### 31 Dec 2026 (no new posts since Mon 28 5:30 PM; numbers read 9:25-9:40 AM Dubai)
+Meta per-post table still ends on Mon 28; account graphs now include 29 Dec. Mon posts are ~64 h old = final.
+| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Interactions / likes (IG) | YouTube | Verdict |
+|---|---|---|---|---|---|---|---|
+| Tue 29, Wed 30 (all slots) | - | - | no post on FB, IG or YouTube | - | - | - | MISSED 2 DAYS |
+| Thu 31 12:30 IG story BULK/IFTAR/PARTY | 12:30 | story | scheduled, not live yet | - | - | - | - |
+| Mon 28 Al Warqa: our flat's 2027 resolutions | 5:30 | reel 18 s, text list | 874+99=973 | 795 / 92 | 3 / 2 | Private, 0 | WIN on reach (4.1x, final), weak hold |
+| Mon 28 Chatti choru (IG) / fresh or frozen (FB) | 12:30 | reel 16 s / 15 s | 241+55=296 | 206 / 51 | 0 / 0 | fresh/frozen: 161 views, 68% viewed, 1 like | FLOP on Meta, OK on YouTube (final) |
+Account: IG 30 days to 29 Dec: views 220.0K (+332%), reach 134.5K, interactions 10.9K, link clicks 146, profile visits 4.9K, follows 792. IG daily 27 / 28 / 29 Dec: views 3,668 / 2,587 / 1,349,
+  reach 2,511 / 1,567 / 751, follows 5 / 5 / 3 (29 Dec = -48% views vs 28 Dec, no post). FB 30 days: views 3.6K, viewers 2.4K, follows 9, link clicks 1; FB daily 28 / 29 Dec = 170 / 19.
+  YouTube 28 days: 7.3K views, 9.6 h, +6 subscribers (total 13); 48-hour views 160 (was 508 on 29 Dec). UAE share: not visible.
+Stories: no story since Mon (IG Mon 12:30 = 115, 5:30 = 88). Watch % / shares / saves for Mon posts: not visible in today's columns.
+SCHEDULE: Planner Thu 31 = 1 IG story only; Fri 1 - Sat 2 empty. YouTube 0 scheduled.
+Old prices: hid nothing (owner rule 26 Dec).
+Baseline: 235 (unchanged; no new posts). Viral line 2x = 470+.
+- Working: dated New Year flat topic (Al Warqa 973, final); spoken regional skit (Kannur 1,603); YouTube question card (68% viewed).
+- Not working: posting nothing - 3 days without a reel, IG daily views halved, FB down to 19, YouTube 48-h views down 69%.
+- Research found: "final picture of yourself before the year ends" New Year trend (Oneindia, lead: https://www.oneindia.com/india/new-year-new-viral-trend-users-post-final-image-of-themselves-before-2025-ends-7954650.html);
+  2016 throwback trend back on Instagram in 2026 (The Statesman, lead: https://www.thestatesman.com/entertainment/2016-trend-on-instagram-detailed-look-at-why-2016s-pop-culture-memes-music-are-going-viral-again-in-2026-1503542523.html);
+  Instagram 2026 year-ender trends (Aaj Tak, 22 Dec 2026, lead: https://www.aajtak.in/trending/story/2026-instagram-trends-viral-year-ender-tstf-dskc-2728185-2026-12-22).
 
 ### 30 Dec 2026 (no new posts since Mon 28 5:30 PM; numbers read 9:25-9:45 AM Dubai)
 Meta tables and graphs end on 28 Dec (Tue 29 not in yet). Mon numbers are now ~40 h old = near final. Only the views/reach/viewers/interactions/likes columns were visible.
