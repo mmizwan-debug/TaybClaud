@@ -5121,3 +5121,16 @@ Rules followed: the newest owner block in docs/seo-strategy.md (28–30 Dec: 1 t
 - register-new.html: the two choices read "Iftar order, 100+ people" and "Party order, 100+ people"; the number of people can't be below 100 (EV_MIN), with a friendly line. Links with group=iftar and group=party work as before; a people= number below 100 is not filled in.
 - iftar-boxes-dubai.html and party-food-delivery-dubai.html: "any quantity", "no minimum", the 20 and 50 people rows and the "50 people" question now say 100 or more; the number box starts at 100. In the descriptions only the wrong fact changed ("No minimum" to "For 100+ people", "any number of guests" to "100+ guests"). Titles and page addresses are unchanged. Party heading: "Indian party catering in Dubai, for 100 people or more."
 - Staff meals, site meals, 9 area pages, one blog page, llms.txt and llms-full.txt: iftar and party orders "for 100 people or more". Staff meals wording is unchanged.
+
+## 2026-12-31 — Evening
+Rules followed: the newest owner block in docs/seo-strategy.md (28–31 Dec: 1 time AED 199; company orders in two choices; one person "registrations will open soon"). The task prompt's older price and phone lines are older than that block, so not applied. Chrome reachable.
+- **Changed (commit fc7e9bf):**
+  - tiffin-service-dubai.html: new FAQ "Is there a tiffin service near me in International City, Al Nahda or DIP?" (visible + JSON-LD, links to the 3 area pages and "Leave your area"); plan item 1 / idea 2 from the GSC daily.
+  - tiffin-service-dubai.html (halal FAQ) and mess-in-karama.html (North Indian FAQ): "you can mix North Indian, Kerala and Tamil dishes" → "you choose one menu for your plan: Kerala, South Indian or North Indian, all at the same price" (matches the North Indian page answer). Visible + JSON-LD.
+  - sitemap.xml lastmod 2026-12-31 for both pages.
+- **Blog post:** none (last 2026-12-30; next on or after Wed 6 Jan, friends/roommates week).
+- **Affordability post:** none (last 2026-12-28; next on or after Sat 2 Jan).
+- **Proposed (PR):** #17 https://github.com/mmizwan-debug/TaybClaud/pull/17 — tiffin page times table: 5 old rows (6:00–8:30 AM, areas off our list) → 1 row for our list areas, 7:30 AM / 8:00 PM; dinner FAQ 7:30 → 8:00 PM. Waits for the owner (Deira and Bur Dubai keep test times until 2 Jan).
+- **Live check (Chrome):** tiffin page loads, new FAQ and links present.
+- **Indexing:** none (no new page tonight).
+- **Next idea:** old times in area answers on the Tamil, North Indian and Kerala pages (6:00 / 7:00 / 8:30 AM, areas off our list like JLT, Marina, Al Quoz): one PR after 2 Jan, once Deira and Bur Dubai times are settled. Re-check the Google AI tax note on 2–3 Jan.
