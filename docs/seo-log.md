@@ -5134,3 +5134,46 @@ Rules followed: the newest owner block in docs/seo-strategy.md (28–31 Dec: 1 t
 - **Live check (Chrome):** tiffin page loads, new FAQ and links present.
 - **Indexing:** none (no new page tonight).
 - **Next idea:** old times in area answers on the Tamil, North Indian and Kerala pages (6:00 / 7:00 / 8:30 AM, areas off our list like JLT, Marina, Al Quoz): one PR after 2 Jan, once Deira and Bur Dubai times are settled. Re-check the Google AI tax note on 2–3 Jan.
+
+## 2026-12-31 — GSC + GA daily
+Rules followed: the newest owner block in docs/seo-strategy.md (28–31 Dec: 1 time AED 199; company orders in two choices; one person "registrations will open soon"; iftar and party 100+). The task prompt's older price and phone lines are older than that block, so not applied. Chrome reachable.
+
+### Search Console (24–30 Dec vs 17–23 Dec)
+- Clicks **832 (857, −3%)** · impressions 15.6k (16.3k) · CTR 5.4% (5.3%) · position 5.4 (5.3).
+- Non-brand (query without "tayb"): **135 clicks (126, +7%)**, 4,551 impressions (4,651). Brand 101 (160, −37%: "tayb meals" 80 vs 119, "taybmeals" 7 vs 26).
+- Top searches (clicks, prev, position): tayb meals 80 (119) · monthly mess near me 11 (10), 4.5 · tayb 9 (6) · taybmeals 7 (26) · mess food near me 6 (7), 4.4 · monthly mess dubai 6 (7), 1.3 · mess near me 5 (9), 4.9 (3.8) · tiffin service dubai 5 (6), 5.4 · mess dubai 5 (0), 12.7 (3.2) · monthly mess 5 (6), 3.6 · mess in dubai 3 (2), 3.1 · monthly food mess near me 3 (2), **14.0 (3.7)** · tiffin service in karama 3 (0), 4.4 · monthly tiffin service in dubai 2 (1), **13.5 (3.1)** · tiffin service in dubai 2 (0), 4.1 · kerala mess near me 2 (1), 6.3 · north indian tiffin service near me 2 (2), 3.0 (17.5).
+- >50 impressions, <3% CTR: mess near me 5 | 233 (4.9) · cost of living in dubai 0 | 140 (1) · mess 0 | 123 (5.6) · **dubai mess menu 0 | 115 (5.8)** · meals near me 0 | 107 (7.1) · tiffin service near me 0 | 82 (6.9) · mess food 0 | 67 (2.3) · pandhi 0 | 59 · indian food delivery dubai 0 | 59 (21.6).
+- New searches in our subjects (no clicks): kerala food delivery (19.8), monthly mess in al barsha (3.8), tamil nadu meals near me (4.3), tamil nadu food near me (5.3), kerala fish meals near me (8.0), labour catering (11.7), meals kerala near me (7.5), malayali delivery uae (10.5), mankhool (2.0).
+- Pages (clicks, prev, position): / 386 (453), 5.9 · mess-in-dip 35 (21), 4.8 · north-indian 25 (23), 10.6 · tiffin 22 (0), 619 impr, 6.5 · discovery-gardens 22 (21) · al-quoz 20 (13) · menu 19 (35), 7.8 · kerala 18 (20), 7.2 · karama 16 (7), 5.2 · deira 15 (12) · jebel-ali 15 (12), 4.2 · silicon-oasis 15 (16) · tamil 14 (25) · barsha-heights 13 (6).
+- Indexing: **89 indexed (88), 46 not**: 36 noindex, 6 canonical, 3 redirect, 1 crawled-not-indexed (iftar-boxes-dubai, crawled 29 Dec; the inspection tonight shows it indexed). party-food-delivery-dubai: "Discovered, not indexed".
+
+### Google Analytics (24–30 Dec vs 17–23 Dec)
+- Sessions **2,784 (4,273, −35%)**; users about 1,990 (3,350, −41%); new users 1,576 (3,072, −49%). Country / device, landing pages, AI source detail: not visible.
+- Channels (sessions): Organic Search 1,082 (1,157, −6%) · Direct 1,064 (1,589, **−33%**) · AI Assistant 263 (286, −8%) · Organic Social 162 (1,164, **−86%**) · Paid Search 127 (5) · Referral 64 (85, −25%) · Unassigned 14 (31) · Paid Social 4 (8).
+- Events (count | users, prev users): whatsapp_click 551 | 470 (874, **−46%**) · form_start 481 | 447 (350) · form_step 795 | 183 (271) · form_abandon 405 | 250 · waitlist_join 191 | 159 (3) · generate_lead 72 | 69 (105, −34%) · app_register 20 | 17 and 18 | 12 · area_check 178 | 139 · bulk_quote_click 3 | 2 · purchase: not in the list.
+- Form: 447 opened, 69 finished (15%), plus 159 joined the waitlist. **Today 31 Dec (part day): 25 opened, 0 generate_lead, 18 waitlist, 39 WhatsApp clicks.** Second day with no finished company request.
+- Why the fall: Organic Social and Direct dropped (the 17–23 Dec week had a social spike); Google organic held.
+
+### Market gaps (subject today: price)
+- Google suggestions "monthly mess price dubai": monthly mess charges in dubai, monthly mess price in dubai, monthly food mess dubai price, monthly mess near me home delivery dubai price.
+- google.ae (pws=0): "monthly mess price in dubai" → our home page **#1 web result** with AED 199 / 359 / 459; mealato, mealswaala (250 / 450 / 550), tiffinservicedubai (350), messify below. "staff meals price per month dubai company" (bulk) → our staff-meals cost blog **#1**, staff page #6 (Google still shows the old "Special price for 100+ people" snippet); competitors myCHEF (AED 90 per person drop-off), FNB Caterers (from AED 25 a day), a Facebook post "AED 300 per person, minimum 50". "dubai mess menu" → our menu page **#1 web result** but with the old snippet "300+ dishes, changes weekly" (0 clicks from 115 impressions).
+
+### AI answers
+- ChatGPT (web search) "monthly price of a Kerala mess in Dubai in 2027": **Tayb named first, "lowest published price", AED 199 / 359 / 459, Monday–Saturday, delivery included.** Others: MealsKart 450, Mealswaala 250 / 450 / 550. It adds "confirm VAT" as a general note. 1 question only.
+
+### Gaps used (files)
+- menu.html (commit f43f4e2): meta + og + twitter + JSON-LD description. Old: "This week's Dubai mess menu: Kerala, Tamil & North Indian — puttu, dosa, parotta, sambar, chappathi & biryani. 300+ dishes, changes weekly. Delivered." New: "This month's Dubai mess menu: Kerala, Tamil & North Indian halal meals — puttu, dosa, parotta, sambar, chappathi & biryani. A different meal every day." Title (today's one inner-page title): old "Dubai Mess Menu — Kerala, Tamil & North Indian Tiffin Weekly Menu | Tayb Meals" → new "Dubai Mess Menu — Kerala, Tamil & North Indian Tiffin Monthly Menu | Tayb Meals" (main words kept). Why: "dubai mess menu" 115 impressions, 0 clicks, and the old snippet broke the menu rules. Sitemap lastmod 2026-12-31. Live check: loads, new title and description.
+
+### ChatGPT Business Hub
+- Not changed: no site fact changed tonight.
+
+### Indexing requested (10)
+- ✅ mess-in-karama, menu, tiffin-service-dubai, iftar-boxes-dubai, party-food-delivery-dubai (was "Discovered, not indexed"), mess-in-al-khail-gate, mess-in-al-mankhool, mess-in-al-muteena, mess-in-al-rigga, mess-in-al-warqa.
+
+### Left for tomorrow
+mess-in-barsha-heights-tecom, mess-in-dubai-internet-city, mess-in-muhaisnah, mess-in-warsan, monthly-mess-price-dubai, tamil-mess-dubai (old 249 snippet on Google).
+
+### Ideas for the morning run
+1. Area pages link to the menu as "weekly menu" (Al Nahda, Al Qusais, Bur Dubai, International City, Karama, DIP): change the link words to "monthly menu" (Karama changed today, wait a day).
+2. "monthly tiffin service in dubai" 13.5 (3.1) and "monthly food mess near me" 14.0 (3.7) are still down a second day: check which page Google shows for them now (home or tiffin).
+3. GA sessions −35% and WhatsApp clicks −46% are from social and direct; Google organic held. No company request finished the form on 30 or 31 Dec: worth a test of the company form on a phone.
