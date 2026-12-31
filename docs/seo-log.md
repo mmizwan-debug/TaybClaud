@@ -5182,3 +5182,11 @@ mess-in-barsha-heights-tecom, mess-in-dubai-internet-city, mess-in-muhaisnah, me
 1. Area pages link to the menu as "weekly menu" (Al Nahda, Al Qusais, Bur Dubai, International City, Karama, DIP): change the link words to "monthly menu" (Karama changed today, wait a day).
 2. "monthly tiffin service in dubai" 13.5 (3.1) and "monthly food mess near me" 14.0 (3.7) are still down a second day: check which page Google shows for them now (home or tiffin).
 3. GA sessions −35% and WhatsApp clicks −46% are from social and direct; Google organic held. No company request finished the form on 30 or 31 Dec: worth a test of the company form on a phone.
+
+## 2026-12-31 - Threads light activity
+- Likes: 7 (captainshey Burj fireworks budget, urvgio rain, emil23x taxi drivers, dee_manded NYE Burj, bhav.xo Ajman 5am, gulalekofficial open-plan kitchen, mohammedazar552 New Year Burj)
+- Comments (1): "Ha, and the "balcony" is where the washing machine lives 😄" on https://www.threads.com/@gulalekofficial/post/DhmpgWVHjtE
+- Follows: 0
+- Followers: 2
+- Activity: only replies to our comments on other people's posts, nothing needing a reply or the owner.
+- Warnings / CAPTCHA / blocks: none
