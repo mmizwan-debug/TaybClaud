@@ -5079,3 +5079,36 @@ mess-in-al-khail-gate, mess-in-al-mankhool, mess-in-al-muteena, mess-in-al-rigga
 - Follows: 0.
 - Followers: 2 (30-day insights: 357 views, net followers +1).
 - Warnings, CAPTCHA or restrictions: none.
+
+## 2026-12-31 — Morning check
+Rules followed: the newest owner block in docs/seo-strategy.md (28–30 Dec: 1 time AED 199; company orders in two choices, price on request; one person "registrations will open soon"; iftar and party open; the owner's number for those orders). The task prompt's older price and phone lines are older than that block, so not applied. Chrome reachable.
+
+- **Google data used:** "GSC + GA daily" 30 Dec (23–29 Dec: 832 clicks −2%, non-brand 130 −6%) and its 3 ideas. Google AI keeps adding a tax note to our prices (seen again today), so that came first.
+- **Places (google.ae, owner's Chrome, pws=0, logged in = rough):**
+  - bachelor food delivery monthly dubai → bachelor page **#1 web result**; AI answer quotes Tayb first, 199 / 359 / 459 and 340 / 440 group, but writes "VAT extra on some plans".
+  - staff food supply company dubai → **not on page 1** (Al Yusuf Catering, ProCat, FNB Caterers, manpower agencies; map: Staff Meal, PublicKitchen).
+  - kerala meals monthly dubai → Kerala page **#3 web** (mealskart, mealswaala above); AI table lists Tayb with the right prices.
+  - malayali mess dubai → Kerala page **#2 web** (after mealswaala; map pack above).
+  - tamil food monthly mess dubai → Tamil page **#1**, home #3. Google still shows an old Tamil snippet with "AED 249" (the page itself has no 249: old copy on Google).
+  - south indian meals delivery dubai monthly → home **#1 web**, mealskart below.
+  - north indian tiffin service dubai → North Indian page **#1**, home #6 (tiffinservicedubai.com, tiffinservice.ae between).
+  - mess in al qusais monthly price → Al Qusais page **#1**, home #4 (mealato #2).
+  - best monthly mess in dubai → home **#1 web result**; map pack: Tiffin Wala, Tiffin Eatly, Mealato.
+- **AI check (Google AI Mode):** "best monthly mess in dubai" → Tayb named in the top two with 199 / 359 / 459, but "plus 5% VAT" (wrong). "staff meals dubai" → **Tayb first** for corporate and bulk staff meals, special rate at 100+. ChatGPT / Perplexity: not checked.
+- **Health (repo; live check through Chrome):** key pages, llms.txt, both CSVs: every JSON-LD parses, sitemap parses (91 URLs), CSVs 6 rows (13 and 9 columns, even). No old price shown as today's price, no per-meal price, no "110+", no "all across Dubai". Found the likely source of the VAT note: monthly-mess-price-dubai.html structured data marked the 1-time plan `"valueAddedTaxIncluded": false`, and llms.txt / llms-full.txt described the old prices as "+ VAT".
+- **Morning fixes (commit e6bead6):**
+  - monthly-mess-price-dubai.html, JSON-LD offer "1 meal a day": `"valueAddedTaxIncluded": false` → `true` (2 and 3 meals already true; matches the visible "delivery is already in the price"). Sitemap lastmod 2026-12-31.
+  - llms.txt and llms-full.txt, old-price line: "AED 170 / 290 / 390 + VAT a month (Monday to Saturday, with a paid Sunday add-on) are closed" → "AED 170 / 290 / 390 a month are closed". "Last updated" 2026-12-31. Why: AI tools copy the "+ VAT" into today's prices.
+  - Not done: idea 2 (tiffin page "near me" FAQ): the tiffin page was changed less than a day ago (b1fd7f1, 30 Dec 10:02 UTC); left alone.
+- **One place for a mention:** MessMeals (messmeals.com), a mess directory with UAE guides. It shows on page 1 for "best monthly mess in dubai" and "mess in al qusais monthly price". It has a free "List Your Mess" button. The owner can add Tayb himself (free listing, not a paid link).
+
+### Plan for tonight
+1. Tiffin page "near me" FAQ (idea 2), once it has had a full day without edits.
+2. Request indexing: monthly-mess-price-dubai (VAT fix), tamil-mess-dubai (old 249 snippet), then the 9 PR 15 pages left from yesterday.
+3. "staff food supply company dubai": we are not on page 1. Idea for a later page or section (not in the morning): a short "staff food supplier" part on the staff page naming industrial areas.
+4. Re-check the AI tax note in 2–3 days.
+
+### Owner to-do
+- Free listing on messmeals.com ("List Your Mess"), if you want: it ranks on page 1 for "best monthly mess in dubai".
+- /join testimonials (I never touch /join): one says "Everyone just picks their own meals" and one is from JLT. Our menu is fixed and JLT is not in our list. Check if they are real and still right.
+- Any Instagram or Facebook post with "+ VAT" or old prices: Google AI reads those too.
