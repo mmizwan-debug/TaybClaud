@@ -5190,3 +5190,35 @@ mess-in-barsha-heights-tecom, mess-in-dubai-internet-city, mess-in-muhaisnah, me
 - Followers: 2
 - Activity: only replies to our comments on other people's posts, nothing needing a reply or the owner.
 - Warnings / CAPTCHA / blocks: none
+
+## 2027-01-01 — Morning check
+Rules followed: the hold on delivery times (31 Dec, 9:05 PM) and the newest owner block in docs/seo-strategy.md (28–31 Dec: 1 time AED 199; company orders in two choices; one person "registrations will open soon"). The task prompt's older price (249) and phone lines are older than that block, so not applied. Chrome reachable.
+
+- **Google data used:** "GSC + GA daily" 31 Dec (24–30 Dec: 832 clicks −3%, non-brand 135 +7%) and its 3 ideas.
+- **Places (google.ae, owner's Chrome, pws=0, logged in = rough):**
+  - bachelor mess dubai monthly → bachelor page **#1 web**; AI overview quotes Tayb 199 / 359 / 459 and 340 / 440 group. Above/near us: BACHELOR MEALS Facebook group (#2), Instagram, mealswaala.
+  - staff meals supplier dubai → staff page **#1 web** (myCHEF, allobroasted, staffmeal.ae below). AI overview lists Tayb for 100+ bulk, quote-based.
+  - kerala mess dubai → Kerala page **#1 web** (mealswaala, mealskart, choodode below). AI overview does not name Tayb (STAR CHEF Karama, Mealswaala).
+  - kerala food monthly subscription dubai → Kerala page **#3** (mealskart, mealswaala above), home #7.
+  - tamil mess near me dubai → Tamil page **#1**, home #6 (mealato #2).
+  - south indian tiffin service dubai → home **#2** (tiffinservicedubai.com #1), Tamil page #6.
+  - north indian tiffin near me dubai → North Indian page **#1** (tiffinservicedubai, tiffinservice.ae below).
+  - monthly mess in al barsha → Al Barsha page **#3** (Instagram tag page and a "Barsha Monthly Mess" Facebook page above), home #7.
+  - Idea 2 check: "monthly tiffin service in dubai" → home #3 (tiffinservice.ae, tiffinservicedubai above); the tiffin page is not on page 1. "monthly food mess near me" → home #2 (a Facebook group #1).
+- **AI check (Google AI Mode):** "best monthly mess in dubai" → Tayb named in the top two (with Mealato), **199 / 359 / 459, Sunday AED 30–50, no VAT note for Tayb now** (yesterday it said "plus 5% VAT"). "staff meals dubai" → Tayb listed first for sites, camps and offices, special price at 100+. ChatGPT / Perplexity: not checked.
+- **Health (repo):** home, /join, menu, delivery-timings, about, bachelor, staff pages: tags balanced, every JSON-LD parses, no old price as today's price, no "+ VAT", no per-meal price, no "110+", no "all across Dubai", no "try"; images all have alt. Sitemap parses (91 URLs). chatgpt-products.csv 6 rows × 13 columns, whatsapp-catalog.csv 6 × 9. llms.txt: old prices only in the "out of date" line.
+- **Morning fixes:**
+  - mess-in-al-nahda.html, mess-in-bur-dubai.html, mess-in-international-city.html, veg FAQ (visible): link words `our <a href="menu.html">weekly menu</a>` → `our <a href="menu.html">monthly menu</a>`. Why: idea 1; the menu page now says "this month's menu", and the same answer in JSON-LD already said "monthly menu" (visible text now matches). Sitemap lastmod 2027-01-01 for the 3 pages.
+  - Not done (changed less than a day ago): mess-in-karama.html (31 Dec 14:57 UTC), mess-in-al-qusais.html and mess-in-dip.html (31 Dec 07:02 UTC, DIP says "the same weekly menu"). meal-plan-menu.html ("North Indian weekly menu") is noindex, left. join.html not touched.
+- **One place for a mention:** the Facebook group "BACHELOR MEALS - MONTHLY MESS - DUBAI" (about 3.9K followers). It is #2 on google.ae for "bachelor mess dubai monthly" and Google AI names it as a place people look for mess contacts. The owner can join and share the bachelor page himself (not a paid link). I did not post.
+
+### Plan for tonight
+1. Same link-word fix ("weekly menu" → "monthly menu") on mess-in-karama, mess-in-al-qusais and DIP ("the same weekly menu" → "the same monthly menu"), once they have had a full day without edits.
+2. "monthly tiffin service in dubai": tiffin page is not on page 1. Check the tiffin page description has "monthly tiffin service in Dubai" (after its 1-day wait).
+3. Request indexing: mess-in-al-nahda, mess-in-bur-dubai, mess-in-international-city, plus yesterday's left list (barsha-heights-tecom, dubai-internet-city, muhaisnah, warsan, monthly-mess-price-dubai, tamil-mess-dubai).
+4. "kerala mess dubai": Google AI does not name Tayb although the Kerala page is #1 web. Idea for a later FAQ (not in the morning).
+
+### Owner to-do
+- If you want: join the "BACHELOR MEALS - MONTHLY MESS - DUBAI" Facebook group and share the bachelor page there.
+- Free listing on messmeals.com (from yesterday), if not done.
+- Still open: no company request finished the form on 30–31 Dec; a quick test of the company form on your phone would help.
