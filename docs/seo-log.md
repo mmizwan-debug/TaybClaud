@@ -5234,3 +5234,21 @@ A second morning run fired at the same time as the one above; its search and AI 
 - **Left (changed in the last day):** mess-in-al-nahda, mess-in-bur-dubai, mess-in-international-city (this morning), mess-in-al-qusais, mess-in-barsha-heights-tecom, mess-in-difc, mess-in-karama, tiffin-service-dubai. Homepage (owner only) and menu-classic.html left alone.
 - **Plan for tonight:** same sentence fix on the 8 pages above; north-indian "vegetarian tiffin" FAQ says "pick only veg dishes" but the menu is fixed and menu.html says there is no pure veg plan yet: rewrite that answer to match.
 - **Owner to-do:** homepage FAQ says "Turn on Veg Only in our E-Menu Book": remove it or bring the switch back. Two morning runs fired at the same time today: check whether two morning scheduled tasks exist.
+
+## 2027-01-01 — Evening
+Rules followed: the newest owner block in docs/seo-strategy.md (28–31 Dec: 1 time AED 199; company orders in two choices; one person "registrations will open soon"; iftar and party 100+). The task prompt's older price and phone lines are older than that block, so not applied. Chrome reachable.
+- **Changed (commit c3b8e48), visible FAQ and JSON-LD, only lines not edited in the last day (the privacy footer commit this morning touched only the footer line):**
+  - mess-in-al-qusais, mess-in-karama (veg FAQ): "Use the Veg Only switch on our weekly/monthly menu to see only veg dishes." → "See the veg dishes of each day on our monthly menu." (plan item 1 + Veg Only fix).
+  - mess-in-dip: "the same plan and the same weekly menu" → "the same monthly menu".
+  - mess-in-barsha-heights-tecom (veg FAQ): "Turn on “Veg Only” in our E-Menu Book…" → "See the veg dishes of each day in our E-Menu Book."
+  - mess-in-difc ("Can I get a veg tiffin in DIFC?"): "You can pick only veg dishes … at the same price … use the Veg Only switch" → "We don’t have a pure veg plan right now. Our menu has veg dishes such as … See the veg dishes of each day in our E-Menu Book." Matches menu.html ("We don’t have a pure veg plan right now").
+  - tiffin-service-dubai ("Is there a pure veg tiffin option?"): same fix, "Not right now: we don’t have a pure veg plan yet…". List item "Veg tiffin: any plan, with only veg dishes. Same price." → "Veg dishes: every plan has veg dishes on the menu. There is no pure veg plan yet." Title left (titles not touched).
+  - sitemap.xml lastmod 2027-01-01 for the 6 pages.
+  - Plan item 2: tiffin page description already says "Monthly tiffin service in Dubai" (meta, og, twitter, JSON-LD). No change needed.
+- **Left (line changed in the last day):** mess-in-bur-dubai, mess-in-al-nahda, mess-in-international-city (visible veg FAQ changed this morning; JSON-LD copy left too so both stay the same); north-indian-tiffin-service-dubai "vegetarian tiffin" FAQ ("pick only veg dishes", changed this morning). Do these tomorrow.
+- **Blog post:** none (last 2026-12-30; next on or after Wed 6 Jan, friends/roommates week).
+- **Affordability post:** none (last 2026-12-28; next on or after Sat 2 Jan, tomorrow evening).
+- **Proposed (PR):** none tonight. #17 (tiffin times table) still waits for the owner.
+- **Live check (Chrome):** tiffin page loads; new veg FAQ and list item live.
+- **Indexing:** none (no new page tonight; the task asks only for new pages).
+- **Next idea:** tomorrow, same veg fix on the 4 pages above; tiffin page "How much does a veg tiffin service cost" FAQ still reads like a veg plan exists: reword to "veg dishes are part of every plan". Affordability post due tomorrow.
