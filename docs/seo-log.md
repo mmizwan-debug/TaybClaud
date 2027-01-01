@@ -5299,3 +5299,13 @@ blog-sadya-pandhi-eating-together, tiffin-service-dubai, mess-in-karama, mess-in
 1. "monthly tiffin service in dubai" 13.2 and "mess dubai" 11.7 are down a third day: check on google.ae which page shows now.
 2. No finished company request for 3 days while the form still gets visitors: test the company form (less than 100 and 100+) on a phone.
 3. "kerala mess menu card" (3.3) and "dubai mess menu" (118 impressions, 0 clicks): check the menu page snippet on Google after yesterday's title change.
+
+## 2027-01-01 - Threads light activity
+- Likes: 6 (Dubai move advice, apartment move, 1 January in 3 words, cute cafe, first rain of 2027, first home in Dubai).
+- Comments (2):
+  - "Quiet, cozy, chai. Public holiday mode on." on https://www.threads.com/@oday.abudhabi/post/DhpN9nkEZcc
+  - "Shared flat, four people, one fridge. Best stories came from there." on https://www.threads.com/@emil23x/post/DhqE0a6CDJ2
+- Follows: 0.
+- Activity: only likes on our earlier comments, no replies to answer.
+- Followers: 2.
+- Warnings: none.
