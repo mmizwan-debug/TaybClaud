@@ -152,6 +152,7 @@
   var screens = {
     load: function () { return top() + '<main><p class="load" role="status">Opening your order…</p></main>'; },
     signin: function () {
+      if (window.TAYB_TEST) return door(bubble('Tayb Meals test app', 'Made-up clients only. Sign-in and notifications come in the next test app.'), '<button class="btn" data-do="review">Open client side</button><br><a class="btn line" href="/my/team/index.html">Open staff side</a>');
       return door(bubble('See your order, any time', 'Your order status, start date, menu and updates in one place.') + '<p class="sub">We only use your name and email to find your order.</p>',
         (APPLE_ON() ? '<button class="btn dark" data-do="apple"' + (S.busy ? ' disabled' : '') + '>' + APPLE + 'Continue with Apple</button><br>' : '') +
         '<button class="btn line" data-do="google"' + (S.busy ? ' disabled' : '') + '>' + GOOGLE + (S.busy ? 'Opening Google…' : 'Continue with Google') + '</button><p class="legal"><a href="' + PRIVACY + '" target="_blank" rel="noopener">Privacy</a><a href="' + (DEMO ? '/my/team/index.html' : CONSOLE) + '" data-do="team">Tayb team</a>' + (APP || DEMO ? '<button data-do="review">Test code</button>' : '') + '</p>');
@@ -257,6 +258,7 @@
     first.then(function () { return api('c_delete', { confirm: 'DELETE' }); }).then(function (r) { if (!r.ok) throw 0; bye(); }).catch(function () { sheet('<h2>Not deleted</h2><p class="sub">Check your internet and try again.</p><br><button class="btn" data-do="close">Close</button>'); });
   }
   function review() {
+    if (window.TAYB_TEST) return openSample();   // the owner's test app, before sign-in is connected
     sheet('<h2>Test code</h2><p class="sub">For the app stores’ reviewers. Opens the app with made-up clients.</p><form class="ask" id="rev"><label>Code<input id="rc" autocomplete="off" autocapitalize="off" maxlength="80"></label><button class="btn">Open</button></form>');
   }
   function openSample() { closeSheet(); DEMO = true; S.sample = true; S.demoPhone = APP && APP.ios ? 'ios' : 'android'; demo('on'); }
