@@ -64,3 +64,53 @@ What buyers are told to check: Dubai Municipality food permit, Foodwatch, packed
 
 ## Done
 - 28 Dec: both pages rebuilt and live, footer link on 87 pages, team prices out of 31 pages and both llms files, "price on request" with a link. Two new questions, the sales number in the structured data (Service > availableChannel), camp page title.
+- 29 Dec: camp page, two new questions: catering for labour accommodation (packed meals, not a mess hall) and meals for workers during Ramadan 2027. "Labour accommodation" was on neither page before. No title change (next one not before 4 Jan).
+
+## 29 Dec 2026, small check (cloud browser set to Dubai, not the owner's computer, so compare with care)
+| Search | Our place | Our page | Note |
+|---|---|---|---|
+| labour camp catering dubai | 8 | camp | same as 28 Dec. Google still shows our OLD title and the old AED 459 line, so it has not read the new page yet |
+| labour accommodation catering dubai | 6 | camp | not in the first 9 on 28 Dec |
+| ramadan iftar meals for workers labour camp dubai supplier | not in first 9 | | results are charity iftar boxes (from AED 4.99 a box), a one-time product we do not sell: do not chase this search |
+
+- Google's AI answer for "labour camp catering dubai" names Tayb, still with old facts ("no minimum", AED 459 and 359). It should change once Google reads the page again.
+- Google's AI answer for "labour accommodation catering" sorts suppliers into mess halls and housing with meals, so our page now says plainly which one we are.
+- Links from pages that fit (plan 6) were already there: Al Quoz, Al Qusais, DIP, Dubai South, Jebel Ali, Muhaisnah, both articles.
+- Next: article (a), labour camp food rules: "What are the rules for labour camps" is a question Google shows on these searches.
+- 29 Dec, 1:32 PM, owner's suggestion: a "Request a quote" button in each part of both pages as people scroll (4 more on the camp page, 6 more on the bulk page). Each has its own `cta=` name, so the clicks can be compared. Words, titles and headings not changed.
+- 29 Dec, 1:33 PM, owner: no prices on bulk pages, only on request. Both bulk pages already had none. The site crew article still showed AED 459 four times and the team lunch article three times: now "Price on request" for 50 or more, and a quote button in the crew article. Plan prices for single clients stay on the other pages.
+- 29 Dec, about 1:40 PM: Search Console "Request indexing" sent for the camp page and the bulk page, after the changes above. Check in a few days that Google no longer shows AED 459.
+
+## 30 Dec 2026, daily check (cloud browser set to Dubai, not the owner's computer, so compare with care)
+| Search | 28 Dec | 29 Dec | 30 Dec | Our page |
+|---|---|---|---|---|
+| labour camp catering dubai | 8 | 8 | **4** | camp |
+| labour accommodation catering dubai | not in first 9 | 6 | **5** | camp |
+| staff meals supplier dubai | | | **1** (morning check, owner's Chrome) | staff |
+
+- Google has read the camp page again: the result shows our new text ("Special price for 100+ workers"), no AED 459 any more. The 5th place was read on the "Web" tab, the 4th on the normal page.
+- Google's AI answer for "labour camp catering dubai" now names Tayb with the owner's bulk number, but still quotes AED 170 / 290 / 390 + VAT as a price example. No open page of ours sells these: only menu-classic and register-classic (both noindex) show them, and llms.txt says they are closed. Recheck in a week.
+- People ask on that search: camp rules in the UAE (article still to write), cost of catering.
+- Above us: ProCat, Expanda, LIMS. All have "catering" in the title and a kitchen or mess hall picture.
+- Done: camp page, new short part "What you get" as the first text under the top picture (packed meals, meals a day, menus, delivery, special price for 100+), with a quote button (`cta=camp_get`). Why: visitors stayed 14 seconds on this page (Google Analytics, 2 to 27 Dec), against 42 on the staff page, and the first text was a long paragraph. Title, H1 and description not changed. Compare the time on the page after 6 Jan.
+- Not changed: the 50 people minimum on both pages. The owner has been asked if the website should say 100+.
+
+## 30 Dec 2026, 2 PM: two choices for company orders (owner, 1:58 PM)
+- "Less than 100" (group=50, send a request) and "100+" (group=100, special price) on both bulk pages, in the top line of every page (js/nav.js) and in the articles. The line "Minimum number: 50" and every "50 or more" for company orders is gone: pages, FAQ, structured data, llms.txt, llms-full.txt, footer link ("Staff Meals for Companies" on 90 pages).
+- Bulk page description: from "for 100 or more people, anywhere in Dubai" to "for companies of any size in Dubai ... Special price for 100+ people". Titles and H1 not changed.
+- For less than 100 people a page never gives a price, a start date or a promise of delivery.
+
+## 31 Dec 2026, daily check (cloud browser set to Dubai, not the owner's computer, so compare with care)
+| Search | 30 Dec | 31 Dec | Our page |
+|---|---|---|---|
+| labour camp catering dubai | 4 | **4** | camp |
+| labour accommodation catering dubai | 5 | **3** | camp |
+| construction site meals dubai | | **1** (and 4 with the site crew article) | camp |
+| staff meals supplier dubai | 1 (owner's Chrome) | **2** (mychef.ae above) | staff |
+| staff meals dubai | 4 on 28 Dec | **page 2** (cost article first there, staff page 9th there) | staff |
+
+- "staff meals dubai" page 1 is now nearly all mall staff discounts (staffmeal.ae, Reddit, Zomato, KFC), not companies buying meals. Watch it, do not chase it before the next check.
+- "staff food supply company dubai" shows manpower agencies and jobs: wrong people, drop it.
+- Google's AI names Tayb with the owner's number for camp catering and site meals, but still quotes the closed AED 170 to 390 prices. Recheck about 6 Jan.
+- Done: camp page, one new question: "What are the food rules for labour camps in Dubai?" (visible text = structured data). Google shows this kind of question on both camp searches. Source: Dubai Municipality, DM-HSD-GU85-LAC2 version 5, 30 Sep 2025, sections 7-2, 7-3 and 8; u.ae gives the same one third rule. It says nothing about our own permits. Title, H1 and description not changed.
+- Note for the article: the federal rule changed in 2026 (Ministerial Resolution 122 of 2026 replaces 44 of 2022, per Clyde & Co). Read the resolution itself before writing about it. The staff meals cost article mentions the 50 workers and AED 1,500 rule: check it against the new text.

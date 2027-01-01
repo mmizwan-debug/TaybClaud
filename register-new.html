@@ -204,7 +204,8 @@ textarea{min-height:84px;resize:vertical}
    No payment here: our team checks the address, then the client gets the order and the payment options on WhatsApp.
    Registration pause: REG_OPEN = false shows the closed notice; ?preview=1 shows the form (owner tests). */
 var REG_OPEN = true;
-/* Only 50 or more people can order now (owner, 28 Dec 2026, 6:43 PM). SMALL_OPEN = false: smaller groups leave name, mobile and email and
+/* Company and staff orders of any size, two choices: less than 100, and 100+ (owner, 30 Dec 2026, 1:58 PM; it was 50 or more people since 28 Dec).
+   SMALL_OPEN = false: one person, friends and roommates leave name, mobile and email and
    see "Registrations will open soon". true brings the full form back, exactly as before (also set the server switch REG_MIN50 to OFF). */
 var SMALL_OPEN = false;
 var BULK_PHONE = '971509487880', BULK_SHOW = '050 948 7880'; /* the owner takes bulk orders himself */
@@ -215,13 +216,14 @@ var COVERED = {'barsha-heights':'Barsha Heights (TECOM)','dubai-internet-city':'
 /* Only the covered areas are shown (owner, 25 Dec 2026 6:38 PM). Anyone else types the area and leaves name, mobile and email: a lead, not a registration. */
 /* Monthly plan, Monday to Saturday (owner, 25 Dec 2026 6:27 PM). One price for every food, delivery included.
    SUNDAY_ADDON = false hides the Sunday add-on. MIN_START = first possible day. LEAD_DAYS = days between registering and starting. */
+var RAMADAN = '2027-02-08'; /* expected first day, the moon sighting decides */
 var PRICES = {1:199, 2:359, 3:459}, SUNDAY_ADDON = true, SUNDAY = {'Breakfast':30, 'Lunch':30, 'Breakfast and lunch':50}, MIN_START = '2027-01-02', LEAD_DAYS = 2;
 var TERMS_URL='/tayb-meals-terms.pdf';
 var q = new URLSearchParams(location.search);
-var s = {otherArea:'', sunday:'', company:'', cemail:'', coarea:'', people:'', bmeals:[], bfood:'', bstart:'', attr:null, started:0, leadSent:false, step:0, area:'', meals:[], days:30, cuisine:'', food:'All', group:'Just me', cid:'', rice:'', start:'', name:'', phone:'', whatsapp:'', building:'', room:'', access:'', landmark:'', map:'', note:'', pay:'', email:'', terms:false, lang:'English', src:(q.get('src')||q.get('utm_source')||'').slice(0,80), wait:false, done:null};
+var s = {edate:'', etime:'', edays:'1', efood:[], ecuisine:'', epack:'', budget:'', otherArea:'', sunday:'', company:'', cemail:'', coarea:'', people:'', bmeals:[], bfood:'', bstart:'', attr:null, started:0, leadSent:false, step:0, area:'', meals:[], days:30, cuisine:'', food:'All', group:'Just me', cid:'', rice:'', start:'', name:'', phone:'', whatsapp:'', building:'', room:'', access:'', landmark:'', map:'', note:'', pay:'', email:'', terms:false, lang:'English', src:(q.get('src')||q.get('utm_source')||'').slice(0,80), wait:false, done:null};
 var errors = {}, busyNow = false, qf = '';
 try{ var sv=JSON.parse(localStorage.getItem('tayb_kreg')||'null'); if(sv && !sv.done && Date.now()-(sv.at||0)<7*864e5){ for(var k in sv) if(k in s && k!=='step' && k!=='done') s[k]=sv[k]; } s.days=30; s.pay=''; if(s.area==='al-barsha-south') s.area='al-barsha'; if(!COVERED[s.area]) s.area=''; if(s.wait&&s.wait!=='sent') s.wait=false; if(!SUNDAY_ADDON||!SUNDAY[s.sunday]) s.sunday=''; }catch(e){}
-(function(){ if(!SMALL_OPEN&&!/^(50-100|100\+) people$/.test(s.group)){ s.group=''; s.step=0; s.wait=false; } if(q.get('group')==='100') s.group='100+ people'; if(q.get('group')==='50') s.group='50-100 people'; if(big()) s.wait=false; if(SMALL_OPEN&&q.get('area')==='other'&&s.wait!=='sent'){ s.wait=true; s.area=''; } var cta=q.get('cta')||''; if(/^[a-z0-9_]{1,30}$/.test(cta) && String(s.src||'').indexOf(cta)<0) s.src=(s.src?s.src+'|':'')+cta; var p=+q.get('plan'); if(!s.meals.length && p===3) s.meals=['Breakfast','Lunch','Dinner']; if(!s.cuisine && q.get('cuisine')==='north') s.cuisine='North Indian'; var qa=q.get('area')||''; if(COVERED[qa]&&s.wait!=='sent'){ s.area=qa; s.wait=false; } /* picked on the join or menu page */ var a=qa.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(a && !s.area){ Object.keys(COVERED).forEach(function(id){ var l=COVERED[id].toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(s.area&&s.area.replace(/-/g,' ')===a) return; if(l===a || l.indexOf(a)===0 || id.replace(/-/g,' ')===a || (/^al barsha( south| first| second| third| [1-4])$/.test(a) && id==='al-barsha')) s.area=id; }); if(!s.area&&!s.otherArea) s.otherArea=String(q.get('area')).slice(0,60); } if(s.otherArea==='other') s.otherArea=''; })();
+(function(){ if(s.group==='50-100 people') s.group='Company under 100'; if(!SMALL_OPEN&&!big()&&!evt()){ s.group=''; s.step=0; s.wait=false; } if(q.get('group')==='iftar') s.group='Iftar order'; if(q.get('group')==='party') s.group='Party order'; if(evt()){ s.wait=false; if(!Array.isArray(s.efood)) s.efood=[]; var kd=q.get('kind')||'', qp=Math.floor(+q.get('people')), qd=q.get('days')||''; if(!s.efood.length&&s.group==='Party order') s.efood=kd==='snacks'?['Snacks']:kd==='dinner'?['Full dinner']:kd==='both'?['Snacks','Full dinner']:[]; if(qp>=100&&qp<=100000) s.people=String(qp); if(/^\d{1,2}$/.test(qd)&&+qd>=1) s.edays=qd; else if(qd==='some') s.edays=''; if(iftar()&&s.edays==='30'&&!s.edate&&dxbDay(1)<=RAMADAN) s.edate=RAMADAN; } if(q.get('group')==='100') s.group='100+ people'; if(/^(50|under100|company)$/.test(q.get('group')||'')) s.group='Company under 100'; if(big()) s.wait=false; if(SMALL_OPEN&&q.get('area')==='other'&&s.wait!=='sent'){ s.wait=true; s.area=''; } var cta=q.get('cta')||''; if(/^[a-z0-9_]{1,30}$/.test(cta) && String(s.src||'').indexOf(cta)<0) s.src=(s.src?s.src+'|':'')+cta; var p=+q.get('plan'); if(!s.meals.length && p===3) s.meals=['Breakfast','Lunch','Dinner']; if(!s.cuisine && q.get('cuisine')==='north') s.cuisine='North Indian'; var qa=q.get('area')||''; if(COVERED[qa]&&s.wait!=='sent'){ s.area=qa; s.wait=false; } /* picked on the join or menu page */ var a=qa.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(a && !s.area){ Object.keys(COVERED).forEach(function(id){ var l=COVERED[id].toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); if(s.area&&s.area.replace(/-/g,' ')===a) return; if(l===a || l.indexOf(a)===0 || id.replace(/-/g,' ')===a || (/^al barsha( south| first| second| third| [1-4])$/.test(a) && id==='al-barsha')) s.area=id; }); if(!s.area&&!s.otherArea) s.otherArea=String(q.get('area')).slice(0,60); } if(s.otherArea==='other') s.otherArea=''; })();
 
 function $(id){ return document.getElementById(id); }
 function esc(t){ return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
@@ -238,10 +240,27 @@ function areaFor(v){
 function n(){ return s.meals.length; }
 /* Company order (owner, 24 Dec 2026 10:13 AM, DRAFT): same form; picking 100+ people turns it into a company order:
    company name and email, no menu, no prices, 3 short steps. Switching back keeps what was typed. */
-function big(){ return /^(50-100|100\+) people$/.test(s.group); }
+function big(){ return s.group==='Company under 100'||s.group==='100+ people'; }
+/* The typed number decides the wording, else the choice. Less than 100: our team checks first, so no promise of a call or a delivery. */
+function coBig(){ return +s.people>0?+s.people>=100:s.group==='100+ people'; }
+function coNext(){ return coBig()?'Our team will call you to share the price and the staff menu.':'Our team will check and contact you.'; }
 var CO_STEPS=['Company','Order','Review'];
-var GROUPS=SMALL_OPEN?['Just me','2-4 people','5-9 people','10-19 people','20+ people','50-100 people','100+ people']:['Just me','2-4 people','Less than 50 people','50-100 people','100+ people'];
-function groupChips(){ return chips('group',GROUPS.map(function(g){ return [g, g==='50-100 people'?'50 to 100 people (company)':g==='100+ people'?'100+ people (company)':g]; }),s.group); }
+/* Budget per person, REQUIRED on every company, iftar and party order (owner, 30 Dec 2026, 7:01 PM: "it should be mandatory"). Don't remove it and don't
+   make it optional. Never show a price of ours, an example amount or a minimum here: these prices are on request only. */
+function budgetNum(){ var m=String(s.budget||'').replace(/[٠-٩]/g,function(c){ return c.charCodeAt(0)-1632; }).replace(/(\d),(?=\d{3}(\D|$))/g,'$1').match(/^[^\d.,-]*(\d{1,6}(\.\d{1,2})?)[^\d]*$/), v=m?+m[1]:0; return v>0&&v<=100000?v:0; }
+function budgetText(){ var v=budgetNum(); return v?'AED '+v+' per person'+(big()?' a month':iftar()?' a day':''):''; }
+function budgetField(){ return '<label class="f" for="budget">Your approximate budget per person'+(big()?' per month':'')+' (AED) <span class="req">*</span></label><div class="hint" id="budgetWhy" style="margin:0 0 6px">'+(big()?'This helps us match your company\'s budget.':iftar()?'For one person, for one day. This helps us match your budget.':'This helps us match your budget.')+'</div><input id="budget" data-k="budget" type="text" inputmode="decimal" autocomplete="off" aria-required="true" aria-describedby="budgetWhy" value="'+esc(s.budget)+'" placeholder="Amount in AED">'+(errors.budget?'<div class="err">'+esc(errors.budget)+'</div>':''); }
+function budgetCheck(){ if(!budgetNum()) errors.budget=String(s.budget||'').trim()?'Please type one amount in AED, numbers only.':'Please type your approximate budget per person.'; }
+/* Iftar order and Party order (owner, 29 Dec 2026): one-time food orders, even for tomorrow, anywhere in Dubai, price on request,
+   ONLY for 100 people or more (EV_MIN; owner, 31 Dec 2026: "we will take only 100 plus people's order only"; it replaces "any quantity"),
+   delivery only (no serving staff). An iftar order also asks how many days (1 or more). Open to everyone, also while SMALL_OPEN = false. */
+function evt(){ return /^(Iftar|Party) order$/.test(s.group); }
+function iftar(){ return s.group==='Iftar order'; }
+var EV_MIN=100;
+var EV_STEPS=['Order','Food and place','Contact'];
+function dxbDay(k){ return new Date(Date.now()+4*36e5+k*864e5).toISOString().slice(0,10); }
+var GROUPS=SMALL_OPEN?['Just me','2-4 people','5-9 people','10-19 people','20+ people','Company under 100','100+ people','Iftar order','Party order']:['Just me','2-4 people','Less than 50 people','Company under 100','100+ people','Iftar order','Party order'];
+function groupChips(){ return chips('group',GROUPS.map(function(g){ return [g, g==='Company under 100'?'Company or staff, less than 100':g==='100+ people'?'Company or staff, 100+':g==='Less than 50 people'?'5 or more friends or roommates':g==='Iftar order'?'Iftar order, 100+ people':g==='Party order'?'Party order, 100+ people':g]; }),s.group); }
 /* Group price (owner, 26 Dec 2026): 5 or more people at the same address, per person. 1 time is the same for everyone. The server checks it too. */
 var GROUP_PRICES={2:340, 3:440};
 function grp(){ return /^(5-9|10-19|20\+) people$/.test(s.group); }
@@ -256,7 +275,7 @@ function phoneOk(v){ var d=String(v||'').replace(/\D/g,''); return d.length>=9; 
 function persist(){ try{ s.at=Date.now(); localStorage.setItem('tayb_kreg',JSON.stringify(s)); }catch(e){} saveServer(); }
 /* unfinished forms are saved on our server too (like the old form), so the team can follow up if a client stops half way */
 var saveT=null, lastSaved='';
-function saveServer(){ if(!s.cid) s.cid='K'+Date.now().toString(36)+Math.random().toString(36).slice(2,8); if(s.done||(!phoneOk(s.phone)&&!/@/.test(String(s.email||'')))) return; clearTimeout(saveT); saveT=setTimeout(function(){ var d={cid:s.cid,step:s.step,name:s.name,phone:s.phone,email:s.email,area:s.area,areaLabel:areaLabel(),cuisine:s.cuisine,meals:s.meals,days:30,sunday:s.sunday,start:s.start,building:s.building,room:s.room,group:s.group||'Just me',lang:s.lang,src:s.src,wait:!!s.wait}; var body=JSON.stringify({action:'k_save',data:d}); if(body===lastSaved) return; lastSaved=body; try{ fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true}).catch(function(){}); }catch(e){} }, 1500); }
+function saveServer(){ if(evt()) return; /* no plan follow-ups for one-time orders */ if(!s.cid) s.cid='K'+Date.now().toString(36)+Math.random().toString(36).slice(2,8); if(s.done||(!phoneOk(s.phone)&&!/@/.test(String(s.email||'')))) return; clearTimeout(saveT); saveT=setTimeout(function(){ var d={cid:s.cid,step:s.step,name:s.name,phone:s.phone,email:s.email,area:s.area,areaLabel:areaLabel(),cuisine:s.cuisine,meals:s.meals,days:30,sunday:s.sunday,start:s.start,building:s.building,room:s.room,group:s.group||'Just me',lang:s.lang,src:s.src,wait:!!s.wait}; var body=JSON.stringify({action:'k_save',data:d}); if(body===lastSaved) return; lastSaved=body; try{ fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true}).catch(function(){}); }catch(e){} }, 1500); }
 /* tracking, same IDs and event names as the old form (register-classic): GA4 gets every event; Meta gets the useful ones */
 var META_STD={chat_whatsapp_handoff:'Contact',contact_whatsapp:'Contact',contact_call:'Contact',add_payment_info:'AddPaymentInfo'};
 var META_CUSTOM={form_start:'RegFormStart',form_step:'RegStep',form_choice:'RegChoice',chat_open:'RegChatOpen',map_location:'RegMapLocation',form_abandon:'RegAbandon',followup_return:'RegFollowupReturn',ai_referral:'RegAIReferral',waitlist_join:'RegWaitlist'};
@@ -326,7 +345,8 @@ function priceTable(){ var L=function(k){ return '<div class="r"><span>'+k[0]+'<
 
 function render(){
   var h='', st=s.step;
-  if(s.done){ if(s.done.co) renderCoDone(); else renderDone(); return; }
+  if(s.done){ if(s.done.ev) renderEvDone(); else if(s.done.co) renderCoDone(); else renderDone(); return; }
+  if(evt()){ renderEv(st); return; }
   if(!SMALL_OPEN && !big()){ renderSoon(); return; }
   if(s.wait){ renderWait(); return; }
   if(big() && st>0){ renderCo(st); return; }
@@ -334,9 +354,9 @@ function render(){
   if(st===0){
     var list=Object.keys(COVERED).map(function(id){ return [id,COVERED[id],1]; }).sort(function(a,b){ return a[1].localeCompare(b[1]); });
     var f=qf.toLowerCase(), hit=f.length>2?areaFor(f):'';
-    var media='<div class="media"><video autoplay muted loop playsinline preload="metadata" poster="images/register/plan-hot.jpg"><source src="images/register/plan-hot.mp4" type="video/mp4"></video><div class="cap">Hot homestyle meals, delivered daily. Breakfast &amp; lunch in the morning, dinner in the evening.</div></div>', people='<div class="card"><h3>How many people are you ordering for?</h3><div class="hint">'+(big()?'Company order: price on request and a separate staff menu, anywhere in Dubai.':'Ordering for friends or family too? Tell us, so we can message you once for everyone. Please fill one form per person. 5 or more people at the same address get the group price: 2 times AED '+GROUP_PRICES[2]+', 3 times AED '+GROUP_PRICES[3]+' per person.')+'</div>'+groupChips()+'</div>';
+    var media='<div class="media"><video autoplay muted loop playsinline preload="metadata" poster="images/register/plan-hot.jpg"><source src="images/register/plan-hot.mp4" type="video/mp4"></video><div class="cap">Hot homestyle meals, delivered daily. Breakfast &amp; lunch in the morning, dinner in the evening.</div></div>', people='<div class="card"><h3>How many people are you ordering for?</h3><div class="hint">'+(big()?(coBig()?'Company order: price on request and a separate staff menu, anywhere in Dubai.':'Company order: price on request. Our team will check and contact you.'):'Ordering for friends or family too? Tell us, so we can message you once for everyone. Please fill one form per person. 5 or more people at the same address get the group price: 2 times AED '+GROUP_PRICES[2]+', 3 times AED '+GROUP_PRICES[3]+' per person.')+'</div>'+groupChips()+'</div>';
     if(big()){
-      h=media+'<div class="step"><div class="eyebrow">Step 1 of 3</div><h2>Let\'s get started</h2><p class="lead">Your answers are saved as you go, so you can come back any time and continue.</p>'+people+'<div class="card"><h3>Your company</h3>'+field('company','Company name',true,'text','e.g. ABC Contracting LLC')+field('name','Your name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('cemail','Company email',true,'email','you@company.com')+'</div>'+'<div class="card"><h3>Where should we deliver?</h3><div class="hint">We deliver staff meals anywhere in Dubai.</div>'+field('coarea','Area in Dubai',true,'text','e.g. Jebel Ali Industrial Area 1')+'<label class="f">Map location (optional)</label>'+mapTools()+'</div></div>';
+      h=media+'<div class="step"><div class="eyebrow">Step 1 of 3</div><h2>Let\'s get started</h2><p class="lead">Your answers are saved as you go, so you can come back any time and continue.</p>'+people+'<div class="card"><h3>Your company</h3>'+field('company','Company name',true,'text','e.g. ABC Contracting LLC')+field('name','Your name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('cemail','Company email',true,'email','you@company.com')+'</div>'+'<div class="card"><h3>Where should we deliver?</h3><div class="hint">'+(coBig()?'We deliver staff meals anywhere in Dubai.':'Tell us where your team is.')+'</div>'+field('coarea','Area in Dubai',true,'text','e.g. Jebel Ali Industrial Area 1')+'<label class="f">Map location (optional)</label>'+mapTools()+'</div></div>';
     } else if(!s.area){
       /* area first, contact after (owner, 28 Dec 2026) */
       h='<div class="step"><div class="eyebrow">Step 1 of 5</div><h2>Where should we deliver?</h2><p class="lead">Tap your area. It is free to register, no payment here.</p>'+
@@ -351,7 +371,7 @@ function render(){
   }
   if(st===1){
     h='<div class="step"><div class="eyebrow">Step 2 of 5</div><h2>Choose your plan</h2><p class="lead"><span class="kchip">✓ We deliver in '+esc(areaLabel())+'</span><br>Your meals are cooked fresh every day.</p>'+
-      '<div class="realhd">Real photos of the meals we deliver</div><div class="real"><img src="images/real-meals/m01.webp" alt="Kerala meals on banana leaf with curries" loading="lazy" width="480" height="600"><img src="images/real-meals/m03.webp" alt="Kerala fish fry" loading="lazy" width="480" height="600"><img src="images/real-meals/m05.webp" alt="Kerala parotta with chicken fry" loading="lazy" width="480" height="600"><img src="images/real-meals/m02.webp" alt="Matta rice with dal curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m04.webp" alt="Beef fry and chicken stew" loading="lazy" width="480" height="600"><img src="images/real-meals/m07.webp" alt="Idiyappam with curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m06.webp" alt="Chapati with dal makhani" loading="lazy" width="480" height="600"><img src="images/real-meals/m08.webp" alt="Homestyle curries and fry" loading="lazy" width="480" height="600"><img src="images/real-meals/m10.webp" alt="Chicken biryani, packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m14.webp" alt="Idiyappam with chicken curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m12.webp" alt="Biryani cooking in the pot" loading="lazy" width="480" height="600"><img src="images/real-meals/m09.webp" alt="Chicken fry with rice, packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m15.webp" alt="Idiyappam with chicken curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m11.webp" alt="Chicken biryani boxes" loading="lazy" width="480" height="600"><img src="images/real-meals/m13.webp" alt="Fresh curry being packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m16.webp" alt="Fresh curries packed for delivery" loading="lazy" width="480" height="600"><img src="images/real-meals/m17.webp" alt="Curries ready for delivery" loading="lazy" width="480" height="600"><img src="images/real-meals/m18.webp" alt="Curries packed for delivery" loading="lazy" width="480" height="600"></div>'+
+      '<div class="realhd">Real photos of the meals we deliver</div><div class="real"><img src="images/real-meals/m01.webp" alt="Kerala meals on banana leaf with curries" loading="lazy" width="480" height="600"><img src="images/real-meals/m03.webp" alt="Kerala fish fry" loading="lazy" width="480" height="600"><img src="images/real-meals/m05.webp" alt="Kerala parotta with chicken fry" loading="lazy" width="480" height="600"><img src="images/real-meals/m02.webp" alt="Matta rice with dal curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m04.webp" alt="Beef fry and chicken stew" loading="lazy" width="480" height="600"><img src="images/real-meals/m07.webp" alt="Idiyappam with curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m06.webp" alt="Chapati with dal makhani" loading="lazy" width="480" height="600"><img src="images/real-meals/m08.webp" alt="Homestyle curries and fry" loading="lazy" width="480" height="600"><img src="images/real-meals/m14.webp" alt="Idiyappam with chicken curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m12.webp" alt="Biryani cooking in the pot" loading="lazy" width="480" height="600"><img src="images/real-meals/m09.webp" alt="Chicken fry with rice, packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m15.webp" alt="Idiyappam with chicken curry" loading="lazy" width="480" height="600"><img src="images/real-meals/m13.webp" alt="Fresh curry being packed" loading="lazy" width="480" height="600"><img src="images/real-meals/m16.webp" alt="Fresh curries packed for delivery" loading="lazy" width="480" height="600"><img src="images/real-meals/m17.webp" alt="Curries ready for delivery" loading="lazy" width="480" height="600"><img src="images/real-meals/m18.webp" alt="Curries packed for delivery" loading="lazy" width="480" height="600"></div>'+
       '<div class="card"><h3>Food</h3>'+chips('cuisine',['Kerala','South Indian','North Indian'],s.cuisine)+(errors.cuisine?'<div class="err">'+errors.cuisine+'</div>':'')+variety()+menuPreview()+'</div>'+
       '<div class="card"><h3>Meals</h3><div class="hint">Breakfast and lunch come together before 7:30 AM. Dinner comes before 8 PM. Monday to Saturday.</div><div class="recline"><b class="rec">Recommended</b> 2 times a day, AED '+price(2)+' a month</div><div class="tiles" data-g="meals">'+
         [['Breakfast','🍳'],['Lunch','🍛'],['Dinner','🍲']].map(function(t){ return '<div class="tile'+(s.meals.indexOf(t[0])>=0?' on':'')+'" data-v="'+t[0]+'" role="button" tabindex="0"><div class="ic">'+t[1]+'</div><div class="t">'+t[0]+'</div></div>'; }).join('')+'</div>'+(errors.meals?'<div class="err">'+errors.meals+'</div>':'')+'</div>'+
@@ -395,19 +415,19 @@ function render(){
 function renderCo(st){
   var h='';
   if(st===1){
-    h='<div class="step"><div class="eyebrow">Step 2 of 3 · Company order</div><h2>Your staff order</h2><p class="lead">Price on request and a separate staff menu, in Kerala, South Indian and North Indian. Delivery in '+esc(s.coarea)+'.</p>'+
-      '<div class="card"><h3>Order</h3>'+field('people','Number of people',true,'number','e.g. 80')+
+    h='<div class="step"><div class="eyebrow">Step 2 of 3 · Company order</div><h2>Your staff order</h2><p class="lead">Price on request'+(coBig()?' and a separate staff menu':'')+', in Kerala, South Indian and North Indian. '+(coBig()?'Delivery in ':'Your area: ')+esc(s.coarea)+'.</p>'+
+      '<div class="card"><h3>Order</h3>'+field('people','Number of people',true,'number',s.group==='100+ people'?'e.g. 150':'e.g. 30')+budgetField()+
         '<label class="f">Meals needed</label><div class="tiles" data-g="bmeals">'+['Breakfast','Lunch','Dinner'].map(function(m){ return '<button type="button" class="tile'+(s.bmeals.indexOf(m)>=0?' on':'')+'" data-v="'+m+'">'+m+'</button>'; }).join('')+'</div>'+
         '<label class="f">Food</label>'+chips('bfood',['Kerala','South Indian','North Indian','Mixed'],s.bfood)+
         field('bstart','Preferred start date',false,'date','')+'</div>'+
       '<div class="card"><h3>Delivery place</h3>'+field('building','Site, camp or office name',true,'text','e.g. ABC Camp, Jebel Ali Industrial 1')+field('landmark','Nearest landmark',false,'text','optional')+
         '<label class="f" for="note">Anything we should know?</label><textarea id="note" data-k="note" placeholder="Optional, e.g. 2 camps, delivery times">'+esc(s.note)+'</textarea></div>'+
-      '<div class="info">Nothing to pay now. Our team will call you to share the price and the staff menu.</div></div>';
+      '<div class="info">Nothing to pay now. '+coNext()+'</div></div>';
   }
   if(st===2){
-    var rows=[['Company',s.company],['Contact',s.name],['Mobile',s.phone],['Company email',s.cemail],['Area',s.coarea],['Map',s.map?'Added':'Not added'],['Delivery place',s.building+(s.landmark?', near '+s.landmark:'')],['People',s.people],['Meals',s.bmeals.join(' + ')||'To discuss'],['Food',s.bfood||'To discuss'],['Start',s.bstart?niceDate(s.bstart):'To discuss']];
+    var rows=[['Company',s.company],['Contact',s.name],['Mobile',s.phone],['Company email',s.cemail],['Area',s.coarea],['Map',s.map?'Added':'Not added'],['Delivery place',s.building+(s.landmark?', near '+s.landmark:'')],['People',s.people],['Budget',budgetText()],['Meals',s.bmeals.join(' + ')||'To discuss'],['Food',s.bfood||'To discuss'],['Start',s.bstart?niceDate(s.bstart):'To discuss']];
     h='<div class="step"><div class="eyebrow">Step 3 of 3 · Company order</div><h2>Check and send</h2><div class="card sum">'+rows.map(function(r){ return '<div class="r"><span>'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></div>'; }).join('')+'</div>'+
-      '<div class="info">Our team will call you to share the price and the staff menu. Nothing to pay now.</div></div>';
+      '<div class="info">'+coNext()+' Nothing to pay now.</div></div>';
   }
   $('app').innerHTML=h;
   $('bar').style.width=((st+1)/3*100)+'%';
@@ -417,23 +437,76 @@ function renderCo(st){
   bind();
   document.querySelectorAll('.tiles[data-g="bmeals"] .tile').forEach(function(t){ t.onclick=function(){ var v=t.getAttribute('data-v'), i=s.bmeals.indexOf(v); if(i>=0) s.bmeals.splice(i,1); else s.bmeals.push(v); persist(); render(); }; });
 }
+function renderEv(st){
+  st=Math.min(st,2); var h='', i=iftar(), head='<div class="step"><div class="eyebrow">Step '+(st+1)+' of 3 · '+esc(s.group)+'</div>';
+  if(st===0){
+    h=head+'<h2>'+(i?'Your iftar order':'Your party order')+'</h2><p class="lead">For 100 people or more, anywhere in Dubai. You can order even for tomorrow. The price is on request.</p>'+
+      '<div class="card"><h3>What are you ordering?</h3>'+groupChips()+'</div>'+
+      '<div class="card"><h3>'+(i?'People and days':'People and date')+'</h3>'+field('people','How many people? (100 or more)',true,'number','100 or more')+
+        (i?field('edays','For how many days?',true,'number','1 or more')+'<div class="chips" style="margin-top:8px"><button type="button" class="chip'+(String(s.edays)==='1'?' on':'')+'" data-days="1">1 day</button><button type="button" class="chip'+(String(s.edays)==='30'?' on':'')+'" data-days="30">Whole Ramadan (30 days)</button></div>':'')+budgetField()+
+        field('edate',i?'First day':'Party date',true,'date')+(i?'<div class="hint" style="margin:6px 0 0">Ramadan 2027 is expected to start around 8 February. The moon sighting decides. You can book now.</div>':'')+
+        field('etime',i?'When do you need the food? (optional)':'When do you need the food?',!i,'time')+'</div></div>';
+  }
+  if(st===1){
+    var foods=i?['Full iftar kit','Snacks','Dinner']:['Snacks','Biryani or rice','Breads and curries','Full dinner'];
+    h=head+'<h2>Food and place</h2>'+
+      '<div class="card"><h3>What food do you want?</h3><div class="hint">'+(i?'A sample iftar kit: dates, water, fruit, samosa, one Kerala snack and chicken biryani. You can change it.':'Any type of snacks and any Indian food. Pick one or more.')+'</div><div class="chips">'+foods.map(function(f){ return '<button type="button" class="chip'+(s.efood.indexOf(f)>=0?' on':'')+'" aria-pressed="'+(s.efood.indexOf(f)>=0)+'" data-food="'+esc(f)+'">'+esc(f)+'</button>'; }).join('')+'</div>'+(errors.efood?'<div class="err">'+esc(errors.efood)+'</div>':'')+
+        '<label class="f">Kind of food</label>'+chips('ecuisine',['Kerala','South Indian','North Indian','Mixed'],s.ecuisine)+
+        field('epack','How should we pack it?',false,'text','e.g. one box for each person')+
+        '<label class="f" for="note">Dishes you want, or anything we should know</label><textarea id="note" data-k="note" placeholder="Optional, e.g. 100 samosas, 50 pazham pori, no beef">'+esc(s.note)+'</textarea></div>'+
+      '<div class="card"><h3>Where should we deliver?</h3><div class="hint">Any location in Dubai. We deliver only: we don\'t have serving staff.</div>'+field('coarea','Area in Dubai',true,'text','e.g. Mirdif')+field('building','Building, villa or place name',true,'text','e.g. Villa 12, or ABC office')+'<label class="f">Map location (optional)</label>'+mapTools()+'</div></div>';
+  }
+  if(st===2){
+    h=head+'<h2>Your contact</h2><div class="card">'+field('name','Your name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('company','Company or group',false,'text','if any')+field('email','Email',false,'email','optional')+'</div>'+
+      '<div class="card sum"><h3>Your order</h3>'+evRows().map(function(r){ return '<div class="r"><span>'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></div>'; }).join('')+'</div>'+
+      '<div class="info">Nothing to pay now. We call you with the price. Delivery only, no serving staff.</div></div>';
+  }
+  $('app').innerHTML=h;
+  $('bar').style.width=((st+1)/3*100)+'%';
+  $('back').style.display=st===0?'none':''; $('next').style.display=''; $('next').textContent=st===2?'Get my price':'Continue'; $('next').disabled=busyNow;
+  bind();
+  var ed=$('edate'); if(ed) ed.min=dxbDay(1);
+  document.querySelectorAll('[data-days]').forEach(function(b){ b.onclick=function(){ s.edays=b.getAttribute('data-days'); if(s.edays==='30'&&!s.edate&&dxbDay(1)<=RAMADAN) s.edate=RAMADAN; delete errors.edays; track('form_choice',{field:'edays',value:s.edays}); persist(); render(); }; });
+  document.querySelectorAll('[data-food]').forEach(function(b){ b.onclick=function(){ var v=b.getAttribute('data-food'), k=s.efood.indexOf(v); if(k>=0) s.efood.splice(k,1); else s.efood.push(v); delete errors.efood; persist(); render(); }; });
+}
+function evRows(){
+  return [['Order',s.group],['People',s.people]].concat(iftar()?[['Days',s.edays+(+s.edays===1?' day':' days')],['First day',niceDate(s.edate)]]:[['Date',niceDate(s.edate)]],[['Budget',budgetText()],['Time',s.etime||'To discuss'],['Food',s.efood.join(' + ')+(s.ecuisine?', '+s.ecuisine:'')],['Packing',s.epack||'To discuss'],['Place',s.building+', '+s.coarea],['Map',s.map?'Added':'Not added']],s.note?[['Note',s.note]]:[]);
+}
+function evText(){ var ref=String((s.done&&s.done.id)||'').slice(0,8).toUpperCase(); return (iftar()?'IFTAR ORDER':'PARTY ORDER')+(ref?' (Ref '+ref+')':'')+'\n'+evRows().slice(1).map(function(r){ return r[0]+': '+(r[0]==='Map'&&s.map?s.map:r[1]); }).join('\n')+'\nName: '+s.name+(s.company?', '+s.company:'')+'\nMobile: '+s.phone; }
+/* saved = the request is also in the console; if the server could not take it, the WhatsApp message carries the whole order */
+function renderEvDone(){
+  $('bar').style.width='100%'; $('back').style.display='none'; $('next').style.display='none';
+  var wa='https://wa.me/'+BULK_PHONE+'?text='+encodeURIComponent(evText()), saved=!!s.done.id;
+  $('app').innerHTML='<div class="step"><h2>'+(saved?'Thank you, '+esc(String(s.name).split(' ')[0])+' ✅':'One last tap, '+esc(String(s.name).split(' ')[0]))+'</h2><p class="lead">'+(saved?'We\'ve got your '+(iftar()?'iftar':'party')+' order for '+esc(s.people)+' people. We call you with the price. Send us the WhatsApp message too, so we can reach you quickly.':'Send your order to us on WhatsApp, and we call you with the price. The message is ready, with everything you filled in.')+'</p>'+
+    '<a class="btn wa" id="waSend" style="display:block;text-align:center;font-size:17px;padding:16px" href="'+esc(wa)+'" onclick="track(\'contact_whatsapp\',{step:\'event-thank-you\'})">Send on WhatsApp</a>'+
+    '<div class="hint" style="margin:8px 0 16px;text-align:center">WhatsApp opens with the message ready. Please tap Send there.</div>'+
+    '<a class="btn g" style="display:block;text-align:center;font-size:16px;padding:14px" href="tel:+'+BULK_PHONE+'" onclick="track(\'contact_call\',{step:\'event-thank-you\'})">Call '+BULK_SHOW+'</a></div>';
+}
+function sendEv(){
+  busy(true);
+  var fin=function(id){ busy(false); s.done={id:id||'',ev:true}; try{ clearTimeout(saveT); localStorage.removeItem('tayb_kreg'); }catch(e){} render(); window.scrollTo(0,0);
+    var k=iftar()?'iftar':'party', tid=id?'ev-'+id:'ev-'+Date.now().toString(36); track('generate_lead',{lead_type:k+'_order',people:+s.people}); track('conversion',{send_to:'AW-18529136473/1Q2sCKPv66QdENnesINF',transaction_id:tid}); try{ fbq('track','Lead',{content_name:s.group,content_category:k},{eventID:tid}); }catch(e){} };
+  /* The budget also goes in as the first food line, and for companies at the start of the note: so it is in the owner's WhatsApp and mail before the server knows the field (1 January). */
+  post({action:'k_event',data:{type:iftar()?'iftar':'party',people:+s.people,days:iftar()?+s.edays:1,date:s.edate,time:s.etime,food:['Budget '+budgetText()].concat(s.efood),cuisine:s.ecuisine,budget:budgetNum(),pack:s.epack,areaText:s.coarea,place:s.building,map:s.map,note:s.note,name:s.name,phone:s.phone,company:s.company,email:s.email,src:s.src,attr:s.attr}}).then(function(j){
+    if(j&&j.ok) return fin(j.id); if(j&&j.error==='missing'){ busy(false); alert2('Please check the form and try again.'); return; } fin(''); }).catch(function(){ fin(''); });
+}
 function renderCoDone(){
   $('bar').style.width='100%'; $('back').style.display='none'; $('next').style.display='none';
   var ref=String((s.done&&s.done.id)||'').slice(0,8).toUpperCase();
-  var wa='https://wa.me/'+BULK_PHONE+'?text='+encodeURIComponent('Hi, I have sent a staff meals request for '+s.people+' people'+(ref?' (Ref '+ref+')':''));
-  $('app').innerHTML='<div class="step"><h2>Thank you, '+esc(String(s.name).split(' ')[0])+' ✅</h2><p class="lead">We\'ve got your request for '+esc(s.people)+' people at '+esc(s.company)+'. Our team will call you to share the price and the staff menu.</p>'+
+  var wa='https://wa.me/'+BULK_PHONE+'?text='+encodeURIComponent('Hi, I have sent a staff meals request for '+s.people+' people, our budget is about '+budgetText()+(ref?' (Ref '+ref+')':''));
+  $('app').innerHTML='<div class="step"><h2>Thank you, '+esc(String(s.name).split(' ')[0])+' ✅</h2><p class="lead">We\'ve got your request for '+esc(s.people)+' people at '+esc(s.company)+'. '+coNext()+'</p>'+
     '<p class="lead">One last step: send us the WhatsApp message below, so we can reach you quickly.</p>'+
     '<a class="btn wa" id="waSend" style="display:block;text-align:center;font-size:17px;padding:16px" href="'+wa+'" onclick="track(\'contact_whatsapp\',{step:\'company-thank-you\'})">Send on WhatsApp</a>'+
     '<div class="hint" style="margin:8px 0 16px;text-align:center">WhatsApp opens with the message ready. Please tap Send there.</div>'+
     '<a class="btn g" style="display:block;text-align:center;font-size:16px;padding:14px" href="tel:+'+BULK_PHONE+'" onclick="track(\'contact_call\',{step:\'company-thank-you\'})">Call '+BULK_SHOW+'</a></div>';
 }
-/* Fewer than 50 people (owner, 28 Dec 2026): only name, mobile and email are asked, saved as a lead in the console. */
+/* One person, friends and roommates (owner, 28 Dec 2026): only name, mobile and email are asked, saved as a lead in the console. */
 function renderSoon(){
   var sent=s.wait==='soon'; $('back').style.display='none'; $('bar').style.width=sent?'100%':s.group?'60%':'20%';
-  $('next').style.display=s.group&&!sent?'':'none'; $('next').textContent='Send my details'; $('next').disabled=busyNow;
-  if(sent){ $('app').innerHTML='<div class="step"><h2>Registrations will open soon</h2><p class="lead">Thank you, '+esc(String(s.name).split(' ')[0])+' ✅ We saved your details. We\'ll message you on WhatsApp when registration opens.</p><p style="margin-top:18px"><a href="/register-new?group=50" style="color:var(--red);font-weight:600;text-decoration:underline">Ordering for 50 or more people? Request a quote</a></p></div>'; return; }
-  $('app').innerHTML='<div class="step"><h2>How many people are you ordering for?</h2><div class="card">'+groupChips()+'</div>'+
-    (s.group?'<div class="card"><h3>Registrations will open soon</h3><div class="hint">'+(s.group==='Just me'?'Registration for one person':'Registration for '+esc(s.group==='Less than 50 people'?'less than 50 people':s.group))+' is not open right now. Leave your details and we\'ll message you when it opens.</div>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div>':'<p class="hint">Company, site and staff orders for 50 or more people are open now. Price on request.</p>')+'</div>';
+  $('next').style.display=s.group&&!sent?'':'none'; $('next').textContent='Submit and notify me'; $('next').disabled=busyNow;
+  if(sent){ $('app').innerHTML='<div class="step"><h2>Thank you, '+esc(String(s.name).split(' ')[0])+' ✅</h2><p class="lead">You\'re on the list. Plans for one person and friends open soon, and we\'ll message you on WhatsApp when they do.</p><p style="margin-top:18px"><a href="/register-new?group=50" style="color:var(--red);font-weight:600;text-decoration:underline">Ordering for a company or staff? Request a quote</a></p></div>'; return; }
+  $('app').innerHTML='<div class="step"><h2>Get notified now</h2><p class="lead">Plans for one person and friends open soon. Leave your details and we\'ll message you on WhatsApp.</p><div class="card"><h3>How many people are you ordering for?</h3>'+groupChips()+'</div>'+
+    (s.group?'<div class="card"><h3>Your details</h3>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div>':'<p class="hint">Open now, price on request: company, site and staff orders, and one-time iftar and party orders for 100 people or more.</p>')+'</div>';
   bind();
 }
 function sendSoon(){
@@ -443,7 +516,7 @@ function sendSoon(){
   post({action:'k_wait',data:{cid:s.cid,kind:'soon',group:s.group,name:s.name,phone:s.phone,email:s.email,area:'soon',areaLabel:'Opens soon: '+s.group,src:s.src}}).then(function(j){ busy(false); if(j&&j.ok){ s.wait='soon'; persist(); track('waitlist_join',{group:s.group}); renderSoon(); window.scrollTo(0,0); } else alert2('Could not send. Please try again.'); }).catch(function(){ busy(false); alert2('No connection. Please try again.'); });
 }
 function renderWait(){
-  $('bar').style.width='100%'; $('back').style.display=''; $('next').style.display=s.wait==='sent'?'none':''; $('next').textContent='Send my details'; $('next').disabled=busyNow;
+  $('bar').style.width='100%'; $('back').style.display=''; $('next').style.display=s.wait==='sent'?'none':''; $('next').textContent='Submit and notify me'; $('next').disabled=busyNow;
   if(s.wait==='sent'){ $('back').style.display='none'; $('app').innerHTML='<div class="step"><h2>Thank you ✅</h2><p class="lead">We\'ve noted '+esc(areaLabel())+'. We\'ll message you when we start delivering there.</p><p style="margin-top:18px"><a href="#" id="otherAddr" style="color:var(--red);font-weight:600;text-decoration:underline">Have another address in Dubai? Register here</a></p></div>'; $('otherAddr').onclick=function(e){ e.preventDefault(); s.wait=false; s.area=''; s.otherArea=''; s.cid=''; s.step=0; persist(); location.replace('/register-new'); }; return; }
   $('app').innerHTML='<div class="step"><div class="eyebrow">Area not listed</div><h2>Tell us your area</h2><p class="lead">We\'re adding new areas. Leave your details and we\'ll message you when we start there.</p><div class="card">'+
     field('otherArea','Your area in Dubai',true,'text','e.g. Al Quoz 3')+'<div id="areaHint" aria-live="polite"></div>'+field('name','Full name',true,'text','Your name')+field('phone','Mobile number (WhatsApp)',true,'tel','05X XXX XXXX')+field('email','Email',true,'email','you@example.com')+'</div></div>';
@@ -487,7 +560,7 @@ function bind(){
   var ca=$('chArea'); if(ca) ca.onclick=function(){ s.area=''; errors={}; persist(); render(); window.scrollTo(0,0); };
   var bg=$('bigGo'); if(bg) bg.onclick=function(e){ e.preventDefault(); s.group='100+ people'; errors={}; persist(); track('form_choice',{field:'group',value:s.group}); render(); window.scrollTo(0,0); };
   var qi=$('qf'); if(qi){ qi.oninput=function(){ qf=qi.value; var p=qi.selectionStart; render(); var n2=$('qf'); n2.focus(); try{ n2.setSelectionRange(p,p); }catch(e){} }; }
-  document.querySelectorAll('.chips').forEach(function(g){ var k=g.getAttribute('data-g'); g.querySelectorAll('.chip').forEach(function(c){ c.onclick=function(){ var v=c.getAttribute('data-v'); s[k]=k==='days'?+v:v; track('form_choice',{field:k,value:String(v)}); if(k==='cuisine') s.rice=v==='Kerala'?'Motta':v==='South Indian'?'Barik':''; delete errors[k]; persist(); render(); }; }); });
+  document.querySelectorAll('.chips').forEach(function(g){ var k=g.getAttribute('data-g'); g.querySelectorAll('.chip').forEach(function(c){ c.onclick=function(){ var v=c.getAttribute('data-v'), wasEvt=evt(); s[k]=k==='days'?+v:v; track('form_choice',{field:k,value:String(v)}); if(k==='group'){ if((v==='Iftar order'||v==='Party order')!==wasEvt) s.budget=''; /* a month and a day are different budgets */ s.step=0; if(v==='Iftar order'||v==='Party order'){ s.efood=[]; s.wait=false; } } if(k==='cuisine') s.rice=v==='Kerala'?'Motta':v==='South Indian'?'Barik':''; delete errors[k]; persist(); render(); }; }); });
   document.querySelectorAll('.tiles[data-g="meals"] .tile').forEach(function(t){ t.onclick=function(){ var v=t.getAttribute('data-v'), i=s.meals.indexOf(v); if(i>=0) s.meals.splice(i,1); else s.meals.push(v); s.meals.sort(function(a,b){ return ['Breakfast','Lunch','Dinner'].indexOf(a)-['Breakfast','Lunch','Dinner'].indexOf(b); }); delete errors.meals; persist(); render(); }; });
   document.querySelectorAll('[data-k]').forEach(function(el){ el.oninput=function(){ s[el.getAttribute('data-k')]=el.value; persist(); }; el.onchange=el.oninput; });
   document.querySelectorAll('[data-mact]').forEach(function(b){ b.onclick=function(){ mapAct(b.getAttribute('data-mact')); }; });
@@ -496,9 +569,15 @@ function bind(){
 }
 function check(st){
   errors={};
+  if(evt()){
+    if(st===0){ if(!(+s.people>=EV_MIN)) errors.people=+s.people>0?'We take '+(iftar()?'iftar':'party')+' orders for 100 people or more. Please type 100 or more.':'Please type the number of people, 100 or more.'; budgetCheck(); if(iftar()&&!(Math.floor(+s.edays)>=1)) errors.edays='Please type 1 day or more.'; if(!s.edate||s.edate<dxbDay(1)) errors.edate='Please pick a day from tomorrow on. For today, call us on '+BULK_SHOW+'.'; if(!iftar()&&!s.etime) errors.etime='Please pick the time you need the food.'; }
+    if(st===1){ if(!s.efood.length) errors.efood='Pick at least one.'; if(!String(s.coarea).trim()) errors.coarea='Please type the area in Dubai.'; if(!String(s.building).trim()) errors.building='Please type the building, villa or place.'; }
+    if(st===2){ if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(String(s.email).trim()&&!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.email).trim())) errors.email='Please type a valid email, or leave it empty.'; }
+    return !Object.keys(errors).length;
+  }
   if(big()){
     if(st===0){ if(!String(s.company).trim()) errors.company='Please type the company name.'; if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.cemail).trim())) errors.cemail='Please type a valid company email.'; if(!String(s.coarea).trim()) errors.coarea='Please type the area in Dubai.'; }
-    if(st===1){ if(!(+s.people>=50)) errors.people='Company orders start from 50 people. For fewer people, go back and pick the group size in step 1.'; if(!String(s.building).trim()) errors.building='Please type the site, camp or office name.'; }
+    if(st===1){ if(!(Math.floor(+s.people)>=1)) errors.people='Please type the number of people.'; budgetCheck(); if(!String(s.building).trim()) errors.building='Please type the site, camp or office name.'; }
     return !Object.keys(errors).length;
   }
   if(st===1){ if(!s.cuisine) errors.cuisine='Pick your food.'; if(!n()) errors.meals='Pick at least one meal.'; }
@@ -508,15 +587,17 @@ function check(st){
   if(st===4){ if(!s.terms) errors.terms='Please agree to the terms.'; }
   return !Object.keys(errors).length;
 }
-function go(st){ s.step=st; persist(); render(); window.scrollTo({top:0,behavior:'smooth'}); track('form_step',{step:st,name:STEPS[st]});
+function go(st){ s.step=st; persist(); render(); window.scrollTo({top:0,behavior:'smooth'}); track('form_step',{step:st,name:evt()?EV_STEPS[Math.min(st,2)]:STEPS[st]});
+  if(evt()) return;
   if(st>=1 && !s.leadSent && phoneOk(s.phone) && !big()){ s.leadSent=true; persist(); try{ fbq('track','Lead',{currency:'AED',value:fee(),content_name:planName()},{eventID:'lead-'+s.cid}); }catch(e){} track('form_contact_added',{value:fee(),currency:'AED'}); }
   if(st===4 && !big()){ try{ fbq('track','InitiateCheckout',{currency:'AED',value:fee()}); }catch(e){} track('begin_checkout',{currency:'AED',value:fee()}); } }
 function planName(){ return (s.cuisine||'')+' '+n()+' times monthly'+(s.sunday?' + Sunday':''); }
 function post(body){ return fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){ return r.json(); }); }
-function busy(b){ busyNow=b; $('next').disabled=b; $('next').textContent=b?'Sending…':(s.wait||(!SMALL_OPEN&&!big())?'Send my details':big()&&s.step===2?'Request a quote':!big()&&s.step===4?'Submit registration':'Continue'); }
+function busy(b){ busyNow=b; $('next').disabled=b; $('next').textContent=b?'Sending…':evt()?(s.step>=2?'Get my price':'Continue'):(s.wait||(!SMALL_OPEN&&!big())?'Submit and notify me':big()&&s.step===2?'Request a quote':!big()&&s.step===4?'Submit registration':'Continue'); }
 $('back').onclick=function(){ if(SMALL_OPEN&&s.wait){ s.wait=false; s.step=0; render(); return; } if(s.step>0) go(s.step-1); };
 $('next').onclick=function(){
   if(busyNow) return;
+  if(evt()){ if(!check(Math.min(s.step,2))){ track('form_error',{step:s.step,fields:Object.keys(errors).join(',')}); render(); var e0=document.querySelector('.err'); if(e0) e0.scrollIntoView({behavior:'smooth',block:'center'}); return; } if(s.step<2) go(s.step+1); else sendEv(); return; }
   if(!SMALL_OPEN&&!big()){ sendSoon(); return; }
   if(s.wait){
     errors={}; if(!String(s.otherArea).trim()) errors.otherArea='Please type your area.'; if(!String(s.name).trim()) errors.name='Please type your name.'; if(!phoneOk(s.phone)) errors.phone='Please type a valid mobile number.'; if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(String(s.email).trim())) errors.email='Please type a valid email.';
@@ -529,10 +610,12 @@ $('next').onclick=function(){
   if(big()){
     if(s.step<2){ go(s.step+1); return; }
     busy(true);
-    post({action:'k_company',data:{company:s.company,name:s.name,phone:s.phone,email:s.cemail,areaText:s.coarea,place:s.building,landmark:s.landmark,map:s.map,note:s.note,people:+s.people,meals:s.bmeals,food:s.bfood,start:s.bstart,src:s.src,cid:s.cid,attr:s.attr}}).then(function(j){
+    var np=Math.floor(+s.people), send=function(small){ return post({action:'k_company',data:{company:s.company+(small?' ('+np+' people)':''),name:s.name,phone:s.phone,email:s.cemail,areaText:s.coarea,place:s.building,landmark:s.landmark,map:s.map,note:(small?'REAL NUMBER OF PEOPLE: '+np+'. ':'')+'BUDGET: '+budgetText()+'. '+s.note,budget:budgetNum(),people:small?50:np,meals:s.bmeals,food:s.bfood,start:s.bstart,src:s.src,cid:s.cid,attr:s.attr}}); };
+    /* Until its update of 1 January the server takes only 50 or more: a smaller company is then sent once more as 50, with the real number in its name and note. */
+    send(false).then(function(j){ return j&&!j.ok&&np<50&&j.error==='missing'&&String(j.missing)==='people'?send(true):j; }).then(function(j){
       busy(false); if(!j||!j.ok){ alert2('Please check the form and try again.'); return; }
       s.done={id:j.id,co:true}; persist(); try{ clearTimeout(saveT); localStorage.removeItem('tayb_kreg'); }catch(e){}
-      render(); window.scrollTo(0,0); track('generate_lead',{lead_type:+s.people>=100?'company_100_plus':'company_50_100',people:+s.people}); track('conversion',{send_to:'AW-18529136473/1Q2sCKPv66QdENnesINF',transaction_id:'co-'+j.id}); /* Google Ads "Submit lead form", once per company request, no value (price on request) */ try{ fbq('track','Lead',{content_name:'Company order '+s.group,content_category:'company'},{eventID:'co-'+j.id}); }catch(e){}
+      render(); window.scrollTo(0,0); track('generate_lead',{lead_type:+s.people>=100?'company_100_plus':'company_under_100',people:+s.people}); track('conversion',{send_to:'AW-18529136473/1Q2sCKPv66QdENnesINF',transaction_id:'co-'+j.id}); /* Google Ads "Submit lead form", once per company request, no value (price on request) */ try{ fbq('track','Lead',{content_name:'Company order '+s.group,content_category:'company'},{eventID:'co-'+j.id}); }catch(e){}
     }).catch(function(){ busy(false); alert2('No connection. Please try again.'); });
     return;
   }
@@ -574,21 +657,21 @@ window.addEventListener('pagehide',function(){ if(formStarted && !s.done && !s.w
   function draw(){ var m=$('msgs'); m.innerHTML=chat.map(function(x){ return '<div class="m '+(x.r==='u'?'u':x.r==='t'?'t':'a')+'">'+esc(x.t)+'</div>'; }).join(''); m.scrollTop=m.scrollHeight; }
   function add(r,t){ chat.push({r:r,t:t}); if(chat.length>60) chat=chat.slice(-60); save(); draw(); }
   function handoff(t){
-    var msg='Hi Tayb Meals, I am registering on your website and need help: '+t+' (I am at the "'+STEPS[s.step]+'" step'+(s.name?', name: '+s.name:'')+')';
+    var msg='Hi Tayb Meals, I am registering on your website and need help: '+t+' (I am at the "'+(evt()?s.group+', '+EV_STEPS[Math.min(s.step,2)]:STEPS[s.step])+'" step'+(s.name?', name: '+s.name:'')+')';
     add('a','Our team will answer you on WhatsApp. Tap the button below. Your form answers stay saved here.');
-    var x=document.createElement('a'); x.className='btn wa'; x.style.margin='4px 0'; x.target='_blank'; x.rel='noopener'; x.href='https://wa.me/'+(big()?BULK_PHONE:WA)+'?text='+encodeURIComponent(msg); x.textContent='💬 Continue on WhatsApp'; $('msgs').appendChild(x); $('msgs').scrollTop=$('msgs').scrollHeight;
+    var x=document.createElement('a'); x.className='btn wa'; x.style.margin='4px 0'; x.target='_blank'; x.rel='noopener'; x.href='https://wa.me/'+(big()||evt()?BULK_PHONE:WA)+'?text='+encodeURIComponent(msg); x.textContent='💬 Continue on WhatsApp'; $('msgs').appendChild(x); $('msgs').scrollTop=$('msgs').scrollHeight;
     track('chat_whatsapp_handoff',{step:s.step});
   }
   function ctx(){ return { form:'partner', page:'register-new', group:s.group, step:big()?CO_STEPS[Math.min(s.step,2)]:STEPS[s.step], area:s.area, cuisine:s.cuisine, meals:s.meals.join(', '), days:'monthly, Mon to Sat', sunday:s.sunday, start:s.start, fee:fee(), errors:errors }; }
   $('chatBtn').addEventListener('click',function(){
     open=true; $('chat').classList.remove('hidden'); $('chatBtn').classList.add('hidden');
-    if(!chat.length) add('a','Hi'+(s.name?' '+s.name.split(' ')[0]:'')+'! 👋 I\'m the Tayb registration assistant. '+(SMALL_OPEN?'Questions about plans, prices, dates, the menu or delivery? Ask me here.':'Questions about staff meals for 50 or more people, or when registration opens? Ask me here.'));
+    if(!chat.length) add('a','Hi'+(s.name?' '+s.name.split(' ')[0]:'')+'! 👋 I\'m the Tayb registration assistant. '+(SMALL_OPEN?'Questions about plans, prices, dates, the menu or delivery? Ask me here.':'Questions about company and staff meals, iftar and party orders, or when registration opens? Ask me here.'));
     draw(); $('chatIn').focus(); track('chat_open',{step:s.step});
   });
   $('chatX').addEventListener('click',function(){ open=false; $('chat').classList.add('hidden'); $('chatBtn').classList.remove('hidden'); });
   $('chatForm').addEventListener('submit',function(e){
     e.preventDefault(); var t=$('chatIn').value.trim(); if(!t) return; $('chatIn').value='';
-    add('u',t); chat.push({r:'t',t:'typing…'}); draw();
+    add('u',t); if(evt()||(big()&&!coBig())){ handoff(t); return; } /* the assistant learns about companies under 100 with the server update of 1 January */ chat.push({r:'t',t:'typing…'}); draw();
     fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'chat',id:cid,phone:String(s.phone||'').replace(/\D/g,''),name:s.name,text:t,ctx:ctx()})})
       .then(function(r){return r.json();})
       .then(function(d){ chat=chat.filter(function(x){return x.r!=='t';}); if(!d.ok||!d.reply) throw new Error('x'); add('a',d.reply); })
