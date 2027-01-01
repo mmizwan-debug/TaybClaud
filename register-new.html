@@ -671,7 +671,7 @@ window.addEventListener('pagehide',function(){ if(formStarted && !s.done && !s.w
   $('chatX').addEventListener('click',function(){ open=false; $('chat').classList.add('hidden'); $('chatBtn').classList.remove('hidden'); });
   $('chatForm').addEventListener('submit',function(e){
     e.preventDefault(); var t=$('chatIn').value.trim(); if(!t) return; $('chatIn').value='';
-    add('u',t); if(evt()||(big()&&!coBig())){ handoff(t); return; } /* the assistant learns about companies under 100 with the server update of 1 January */ chat.push({r:'t',t:'typing…'}); draw();
+    add('u',t); if(evt()){ handoff(t); return; } chat.push({r:'t',t:'typing…'}); draw();
     fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'chat',id:cid,phone:String(s.phone||'').replace(/\D/g,''),name:s.name,text:t,ctx:ctx()})})
       .then(function(r){return r.json();})
       .then(function(d){ chat=chat.filter(function(x){return x.r!=='t';}); if(!d.ok||!d.reply) throw new Error('x'); add('a',d.reply); })
