@@ -114,3 +114,18 @@ What buyers are told to check: Dubai Municipality food permit, Foodwatch, packed
 - Google's AI names Tayb with the owner's number for camp catering and site meals, but still quotes the closed AED 170 to 390 prices. Recheck about 6 Jan.
 - Done: camp page, one new question: "What are the food rules for labour camps in Dubai?" (visible text = structured data). Google shows this kind of question on both camp searches. Source: Dubai Municipality, DM-HSD-GU85-LAC2 version 5, 30 Sep 2025, sections 7-2, 7-3 and 8; u.ae gives the same one third rule. It says nothing about our own permits. Title, H1 and description not changed.
 - Note for the article: the federal rule changed in 2026 (Ministerial Resolution 122 of 2026 replaces 44 of 2022, per Clyde & Co). Read the resolution itself before writing about it. The staff meals cost article mentions the 50 workers and AED 1,500 rule: check it against the new text.
+
+## 1 Jan 2027, daily check (public holiday; cloud browser set to Dubai, not the owner's computer, so compare with care)
+| Search | 31 Dec | 1 Jan | Our page |
+|---|---|---|---|
+| labour camp catering dubai | 4 | **4** | camp |
+| labour accommodation catering dubai | 3 | **5** ("Web" tab; a 4 days old Facebook post is new above us) | camp |
+| construction site meals dubai | 1 and 4 | **1** and 4 | camp, site crew article |
+| staff meals supplier dubai | 2 | **2** (1 in the owner's Chrome this morning) | staff |
+| staff meals dubai | page 2 | **8** (cost article; "Web" tab) | cost article |
+
+- Above us on the camp searches, still: ProCat, LIMS, Expanda.
+- Google's AI names Tayb with the sales number for camp catering. New in its advice to buyers: ask about notice for headcount changes, shift times, Ramadan and packaging. It still gives AED 170 to 390 as a price example. Recheck about 6 Jan.
+- Google's result for the cost article still shows an old team price that is no longer on the page: it has not read the page again.
+- No website change today: the owner keeps website edits for 2 January. Ready for 2 January: one new question on the camp page, "Can we change the number of workers during the month?" (the staff page already answers it).
+- Needs the owner's yes: one line in the cost article. It gives the UAE-wide wage limit for worker housing (AED 1,500); in Dubai it is AED 2,000 (Executive Council Resolution 12 of 2025, read at DLA Piper; the official page could not be opened). Ministerial Resolution 122 of 2026 keeps the 50 workers and AED 1,500 rule (Clyde & Co, Morgan Lewis), so that note of 31 Dec is closed.
