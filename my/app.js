@@ -179,7 +179,7 @@
     },
     menu: function () {
       return '<h1 class="page-h">Menu</h1>' + (S.me.menu && S.me.menu.ready && /^https:\/\/taybmeals\.com\//.test(S.me.menu.url) ? '<p class="sub">See what we cook this month.</p><br><a class="btn" href="' + esc(S.me.menu.url) + '">Open the menu</a>'
-        : '<section class="soon"><img src="/images/real-meals/m10.webp" alt="Rice and chicken packed in meal boxes"><div><h2 style="font-size:21px">The new menu is coming soon</h2><p class="sub">It will show here' + (pushState() === 'on' ? ', and we’ll send you a notification.' : '. Turn on notifications and we’ll tell you when it’s ready.') + '</p></div></section>' + (pushState() === 'on' || pushState() === 'none' ? '' : '<br><button class="btn line" data-do="push">Turn on notifications</button>'));
+        : '<section class="soon"><img src="/images/events/chapati-chicken-dal.webp" alt="Chapati, rice, chicken and dal packed in meal boxes"><div><h2 style="font-size:21px">The new menu is coming soon</h2><p class="sub">It will show here' + (pushState() === 'on' ? ', and we’ll send you a notification.' : '. Turn on notifications and we’ll tell you when it’s ready.') + '</p></div></section>' + (pushState() === 'on' || pushState() === 'none' ? '' : '<br><button class="btn line" data-do="push">Turn on notifications</button>'));
     },
     support: function () {
       var l = S.msgs || [], topics = ['Delivery', 'Payment', 'Hold my meals', 'Food', 'Change my plan', 'Something else'];
