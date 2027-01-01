@@ -5222,3 +5222,15 @@ Rules followed: the hold on delivery times (31 Dec, 9:05 PM) and the newest owne
 - If you want: join the "BACHELOR MEALS - MONTHLY MESS - DUBAI" Facebook group and share the bachelor page there.
 - Free listing on messmeals.com (from yesterday), if not done.
 - Still open: no company request finished the form on 30–31 Dec; a quick test of the company form on your phone would help.
+
+## 2027-01-01 — Morning check, second run (Veg Only switch)
+A second morning run fired at the same time as the one above; its search and AI results match (Tamil page #1 for "south indian mess in dubai", Tamil #2 for "tamil nadu meals near me dubai", staff page #1 for "office lunch delivery for employees dubai monthly", not in top 8 for "kerala fish meals near me dubai"). Only the new finding is logged here.
+- **Wrong fact found:** 14 pages tell people to "use the Veg Only switch" in the E-Menu Book or menu. The live E-Menu Book (/meal-plan-menu, checked in Chrome today) has no such switch, only Kerala / South Indian / North Indian tabs.
+- **Fixed (this commit), visible FAQ and JSON-LD, pages not edited in the last day:** kerala-mess-dubai, tamil-mess-dubai, north-indian-tiffin-service-dubai, mess-in-al-mankhool.
+  - "Use the Veg Only switch in our E-Menu Book." → "See the veg dishes of each day in our E-Menu Book."
+  - North Indian: "so use the Veg Only switch in our E-Menu Book when you choose." → "so see the veg dishes of each day in our E-Menu Book."
+  - Al Mankhool: "Use the Veg Only switch on our menu / monthly menu to see only veg dishes." → "See the veg dishes of each day on our monthly menu."
+  - sitemap.xml lastmod 2027-01-01 for the 4 pages.
+- **Left (changed in the last day):** mess-in-al-nahda, mess-in-bur-dubai, mess-in-international-city (this morning), mess-in-al-qusais, mess-in-barsha-heights-tecom, mess-in-difc, mess-in-karama, tiffin-service-dubai. Homepage (owner only) and menu-classic.html left alone.
+- **Plan for tonight:** same sentence fix on the 8 pages above; north-indian "vegetarian tiffin" FAQ says "pick only veg dishes" but the menu is fixed and menu.html says there is no pure veg plan yet: rewrite that answer to match.
+- **Owner to-do:** homepage FAQ says "Turn on Veg Only in our E-Menu Book": remove it or bring the switch back. Two morning runs fired at the same time today: check whether two morning scheduled tasks exist.
