@@ -904,27 +904,45 @@ Daily audit task runs 9:23 AM Dubai (owner, 16 Dec 2026: "audit every day ... if
 day ... sometimes content out of the industry"). It reads FB/IG/YouTube numbers, marks posts WIN/OK/FLOP, researches fixes
 (including out-of-industry relatable formats) and writes 1-3 changes here. The 10:13 AM daily studio MUST apply these
 decisions to tomorrow's posts (within STRICT RULES).
-**CHECKED 1 JAN 2027, 9:25 AM (daily audit): the gap ended on Thu 31. Staff-meals reel "Who feeds 120 staff in Dubai, every day?" (5:30 PM) = IG 776 views / 727 reach
-in ~16 h = 3.3x baseline, best non-skit since 24 Dec. But hold is weak: 3 s average play. IG photo (12:30, BULK/IFTAR/PARTY list) = 96 views / 60 reach = FLOP.
-Facebook copy 16 views, YouTube copy 8 views (14.3% viewed). NOTHING posted or scheduled for today Fri 1 Jan. FB scheduled: 2, 3, 4, 5, 7 Jan (all staff / iftar; IG scheduled: not visible).**
-Decisions from audit 1 Jan 2027 (apply to Sat 2 Jan posts and after, until replaced). The owner's 28 Dec 6:43 PM block at the TOP of this file beats any older CTA or price line
+**CHECKED 2 JAN 2027, 9:25 AM (daily audit): Fri 1 Jan had ZERO posts on FB, IG and YouTube (yesterday's decision 3 was not done). Today Sat 2: only one FB picture at 12:30 is scheduled,
+IG has nothing. The staff reel of Thu 31 is still our best recent post: IG 877 views / 822 reach (3.7x baseline), but 3 s average play and only 4 follows that day.**
+Decisions from audit 2 Jan 2027 (apply to Sat 2 - Mon 4 posts, until replaced). The owner's 28 Dec 6:43 PM block at the TOP of this file beats any older CTA or price line
 (company orders only, "100+ people" in posts, no plan prices or "Register now" for single people).
-1. STAFF-MEALS REEL = KEEP, BUT FIX SECOND 1-3. Same topic that won on Thu (a person in charge of feeding 100+ people), now as a SPOKEN office/site skit, 10-15 s:
-   second 1 = an AI-labelled HR/admin or site supervisor says one line to camera ("120 people. One lunch break. My problem." / Hindi "120 log, ek lunch break. Mera tension.");
-   seconds 2-8 = 2-3 fast cuts of the daily chaos (phone ringing, list of names, empty table); last 3 s = packed boxes on one table + "Staff meals for 100+ people. Price on request."
-   + "DM us BULK". Why: the topic pulled 727 non-follower reach on IG, but 3 s average play = people left before the food; speech + a person in the first 2 s held 7 s on Kannur.
-   Proof: IG views > 470 (2x baseline) AND average play >= 5 s.
-2. NO IG PHOTO POSTS AND NO TEXT-LIST PICTURES for company offers. The 12:30 list photo got 60 reach (story 87). Put the BULK / IFTAR / PARTY list in STORIES only, every reel
-   goes to IG as a reel. Proof: every IG feed post >= 235 views.
-3. FILL TODAY AND TOMORROW ON INSTAGRAM. Fri 1 has 0 posts; IG daily views were already down to 868 on 30 Dec (-36% vs 29 Dec). The studio sends the owner ONE ready reel for IG today
-   (5:30 or 8 PM), e.g. the "New Year, first lunch break" office skit: an HR person on 1 Jan looks at "2027 goals: 1. feed 120 people every day" (out of industry: office New Year
-   resolution humour, Corporate Natalie / ClickUp-style workplace skit). Check that IG has a reel on Sat 2 as well, not only the FB picture.
+1. NO EMPTY IG DAY. Before building anything new, the studio checks the Planner: if Sat 2 or Sun 3 has no IG reel, it sends the owner ONE ready IG reel for that day first (re-use a
+   ready staff / iftar video already on the YouTube schedule, e.g. "Iftar for 150 people, the whole month?" or "100+ staff ka khana, har din?", cut to 10-15 s). One reel a day on IG beats
+   three perfect ones that never post. Proof: IG daily views stay >= 1,300 on 2-4 Jan.
+2. MONDAY 4 JAN = "BACK TO OFFICE" SKIT (out of industry: back-to-work office humour). Mon 4 is the first full office day after the holiday and schools reopen. 10-15 s, SPOKEN in second 1 by an
+   AI-labelled HR/admin person at a desk: "4 January. 120 people back. One lunch break." (Hindi: "4 January. 120 log wapas. Ek lunch break.") -> 2-3 fast chaos cuts -> packed boxes on one
+   table + "Staff meals for 100+ people. Price on request." + "DM us BULK". Post at 12:30 or 5:30 on Mon 4 (IG first). Proof: IG views > 470 AND average play >= 5 s.
+3. TURN REACH INTO FOLLOWS. Every staff reel ends with ONE line on screen and in the caption: "Follow for Monday's office lunch skit 👇" (a series promise, like the Kannur episodes), plus
+   "Tag the person who arranges lunch in your office". Proof: IG follows >= 8 on the day of a 470+ reel. Keep: no IG photos, lists go to stories only (decision of 1 Jan).
 YouTube: copy only; staff Shorts get nothing there (8 views), never build for YouTube. Facebook: B2B copy fine, judge by IG.
 STILL VALID: spoken own-language first line; "Dubai" in second 1; AI people labelled; no real buildings or logos; staff-meals posts say "100+ people" only; Comment/DM answers follow the top block.
 OWNER, NOT STUDIO: per the 26 Dec owner rule NO post is hidden for its price - the audit hid nothing.
 
 ## Daily audit
 (newest first, last 14 days; filled by the daily audit task)
+
+### 2 Jan 2027 (no new posts since Thu 31 5:30 PM; numbers read 9:25-9:45 AM Dubai)
+Meta per-post table still ends on Thu 31 (posts ~40 h old = near final); IG account graph now includes 31 Dec. Only views / reach / viewers / interactions / likes columns read today.
+| Post | Slot | Format | Views IG / FB | IG reach / FB viewers | Interactions / likes (IG) | YouTube | Verdict |
+|---|---|---|---|---|---|---|---|
+| Fri 1 Jan (all slots) | - | - | no post on FB, IG or YouTube | - | - | - | MISSED DAY (holiday, best day to post) |
+| Thu 31 "Who feeds 120 staff in Dubai, every day?" | 5:30 | reel | 877 / 17 | 822 / 16 | 3 / 1 | 17-18 views, 0 likes | WIN on IG reach (3.7x, near final), weak hold (3 s on 1 Jan) |
+| Thu 31 BULK/IFTAR/PARTY list | 12:30 | IG photo | 131 / - | 83 / - | 1 / 1 | - | FLOP (0.6x, final) |
+| Thu 31 IG story (same offer) | 12:30 | story | 89 | - | 1 / 1 | - | OK for a story |
+Account: IG 30 days to 31 Dec: views 222.1K (+458.5%), reach 134.7K, interactions 11K, link clicks 146, profile visits 5K, follows 798. IG daily 29 / 30 / 31 Dec: views 1,349 / 868 / 1,873,
+  reach 751 / 550 / 1,273, follows 3 / 4 / 4, profile visits 39 / 38 / 36 (the staff reel doubled the day, but only 4 follows). FB 30 days: views 3.6K (-93%), viewers 2.4K, interactions 12, link clicks 1.
+  YouTube 28 days: 7.4K views, 9.8 h, +6 subscribers (total 13); 48-hour views 84 (was 160 on 31 Dec). Top now: Al Qusais 24, staff 18, Karama cricket 11. UAE share: not visible. Viewed vs swiped: not visible.
+Stories: no story since Thu 31. FB stories 0 (insights off).
+SCHEDULE: Planner Fri 1 = empty; Sat 2 = ONE FB post 12:30 (staff-meals picture), IG nothing, no stories. YouTube scheduled: 3 Jan (iftar 150), 5 Jan (Hindi staff), 6 Jan (office iftar), 10 Jan, 12 Jan; today 0.
+Old prices: hid nothing (owner rule 26 Dec: no post is hidden for its price).
+Baseline: 235 (unchanged; no new posts). Viral line 2x = 470+.
+- Working: B2B "who feeds the team" topic as an IG REEL (822 reach, best since Kannur); dated, relatable hooks; spoken regional skits (Kannur 1,603).
+- Not working: empty days (Fri 1 = 0, Sat 2 = 0 on IG); IG photos (83 reach); reels reach non-followers but do not turn them into follows (4 a day); staff content on FB (16) and YouTube (18).
+- Research found: UAE private sector had only Fri 1 off, so Mon 4 is the first full office day + schools reopen (Khaleej Times, lead: https://khaleejtimes.com/uae/new-year-2027-uae-announces-up-to-3-day-public-holiday-for-govt-private-employees ;
+  schools: https://www.khaleejtimes.com/uae/uae-school-holidays-after-winter-break-key-dates); "how people really feel about the office" posts keep going viral, back-to-office humour is evergreen
+  (Fairygodboss, lead: https://fairygodboss.com/career-topics/8-viral-posts-that-show-how-people-really-feel-about-the-office-right-now). Leads only, not read in full.
 
 ### 1 Jan 2027 (posts Thu 31 Dec; numbers read 9:25-9:40 AM Dubai)
 Meta per-post table has Thu 31 posts (~16-21 h old); account graphs end on 30 Dec. FB reach retired = viewers.
@@ -1249,74 +1267,9 @@ Baseline (median, 13-19 Dec, IG+FB): all posts 163; reels 180; photos/carousels 
 - Old prices: no newly found post, nothing hidden today. Seen again: the Instagram highlight "Plans" still shows 199/359/459 - waiting for the owner, as are the
   5 Instagram reels of 14-15 Dec listed in Learnings.
 
-### 19 Dec 2026 (posts 16-18 Dec; numbers read 9:25-9:35 AM Dubai)
-Comments/shares/saves on FB+IG = 0 for every post. Fri posts are only 13-21 h old. Watched % = average watch time / length.
-| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | YouTube Short | Verdict |
-|---|---|---|---|---|---|---|---|
-| Fri 18 Malayali, onnichirunnu kazhikkaam | 8 PM | reel 14 s | 110+143=253 | 106 / 130 | 2s / 3s (~14-21%) | 107 views, 18.4% stayed, 8 s avg (58%), 0 likes | OK - reach 1.4x baseline in 13 h (own language, Friday mood); hold weak: wide people shot in a blurred band |
-| Fri 18 Drone show at 8 or 10 | 5:30 | reel 9 s | 31+12=43 | 26 / 11 | 2s / 2s (~22%) | 25 views, 12.5% stayed, 1 like | FLOP - event info, no joke, people in frame 1 |
-| Fri 18 Ghar ka khana (Hindi) | 12:30 | reel 14 s | 43+12=55 | 36 / 12 | 3s / 1s | 1 view | FLOP - wide family table, small food, generic line |
-| Thu 17 School's out, family dinner | 8 PM | reel 22 s | 56+44=100 (1 like) | 55 / 39 | 5s / 3s | 4 views, 0% stayed | FLOP - long, wide family table |
-| Thu 17 Kids home, 3 steps | 5:30 | carousel | 36+2=38 | 14 / 1 | - | - | FLOP - static |
-| Thu 17 Rasam weather (Tamil) | 12:30 | reel 18 s | 55+215=270 | 55 / 201 | 3s / 3s (~17%) | 1,041 views, 44.9% stayed, 11 s avg (63%), 6 likes, 1 share | WIN - best Short ever; full-screen food, Tamil, weather |
-| Wed 16 Malayali sambar | 8 PM | reel 20 s | 167+217=384 (1 like) | 144 / 201 | 4s / 3s | 37 views | WIN on reach, weak hold |
-| Wed 16 Office cricket commentator | 5:30 | photo | 25+18=43 | 16 / 11 | - | - | FLOP - static |
-| Wed 16 Match at 12:30 | 12:30 | reel 17 s | 133+45=178 | 116 / 45 | 3s / 2s | 30 views | OK |
-Stories 18 Dec: 3 FB + 3 IG went live; viewers, exits not visible. Link clicks 0 on both accounts.
-NORTH STAR: followers FB 115 (same as yesterday), IG 418 (same), YouTube 9 (8 yesterday). Views 11-17 Dec vs the 7 days before (Meta's own
-comparison): FB 1.1K (+346.8%), viewers 920; IG 2,141 (+34.8%), reach 920 (+157.7%), interactions 22 (+340%, 18 of them on 14 Dec),
-follows IG 4 / FB 1. IG profile visits 54 (+45.5%). IG views fell from 492 (16 Dec) to 194 (17 Dec) - watch it tomorrow, Thu posts were weak.
-YouTube: 1,197 views in 48 h. FB 30 days is still 1.9K (-99.1%), same unexplained Oct-Nov gap as yesterday.
-Baseline (median, 13-18 Dec, IG+FB): all posts ~82; reels ~176; photos/carousels ~40. YouTube Short ~34 (outliers 1,041, 454).
-- Working: full-screen food + own language (Rasam 45% stayed vs 0-18% for the wide-people openings); Malayalam at 8 PM; FB + IG weekly views up.
-- Not working: people-around-a-table openings in a blurred band; Hindi/family reels (55, 100 views); static posts; views are not turning into
-  follows; every caption opens with the same AED 5 line.
-- Research found: simple feeling wins - a Kerala-born expat's Dubai Run in a saree passed 500,000 views in a day (Gulf News, 23 Nov 2026:
-  https://gulfnews.com/uae/dubai-run-2026-indian-expat-runs-10km-in-saree-to-salute-uae-video-goes-viral-1.500757163); a man asking his
-  grandparents "how do you feel?" in a Dubai pool went viral (Gulf News, 15 Jan 2026:
-  https://gulfnews.com/uae/viral-video-indian-teen-takes-grandparents-to-dubai-infinity-pool-warms-viewer-hearts-1.500409539) -> "Kazhicho?" reel.
-  "Where did all your money go?" 8-12 s, one card tap per beat, sound used in 8K+ reels (New Engen, 18 Dec 2026:
-  https://newengen.com/insights/instagram-trends/) -> salary reel. Absurd "third thing" jokes are big in India now, Malayalam/Tamil included
-  (ThePrint, 12 Dec 2026: https://theprint.in/opinion/viral-spiral/absurd-instagram-trend-pord-vorp-sicnorp/3124890/) -> next idea: "Lunch. Dinner. And the
-  third meal only roommates know." Small-room tours in Dubai went viral twice this year (Asianet Newsable, 8 Sep 2026:
-  https://newsable.asianetnews.com/world/indian-woman-shows-shocking-tiny-dubai-room-that-costs-rs-30000-a-month-video-articleshow-3y6yw7g) -> idea:
-  respectful "Bed space tour in 12 seconds" for "Dubai-il oru divasam". Shorts of new channels: median ~1,300 views each, but the best of the first 10 gets
-  ~8,800, so more good tries = more chances (vidIQ, 30 Jul 2026, selected sample: https://vidiq.com/research/youtube-first-10-videos-study/).
-
-### 18 Dec 2026 (posts 14-17 Dec; numbers read 9:25-9:45 AM Dubai)
-Likes/comments/shares/saves on FB+IG = 0 for every post below unless written. Thu posts are only 13-21 h old.
-| Post | Slot | Format | Views IG+FB | IG reach / FB viewers | Avg watch IG / FB | YouTube Short | Verdict |
-|---|---|---|---|---|---|---|---|
-| Thu 17 School's out, family dinner | 8 PM | reel 22 s | 37+43=80 | 40 / 38 | 4s / 3s (~16%) | 1 view | FLOP so far - long, generic family table, no "you" |
-| Thu 17 Kids home, 3 steps | 5:30 | carousel | 18+2=20 | 8 / 1 | - | - | FLOP - static, again |
-| Thu 17 Rasam weather (Tamil) | 12:30 | reel 18 s | 49+214=263 | 49 / 200 | 3s / 3s (~17%) | 812 views, 45% stayed, 11 s avg (61%), 5 likes, 1 share, +1 sub | WIN - food first, own language, weather moment |
-| Wed 16 Malayali sambar | 8 PM | reel 20 s | 164+217=381 | 142 / 201 | 4s / 3s | 37 views, 28.1% stayed, 1 like | WIN on reach (2.2x reel baseline), weak hold |
-| Wed 16 Office cricket commentator | 5:30 | photo | 19+18=37 | 14 / 11 | - | - | FLOP - static |
-| Wed 16 Match at 12:30 | 12:30 | reel 17 s | 130+45=175 | 113 / 45 | 3s / 2s | 30 views, 33.3% stayed | OK |
-| Tue 15 Winter break | 8 PM | reel 20 s | 122+205=327 | 111 / 197 | 4s / 2s | private (456 before) | OK - reach good, hold weak |
-| Tue 15 Dubai winter mode | 5:30 | photo | 28+8=36 | 16 / 7 | - | - | FLOP - static |
-| Tue 15 Lunch at the office again? | 12:30 | reel 20 s | 122+48=170 | 107 / 47 | 3s / 2s | - | OK |
-Mon 14 (IG now): Tamil 161 (2 likes, 8 shares), Hindi 45, Malayalam 48, lunch circle 20.
-Stories 16 Dec: IG viewers show "--", FB 0 (FB story insights off); exits not visible. Link clicks "--" / not visible.
-Account, last 7 days (10-16 Dec) vs 3-9 Dec, summed from the daily graphs: FB views 965 vs 156 (about 6x); IG views 2,187 vs 1,566
-(+40%). Last 30 days vs the 30 before: FB views 1.6K (DOWN 99.3%), IG views 6.9K (DOWN 95.2%), IG reach 1.6K (DOWN 98.3%).
-Reason for the much bigger Oct-Nov numbers is not visible here (check whether ads ran then). CORRECTION: the 17 Dec audit wrote FB
-"+99.4%"; today Meta shows a red down arrow for nearly the same period, so that was most likely a misread drop.
-Followers: FB 115, IG 418 (421 on 14 Dec; 30 days: 17 follows, 22 unfollows). YouTube 8 subscribers, 1,143 views in 48 h.
-Baseline (median, 13-17 Dec, IG+FB): all posts ~80; reels ~174; photos/carousels ~36. YouTube Short ~37 (outliers 456, 812).
-- Working: real food in frame 1 + own-language voice (Rasam Short = our best ever); weather moments (Rasam, sambar); FB reach rising.
-- Not working: every static photo/carousel; 20 s+ reels (3-4 s watched); zero comments; IG hold still ~15-20%.
-- Research found: fake-text-chat skit over a 7 s clip and "Money can't buy happiness but..." 7 s text reels are easy, faceless
-  formats (Later, 11 Dec 2026: https://later.com/blog/instagram-reels-trends/). TikTok hooks this week: cliffhanger 35.1%, POV
-  34.5%, relatable 32.1% reach high virality, question only 27.7% (Virlo, 13 Dec 2026:
-  https://virlo.ai/trending-on-tiktok-this-week/2026-12-07). 13 s and 60 s Shorts do best, first 3 s matter most (vidIQ, 9 Oct 2026:
-  https://vidiq.com/blog/post/youtube-shorts-algorithm/). Top Shorts usually hold 70-90% "stayed", under 60% rarely does well - rough
-  guide, 2023 study (Shortimize, 24 Nov 2026: https://www.shortimize.com/blog/youtube-shorts-retention-rate). Dubai example outside food:
-  a Dubai-based Malayali's funny wrong Hindi-Malayalam translation audio was used by Vidya Balan (Gulf News, 22 Aug 2026:
-  https://gulfnews.com/amp/story/entertainment/bollywood/meet-the-dubai-based-indian-expat-behind-bollywood-star-vidya-balans-viral-instagram-reel-1.500647928).
-  Idea: our own "Malayali roommate teaches Hindi food words" language-mix-up skit (own script and voice, never mocking anyone).
-
 ## Learnings (Claude updates this from Insights — newest first)
+- 2 Jan 2027 AUDIT (condensed 18-19 Dec audits): mid-Dec reels ~80-170 views, long generic family/study reels flopped, first 3 s decided YouTube; ideas kept: "bed space tour in 12 s", language mix-up roommate skit.
+  2 Jan: Fri 1 Jan had 0 posts on FB, IG and YouTube (decision "fill IG today" not done); Sat 2 has only 1 FB picture scheduled. Staff reel final ~877 IG views (3.7x). Nothing hidden (owner rule 26 Dec).
 - 1 Jan 2027 AUDIT (condensed 17 Dec audit): 13-16 Dec reels ~169 median vs photos ~29; Tamil reel got the only 8 shares; study/fact hooks flopped (22 views); first 3 s lost 75-80% on YouTube.
   1 Jan: staff-meals reel "Who feeds 120 staff" = IG 776 views in 16 h (3.3x) but 3 s avg play; IG list photo 60 reach. Nothing hidden (owner rule 26 Dec).
 - 28 Dec 2026 STUDIO (saved by hand at noon, the task could not reach GitHub; building Tue 29, waiting for the owner's OK; batch sent ~10:30 AM, reminder 7 PM): already scheduled Tue 29 = IG 12:30 office picture "Kiska khana hai?"
