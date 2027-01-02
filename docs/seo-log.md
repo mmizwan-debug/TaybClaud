@@ -5309,3 +5309,38 @@ blog-sadya-pandhi-eating-together, tiffin-service-dubai, mess-in-karama, mess-in
 - Activity: only likes on our earlier comments, no replies to answer.
 - Followers: 2.
 - Warnings: none.
+
+## 2027-01-02 — Morning check
+Rules followed: the newest owner block in docs/seo-strategy.md (28–31 Dec: 1 time AED 199; company orders in two choices; one person "registrations will open soon"; iftar and party 100+). The task prompt's older price (249) and phone lines are older than that block, so not applied. Chrome reachable.
+
+- **Google data used:** "GSC + GA daily" 1 Jan (25–31 Dec: 798 clicks −4%, non-brand 128 flat) and its 3 ideas ("monthly tiffin service in dubai" 13.2, "mess dubai" 11.7; no finished company request 3 days; menu snippet).
+- **Places (google.ae, owner's Chrome, pws=0, logged in = rough):**
+  - bachelor food delivery dubai monthly → home **#1 web**; AI overview leads with Tayb 199 / 359 / 459 and quotes the bachelor page. BACHELOR MEALS Facebook group #2.
+  - labour camp food catering dubai → construction/camp page **#5** (tiffinservice.ae, procat, limscatering, expandacatering above). AI overview names LIMS, Procat, Southern Food, not Tayb.
+  - malayali mess dubai → Kerala page **#2 web** (mealswaala #1; mealato, mealskart, chechis, choodode below).
+  - kerala meals delivery dubai monthly → Kerala page **#3** (mealskart, mealswaala above). AI overview lists Tayb first, 199 / 359 / 459, Sunday 30 / 50.
+  - tamil mess in dubai → Tamil page **#1 web** (mealato #2); map pack: Erode Amman Mess, Nellai Virunthu, Manna Mess.
+  - south indian meals monthly plan dubai → home **#2** (tiffinservicedubai #1, mealskart #3). AI overview names Tayb with the right prices.
+  - north indian tiffin service dubai monthly → North Indian page **#1**, home #3.
+  - monthly mess karama price → Karama page **#2** (Instagram tag page #1, mgnrestaurant #3).
+  - Idea 1: "mess dubai" → home **#1** today. "monthly tiffin service in dubai" → home **#3** (tiffinservicedubai, tiffinservice.ae above); tiffin page still not on page 1.
+- **AI check (Google AI Mode):** "best monthly mess in dubai" → Tayb named in the top two with Mealato, **199 / 359 / 459, delivery included, Mon–Sat, optional Sunday**; it says "30 varieties" for all three menus (North Indian has no variety line; small, not on our site). "staff meals dubai" → **Tayb listed first** for sites, camps, offices, "special pricing for 100+". ChatGPT / Perplexity: not checked.
+- **Health (repo):** all 102 HTML pages: tags balanced, every JSON-LD parses, no old price as today's price, no "+ VAT", no Tayb price per meal, no "110+", no "all across Dubai", no "try" in visible text, no broken internal .html links. Sitemap parses. chatgpt-products.csv 5 rows × 13 columns, whatsapp-catalog.csv 5 × 9 (unchanged). llms.txt unchanged. Not in sitemap: privacy.html (new 1 Jan, indexable, left because it was added less than a day ago) and app.html.
+- **Morning fixes (this commit):**
+  - 15 area pages (al-furjan, al-nahda, al-quoz, business-bay, dic, dip, discovery-gardens, dubai-marina, dubai-south, international-city, jebel-ali, jlt, jvc, karama, silicon-oasis), North Indian list item: "For office lunch, dinner or veg tiffin, see our <a>tiffin service in Dubai</a>" → "For office lunch or dinner, see our <a>monthly tiffin service in Dubai</a>". Why: wrong fact (no pure veg plan, see menu.html) and idea 1 ("monthly tiffin service in dubai" down, tiffin page not on page 1). Same fix as the North Indian page yesterday. Lines last changed 29–30 Dec.
+  - tiffin-service-dubai.html, FAQ "How much does a veg tiffin service cost per month in Dubai?" (visible and JSON-LD): "At Tayb Meals a veg tiffin costs the same as any other plan: AED 199 …" → "We don’t have a separate veg plan yet. Every plan has veg dishes on the menu. Plans are AED 199 …". Why: it read like a veg plan exists (evening idea). Question kept (real search words).
+  - sitemap.xml lastmod 2027-01-02 for the 16 pages.
+- **Left (line changed less than a day ago, 1 Jan 05:28 UTC):** the "Veg Only switch" FAQ on mess-in-bur-dubai, mess-in-al-nahda, mess-in-international-city (visible + JSON-LD), and the North Indian "vegetarian tiffin" FAQ ("pick only veg dishes").
+- **One place for a mention:** messmeals.com/uae/dubai is #4 on google.ae for "mess dubai" today (a mess directory). A free listing there (owner to-do since 31 Dec) would put Tayb on a page that already ranks. Not paid.
+
+### Plan for tonight
+1. Veg Only fix on mess-in-bur-dubai, mess-in-al-nahda, mess-in-international-city (visible + JSON-LD): "Use the Veg Only switch on our monthly menu…" → "See the veg dishes of each day on our monthly menu."
+2. North Indian "vegetarian tiffin" FAQ: "pick only veg dishes" → no pure veg plan yet, veg dishes on the menu (same as DIFC and tiffin pages).
+3. Add privacy.html to sitemap.xml (after its 1-day wait) if the owner wants it found.
+4. Labour camp search: Google AI does not name Tayb; construction page #5. Idea for a later FAQ on the construction page (headcount, delivery times, price on request), not in the morning.
+5. Request indexing: the 15 area pages + tiffin page changed today (the ones not done yesterday).
+
+### Owner to-do
+- Free listing on messmeals.com (it ranks #4 for "mess dubai").
+- Company form: still worth a quick phone test (less than 100 and 100+), as no company request finished on 30 Dec – 1 Jan.
+- Homepage FAQ still says "Turn on Veg Only in our E-Menu Book" (homepage is owner only).
