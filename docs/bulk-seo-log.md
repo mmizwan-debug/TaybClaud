@@ -129,3 +129,18 @@ What buyers are told to check: Dubai Municipality food permit, Foodwatch, packed
 - Google's result for the cost article still shows an old team price that is no longer on the page: it has not read the page again.
 - No website change today: the owner keeps website edits for 2 January. Ready for 2 January: one new question on the camp page, "Can we change the number of workers during the month?" (the staff page already answers it).
 - Needs the owner's yes: one line in the cost article. It gives the UAE-wide wage limit for worker housing (AED 1,500); in Dubai it is AED 2,000 (Executive Council Resolution 12 of 2025, read at DLA Piper; the official page could not be opened). Ministerial Resolution 122 of 2026 keeps the 50 workers and AED 1,500 rule (Clyde & Co, Morgan Lewis), so that note of 31 Dec is closed.
+
+## 2 Jan 2027, daily check (Saturday; cloud browser set to Dubai, not the owner's computer, so compare with care)
+| Search | 1 Jan | 2 Jan | Our page |
+|---|---|---|---|
+| labour camp catering dubai | 4 | **5** (normal page and "Web" tab) | camp |
+| labour accommodation catering dubai | 5 | **5** ("Web" tab) | camp |
+| construction site meals dubai | 1 and 4 | **1** and **3** | camp, site crew article |
+| staff meals supplier dubai | 2 | **2** (mychef.ae above) | staff |
+| staff meals dubai | 8 | **9** ("Web" tab) | cost article |
+
+- New above us on both camp searches: a Facebook post of 5 days ago (NComforts, camp rooms and catering). The three sites above are still Expanda, ProCat and LIMS. Recent posts fade, so wait and watch.
+- Google still shows the old page heading and the old team price of the cost article: not read again yet.
+- Done and live (commit a63e464): camp page, one new question "Can we change the number of workers during the month?" (15 questions, visible text = structured data). Title, H1 and description not changed.
+- Ready, not live: the wage limit line in the cost article (AED 2,000 in Dubai, AED 1,500 UAE-wide).
+- Title check is due 4 Jan (see 28 Dec).
